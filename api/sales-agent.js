@@ -1,3 +1,4 @@
+import {isProductionWebsiteHost} from '../lib/production-host.js';
 import { crmApiBase } from '../lib/crm-config.js';
 import { isDedicatedDevHost } from '../lib/dev-host.js';
 import catalog from '../data/program-catalog.json' with { type: 'json' };
@@ -117,6 +118,7 @@ function requestIsSameOrigin(req) {
 }
 
 function requestIsAgentEnvironment(req) {
+  if (process.env.ENVIRONMENT_NAME === 'admissions-production') return isProductionWebsiteHost(req);
   if (process.env.WEBSITE_DEV_ENV === '1') return isDedicatedDevHost(req);
   const forwardedHost = req.headers['x-forwarded-host'];
   const host = String(forwardedHost || req.headers.host || '')
@@ -226,8 +228,8 @@ export default async function handler(req, res) {
   }
 
   const apiKey = process.env.OPENAI_API_KEY;
-  const useCrmAdvisor = process.env.WEBSITE_DEV_ENV === '1' && process.env.WEBSITE_ADVISOR_ENABLED === '1';
-  if (!apiKey && !useCrmAdvisor) {
+  const useCrmAdvisor = (process.env.WEBSITE_DEV_ENV === '1' || process.env.ENVIRONMENT_NAME === 'admissions-production') && process.env.WEBSITE_ADVISOR_ENABLED === '1';
+  if ((!apiKey || process.env.ENVIRONMENT_NAME === 'admissions-production') && !useCrmAdvisor) {
     return respond(res, 503, {
       ok: false,
       code: 'agent_not_configured',

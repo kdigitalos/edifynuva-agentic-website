@@ -25,3 +25,6 @@ connection/
 *.dump
 *.payload
 __pycache__/
+
+# Generated public deployment assets
+dist/

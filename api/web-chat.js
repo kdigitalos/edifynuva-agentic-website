@@ -1,3 +1,4 @@
+import {isProductionWebsiteHost} from '../lib/production-host.js';
 import { isDedicatedDevHost } from '../lib/dev-host.js';
 import { crmApiBase } from '../lib/crm-config.js';
 const RATE_WINDOW_MS = 10 * 60 * 1000;
@@ -33,6 +34,7 @@ function requestIsSameOrigin(req) {
 }
 
 function requestIsAgentEnvironment(req) {
+  if (process.env.ENVIRONMENT_NAME === 'admissions-production') return isProductionWebsiteHost(req);
   if (process.env.WEBSITE_DEV_ENV === '1') return isDedicatedDevHost(req);
   const host = String(req.headers['x-forwarded-host'] || req.headers.host || '')
     .split(',')[0].trim().toLowerCase().replace(/:\d+$/, '');

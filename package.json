@@ -16,7 +16,8 @@
     "cms:parity:update": "node scripts/cms/parity.mjs --write",
     "cms:preview": "npm run cms:sync && npm run cms:validate && npm run cms:apply && npm run check",
     "dev:local": "node --env-file=.env.local scripts/dev-local.mjs",
-    "check:brand": "python3 scripts/audit_brand.py"
+    "check:brand": "python3 scripts/audit_brand.py",
+    "build:production": "npm run check && node scripts/build-production.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/node": "^2.0.0",
