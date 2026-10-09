@@ -317,6 +317,12 @@
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow, noarchive"
         }
+      ],
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
       ]
     },
     {
@@ -376,6 +382,21 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ],
+      "has": [
+        {
+          "type": "host",
+          "value": "dev.edifynuva.com"
         }
       ]
     }

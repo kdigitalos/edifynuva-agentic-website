@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const ignored = new Set(['.git', '.vercel', 'node_modules', 'outputs', 'spreadsheet-work']);
+const ignored = new Set(['.git', '.vercel', 'node_modules', 'dist', 'outputs', 'spreadsheet-work']);
 const pages = [];
 function walk(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -186,7 +186,7 @@ for (const crawler of ['GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'PerplexityBot', 
   if (!robots.includes(`User-agent: ${crawler}`)) failures.push(`robots.txt: missing explicit ${crawler} policy`);
 }
 const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
-const devRobotsHeader = vercel.headers?.find((rule) => !rule.has || rule.has?.some((condition) => condition.type === 'host' && condition.value === 'dev.edifynuva.com'))?.headers?.find((header) => header.key.toLowerCase() === 'x-robots-tag')?.value || '';
+const devRobotsHeader = vercel.headers?.find((rule) => rule.has?.some((condition) => condition.type === 'host' && new RegExp('^'+condition.value+'$').test('edifynuva-admissions-website-dev.vercel.app')))?.headers?.find((header) => header.key.toLowerCase() === 'x-robots-tag')?.value || '';
 if (!/noindex/i.test(devRobotsHeader)) failures.push('vercel.json: Dev hostname is missing an X-Robots-Tag noindex header');
 const navTemplate = fs.readFileSync(path.join(root, 'Nav.dc.html'), 'utf8');
 if (/js\/resources\.js/i.test(navTemplate)) failures.push('Nav.dc.html: shared behavior must load once from the host page, not again from the imported navigation');
