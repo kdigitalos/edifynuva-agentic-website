@@ -9,10 +9,4 @@ LOCAL_DEVELOPMENT.md
 .gitignore
 *.log
 dist
-
-# One tracked historical PDF is needed by the source link audit only.
-# The Production public asset build excludes output entirely.
-output/*
-!output/pdf/
-output/pdf/*
-!output/pdf/edify-nuva-franchise-partnership-blueprint.pdf
+output
