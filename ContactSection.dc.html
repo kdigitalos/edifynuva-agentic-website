@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="images/favicon.webp">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://unpkg.com" crossorigin="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="preload" href="LeadForm.dc.html" as="fetch">
+<script src="support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<!-- No robots meta here — see the note in LeadForm.dc.html. A component helmet
+     is hoisted into the host page's <head>, so a noindex here would de-index
+     every page that imports this section. -->
+<style>
+/* On a phone the four channel cards are a long scroll to reach the form, so below
+   900px the form column jumps ahead of them. Source order stays channels-then-form
+   because that is the reading order on the desktop layout the section was designed
+   for; only the narrow layout reorders. */
+@media (max-width:900px){
+[data-kd-cs-form]{order:1 !important;}
+[data-kd-cs-channels]{order:2 !important;}
+}
+@media (max-width:560px){
+[data-kd-cs-grid]{grid-template-columns:1fr !important;}
+}
+</style>
+</helmet>
+
+<!-- data-kd-programme is how this section tells the sitewide modal (mounted by Nav,
+     which knows nothing about the page) which programme the visitor is looking at,
+     so a lead opened from any CTA still carries the course context. -->
+<section id="contact" data-kd-programme="{{ programme }}" style="position:relative;z-index:1;background:#faf8f3;border-top:1px solid #e4dfd2;font-family:'Plus Jakarta Sans',system-ui,sans-serif;">
+  <div style="max-width:1400px;margin:0 auto;padding:clamp(56px,6vw,92px) clamp(24px,5vw,64px);">
+
+    <div style="display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-end;margin-bottom:clamp(28px,3.4vw,44px);">
+      <div style="max-width:720px;">
+        <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.16em;color:#6b46e5;text-transform:uppercase;margin-bottom:16px;">{{ kicker }}</div>
+        <h2 style="margin:0;font-size:clamp(29px,3.1vw,46px);line-height:1.08;font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.01em;color:#151419;">{{ headingLead }} <span style="font-style:italic;background:linear-gradient(100deg,#6a3bf0 0%,#b02fce 50%,#e6239a 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;">{{ headingAccent }}</span></h2>
+      </div>
+      <p style="margin:0;max-width:380px;font-size:15px;color:#54525e;line-height:1.6;">{{ intro }}</p>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(20px,2.6vw,34px);align-items:flex-start;">
+
+      <div data-kd-cs-channels style="order:1;flex:1.05 1 440px;min-width:0;">
+        <div data-kd-cs-grid style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <sc-for list="{{ channels }}" as="c" hint-placeholder-count="4">
+            <div style="display:flex;flex-direction:column;background:#ffffff;border:1.5px solid #e9e4d8;border-radius:16px;padding:22px;">
+              <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8b887d;margin-bottom:14px;">{{ c.index }}</div>
+              <h3 style="margin:0 0 8px;font-size:17px;font-weight:800;letter-spacing:-.014em;color:#16151c;line-height:1.25;">{{ c.title }}</h3>
+              <p style="margin:0 0 16px;font-size:13.5px;color:#57555f;line-height:1.6;flex:1;">{{ c.body }}</p>
+              <a href="{{ c.href }}" target="{{ c.target }}" rel="{{ c.rel }}" style-hover="border-color:#c3a9ec;transform:translateY(-1px);" style="display:inline-flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 15px;border-radius:11px;background:#faf8f3;border:1.5px solid #e9e4d8;text-decoration:none;transition:border-color .16s ease,transform .16s ease;">
+                <span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13.5px;font-weight:700;color:#16151c;">{{ c.action }}</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6b46e5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </a>
+              <div style="margin-top:10px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.05em;color:#8b887d;line-height:1.5;">{{ c.note }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+
+      <div data-kd-cs-form style="order:2;flex:1 1 400px;min-width:0;">
+        <dc-import name="LeadForm" variant="inline" programme="{{ programme }}" heading="{{ formHeading }}" sublabel="{{ formSublabel }}" source="{{ formSource }}" hint-size="100%,620px"></dc-import>
+      </div>
+
+    </div>
+  </div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:760},&quot;programme&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact section&quot;},&quot;kicker&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact section&quot;},&quot;headingLead&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact section&quot;},&quot;headingAccent&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact section&quot;},&quot;intro&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact section&quot;}}">
+class Component extends DCLogic {
+
+  /* Channel details live here so all nine programme pages stay in step — change a
+     number or an address once and every page that imports this section follows.
+     Keep these aligned with the CONTACT CHANNELS block in ContactBar.dc.html. */
+  PHONE_DISPLAY = '+91 9963471616';
+  PHONE_TEL     = '+919963471616';
+  INTL_DISPLAY  = '+1 256 388 7766';
+  // WhatsApp runs on the international line. Digits only — wa.me rejects
+  // a leading plus or any spaces.
+  WHATSAPP_E164 = '919515175554';
+  EMAIL         = 'hello@edifynuva.com';
+
+  renderVals() {
+    const programme = (this.props.programme || '').trim();
+    const waText = programme
+      ? "Hi Edify Nuva — I'd like to know more about the " + programme + ' programme.'
+      : "Hi Edify Nuva — I'd like to know more about your AI Academy programmes.";
+
+    const channels = [
+      {
+        index: '01 / WhatsApp',
+        title: 'Fastest answer.',
+        body: 'Course structure, fees, cohort dates, or which entry stage fits your background. Usually answered within the hour during working hours.',
+        action: 'Chat on WhatsApp',
+        href: 'https://wa.me/' + this.WHATSAPP_E164 + '?text=' + encodeURIComponent(waText),
+        target: '_blank',
+        rel: 'noopener',
+        note: this.INTL_DISPLAY + ' · Mon–Sat, 9am–9pm IST',
+      },
+      {
+        index: '02 / Phone',
+        title: 'Talk it through.',
+        body: 'A 20-minute call with an advisor who has placed people into this exact role — not a call-centre script and no pressure to enrol.',
+        action: this.PHONE_DISPLAY,
+        href: 'tel:' + this.PHONE_TEL,
+        target: null,
+        rel: null,
+        note: 'International: ' + this.INTL_DISPLAY,
+      },
+      {
+        index: '03 / Email',
+        title: 'For the long ones.',
+        body: 'Corporate cohorts, sponsored training, hiring from our alumni pool, or anything that needs a document attached.',
+        action: this.EMAIL,
+        href: 'mailto:' + this.EMAIL,
+        target: null,
+        rel: null,
+        note: 'Replied the same working day',
+      },
+      {
+        index: '04 / Visit',
+        title: 'Sit in on a class.',
+        body: 'Come to the Hyderabad campus, watch a live session, meet the faculty and walk the lab before you decide anything.',
+        action: 'See campuses & demos',
+        href: 'demos.html',
+        target: null,
+        rel: null,
+        note: 'Hyderabad · Live online',
+      },
+    ];
+
+    return {
+      channels,
+      programme,
+      kicker: this.props.kicker || 'Talk to us',
+      headingLead: this.props.headingLead || 'Pick the channel',
+      headingAccent: this.props.headingAccent || 'that fits you.',
+      intro: this.props.intro || 'All four reach the same admissions team. WhatsApp is quickest for course questions, email for corporate cohorts, and the form gets you a call back.',
+      formHeading: programme ? 'Ask about ' + programme : 'Send us an enquiry',
+      formSublabel: 'We will Share Program Details in WhatsApp. Our Advisor will Contact you to guide with your Program',
+      formSource: programme ? 'Course page — ' + programme : 'Course page',
+    };
+  }
+}
+</script>
+</body>
+</html>

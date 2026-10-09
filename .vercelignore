@@ -1,0 +1,14 @@
+.git
+.vercel
+node_modules
+output
+tmp
+spreadsheet-work
+
+.env*
+tests
+scripts
+cms
+LOCAL_DEVELOPMENT.md
+.gitignore
+*.log

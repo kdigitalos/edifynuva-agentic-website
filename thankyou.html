@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex,follow">
+  <script>
+    // Block direct URL access. Allow only if the visitor arrived from a form submission
+    // OR was sent here by an internal page (Freshworks success-redirect, Cloud Run, etc).
+    (function guardThankYou() {
+      try {
+        var flag = sessionStorage.getItem('dl_form_submitted');
+        var ref  = document.referrer || '';
+        var SELF_DOMAIN = location.hostname;
+        var fromOurSite = ref && new URL(ref).hostname === SELF_DOMAIN;
+        var fromFreshworks = /(?:freshworks|freshsales|myfreshworks)\.(?:com|io)/.test(ref);
+
+        if (flag) {
+          // Single-use: clear the flag so a back-button visit doesn't re-show the page.
+          sessionStorage.removeItem('dl_form_submitted');
+          return; // legitimate visit
+        }
+        if (fromOurSite || fromFreshworks) return; // arrived via internal navigation
+
+        // Direct hit — bounce to home. Replace (not assign) so the URL never shows in history.
+        location.replace('/');
+      } catch (e) {
+        // If sessionStorage / URL parsing fails, fail closed.
+        location.replace('/');
+      }
+    })();
+  </script>
+  <title>Thank You for Contacting Edify Nuva</title>
+  <meta name="description" content="Thanks for reaching out to Edify Nuva. A course advisor will get back to you the same business day.">
+  <link rel="canonical" href="https://www.edifynuva.com/thankyou">
+  <meta property="og:title" content="Thank You for Contacting Edify Nuva">
+  <meta property="og:description" content="Thanks for reaching out to Edify Nuva. A course advisor will get back to you the same business day.">
+  <meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp">
+  <meta property="og:url" content="https://www.edifynuva.com/thankyou">
+  <meta property="og:type" content="website">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="images/favicon.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=Instrument+Serif&display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=Instrument+Serif&display=swap"
+    media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/site-header.css?v=20260918-program-roles-v1">
+  <meta property="og:site_name" content="Edify Nuva">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Thank You for Contacting Edify Nuva">
+  <meta name="twitter:description" content="Thanks for reaching out to Edify Nuva. A course advisor will get back to you the same business day.">
+  <meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">
+  <meta name="author" content="Edify Nuva">
+  <meta name="publisher" content="Edify Nuva">
+  <link rel="stylesheet" href="css/design-system-v2.css?v=20260927">
+</head>
+
+<body>
+  <de-resource-header></de-resource-header>
+
+  <div class="success-col" itemscope itemtype="https://schema.org/WPHeader">
+
+    <div class="sucess-top"> <img src="images/success-img.webp" alt="Success Message" title="Success Message" decoding="async"> </div>
+    <div class="sucess-cnt">
+      <h1>Thank you for contacting Edify Nuva.</h1>
+      <p itemprop="headline">Your request has been received. Our team will contact you using the details you provided.</p>
+
+      <a href="index.html"> To know more, continue to our website. <span>></span></a>
+    </div>
+  </div>
+  <div class="btn_caller fade-in one animated zoomIn"> <span>Call Us</span><img
+      src="images/call_o_o-32.webp" srcset="images/call_o_o-32.webp 1x, images/call_o_o-64.webp 2x" width="32" height="32" alt="Call Us" title="Call Us" class="lazyload imgwh" decoding="async" loading="lazy"></div>
+  <div class="modal_caller">
+    <div class="head_caller"><span class="contact_txt_caller">Call Us </span> <a class="close_call_btn_caller" role="button" aria-label="Close" tabindex="0" href="#close-caller" onclick="event.preventDefault();"><img src="images/call_c_c-32.webp" srcset="images/call_c_c-32.webp 1x, images/call_c_c-64.webp 2x" alt="Close" title="Close" loading="lazy" width="30" height="30" class="imgwh" decoding="async"></a></div>
+    <div class="content_caller">
+      <div> IND: <a aria-label="Full stack Masters Training Hyderabad" class="popupNumber" href="tel:+919963471616">+91 9963471616</a></div>
+
+    </div>
+  </div>
+
+  <de-resource-footer></de-resource-footer>
+  <div id="freshworks_form_overlay" class="freshworks_form_overlay">
+    <div class="freshworks_form_overlay_content">
+      <div class="freshworks_form_overlay_header">
+        <h2 class="h4title">Get Skilled </h2>
+        <button onclick="document.getElementById('freshworks_form_overlay').style.display='none';"
+          class="freshworks_form_overlay_close_button"> × </button>
+      </div>
+
+</div>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js?v=20260927-design-v2" defer></script>
+  <div class="btn_caller fade-in one animated zoomIn"> <span>Call Us</span><img
+      src="images/call_o_o-32.webp" srcset="images/call_o_o-32.webp 1x, images/call_o_o-64.webp 2x" width="32" height="32" alt="Call Us" title="Call Us" class="lazyload imgwh" decoding="async" loading="lazy"></div>
+  <div class="modal_caller">
+    <div class="head_caller"><span class="contact_txt_caller">Call Us </span> <a class="close_call_btn_caller" role="button" aria-label="Close" tabindex="0" href="#close-caller" onclick="event.preventDefault();"><img src="images/call_c_c-32.webp" srcset="images/call_c_c-32.webp 1x, images/call_c_c-64.webp 2x" alt="Close" title="Close" loading="lazy" width="30" height="30" class="imgwh" decoding="async"></a></div>
+    <div class="content_caller">
+      <div> IND: <a aria-label="Full stack Masters Training Hyderabad" class="popupNumber" href="tel:+919963471616">+91 9963471616</a></div>
+
+    </div>
+  </div>
+  <script defer src="js/site-governance.js?v=20261001-chat-enabled-v2"></script>
+  <script defer src="js/resources.js?v=20260927-social-links"></script>
+</body>
+
+</html>

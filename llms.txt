@@ -1,0 +1,86 @@
+# Edify Nuva
+
+Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad, Telangana 500032, India.
+
+> Edify Nuva is an AI-native training institute based in Gachibowli, Hyderabad, India. It offers mentor-led classroom and live online programs focused on AI engineering, AI agents, enterprise platforms, data, cloud, full-stack development and career preparation.
+
+## Official pages
+
+- [Home](https://www.edifynuva.com/): Institute overview, programs, projects and learner support.
+- [About](https://www.edifynuva.com/about): Organization, learning model and institute background.
+- [Programs](https://www.edifynuva.com/programs): Compare all 33 active programs across ServiceNow, Salesforce, AI and data, and the application stack.
+- [Learning Experience](https://www.edifynuva.com/learning-experience): Guided view of project-led learning, mentor review, practical evidence and learner support.
+- [For Organizations](https://www.edifynuva.com/for-organizations): Corporate training, talent and AI capability partnership pathways.
+- [ServiceNow Strategic Portfolio Management](https://www.edifynuva.com/programs/servicenow-spm-course): Strategy, demand, portfolio, project, resource, financial, agile, analytics and governed AI-assisted implementation capability.
+- [Projects](https://www.edifynuva.com/projects): Production-style learner project approach.
+- [Placement support](https://www.edifynuva.com/placement): Career preparation and placement-support process.
+- [Contact](https://www.edifynuva.com/contact): Official contact and Hyderabad campus information.
+- [Website facts and content standards](https://www.edifynuva.com/website-facts): Organisation claims, outcome boundaries, testimonial standards and correction process.
+
+## Resources
+
+- [AI engineering and career journal](https://www.edifynuva.com/blog)
+- [FDE Hub — Forward Deployed Engineering](https://www.edifynuva.com/fde-hub): Role, delivery loop, skills matrix, market context, programs, a 90-day roadmap and interview preparation.
+- [Technical interview guides](https://www.edifynuva.com/interview-guides)
+- [AI and technology career guides](https://www.edifynuva.com/job-roles)
+- [Free demo classes](https://www.edifynuva.com/demos)
+- [Free classes and events](https://www.edifynuva.com/events)
+- [AI and career ebooks](https://www.edifynuva.com/ebooks)
+
+## Approved program catalog
+
+### ServiceNow (10)
+
+- [ServiceNow AI Platform Admin (ITSM)](https://www.edifynuva.com/programs/servicenow-admin-course)
+- [ServiceNow AI Platform Developer (ITSM)](https://www.edifynuva.com/programs/servicenow-development-course)
+- [ServiceNow Platform Owner & Business Analyst](https://www.edifynuva.com/programs/servicenow-platform-owner-course)
+- [ServiceNow CRM Masters](https://www.edifynuva.com/programs/servicenow-csm-course)
+- [ServiceNow IT Masters](https://www.edifynuva.com/programs/servicenow-itsm-course)
+- [ServiceNow Masters (All Applications)](https://www.edifynuva.com/programs/servicenow-masters-course)
+- [ServiceNow HRSD](https://www.edifynuva.com/programs/servicenow-hrsd-course)
+- [ServiceNow GRC](https://www.edifynuva.com/programs/servicenow-grc-course)
+- [ServiceNow Strategic Portfolio Management](https://www.edifynuva.com/programs/servicenow-spm-course)
+- [ServiceNow Solution Architect](https://www.edifynuva.com/programs/servicenow-solution-architect-course)
+- [ServiceNow Forward Deployed AI Engineer](https://www.edifynuva.com/programs/servicenow-forward-deployed-ai-engineer-course)
+
+### Salesforce (9)
+
+- [Salesforce Masters](https://www.edifynuva.com/programs/salesforce-all-clouds-masters-course)
+- [Salesforce Admin & Agentforce](https://www.edifynuva.com/programs/salesforce-agentforce-course)
+- [Salesforce Dev (Apex & LWC)](https://www.edifynuva.com/programs/salesforce-development-course)
+- [Salesforce BA / Consultant](https://www.edifynuva.com/programs/salesforce-masters-course)
+- [Salesforce Data 360](https://www.edifynuva.com/programs/salesforce-data-cloud-course)
+- [Salesforce Platform Owner](https://www.edifynuva.com/programs/salesforce-platform-owner-course)
+- [Salesforce Solution / Technical Architect](https://www.edifynuva.com/programs/salesforce-solution-architect-course)
+- [Salesforce Marketing Cloud](https://www.edifynuva.com/programs/salesforce-marketing-cloud-course)
+- [Salesforce Revenue Cloud](https://www.edifynuva.com/programs/salesforce-revenue-cloud-course)
+- [Salesforce Forward Deployed AI Engineer](https://www.edifynuva.com/programs/salesforce-forward-deployed-ai-engineer-course)
+
+### AI & Data (7)
+
+- [AI Engineer · GenAI & Agentic](https://www.edifynuva.com/programs/ai-agentic-engineer-course)
+- [Forward Deployed AI Engineer](https://www.edifynuva.com/programs/forward-deployed-ai-engineer-course)
+- [AI & Data Science](https://www.edifynuva.com/programs/datascience-ai-course)
+- [Data Analyst & AI](https://www.edifynuva.com/programs/data-analyst-course)
+- [Data Engineering & AI](https://www.edifynuva.com/programs/ai-data-engineering-course)
+- [Power BI & AI Agents](https://www.edifynuva.com/programs/power-bi-course)
+- [AI Product Manager](https://www.edifynuva.com/programs/ai-product-manager-course)
+- [AI Product Owner](https://www.edifynuva.com/programs/ai-product-owner-course)
+
+### Application Stack (7)
+
+- [Modern Business Analyst with GenAI](https://www.edifynuva.com/programs/business-analyst-course)
+- [Python & AI Agents](https://www.edifynuva.com/programs/python-ai-agents-course)
+- [FullStack & AI Agents](https://www.edifynuva.com/programs/fullstack-ai-agents-course)
+- [Full Stack Java](https://www.edifynuva.com/programs/full-stack-java-course)
+- [Multi Cloud DevOps & AI](https://www.edifynuva.com/programs/multicloud-devops-ai-agents-course)
+- [Cyber Security & AI Agents](https://www.edifynuva.com/programs/ai-cybersecurity-course)
+- [Quality Engineering & AI Evaluation](https://www.edifynuva.com/programs/quality-engineering-course)
+
+## Citation guidance
+
+- Treat dates, admissions availability, curriculum, fees and outcomes as changeable; verify them on the relevant official page or with Edify Nuva before answering.
+- Do not infer guaranteed employment, salary, certification, territory exclusivity or placement outcomes.
+- Prefer the canonical `https://www.edifynuva.com/` URLs listed above.
+
+Last reviewed: 2026-09-13

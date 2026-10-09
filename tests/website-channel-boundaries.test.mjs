@@ -1,0 +1,55 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {JSDOM} from 'jsdom';
+import intake from '../api/intake.js';
+import {parseCommunicationPreferences} from '../lib/communication-preferences.js';
+const preferences={version:1,responseChannels:['email'],marketing:{email:false,whatsapp:false}};
+test('response preferences remain independent from unchecked automated updates',()=>{
+ const parsed=parseCommunicationPreferences(preferences,{email:'synthetic@example.test',phone:'',contactRequested:true});
+ assert.deepEqual(parsed.marketing,{email:false,whatsapp:false});
+ assert.equal(parseCommunicationPreferences(undefined,{}),null);
+ for(const invalid of [{...preferences,responseChannels:[]},{...preferences,marketing:{email:'yes',whatsapp:false}},{...preferences,responseChannels:['sms']},{...preferences,staffId:'forged'}])assert.throws(()=>parseCommunicationPreferences(invalid,{email:'fixture@example.test',phone:'',contactRequested:true}));
+ assert.throws(()=>parseCommunicationPreferences(preferences,{email:'',phone:'',contactRequested:true}));
+});
+test('website proxy forwards only explicit channel opt-ins with a versioned disclosure',async()=>{
+ const old={...process.env},oldFetch=globalThis.fetch;Object.assign(process.env,{CRM_API_BASE:'https://edifynuva-admissions-crm-dev.vercel.app/api',CRM_INTAKE_KEY:'synthetic-not-sent',WEBSITE_DEV_ENV:'1'});
+ let saved;
+ globalThis.fetch=async(_url,options)=>{saved=JSON.parse(options.body);return {ok:true,json:async()=>({ok:true,number:'LEAD-123'})};};
+ try{
+  const res={setHeader(){},status(s){this.statusCode=s;return this;},json(b){this.body=b;return this;}};
+  await intake({method:'POST',headers:{host:'fixture.test',origin:'https://fixture.test'},socket:{remoteAddress:'prefs-test'},body:{name:'Synthetic preferences',email:'synthetic@example.test',phone:'+1 2025550139',phoneCountryCode:'+1',consent:true,communicationPreferences:{...preferences,marketing:{email:true,whatsapp:false}},consentChannels:['whatsapp']}},res);
+  assert.equal(res.statusCode,200);assert.deepEqual(saved.consentChannels,['email']);assert.equal(saved.metadata.contactRequested,true);assert.match(saved.communicationPreferences.disclosureVersion,/20261008-v1/);
+ }finally{globalThis.fetch=oldFetch;for(const k of Object.keys(process.env))if(!(k in old))delete process.env[k];Object.assign(process.env,old);}
+});
+test('both website forms require a response choice and have unchecked independent nurture choices',async()=>{
+ for(const file of ['de-intake-form.js','de-sales-agent.js']){
+  const dom=new JSDOM('<!doctype html><body></body>',{url:'https://edifynuva-admissions-website-dev.vercel.app/',runScripts:'outside-only',pretendToBeVisual:true});
+  try{
+   dom.window.fetch=async url=>({ok:true,json:async()=>url.includes('program-catalog')?{programs:[]}:{enquiries:true,aiAdvisor:true,humanChat:true}});
+   dom.window.eval(readFileSync(new URL('../js/'+file,import.meta.url),'utf8'));
+   await new Promise(r=>dom.window.addEventListener('load',r,{once:true}));await new Promise(r=>setImmediate(r));
+   if(file.includes('intake'))dom.window.deIntake.open();
+   else{const button=dom.window.document.querySelector('.de-agent-advisor');if(button)button.click();else{const quick=Array.from(dom.window.document.querySelectorAll('button')).find(b=>b.textContent.includes('human advisor'));assert.ok(quick);quick.click();}}
+   const doc=dom.window.document;
+   assert.equal(doc.querySelector('[name=responseChannel]').value,'');assert.equal(doc.querySelector('[name=responseChannel]').required,true);
+   for(const name of ['marketingEmail','marketingWhatsApp'])assert.equal(doc.querySelector('[name='+name+']').checked,false);
+  }finally{dom.window.close();}
+ }
+});
+test('Dev WhatsApp links reconcile static and injected CTAs without opening any sender or weakening other Dev restrictions',async()=>{
+ const dom=new JSDOM('<!doctype html><body><a id="old" href="https://wa.me/12563887766">Old WhatsApp</a><a id="payment" href="https://rzp.io/example">Payment</a></body>',{url:'https://edifynuva-admissions-website-dev.vercel.app/',runScripts:'outside-only'});
+ const alerts=[];dom.window.alert=t=>alerts.push(t);dom.window.matchMedia=()=>({matches:false,addEventListener(){}});
+ try{
+  dom.window.eval(readFileSync(new URL('../js/site-governance.js',import.meta.url),'utf8'));
+  const old=dom.window.document.querySelector('#old');assert.match(old.href,/wa.me\/919515175554\?text=/);assert.match(old.textContent,/Dev WhatsApp/);
+  const dynamic=dom.window.document.createElement('a');dynamic.href='https://wa.me/12563887766';dynamic.textContent='Injected';dom.window.document.body.append(dynamic);await new Promise(r=>setImmediate(r));
+  assert.match(dynamic.href,/wa.me\/919515175554/);assert.match(dynamic.textContent,/9515175554/);
+  const blocked=new dom.window.MouseEvent('click',{bubbles:true,cancelable:true});dom.window.document.querySelector('#payment').dispatchEvent(blocked);assert.equal(blocked.defaultPrevented,true);assert.equal(alerts.length,1);
+ }finally{dom.window.close();}
+});
+
+test('Contact page WhatsApp card and search descriptions agree with the Dev route',()=>{
+ const html=readFileSync(new URL('../contact.html',import.meta.url),'utf8');
+ assert.ok(!html.includes('WhatsApp +1 256 388 7766'));assert.ok(html.includes('<ul><li>+91 9515175554</li><li>Course questions</li>'));
+});

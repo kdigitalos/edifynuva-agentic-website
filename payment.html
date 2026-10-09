@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Pay Your Edify Nuva Course Fee Securely</title>
+  <meta name="description" content="Pay your Edify Nuva course fee securely. Scan the SBI UPI QR, use the UPI ID, or pay online via Razorpay. Same-day receipt from our admissions team.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://www.edifynuva.com/payment">
+  <meta property="og:title" content="Pay Your Edify Nuva Course Fee Securely">
+  <meta property="og:description" content="Pay your Edify Nuva course fee securely. Scan the SBI UPI QR, use the UPI ID, or pay online via Razorpay. Same-day receipt from our admissions team.">
+  <meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp">
+  <meta property="og:url" content="https://www.edifynuva.com/payment">
+  <meta property="og:type" content="website">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="images/favicon.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/main.css">
+
+  <style>
+    .pay-wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start;margin-top:32px}
+    @media (max-width:991px){.pay-wrap{grid-template-columns:1fr;gap:24px}}
+
+    .pay-side{position:sticky;top:24px;border:1px solid var(--rule);border-radius:16px;padding:28px;background:var(--warm)}
+    .pay-side .num{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:var(--mute);text-transform:uppercase;margin-bottom:8px}
+    .pay-side h3{font-size:22px;font-weight:700;margin:0 0 12px;letter-spacing:-.01em}
+    .pay-side p{font-size:14px;color:var(--ink2);line-height:1.55;margin:0 0 16px}
+    .pay-side ul{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:10px}
+    .pay-side li{font-size:13.5px;color:var(--ink2);display:flex;align-items:flex-start;gap:8px}
+    .pay-side li::before{content:"→";color:var(--violet);font-weight:600;flex-shrink:0}
+    .pay-side .hr{height:1px;background:var(--rule);margin:18px 0}
+    .pay-side .meta-row{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);font-family:'JetBrains Mono',monospace;letter-spacing:.06em}
+    .pay-side .meta-row strong{color:var(--ink);font-weight:600}
+
+    .pay-main{display:flex;flex-direction:column;gap:20px}
+    .pay-card{border:1px solid var(--rule);border-radius:16px;padding:28px;background:#fff}
+    .pay-card h2{font-size:22px;font-weight:700;margin:0 0 6px;letter-spacing:-.012em}
+    .pay-card .lead{font-size:14px;color:var(--ink2);line-height:1.55;margin:0 0 18px}
+
+    .pay-method-tag{display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:var(--mute);text-transform:uppercase;font-weight:500;margin-bottom:10px}
+    .pay-method-tag .dot{width:8px;height:8px;border-radius:99px;background:var(--violet)}
+    .pay-method-tag.alt .dot{background:var(--magenta)}
+
+    /* Highlighted, centered Scan & Pay card */
+    .pay-card.featured{position:relative;text-align:center;padding:34px 28px 30px;border:2px solid transparent;background:
+      linear-gradient(#fff,#fff) padding-box,
+      linear-gradient(90deg,var(--blue),var(--violet) 55%,var(--magenta)) border-box;
+      box-shadow:0 12px 32px rgba(108,30,187,.08), 0 2px 6px rgba(20,15,10,.04)}
+    .pay-card.featured .pay-method-tag{justify-content:center;width:100%}
+    .pay-card.featured h2{font-size:26px;margin-bottom:6px}
+    .pay-card.featured .lead{max-width:560px;margin:0 auto 22px}
+    .pay-card.featured .pay-recommended{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;font-weight:600;padding:6px 14px;border-radius:99px;text-transform:uppercase;white-space:nowrap;box-shadow:0 4px 12px rgba(108,30,187,.18)}
+
+    .pay-qr-stack{display:flex;flex-direction:column;align-items:center;gap:18px;max-width:520px;margin:0 auto}
+    .pay-qr-box{border:1px solid var(--rule);border-radius:14px;padding:14px;background:#fff;width:fit-content;box-shadow:0 6px 18px rgba(20,15,10,.06)}
+    .pay-qr-box img{display:block;width:280px;height:auto;border-radius:8px}
+    @media (max-width:640px){.pay-qr-box img{width:240px}}
+
+    .pay-upi{width:100%;border:1px dashed var(--rule);border-radius:12px;padding:14px 16px;background:var(--warm);display:flex;flex-direction:column;gap:6px;text-align:left}
+    .pay-upi .lab{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
+    .pay-upi .id-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .pay-upi .id-val{font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:600;color:var(--ink);word-break:break-all}
+    .pay-upi .copy-btn{border:1px solid var(--rule);background:#fff;color:var(--ink);font-family:inherit;font-size:12.5px;font-weight:600;padding:8px 14px;border-radius:99px;cursor:pointer;transition:border-color .15s,color .15s,background .15s;letter-spacing:.02em}
+    .pay-upi .copy-btn:hover{border-color:var(--violet);color:var(--violet)}
+    .pay-upi .copy-btn.copied{background:var(--violet);color:#fff;border-color:var(--violet)}
+
+    .pay-rzp{display:flex;flex-direction:column;gap:14px}
+    .pay-rzp .pay-rzp-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:14px 24px;border:none;border-radius:99px;background:var(--grad);color:#fff;font-family:inherit;font-size:15px;font-weight:600;letter-spacing:.01em;cursor:pointer;transition:transform .15s,opacity .2s;text-decoration:none}
+    .pay-rzp .pay-rzp-cta:hover{transform:translateY(-1px)}
+    .pay-rzp .pay-rzp-cta .arr{font-weight:400;font-size:18px}
+    .pay-rzp .pay-rzp-note{font-size:12px;color:var(--mute);text-align:center;line-height:1.5}
+
+    .pay-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:100%}
+    @media (max-width:640px){.pay-steps{grid-template-columns:1fr}}
+    .pay-step{border:1px solid var(--rule);border-radius:12px;padding:14px 16px;background:var(--warm);text-align:left}
+    .pay-step .n{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--violet);letter-spacing:.14em;font-weight:600;margin-bottom:6px}
+    .pay-step .t{font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:3px}
+    .pay-step .d{font-size:12.5px;color:var(--ink2);line-height:1.5}
+
+    /* Contact action row (Call + WhatsApp) */
+    .pay-contact-row{display:flex;gap:10px;flex-wrap:wrap}
+    .pay-contact-row .pc-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;font-family:inherit;font-size:13.5px;font-weight:600;letter-spacing:.01em;text-decoration:none;border:1px solid var(--rule);background:#fff;color:var(--ink);transition:border-color .15s,color .15s,background .15s}
+    .pay-contact-row .pc-btn:hover{border-color:var(--violet);color:var(--violet)}
+    .pay-contact-row .pc-btn.pc-call{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .pay-contact-row .pc-btn.pc-call:hover{background:var(--violet);border-color:var(--violet);color:#fff}
+    .pay-contact-row .pc-btn.pc-wa{background:#25D366;color:#fff;border-color:#25D366}
+    .pay-contact-row .pc-btn.pc-wa:hover{background:#1ebe5b;border-color:#1ebe5b;color:#fff}
+    .pay-contact-row .pc-btn svg{width:16px;height:16px}
+
+    .pay-after{margin-top:6px;padding:18px 20px;border:1px solid var(--rule);border-radius:14px;background:#fff;display:flex;gap:14px;align-items:flex-start}
+    .pay-after .ic{width:40px;height:40px;border-radius:10px;background:var(--warm);display:flex;align-items:center;justify-content:center;color:var(--violet);font-size:20px;flex-shrink:0}
+    .pay-after h4{font-size:15px;font-weight:700;margin:0 0 4px}
+    .pay-after p{font-size:13.5px;color:var(--ink2);line-height:1.55;margin:0}
+    .pay-after a{color:var(--violet);font-weight:600}
+  </style>
+  <link rel="stylesheet" href="css/site-header.css?v=20260918-program-roles-v1">
+  <meta property="og:site_name" content="Edify Nuva">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pay Your Edify Nuva Course Fee Securely">
+  <meta name="twitter:description" content="Pay your Edify Nuva course fee securely. Scan the SBI UPI QR, use the UPI ID, or pay online via Razorpay. Same-day receipt from our admissions team.">
+  <meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">
+  <meta name="author" content="Edify Nuva">
+  <meta name="publisher" content="Edify Nuva">
+  <!-- SEO-AI-START -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.edifynuva.com/payment#webpage",
+      "url": "https://www.edifynuva.com/payment",
+      "name": "Pay Your Edify Nuva Course Fee Securely",
+      "description": "Pay your Edify Nuva course fee securely. Scan the SBI UPI QR, use the UPI ID, or pay online via Razorpay. Same-day receipt from our admissions team.",
+      "isPartOf": {
+        "@id": "https://www.edifynuva.com/#website"
+      },
+      "about": {
+        "@id": "https://www.edifynuva.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.edifynuva.com/payment#breadcrumb"
+      },
+      "inLanguage": "en-IN",
+      "dateModified": "2026-08-14"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.edifynuva.com/payment#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.edifynuva.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pay Your Edify Nuva Course Fee Securely",
+          "item": "https://www.edifynuva.com/payment"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- SEO-AI-END -->
+  <link rel="stylesheet" href="css/design-system-v2.css?v=20260927">
+</head>
+
+<body data-active="payment">
+  <de-resource-header></de-resource-header>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">Home</a> <span>/</span> Payment</div>
+      <div class="inner">
+        <div>
+          <span class="kicker">Course fee · Secure payment</span>
+          <h1>Pay your <i class="grad-text">course fee.</i></h1>
+        </div>
+        <div>
+          <p class="sub">Two simple options — scan the SBI UPI QR code with any payments app, or pay online via Razorpay. After payment, share the screenshot or transaction reference with your admissions counsellor and we'll send your receipt the same business day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="pay-wrap">
+
+        <aside class="pay-side">
+          <div class="num">How it works</div>
+          <h3 role="heading" aria-level="2">Pick the option that's easiest for you.</h3>
+          <p>Both methods land in the same Skill Full Academy account. Your admissions counsellor confirms the receipt and sends your enrollment kit.</p>
+          <ul>
+            <li>Scan the QR with GPay, PhonePe, Paytm, BHIM, or any UPI app</li>
+            <li>Or pay online with cards, net banking, or wallets via Razorpay</li>
+            <li>Share the transaction reference once paid — call or WhatsApp</li>
+            <li>Receipt &amp; enrollment kit emailed the same business day</li>
+          </ul>
+          <div class="hr"></div>
+          <div class="meta-row"><span>Beneficiary</span><strong>Skill Full Academy Pvt. Ltd.</strong></div>
+          <div class="meta-row" style="margin-top:6px"><span>Bank</span><strong>State Bank of India</strong></div>
+          <div class="meta-row" style="margin-top:6px"><span>Receipt time</span><strong>Same day</strong></div>
+          <div class="hr"></div>
+          <p style="margin:0 0 10px;font-size:12.5px;font-weight:600;color:var(--ink)">Need help with payment?</p>
+          <div class="pay-contact-row">
+            <a class="pc-btn pc-call" href="tel:+919963471616" aria-label="Call admissions">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call us
+            </a>
+            <a class="pc-btn pc-wa" href="https://wa.me/12563887766" target="_blank" rel="noopener" aria-label="WhatsApp admissions">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.4.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .9.9-2.9-.2-.3a8.2 8.2 0 1 1 6.9 3.7z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </aside>
+
+        <div class="pay-main">
+
+          <div class="pay-card featured">
+            <span class="pay-recommended">Recommended · Fastest</span>
+            <div class="pay-method-tag"><span class="dot"></span>Option 1 · UPI / QR</div>
+            <h2>Scan &amp; Pay</h2>
+            <p class="lead">Open any UPI app — GPay, PhonePe, Paytm, BHIM, SBI Pay, or YONO — and scan the QR below.</p>
+
+            <div class="pay-qr-stack">
+              <div class="pay-qr-box">
+                <img src="images/gapay.jpg" alt="Skill Full Academy SBI UPI QR code · Scan to pay" decoding="async">
+              </div>
+
+              <div class="pay-upi">
+                <span class="lab">UPI ID</span>
+                <div class="id-row">
+                  <span class="id-val" id="pay-upi-id">skillfullacademyprivatelimited@sbi</span>
+                  <button type="button" class="copy-btn" id="pay-copy-btn" aria-label="Copy UPI ID">Copy</button>
+                </div>
+              </div>
+
+              <div class="pay-steps">
+                <div class="pay-step"><div class="n">01</div><div class="t">Scan QR</div><div class="d">Use any UPI app camera.</div></div>
+                <div class="pay-step"><div class="n">02</div><div class="t">Enter amount</div><div class="d">Type the agreed fee.</div></div>
+                <div class="pay-step"><div class="n">03</div><div class="t">Send screenshot</div><div class="d">Share via call or WhatsApp.</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-card">
+            <div class="pay-method-tag alt"><span class="dot"></span>Option 2 · Cards / Net banking</div>
+            <h2>Pay online via Razorpay</h2>
+            <p class="lead">Cards, net banking, wallets, and EMI options. Secure, PCI-DSS compliant checkout.</p>
+            <div class="pay-rzp">
+              <a class="pay-rzp-cta" href="https://rzp.io/rzp/dB4RTYx" target="_blank" rel="noopener">Pay with Razorpay <span class="arr">→</span></a>
+              <div class="pay-rzp-note">You'll be redirected to Razorpay's secure checkout. Your payment is processed by Razorpay; we never see your card details.</div>
+            </div>
+          </div>
+
+          <div class="pay-after">
+            <div class="ic">✉</div>
+            <div style="flex:1;min-width:0">
+              <h4 role="heading" aria-level="3">Already paid? Send the reference.</h4>
+              <p style="margin-bottom:12px">Share the transaction ID, UTR, or screenshot — we'll confirm your receipt the same business day. You can also email <a href="mailto:support@edifynuva.com">support@edifynuva.com</a>.</p>
+              <div class="pay-contact-row">
+                <a class="pc-btn pc-call" href="tel:+919963471616" aria-label="Call admissions">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Call +91 9963471616
+                </a>
+                <a class="pc-btn pc-wa" href="https://wa.me/12563887766" target="_blank" rel="noopener" aria-label="WhatsApp admissions">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.4.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .9.9-2.9-.2-.3a8.2 8.2 0 1 1 6.9 3.7z"/></svg>
+                  WhatsApp
+                </a>
+              </div>
+              <p style="margin:14px 0 0;font-size:12px;color:var(--mute)">Before paying, confirm the agreed fee and learner name with your admissions counsellor. Edify Nuva will never ask for a card PIN, UPI PIN, OTP, or remote access to your device. See our <a href="terms.html#payments">payment and refund terms</a>.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <de-resource-footer></de-resource-footer>
+
+  <div id="freshworks_form_overlay" class="freshworks_form_overlay">
+    <div class="freshworks_form_overlay_content">
+      <div class="freshworks_form_overlay_header">
+        <h4 role="heading" aria-level="3" class="h4title">Get Skilled </h4>
+        <button onclick="document.getElementById('freshworks_form_overlay').style.display='none';"
+          class="freshworks_form_overlay_close_button"> × </button>
+      </div>
+
+</div>
+  </div>
+
+  <script src="js/jquery.min.js" defer></script>
+  <script src="js/main.js?v=20260927-design-v2" defer></script>
+  <script src="js/site-governance.js?v=20261001-chat-enabled-v2" defer></script>
+
+
+
+  <div class="btn_caller fade-in one animated zoomIn"> <span>Call Us</span><img
+      src="images/call_o_o-32.webp" srcset="images/call_o_o-32.webp 1x, images/call_o_o-64.webp 2x" width="32" height="32" alt="Call Us" title="Call Us" class="lazyload imgwh" decoding="async" loading="lazy"></div>
+  <div class="modal_caller">
+    <div class="head_caller"><span class="contact_txt_caller">Call Us </span> <a class="close_call_btn_caller" role="button" aria-label="Close" tabindex="0" href="#close-caller" onclick="event.preventDefault();"><img src="images/call_c_c-32.webp" srcset="images/call_c_c-32.webp 1x, images/call_c_c-64.webp 2x" alt="Close" title="Close" loading="lazy" width="30" height="30" class="imgwh" decoding="async"></a></div>
+    <div class="content_caller">
+      <div> IND: <a aria-label="Edify Nuva" class="popupNumber" href="tel:+919963471616">+91 9963471616</a></div>
+    </div>
+  </div>
+
+  <script defer src="js/resources.js?v=20260927-social-links"></script>
+</body>
+</html>

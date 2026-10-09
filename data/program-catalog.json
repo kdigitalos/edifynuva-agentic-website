@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 2,
+  "approvedAt": "2026-09-17",
+  "publication": {
+    "catalogStatus": "approved",
+    "websiteMigrationStatus": "complete",
+    "currentPublishedHeadlineCount": 36,
+    "websitePricingPolicy": "internal-only-do-not-publish",
+    "pricingSource": "Maintained outside the public website repository",
+    "note": "The 36-active-program catalog is implemented across public surfaces. Ten Workday programs are temporarily paused and retained for later restoration; retired records remain excluded."
+  },
+  "countingPolicy": {
+    "approvedProgramCount": 36,
+    "approvedPublicLabel": "36 programs",
+    "totalActiveOfferingCount": 36,
+    "rule": "Every active entry in this catalog is an approved Edify Nuva program. Paused and retired entries are retained for history but excluded from public counts, navigation, directory, sitemap and AI-discovery surfaces."
+  },
+  "categories": [
+    {
+      "id": "servicenow",
+      "name": "ServiceNow",
+      "approvedCount": 11
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "approvedCount": 10
+    },
+    {
+      "id": "ai-data",
+      "name": "AI & Data",
+      "approvedCount": 8
+    },
+    {
+      "id": "application-stack",
+      "name": "Application Stack",
+      "approvedCount": 7
+    }
+  ],
+  "programs": [
+    {
+      "id": "servicenow-ai-platform-admin-itsm",
+      "name": "ServiceNow AI Platform Admin (ITSM)",
+      "route": "/programs/servicenow-admin-course",
+      "category": "servicenow",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-ai-platform-developer-itsm",
+      "name": "ServiceNow AI Platform Developer (ITSM)",
+      "route": "/programs/servicenow-development-course",
+      "category": "servicenow",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-senior-ba-po-consultant-itsm",
+      "name": "ServiceNow Platform Owner & Business Analyst",
+      "route": "/programs/servicenow-platform-owner-course",
+      "category": "servicenow",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-crm-masters",
+      "name": "ServiceNow CRM Masters (Sales CRM / Service CRM / CSM)",
+      "route": "/programs/servicenow-csm-course",
+      "category": "servicenow",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-it-masters",
+      "name": "ServiceNow IT Masters (ITSM, ITOM, ITAM)",
+      "route": "/programs/servicenow-itsm-course",
+      "category": "servicenow",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-masters",
+      "name": "ServiceNow Masters (All Applications)",
+      "route": "/programs/servicenow-masters-course",
+      "category": "servicenow",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-hrsd",
+      "name": "ServiceNow HRSD",
+      "route": "/programs/servicenow-hrsd-course",
+      "category": "servicenow",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-grc",
+      "name": "ServiceNow GRC",
+      "route": "/programs/servicenow-grc-course",
+      "category": "servicenow",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-spm",
+      "name": "ServiceNow Strategic Portfolio Management (SPM)",
+      "route": "/programs/servicenow-spm-course",
+      "category": "servicenow",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-solution-architect",
+      "name": "ServiceNow Solution Architect",
+      "route": "/programs/servicenow-solution-architect-course",
+      "category": "servicenow",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "servicenow-forward-deployed-ai-engineer",
+      "name": "ServiceNow Forward Deployed AI Engineer",
+      "route": "/programs/servicenow-forward-deployed-ai-engineer-course",
+      "category": "servicenow",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-all-clouds-masters",
+      "name": "Salesforce Masters",
+      "route": "/programs/salesforce-all-clouds-masters-course",
+      "category": "salesforce",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-admin-agentforce",
+      "name": "Salesforce Admin & Agentforce",
+      "route": "/programs/salesforce-agentforce-course",
+      "category": "salesforce",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-apex-lwc",
+      "name": "Salesforce Dev (Apex & LWC)",
+      "route": "/programs/salesforce-development-course",
+      "category": "salesforce",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-ba-consultant",
+      "name": "Salesforce BA / Consultant",
+      "route": "/programs/salesforce-masters-course",
+      "category": "salesforce",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-data-360",
+      "name": "Salesforce Data 360",
+      "route": "/programs/salesforce-data-cloud-course",
+      "category": "salesforce",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-platform-owner",
+      "name": "Salesforce Platform Owner",
+      "route": "/programs/salesforce-platform-owner-course",
+      "category": "salesforce",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-solution-technical-architect",
+      "name": "Salesforce Solution / Technical Architect",
+      "route": "/programs/salesforce-solution-architect-course",
+      "category": "salesforce",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-marketing-cloud",
+      "name": "Salesforce Marketing Cloud",
+      "route": "/programs/salesforce-marketing-cloud-course",
+      "category": "salesforce",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-revenue-cloud",
+      "name": "Salesforce Revenue Cloud",
+      "route": "/programs/salesforce-revenue-cloud-course",
+      "category": "salesforce",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "salesforce-architect-fde",
+      "name": "Salesforce Forward Deployed AI Engineer",
+      "route": "/programs/salesforce-forward-deployed-ai-engineer-course",
+      "category": "salesforce",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "workday-hcm",
+      "name": "Workday Techno-Functional HCM",
+      "route": "/programs/workday-hcm-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-finance",
+      "name": "Workday Finance",
+      "route": "/programs/workday-finance-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-integrations",
+      "name": "Workday Integrations",
+      "route": "/programs/workday-integrations-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-analytics",
+      "name": "Workday Analytics",
+      "route": "/programs/workday-analytics-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-adaptive-planning",
+      "name": "Workday Adaptive Planning",
+      "route": "/programs/workday-adaptive-planning-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-ai-agents",
+      "name": "Workday AI",
+      "route": "/programs/workday-ai-agents-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-recruiting",
+      "name": "Workday Recruiting",
+      "route": "/programs/workday-recruiting-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-payroll",
+      "name": "Workday Payroll",
+      "route": "/programs/workday-payroll-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-time-absence",
+      "name": "Workday Time Tracking & Absence",
+      "route": "/programs/workday-time-absence-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "workday-ai-masters",
+      "name": "Workday AI Masters",
+      "route": "/programs/workday-ai-masters-course",
+      "category": "workday",
+      "pageStatus": "published",
+      "status": "paused"
+    },
+    {
+      "id": "ai-engineer",
+      "name": "AI Engineer · GenAI & Agentic",
+      "route": "/programs/ai-agentic-engineer-course",
+      "category": "ai-data",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "forward-deployed-ai-engineer",
+      "name": "Forward Deployed AI Engineer",
+      "route": "/programs/forward-deployed-ai-engineer-course",
+      "category": "ai-data",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "ai-data-science",
+      "name": "AI & Data Science",
+      "route": "/programs/datascience-ai-course",
+      "category": "ai-data",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "data-analyst-ai",
+      "name": "Data Analyst & AI",
+      "route": "/programs/data-analyst-course",
+      "category": "ai-data",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "data-engineering-ai",
+      "name": "Data Engineering & AI",
+      "route": "/programs/ai-data-engineering-course",
+      "category": "ai-data",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "power-bi-ai",
+      "name": "Power BI & AI Agents",
+      "route": "/programs/power-bi-course",
+      "category": "ai-data",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "modern-business-analyst",
+      "name": "Modern Business Analyst with GenAI",
+      "route": "/programs/business-analyst-course",
+      "category": "application-stack",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "ai-product-manager",
+      "name": "AI Product Manager",
+      "route": "/programs/ai-product-manager-course",
+      "category": "ai-data",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "ai-product-owner",
+      "name": "AI Product Owner",
+      "route": "/programs/ai-product-owner-course",
+      "category": "ai-data",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "ai-product-manager-owner",
+      "name": "AI Product Manager & Product Owner",
+      "route": "/programs/ai-product-manager-owner-course",
+      "category": "ai-data",
+      "pageStatus": "published",
+      "status": "retired"
+    },
+    {
+      "id": "ai-platform-owner",
+      "name": "AI Platform Owner",
+      "route": "/programs/ai-platform-owner-course",
+      "category": "business-stack",
+      "pageStatus": "published",
+      "status": "retired"
+    },
+    {
+      "id": "python-ai-agents",
+      "name": "Python & AI Agents",
+      "route": "/programs/python-ai-agents-course",
+      "category": "application-stack",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "fullstack-ai-agents",
+      "name": "FullStack & AI Agents",
+      "route": "/programs/fullstack-ai-agents-course",
+      "category": "application-stack",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "full-stack-java",
+      "name": "Full Stack Java",
+      "route": "/programs/full-stack-java-course",
+      "category": "application-stack",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "multicloud-devops-ai",
+      "name": "Multi Cloud DevOps & AI",
+      "route": "/programs/multicloud-devops-ai-agents-course",
+      "category": "application-stack",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "cyber-security-ai",
+      "name": "Cyber Security & AI Agents",
+      "route": "/programs/ai-cybersecurity-course",
+      "category": "application-stack",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "quality-engineering-ai",
+      "name": "Quality Engineering & AI Evaluation",
+      "route": "/programs/quality-engineering-course",
+      "category": "application-stack",
+      "pageStatus": "existing-update-required",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "edifynuva-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --test tests/*.test.mjs && node scripts/validate-program-catalog.mjs && node scripts/site-audit.mjs && node scripts/cms/validate.mjs && node scripts/cms/parity.mjs && npm run check:brand",
+    "mcp:stdio": "node scripts/mcp-stdio.mjs",
+    "mcp:test": "node --test tests/mcp.test.mjs",
+    "catalog:document": "node scripts/generate-program-catalog.mjs",
+    "catalog:validate": "node scripts/validate-program-catalog.mjs",
+    "cms:seed": "node scripts/cms/seed-local.mjs",
+    "cms:sync": "node scripts/cms/sync-notion.mjs --target=dev",
+    "cms:validate": "node scripts/cms/validate.mjs",
+    "cms:apply": "node scripts/cms/apply.mjs --target=dev",
+    "cms:parity": "node scripts/cms/parity.mjs",
+    "cms:parity:update": "node scripts/cms/parity.mjs --write",
+    "cms:preview": "npm run cms:sync && npm run cms:validate && npm run cms:apply && npm run check",
+    "dev:local": "node --env-file=.env.local scripts/dev-local.mjs",
+    "check:brand": "python3 scripts/audit_brand.py"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.0.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

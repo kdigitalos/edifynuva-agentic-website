@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="images/favicon.webp">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://unpkg.com" crossorigin="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<script src="support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<!-- No robots meta here. A component helmet is hoisted into the HOST page's
+     <head>, so a noindex on a shared component lands on every page that imports
+     it — which would de-index all nine programme pages. Only real routes declare
+     their own robots directive. -->
+<style>
+@keyframes kLfIn{from{opacity:0;}to{opacity:1;}}
+@keyframes kLfRise{from{opacity:0;transform:translateY(14px) scale(.985);}to{opacity:1;transform:none;}}
+@keyframes kLfPop{from{opacity:0;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
+
+.kd-lf-input{width:100%;box-sizing:border-box;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:15px;font-weight:500;color:#16151c;background:#fdfcf9;border:1.5px solid #ddd8cd;border-radius:12px;padding:13px 14px;outline:none;appearance:none;-webkit-appearance:none;transition:border-color .15s ease,box-shadow .15s ease,background .15s ease;}
+.kd-lf-input:focus{border-color:#6b46e5;box-shadow:0 0 0 3px rgba(107,70,229,.13);background:#fff;}
+.kd-lf-input::placeholder{color:#b3ae9f;}
+.kd-lf-input:disabled{opacity:.6;cursor:not-allowed;}
+select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2357555f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:34px;}
+
+/* The mobile sheet treatment: below 560px the modal card leaves the middle of the
+   screen and docks to the bottom edge, so the submit button sits inside thumb reach
+   and the on-screen keyboard never pushes the card off-centre. max-height keeps the
+   header visible while the body scrolls on short viewports. */
+@media (max-width:560px){
+[data-kd-lf-shell="modal"]{align-items:flex-end !important;padding:0 !important;}
+[data-kd-lf-card="modal"]{max-width:none !important;width:100% !important;border-radius:22px 22px 0 0 !important;max-height:94vh !important;}
+[data-kd-lf-card="modal"] [data-kd-lf-body]{padding:20px 20px 26px !important;}
+[data-kd-lf-head]{padding:20px 56px 20px 20px !important;}
+}
+/* The country code stays beside the number on every real phone width. Below
+   380px the select gives up 20px so the number field keeps the room, and only
+   under 320px — where the number field would be squeezed past usable — does
+   the row stack. */
+@media (max-width:380px){
+[data-kd-lf-phone]{grid-template-columns:112px 1fr !important;}
+}
+@media (max-width:319px){
+[data-kd-lf-phone]{grid-template-columns:1fr !important;}
+}
+</style>
+</helmet>
+
+<sc-if value="{{ visible }}" hint-placeholder-val="{{ true }}">
+<div data-kd-lf-shell="{{ variant }}" role="{{ shellRole }}" aria-modal="{{ ariaModal }}" aria-label="{{ shellLabel }}" onClick="{{ onShellClick }}" style="{{ shellStyle }}">
+  <div data-kd-lf-card="{{ variant }}" onClick="{{ stopClick }}" style="{{ cardStyle }}">
+
+    <sc-if value="{{ isModal }}" hint-placeholder-val="{{ true }}">
+      <div data-kd-lf-head style="position:relative;padding:24px 64px 24px 26px;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%);color:#fff;flex-shrink:0;">
+        <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:8px;">{{ kicker }}</div>
+        <div style="font-size:21px;font-weight:800;letter-spacing:-.018em;line-height:1.2;">{{ heading }}</div>
+        <button type="button" onClick="{{ onClose }}" aria-label="Close" style-hover="background:rgba(255,255,255,.34);" style="position:absolute;top:50%;right:18px;transform:translateY(-50%);width:34px;height:34px;border-radius:99px;border:none;background:rgba(255,255,255,.18);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s ease;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </sc-if>
+
+    <div data-kd-lf-body style="{{ bodyStyle }}">
+
+      <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+        <div style="text-align:center;padding:26px 6px 14px;animation:kLfPop .34s ease both;">
+          <div style="width:62px;height:62px;border-radius:50%;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%);display:grid;place-items:center;margin:0 auto 20px;box-shadow:0 14px 32px -10px rgba(180,40,150,.5);">
+            <svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+          </div>
+          <div style="font-size:22px;font-weight:800;letter-spacing:-.02em;color:#16151c;margin-bottom:10px;">{{ successTitle }}</div>
+          <p style="margin:0 auto 20px;font-size:15px;color:#54525e;line-height:1.6;max-width:330px;">{{ successBody }}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+            <a href="{{ whatsappHref }}" target="_blank" rel="noopener" style-hover="transform:translateY(-1px);" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:99px;background:#f0fdf4;border:1.5px solid #bbf7d0;color:#15803d;font-size:14px;font-weight:700;transition:transform .15s ease;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Z"></path></svg>
+              WhatsApp us now
+            </a>
+            <button type="button" onClick="{{ onReset }}" style-hover="border-color:#c3a9ec;" style="display:inline-flex;align-items:center;padding:12px 20px;border-radius:99px;background:#fff;border:1.5px solid #ddd8cd;color:#2a2833;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14px;font-weight:700;cursor:pointer;transition:border-color .15s ease;">{{ resetLabel }}</button>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ onSubmit }}" noValidate="{{ true }}">
+
+          <sc-if value="{{ isInline }}" hint-placeholder-val="{{ false }}">
+            <div style="margin-bottom:22px;">
+              <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#6b46e5;margin-bottom:12px;">{{ kicker }}</div>
+              <div style="font-size:22px;font-weight:800;letter-spacing:-.02em;color:#16151c;line-height:1.25;">{{ heading }}</div>
+              <p style="margin:8px 0 0;font-size:14.5px;color:#57555f;line-height:1.6;">{{ sublabel }}</p>
+            </div>
+          </sc-if>
+          <sc-if value="{{ isModal }}" hint-placeholder-val="{{ true }}">
+            <p style="margin:0 0 20px;font-size:14.5px;color:#57555f;line-height:1.6;">{{ sublabel }}</p>
+          </sc-if>
+
+          <div style="margin-bottom:14px;">
+            <label for="{{ id.name }}" style="display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b887d;margin-bottom:7px;">Full name <span style="color:#e6239a;">*</span></label>
+            <input class="kd-lf-input" data-kd-lf-first="1" id="{{ id.name }}" name="name" type="text" autoComplete="name" maxLength="120" placeholder="Manikanta R." disabled="{{ sending }}" value="{{ form.name }}" onInput="{{ onName }}">
+          </div>
+
+          <div style="margin-bottom:14px;">
+            <label for="{{ id.phone }}" style="display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b887d;margin-bottom:7px;">Mobile <span style="color:#e6239a;">*</span></label>
+            <div data-kd-lf-phone style="display:grid;grid-template-columns:132px 1fr;gap:10px;">
+              <!-- Options come from the COUNTRIES list in the logic block so the
+                   dialling codes and their expected digit counts are declared in
+                   exactly one place and cannot drift apart. -->
+              <select class="kd-lf-input" aria-label="Country dialling code" name="phoneCountryCode" disabled="{{ sending }}" value="{{ form.cc }}" onChange="{{ onCc }}">{{ ccOptions }}</select>
+              <input class="kd-lf-input" id="{{ id.phone }}" name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength="20" placeholder="89775 32244" disabled="{{ sending }}" value="{{ form.phone }}" onInput="{{ onPhone }}">
+            </div>
+          </div>
+
+          <!-- Honeypot. Deliberately NOT named "website" in the DOM: browsers and
+               password managers ignore autocomplete="off" for well-known field
+               names, so a visitor with a saved URL silently fills it and gets
+               dropped as a bot. The value is still submitted to the API under the
+               `website` key /api/intake checks — a bot that fills every
+               input still trips it, a real person never sees or touches it. -->
+          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
+            <label for="{{ id.hp }}">Referral hint</label>
+            <input id="{{ id.hp }}" name="kd_referral_hint" type="text" tabIndex="-1" autoComplete="new-password" value="{{ form.hp }}" onInput="{{ onHp }}">
+          </div>
+
+          <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+            <div role="alert" style="display:flex;align-items:flex-start;gap:9px;font-size:13.5px;font-weight:600;color:#b4310a;background:#fff5ed;border:1.5px solid #fcd9bd;border-radius:11px;padding:11px 13px;margin-bottom:14px;line-height:1.5;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="flex-shrink:0;margin-top:2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v5M12 16.5v.01"></path></svg>
+              <span>{{ errorText }}</span>
+            </div>
+          </sc-if>
+
+          <button type="submit" disabled="{{ sending }}" style-hover="transform:translateY(-1px);box-shadow:0 16px 34px -10px rgba(180,40,150,.55);" style="width:100%;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:16px;border:none;border-radius:13px;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%);color:#fff;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 12px 28px -10px rgba(180,40,150,.5);transition:transform .15s ease,box-shadow .15s ease;">
+            {{ submitLabel }}
+            <sc-if value="{{ notSending }}" hint-placeholder-val="{{ true }}">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </sc-if>
+          </button>
+
+          <p style="margin:14px 0 0;font-size:12px;color:#a29e91;line-height:1.45;text-align:center;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#a29e91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px;" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>{{ privacyNote }}
+          </p>
+        </form>
+      </sc-if>
+
+    </div>
+  </div>
+</div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:520,&quot;height&quot;:660},&quot;variant&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;modal&quot;,&quot;inline&quot;],&quot;default&quot;:&quot;inline&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Lead form&quot;},&quot;programme&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Lead form&quot;},&quot;heading&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Lead form&quot;},&quot;sublabel&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Lead form&quot;},&quot;source&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Lead form&quot;}}">
+class Component extends DCLogic {
+
+  /* ─────────────────────────────────────────────────────────────────────────
+     CRM INTAKE CONFIG — the only block you need to edit.
+
+     ENDPOINT is the site's own /api/intake proxy — the same one the sitewide
+     popup, franchise form and AI advisor use. It holds the CRM key server-side
+     (CRM_INTAKE_KEY in Vercel), rate-limits, validates and forwards to the
+     DE CRM, so no key ships in the page and the CRM needs no CORS entry.
+
+     The request is:
+       POST <ENDPOINT>
+       Content-Type: application/json
+       { name, phone: '+91 98765 43210', phoneCountryCode: '+91', website,
+         source, sourceLabel, pageUrl }
+
+     A response counts as success only when the status is 2xx AND the JSON body
+     carries { ok: true } — matching the intake endpoint's contract.
+
+     Clear ENDPOINT and the form still works: the lead is saved to localStorage
+     under 'kd_leads' and handed to the visitor's mail app addressed to
+     LEAD_EMAIL, so nothing is dropped.
+
+     LEAD_EMAIL is the mailto recipient and is never shown on screen.
+     PUBLIC_EMAIL is what visitors are told to write to when a send fails.
+     ───────────────────────────────────────────────────────────────────────── */
+  ENDPOINT     = '/api/intake';
+  SOURCE       = 'web';
+  SOURCE_LABEL = 'Website form';
+  LEAD_EMAIL   = 'hello@edifynuva.com';   // where the mailto fallback delivers leads
+  PUBLIC_EMAIL = 'hello@edifynuva.com';   // the address shown to visitors on screen
+  CALL_NUMBER  = '+91 9963471616';
+  // WhatsApp runs on the international line, not the India one. Digits only —
+  // wa.me rejects a leading plus or any spaces.
+  WHATSAPP_E164 = '919515175554';
+
+  // First entry is the default. `digits` is the expected national-number length,
+  // used only for a gentle length check — set it to 0 to skip that check.
+  COUNTRIES = [
+    { iso: 'IN', code: '91',  digits: 10 },
+    { iso: 'US', code: '1',   digits: 10 },
+    { iso: 'GB', code: '44',  digits: 10 },
+    { iso: 'AU', code: '61',  digits: 9  },
+    { iso: 'SG', code: '65',  digits: 8  },
+    { iso: 'AE', code: '971', digits: 9  },
+    { iso: 'QA', code: '974', digits: 8  },
+    { iso: 'SA', code: '966', digits: 9  },
+    { iso: 'DE', code: '49',  digits: 0  },
+    { iso: 'FR', code: '33',  digits: 9  },
+  ];
+  /* ──────────────────────────────────────────────────────────────────────── */
+
+  state = {
+    form: { name: '', cc: '91', phone: '', hp: '' },
+    open: false, sending: false, submitted: false, error: '',
+  };
+
+  get isModal() { return (this.props.variant || 'inline') === 'modal'; }
+
+  componentDidMount() {
+    // Only the modal instance owns the global opener, so a page carrying both an
+    // inline card and the modal cannot end up with the inline one answering
+    // KDLeadForm.open() and visibly doing nothing.
+    if (!this.isModal) return;
+    // The modal ships once per page, from Nav. If a page ever mounts a second
+    // one, the later instance stays dormant rather than registering a rival
+    // interceptor — two overlays opening on one click is the failure this
+    // guards against.
+    if (window.KDLeadForm && window.KDLeadForm.__owner && window.KDLeadForm.__owner !== this) return;
+    this._onKey = (e) => { if (e.key === 'Escape' && this.state.open) this.close(); };
+    document.addEventListener('keydown', this._onKey);
+
+    // Every "talk to us" CTA on the page keeps its href="contact.html" — that is the
+    // no-JS fallback and what crawlers follow — but a plain left-click on one
+    // opens this modal instead of costing the visitor a page load. Delegated from
+    // the document so CTAs added later are covered without being rewired, and
+    // scoped by the `intercept` prop so a page can opt out with intercept="".
+    this._onDocClick = (e) => {
+      const selector = this.props.intercept == null ? 'a[href="contact.html"]' : this.props.intercept;
+      if (!selector) return;
+      // Modified and non-primary clicks mean "open this somewhere else" — never
+      // swallow those, or middle-click-to-new-tab silently stops working.
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const target = e.target;
+      if (!target || typeof target.closest !== 'function') return;
+      const link = target.closest(selector);
+      if (!link) return;
+      e.preventDefault();
+      this.open({ programme: this.props.programme, source: this.props.source });
+    };
+    document.addEventListener('click', this._onDocClick);
+
+    window.KDLeadForm = {
+      __owner: this,
+      open: (opts) => this.open(opts),
+      close: () => this.close(),
+    };
+    // A CTA clicked before this component mounted queues its intent rather than
+    // doing nothing, so the button never feels dead on a slow connection.
+    if (window.__kdLeadFormPending) {
+      const pending = window.__kdLeadFormPending;
+      window.__kdLeadFormPending = null;
+      this.open(pending === true ? null : pending);
+    }
+  }
+
+  componentWillUnmount() {
+    if (this._onKey) document.removeEventListener('keydown', this._onKey);
+    if (this._onDocClick) document.removeEventListener('click', this._onDocClick);
+    this.unlockScroll();
+    if (window.KDLeadForm && window.KDLeadForm.__owner === this) delete window.KDLeadForm;
+  }
+
+  lockScroll() {
+    if (this._prevOverflow != null) return;
+    this._prevOverflow = document.body.style.overflow || '';
+    document.body.style.overflow = 'hidden';
+  }
+  unlockScroll() {
+    if (this._prevOverflow == null) return;
+    document.body.style.overflow = this._prevOverflow;
+    this._prevOverflow = null;
+  }
+
+  // The single sitewide modal is mounted by Nav and knows nothing about the page
+  // it is on, so the programme is read off the page at open time. Any section can
+  // advertise one with data-kd-programme; the course-page contact section does.
+  programmeFromPage() {
+    try {
+      const el = document.querySelector('[data-kd-programme]');
+      return el ? (el.getAttribute('data-kd-programme') || '').trim() : '';
+    } catch (e) { return ''; }
+  }
+
+  open(opts) {
+    const o = opts || {};
+    this._sourceOverride = o.source || '';
+    this._programme = (o.programme || this.props.programme || this.programmeFromPage() || '').trim();
+    this.setState({ open: true, error: '', submitted: false });
+    this.lockScroll();
+    // Deferred so the field exists in the DOM before it is focused.
+    setTimeout(() => {
+      const el = document.querySelector('[data-kd-lf-shell="modal"] [data-kd-lf-first]');
+      if (el && typeof el.focus === 'function') el.focus();
+    }, 80);
+  }
+
+  close() {
+    this.unlockScroll();
+    this.setState({ open: false });
+  }
+
+  set(key, value) { this.setState(s => ({ form: { ...s.form, [key]: value }, error: '' })); }
+
+  country(code) {
+    for (const c of this.COUNTRIES) if (c.code === code) return c;
+    return this.COUNTRIES[0];
+  }
+
+  // The page the form was submitted from — full URL, so ?utm_source=… rides
+  // along with the lead and needs no separate UTM plumbing. Read at submit
+  // time rather than at mount, because a visitor can navigate between the two
+  // and the page they actually converted on is the interesting one. The hash
+  // is stripped: it never reaches a server on a normal navigation, it is not
+  // part of attribution, and it is where pages most often stash things you
+  // would rather not persist.
+  landingPageUrl() {
+    try {
+      const u = new URL(window.location.href);
+      u.hash = '';
+      return u.toString();
+    } catch (e) {
+      return window.location.href;      // very old browser — send it as-is
+    }
+  }
+
+  validate(f) {
+    if (!f.name.trim()) return 'Please enter your full name.';
+
+    const raw = f.phone.trim();
+    const digits = raw.replace(/\D/g, '');
+    if (!digits) return 'Please enter your mobile number.';
+
+    // A visitor who types their own +country code overrides the select, so an
+    // international number is never mangled into +91… The expected-length check
+    // is skipped in that case, because the code they typed is not necessarily
+    // the one the select is showing. The code must still be one the intake
+    // endpoint accepts.
+    if (raw.charAt(0) === '+') {
+      const split = this.splitTypedNumber(digits);
+      if (!split) return 'Please pick your country code from the list and enter the number without it.';
+      return split.local.length >= 6 && split.local.length <= 15 ? '' : 'Please enter a valid mobile number.';
+    }
+
+    const expected = this.country(f.cc).digits;
+    if (expected && digits.length !== expected) {
+      return 'Please enter a valid ' + expected + '-digit mobile number.';
+    }
+    if (!expected && digits.length < 7) return 'That mobile number looks too short.';
+    if (digits.length > 15) return 'Please enter a valid mobile number.';
+    return '';
+  }
+
+  // '+971501234567' → { code: '971', local: '501234567' }, or null when the
+  // typed code is not one we offer (and so not one the intake endpoint takes).
+  // The offered codes are prefix-free, so the first match is the only match.
+  splitTypedNumber(digits) {
+    for (const c of this.COUNTRIES) {
+      if (digits.indexOf(c.code) === 0) return { code: c.code, local: digits.slice(c.code.length) };
+    }
+    return null;
+  }
+
+  payload(f) {
+    const digits = f.phone.replace(/\D/g, '');
+    const split = f.phone.trim().charAt(0) === '+'
+      ? this.splitTypedNumber(digits)
+      : { code: f.cc, local: digits };
+    const code = '+' + (split ? split.code : f.cc);
+    const programme = (this._programme || this.props.programme || '').trim();
+    // The intake endpoint takes a fixed set of keys, so the programme rides in
+    // on sourceLabel — free text the CRM already displays — rather than as an
+    // extra field the API has no column for.
+    const label = this._sourceOverride || this.props.source || this.SOURCE_LABEL;
+    return {
+      name: f.name.trim(),
+      // The intake endpoint expects '+CC local'.
+      phone: code + ' ' + (split ? split.local : digits),
+      phoneCountryCode: code,
+      website: f.hp.trim(),                    // honeypot echo — see the note in the template
+      source: this.SOURCE,
+      sourceLabel: programme && label.indexOf(programme) === -1 ? label + ' — ' + programme : label,
+      pageUrl: this.landingPageUrl(),
+    };
+  }
+
+  configured() {
+    return !!this.ENDPOINT;
+  }
+
+  // Every lead is written here before the network call, so a failed or blocked
+  // request never means a lost enquiry — records stay recoverable from the
+  // browser that submitted them.
+  persistLocal(p) {
+    try {
+      const key = 'kd_leads';
+      const prev = JSON.parse(localStorage.getItem(key) || '[]');
+      prev.push(p);
+      localStorage.setItem(key, JSON.stringify(prev.slice(-50)));
+    } catch (e) {}
+  }
+
+  mailtoFallback(p) {
+    const lines = [
+      'Name: ' + p.name,
+      'Mobile: ' + p.phone,
+      'Source: ' + p.sourceLabel,
+      'Submitted from: ' + p.pageUrl,
+    ];
+    const url = 'mailto:' + this.LEAD_EMAIL
+      + '?subject=' + encodeURIComponent('Enquiry — ' + p.sourceLabel)
+      + '&body=' + encodeURIComponent(lines.join('\n'));
+    try { window.location.href = url; } catch (e) {}
+  }
+
+  track(p) {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'generate_lead', { form_source: p.sourceLabel });
+      }
+    } catch (e) {}
+  }
+
+  async submit() {
+    const f = this.state.form;
+    const error = this.validate(f);
+    if (error) { this.setState({ error }); return; }
+
+    const p = this.payload(f);
+    this.setState({ sending: true, error: '' });
+    this.persistLocal(p);
+
+    // Not configured yet: keep the lead rather than pretend to send it.
+    if (!this.configured()) {
+      this.mailtoFallback(p);
+      this.track(p);
+      this.setState({ sending: false, submitted: true });
+      return;
+    }
+
+    try {
+      const res = await fetch(this.ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(p),
+      });
+      const body = await res.json().catch(() => ({}));
+      // The endpoint's contract: 2xx alone is not enough, the body must say ok.
+      if (!res.ok || !body || !body.ok) throw new Error((body && body.error) || ('status ' + res.status));
+      this.track(p);
+      this.setState({ sending: false, submitted: true });
+    } catch (e) {
+      this.setState({
+        sending: false,
+        error: (e && e.message && e.message.indexOf('status') === -1 && e.message !== 'Failed to fetch' ? e.message : 'We could not send that just now.')
+          + ' Call ' + this.CALL_NUMBER + ' or write to ' + this.PUBLIC_EMAIL + ' and we will pick it up.',
+      });
+    }
+  }
+
+  renderVals() {
+    const isModal = this.isModal;
+    const s = this.state;
+    const f = s.form;
+    const uid = isModal ? 'kdlfm' : 'kdlfi';
+    // _programme is resolved when the modal opens (it may come off the page), so
+    // the heading names the programme even though Nav mounts this modal blind.
+    const programme = (this._programme || this.props.programme || '').trim();
+
+    const shellStyle = isModal
+      ? 'position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(14,11,22,.58);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);animation:kLfIn .18s ease both;font-family:\'Plus Jakarta Sans\',system-ui,sans-serif;overflow-y:auto;'
+      : 'display:block;font-family:\'Plus Jakarta Sans\',system-ui,sans-serif;';
+
+    const cardStyle = isModal
+      ? 'width:100%;max-width:470px;display:flex;flex-direction:column;max-height:100%;overflow:hidden;background:#fff;border-radius:22px;box-shadow:0 40px 90px -30px rgba(16,10,26,.6);animation:kLfRise .26s cubic-bezier(.2,.8,.2,1) both;'
+      : 'background:#fff;border:1.5px solid #e9e4d8;border-radius:22px;box-shadow:0 24px 60px -26px rgba(20,14,30,.22);overflow:hidden;';
+
+    const bodyStyle = isModal
+      ? 'padding:26px;overflow-y:auto;position:relative;'
+      : 'padding:clamp(24px,3vw,32px);position:relative;';
+
+    const first = f.name.trim() ? f.name.trim().split(/\s+/)[0] : 'there';
+
+    return {
+      variant: isModal ? 'modal' : 'inline',
+      isModal,
+      isInline: !isModal,
+      visible: isModal ? s.open : true,
+      shellRole: isModal ? 'dialog' : 'group',
+      ariaModal: isModal ? 'true' : null,
+      shellLabel: this.props.heading || (isModal ? 'Talk to an advisor' : 'Send an enquiry'),
+      shellStyle, cardStyle, bodyStyle,
+
+      kicker: isModal ? 'Talk to an advisor' : 'Send an enquiry',
+      heading: this.props.heading || (programme ? 'Talk to us about ' + programme : 'Talk to an advisor'),
+      sublabel: this.props.sublabel || 'We will Share Program Details in WhatsApp. Our Advisor will Contact you to guide with your Program',
+      privacyNote: 'We only use this to talk to you about Edify Nuva — never sold, never spammed.',
+
+      id: { name: uid + '-name', phone: uid + '-phone', hp: uid + '-hp' },
+      form: f,
+      // Built here rather than written out as literal <option> tags: the HTML
+      // parser drops sc-for inside a <select>, and duplicating the list in the
+      // template would let the dialling codes drift from their digit counts.
+      ccOptions: this.COUNTRIES.map(c =>
+        React.createElement('option', { key: c.code, value: c.code }, c.iso + ' +' + c.code)),
+
+      sending: s.sending,
+      notSending: !s.sending,
+      submitted: s.submitted,
+      notSubmitted: !s.submitted,
+      hasError: !!s.error,
+      errorText: s.error,
+      submitLabel: s.sending ? 'Sending…' : (isModal ? 'Get Started' : 'Send my enquiry'),
+
+      successTitle: 'Got it, ' + first + '.',
+      successBody: this.configured()
+        ? 'One of our advisors will call you on ' + (f.phone.trim().charAt(0) === '+' ? '' : '+' + f.cc + ' ') + f.phone.trim() + ' shortly. Want to skip the wait?'
+        : 'Your enquiry is ready in your mail app — send it and an advisor replies within one working day. Want to skip the wait?',
+      resetLabel: isModal ? 'Send another' : 'Send another enquiry',
+      whatsappHref: 'https://wa.me/' + this.WHATSAPP_E164,
+
+      onName: (e) => this.set('name', e.target.value),
+      onPhone: (e) => this.set('phone', e.target.value),
+      onCc: (e) => this.set('cc', e.target.value),
+      onHp: (e) => this.set('hp', e.target.value),
+      onSubmit: (e) => { if (e && e.preventDefault) e.preventDefault(); this.submit(); },
+      onReset: () => this.setState(s2 => ({ submitted: false, error: '', form: { ...s2.form, name: '', phone: '' } })),
+      onClose: () => this.close(),
+      onShellClick: () => { if (isModal) this.close(); },
+      stopClick: (e) => { if (e && e.stopPropagation) e.stopPropagation(); },
+    };
+  }
+}
+</script>
+</body>
+</html>

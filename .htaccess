@@ -1,0 +1,103 @@
+# =====================================================================
+# .htaccess — edifynuva.com (Apache / cPanel / shared hosting)
+# Last reviewed: 2026-05-26
+# =====================================================================
+
+RewriteEngine On
+
+# Withdrawn offering: retain useful destinations for previous links.
+RewriteRule ^franchise(?:-apply)?(?:\.html)?/?$ /for-organizations.html [R=302,L]
+
+# Temporarily paused programs; keep old links useful without permanent caching.
+RewriteRule ^(?:programs|courses)/workday-[^/]+/?$ /programs.html [R=302,L]
+
+# ---------------------------------------------------------------------
+# 1. Lock /thankyou.html — only accessible via internal navigation
+#    (your own domain) or via Freshworks form-redirect.
+#
+#    Direct URL hits, curl, scraper bots, all → 404.
+#    Combined with the client-side guard in <head>, this is bulletproof
+#    against typical visitors and respects normal user-agent bots.
+# ---------------------------------------------------------------------
+RewriteCond %{REQUEST_URI} ^/thankyou\.html$ [NC]
+RewriteCond %{HTTP_REFERER} !^https?://(www\.|m\.)?edifynuva\.com [NC]
+RewriteCond %{HTTP_REFERER} !^https?://[^/]*\.(myfreshworks|freshworks|freshsales)\.(com|io) [NC]
+RewriteRule ^ - [R=404,L]
+
+# ---------------------------------------------------------------------
+# 2. Hide dotfiles and dot-directories: .git/, .claude/, .env, .DS_Store
+#    These should never be reachable, even if accidentally deployed.
+# ---------------------------------------------------------------------
+RewriteRule "(^|/)\." - [F]
+
+# ---------------------------------------------------------------------
+# 3. Block backup / dev / data files that aren't meant for production.
+# ---------------------------------------------------------------------
+<FilesMatch "\.(bkp|bak|old|orig|swp|log|sql|json|map|sh|cmd|ini|yml|yaml|toml|lock|md|gitignore|gitattributes)$">
+  Require all denied
+</FilesMatch>
+
+# Re-allow the few JSON/MD files the public might legitimately need:
+<FilesMatch "^(manifest|browserconfig)\.json$">
+  Require all granted
+</FilesMatch>
+
+# ---------------------------------------------------------------------
+# 4. Force HTTPS (uncomment after SSL is fully verified on every subdomain)
+# ---------------------------------------------------------------------
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# ---------------------------------------------------------------------
+# 5. Force www canonical (uncomment if your DNS has both www. and apex)
+# ---------------------------------------------------------------------
+# RewriteCond %{HTTP_HOST} ^edifynuva\.com [NC]
+# RewriteRule ^ https://www.edifynuva.com%{REQUEST_URI} [R=301,L]
+
+# ---------------------------------------------------------------------
+# 6. Long-cache static assets (one-year immutable for fingerprinted-style files)
+#    Speeds up repeat visits — directly improves Lighthouse "cache lifetimes".
+# ---------------------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault                              "access plus 1 month"
+  ExpiresByType text/html                     "access plus 0 seconds"
+  ExpiresByType text/css                      "access plus 1 year"
+  ExpiresByType application/javascript        "access plus 1 year"
+  ExpiresByType image/webp                    "access plus 1 year"
+  ExpiresByType image/png                     "access plus 1 year"
+  ExpiresByType image/jpeg                    "access plus 1 year"
+  ExpiresByType image/svg+xml                 "access plus 1 year"
+  ExpiresByType image/x-icon                  "access plus 1 year"
+  ExpiresByType font/woff                     "access plus 1 year"
+  ExpiresByType font/woff2                    "access plus 1 year"
+  ExpiresByType application/font-woff         "access plus 1 year"
+  ExpiresByType application/font-woff2        "access plus 1 year"
+  ExpiresByType application/x-font-woff       "access plus 1 year"
+  ExpiresByType application/x-font-woff2      "access plus 1 year"
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 7. Compression — gzip/brotli for text resources
+# ---------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml application/xml text/xml
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 8. Security headers (cheap defence-in-depth)
+# ---------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  # Strict-Transport-Security: enable AFTER you've verified HTTPS works on every subdomain.
+  # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 9. Custom error pages (optional — create these if you want branded 404/500 pages)
+# ---------------------------------------------------------------------
+# ErrorDocument 404 /404.html
+# ErrorDocument 500 /500.html

@@ -1,0 +1,238 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { JSDOM } from 'jsdom';
+
+async function boot(file, { stored = {}, availability = { enquiries: true, aiAdvisor: true, humanChat: true }, chatFetch, setup } = {}) {
+  const dom = new JSDOM('<!doctype html><body><header><a id="site-nav" href="/programs">Programs</a></header><main><button id="trigger">Book a demo</button></main></body>', {
+    url: 'https://www.edifynuva.com/', runScripts: 'outside-only', pretendToBeVisual: true
+  });
+  const win = dom.window;
+  win.fetch = async (url) => {
+    if(url === '/api/web-chat' && chatFetch) return chatFetch();
+    if(url === '/data/program-catalog.json') return {ok:true,json:async()=>JSON.parse(readFileSync(new URL('../data/program-catalog.json',import.meta.url)))};
+    assert.equal(url, '/api/availability', 'UI setup must not contact CRM or AI');
+    return { ok: true, json: async () => availability };
+  };
+  Object.entries(stored).forEach(([key, value]) => win.localStorage.setItem(key, value));
+  if(setup)setup(win);
+  win.eval(readFileSync(new URL(`../js/${file}`, import.meta.url), 'utf8'));
+  await new Promise((resolve) => win.addEventListener('load', resolve, { once: true }));
+  await new Promise((resolve) => setImmediate(resolve));
+  return dom;
+}
+
+test('enquiry dialog moves and traps focus, makes background inert, and restores the trigger', async () => {
+  const dom = await boot('de-intake-form.js');
+  try {
+    const { document, KeyboardEvent } = dom.window;
+    const trigger = document.getElementById('trigger');
+    trigger.focus();
+    dom.window.deIntake.open();
+    const overlay = document.querySelector('[role="dialog"]');
+    assert.equal(overlay.getAttribute('aria-modal'), 'true');
+    assert.equal(document.activeElement.name, 'name');
+    assert.equal(document.querySelector('main').inert, true);
+    const first = overlay.querySelector('button');
+    const last = overlay.querySelector('button[type="submit"]');
+    last.focus();
+    last.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', bubbles: true, cancelable: true }));
+    assert.equal(document.activeElement, first);
+    first.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', shiftKey: true, bubbles: true, cancelable: true }));
+    assert.equal(document.activeElement, last);
+    last.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    assert.equal(document.activeElement, trigger);
+    assert.equal(document.body.style.overflow, '');
+    assert.notEqual(document.querySelector('main').inert, true);
+  } finally { dom.window.close(); }
+});
+
+test('first click expands in place and blurs content while keeping navigation available',async()=>{
+ const dom=await boot('de-sales-agent.js');try{const win=dom.window,doc=win.document,input=doc.querySelector('.de-agent-input');
+  assert.equal(doc.querySelector('.de-agent-panel').hidden,true);input.focus();assert.equal(doc.querySelector('.de-agent-starters').hidden,false);assert.equal(doc.querySelector('.de-agent-panel').hidden,true);assert.equal(doc.querySelector('.de-agent-root').hasAttribute('aria-modal'),false);assert.equal(doc.querySelector('main').classList.contains('de-agent-page-blur'),true);assert.equal(doc.querySelector('main').inert,true);assert.notEqual(doc.querySelector('header').inert,true);
+  input.focus();input.value='Unsent question';input.dispatchEvent(new win.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+  assert.equal(doc.querySelector('.de-agent-starters').hidden,true);assert.equal(doc.querySelector('.de-agent-panel').hidden,true);assert.equal(input.value,'Unsent question');assert.equal(doc.activeElement,input);assert.equal(doc.querySelector('main').classList.contains('de-agent-page-blur'),false);assert.notEqual(doc.querySelector('main').inert,true);assert.equal(doc.body.style.overflow,'');
+ }finally{dom.window.close();}
+});
+test('starter handoff shows response preferences with unchecked marketing options and submits nothing',async()=>{
+ const dom=await boot('de-sales-agent.js');try{const doc=dom.window.document;doc.querySelector('.de-agent-launcher').click();doc.querySelectorAll('.de-agent-starter')[2].click();
+  assert.equal(doc.querySelector('.de-agent-panel').hidden,false);assert.ok(doc.querySelector('[name=responseChannel]'));assert.equal(doc.querySelector('[name=marketingEmail]').checked,false);assert.equal(doc.querySelector('[name=marketingWhatsApp]').checked,false);assert.equal(doc.querySelector('[name=consent]').checked,false);
+ }finally{dom.window.close();}
+});
+test('expanded in-page conversation closes and reopens without losing saved messages',async()=>{
+ const dom=await boot('de-sales-agent.js',{stored:{de_sales_agent_expires_at:String(Date.now()+60000),de_sales_agent_messages:JSON.stringify([{role:'user',content:'Synthetic saved conversation'}])}});
+ try{const doc=dom.window.document;doc.querySelector('.de-agent-input').focus();assert.match(doc.querySelector('.de-agent-messages').textContent,/Synthetic saved conversation/);assert.equal(doc.querySelector('.de-agent-panel').hidden,false);assert.equal(doc.querySelector('.de-agent-sidebar'),null);
+  doc.querySelector('.de-agent-dismiss').click();assert.equal(doc.querySelector('.de-agent-panel').hidden,true);assert.equal(doc.querySelector('.de-agent-input').placeholder,'Continue conversation…');doc.querySelector('.de-agent-send').click();assert.match(doc.querySelector('.de-agent-messages').textContent,/Synthetic saved conversation/);assert.equal(doc.querySelector('.de-agent-panel').hidden,false);
+ }finally{dom.window.close();}
+});
+test('a reply arriving after minimising stays saved without reopening the workspace',async()=>{
+ const dom=await boot('de-sales-agent.js');try{const win=dom.window,doc=win.document;let resolve;
+  win.fetch=()=>new Promise(r=>{resolve=r;});const input=doc.querySelector('.de-agent-input');input.focus();input.value='Synthetic delayed answer';input.dispatchEvent(new win.Event('input'));doc.querySelector('.de-agent-send').click();doc.querySelector('.de-agent-dismiss').click();
+  resolve({ok:true,json:async()=>({ok:true,answer:'Saved synthetic answer',action:'advisor_form',quickReplies:[]})});await new Promise(r=>setImmediate(r));
+  assert.equal(doc.querySelector('.de-agent-root').classList.contains('is-open'),false);assert.notEqual(doc.querySelector('main').inert,true);doc.querySelector('.de-agent-launcher').click();assert.match(doc.querySelector('.de-agent-messages').textContent,/Saved synthetic answer/);
+ }finally{dom.window.close();}
+});
+test('notes are previewed safely, transmitted only on Send and remain within the existing public text contract',async()=>{
+ const dom=await boot('de-sales-agent.js');try{const win=dom.window,doc=win.document;let calls=0,payload;
+  win.fetch=async(url,opts)=>{assert.equal(url,'/api/sales-agent');calls++;payload=JSON.parse(opts.body);return {ok:true,json:async()=>({ok:true,answer:'Synthetic reply',quickReplies:[]})};};
+  const file=doc.querySelector('.de-agent-note-file');Object.defineProperty(file,'files',{configurable:true,value:[{name:'<img>.txt',size:40,text:async()=>'<script>untrusted note</script>'}]});file.dispatchEvent(new win.Event('change'));await new Promise(r=>setImmediate(r));
+  assert.equal(calls,0);assert.ok(doc.querySelector('.de-agent-note'));assert.equal(doc.querySelector('.de-agent-note img'),null);assert.equal(doc.querySelector('.de-agent-note script'),null);
+  const input=doc.querySelector('.de-agent-input');input.focus();input.value='Help me choose a program';input.dispatchEvent(new win.Event('input'));doc.querySelector('.de-agent-send').click();await new Promise(r=>setImmediate(r));
+  assert.equal(calls,1);assert.match(payload.messages.at(-1).content,/Visitor note/);assert.ok(payload.messages.at(-1).content.length<=2000);assert.ok(!('attachments' in payload));assert.equal(doc.querySelector('.de-agent-note'),null);
+ }finally{dom.window.close();}
+});
+test('invalid and oversized notes are refused and clear cancels an unfinished local file read',async()=>{
+ const dom=await boot('de-sales-agent.js');try{const win=dom.window,doc=win.document,file=doc.querySelector('.de-agent-note-file');
+  for(const f of [{name:'resume.pdf',size:10,text:async()=>'text'},{name:'notes.txt',size:9000,text:async()=>'text'},{name:'notes.txt',size:1300,text:async()=>'a'.repeat(1201)}]){Object.defineProperty(file,'files',{configurable:true,value:[f]});file.dispatchEvent(new win.Event('change'));await new Promise(r=>setImmediate(r));assert.equal(doc.querySelector('.de-agent-note'),null);}
+  let resolve;Object.defineProperty(file,'files',{configurable:true,value:[{name:'note.txt',size:10,text:()=>new Promise(r=>{resolve=r;})}]});file.dispatchEvent(new win.Event('change'));doc.querySelector('.de-agent-clear').click();resolve('Old private note');await new Promise(r=>setImmediate(r));assert.equal(doc.querySelector('.de-agent-note'),null);
+ }finally{dom.window.close();}
+});
+test('voice starts only after its disclosure and text review never submits automatically',async()=>{
+ let speech,starts=0,aborts=0;const dom=await boot('de-sales-agent.js',{setup:win=>{win.SpeechRecognition=class{constructor(){speech=this;}start(){starts++;}abort(){aborts++;}};}});
+ try{const doc=dom.window.document;doc.querySelector('.de-agent-voice').click();assert.equal(starts,0);assert.match(doc.querySelector('.de-agent-voice-options').textContent,/may process audio online/);doc.querySelector('.de-agent-voice-start').click();assert.equal(starts,1);
+  speech.onresult({results:[[{transcript:'Compare AI programs'}]]});assert.equal(doc.querySelector('.de-agent-input').value,'Compare AI programs');assert.equal(doc.querySelectorAll('.is-user').length,0);
+  doc.querySelector('.de-agent-launcher').click();assert.ok(aborts>0);const oldText=doc.querySelector('.de-agent-input').value;speech.onresult({results:[[{transcript:'Late private audio'}]]});assert.equal(doc.querySelector('.de-agent-input').value,oldText);
+ }finally{dom.window.close();}
+});
+test('unsupported voice and microphone denial leave typing available',async()=>{
+ const unsupported=await boot('de-sales-agent.js');try{const doc=unsupported.window.document;doc.querySelector('.de-agent-voice').click();assert.match(doc.querySelector('.de-agent-composer-notice').textContent,/not supported/);assert.equal(doc.querySelector('.de-agent-input').disabled,false);}finally{unsupported.window.close();}
+ let speech;const dom=await boot('de-sales-agent.js',{setup:win=>{win.SpeechRecognition=class{constructor(){speech=this;}start(){}abort(){}};}});try{const doc=dom.window.document;doc.querySelector('.de-agent-voice').click();doc.querySelector('.de-agent-voice-start').click();speech.onerror({error:'not-allowed'});assert.match(doc.querySelector('.de-agent-composer-notice').textContent,/declined/);assert.equal(doc.querySelector('.de-agent-input').disabled,false);}finally{dom.window.close();}
+});
+test('IME Enter does not submit an unfinished composition',async()=>{
+ const dom=await boot('de-sales-agent.js');try{const win=dom.window,input=win.document.querySelector('.de-agent-input');input.focus();input.value='Question in progress';input.dispatchEvent(new win.KeyboardEvent('keydown',{key:'Enter',isComposing:true,bubbles:true,cancelable:true}));assert.equal(win.document.querySelectorAll('.is-user').length,0);}finally{dom.window.close();}
+});
+
+test('unconfigured enquiries expose a usable phone contact instead of a failing form', async () => {
+  const dom = await boot('de-intake-form.js', { availability: { enquiries: false } });
+  try {
+    const doc = dom.window.document;
+    dom.window.deIntake.open();
+    assert.equal(doc.getElementById('de_intake_form').hidden, true);
+    const notice = doc.querySelector('.de-intake-unavailable');
+    assert.equal(notice.hidden, false);
+    assert.equal(notice.querySelector('a').getAttribute('href'), 'tel:+919963471616');
+  } finally { dom.window.close(); }
+});
+
+test('enquiry form retains its reference after failure and uses a new one when details change', async () => {
+  const dom=await boot('de-intake-form.js');
+  const requests=[];
+  try {
+    const win=dom.window;
+    win.fetch=async (url,options)=>{
+      assert.equal(url,'/api/intake');requests.push(JSON.parse(options.body));
+      return {ok:false,json:async()=>({ok:false,error:'Simulated failed response'})};
+    };
+    win.deIntake.open();
+    const form=win.document.getElementById('de_intake_form');
+    form.elements.namedItem('name').value='Synthetic learner';
+    form.elements.namedItem('phone').value='0000000000';
+    form.elements.namedItem('consent').checked=true;
+    form.elements.namedItem('responseChannel').value='calls';
+    const submit=async()=>{form.dispatchEvent(new win.Event('submit',{bubbles:true,cancelable:true}));await new Promise(resolve=>setImmediate(resolve));};
+    await submit();await submit();
+    assert.equal(requests.length,2);
+    assert.match(requests[0].submissionId,/^[0-9a-f-]{36}$/i);
+    assert.equal(requests[0].submissionId,requests[1].submissionId);
+    form.elements.namedItem('name').value='Different synthetic learner';
+    await submit();assert.notEqual(requests[1].submissionId,requests[2].submissionId);
+    assert.equal(form.querySelector('button[type=submit]').disabled,false);
+  } finally {dom.window.close();}
+});
+
+const future = String(Date.now() + 60_000);
+const message = JSON.stringify([{ role: 'user', content: 'Private test conversation' }]);
+test('clear chat removes restored messages and persistent state from both browser stores', async () => {
+  const dom = await boot('de-sales-agent.js', { stored: { de_sales_agent_expires_at: future, de_sales_agent_messages: message } });
+  try {
+    const win = dom.window;
+    assert.match(win.document.querySelector('.de-agent-messages').textContent, /Private test conversation/);
+    win.sessionStorage.setItem('de_sales_agent_messages', message);
+    win.document.querySelector('.de-agent-clear').click();
+    assert.doesNotMatch(win.document.querySelector('.de-agent-messages').textContent, /Private test conversation/);
+    assert.equal(win.localStorage.getItem('de_sales_agent_messages'), null);
+    assert.equal(win.sessionStorage.getItem('de_sales_agent_messages'), null);
+    assert.equal(win.localStorage.getItem('de_sales_agent_expires_at'), null);
+  } finally { dom.window.close(); }
+});
+
+test('expired and legacy undated chat history is removed before rendering', async () => {
+  for (const expiry of [String(Date.now() - 1000), '']) {
+    const dom = await boot('de-sales-agent.js', { stored: { de_sales_agent_expires_at: expiry, de_sales_agent_messages: message } });
+    try {
+      assert.doesNotMatch(dom.window.document.querySelector('.de-agent-messages').textContent, /Private test conversation/);
+      assert.equal(dom.window.localStorage.getItem('de_sales_agent_messages'), null);
+    } finally { dom.window.close(); }
+  }
+});
+
+test('unconfigured chat offers direct contact and disables message sending', async () => {
+  const dom = await boot('de-sales-agent.js', { availability: { enquiries: false, aiAdvisor: false, humanChat: false } });
+  try {
+    const doc = dom.window.document;
+    assert.equal(doc.querySelector('.de-agent-input').disabled, true);
+    assert.ok(doc.querySelector('a[href="tel:+919963471616"]'));
+    assert.equal(doc.querySelector('.de-agent-advisor-form'), null);
+  } finally { dom.window.close(); }
+});
+
+
+test('restored human chat renders staff replies from a poll without an intake receipt', async () => {
+  const dom = await boot('de-sales-agent.js', {
+    stored: { de_sales_agent_expires_at: String(Date.now() + 60_000), de_sales_agent_human_token: 'A'.repeat(43) },
+    chatFetch: async () => ({ ok: true, status: 200, json: async () => ({ ok: true, status: 'human', messages: [{ id: 'reply-1', direction: 'outbound', body: 'Synthetic staff reply' }] }) })
+  });
+  try {
+    await new Promise(resolve => dom.window.setTimeout(resolve, 400));
+    assert.match(dom.window.document.querySelector('.de-agent-messages').textContent, /Synthetic staff reply/);
+    assert.equal(dom.window.document.querySelectorAll('.is-human-message').length, 1);
+  } finally { dom.window.close(); }
+});
+
+
+test('AI answers render with an approved program link without an intake receipt', async () => {
+  const dom = await boot('de-sales-agent.js');
+  try {
+    const win=dom.window;
+    win.fetch=async(url)=>{
+      assert.equal(url,'/api/sales-agent');
+    return {ok:true,status:200,json:async()=>({ok:true,answer:'Explore **ServiceNow AI Platform Admin** (ITSM). <img src=x onerror=alert(1)>',action:'program_link',link:'/programs/servicenow-admin-course',quickReplies:[]})};
+    };
+    const input=win.document.querySelector('.de-agent-input');
+    input.focus();input.value='Synthetic approved program question';
+    input.dispatchEvent(new win.Event('input',{bubbles:true}));
+    win.document.querySelector('.de-agent-send').click();
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.match(win.document.querySelector('.de-agent-messages').textContent,/Explore ServiceNow AI Platform Admin/);
+    assert.equal(win.document.querySelector('.de-agent-messages strong').textContent,'ServiceNow AI Platform Admin');assert.equal(win.document.querySelector('.de-agent-messages img'),null);
+    assert.ok(win.document.querySelector('a[href="/programs/servicenow-admin-course"]'));
+    assert.equal(win.document.querySelector('.is-error'),null);
+  } finally {dom.window.close();}
+});
+
+test('human message acknowledgement succeeds without an intake receipt', async () => {
+  const dom=await boot('de-sales-agent.js',{stored:{de_sales_agent_expires_at:String(Date.now()+60_000),de_sales_agent_human_token:'A'.repeat(43)}});
+  try {
+    const win=dom.window;let sent=false;
+    win.fetch=async(url,options)=>{
+      assert.equal(url,'/api/web-chat');
+      const body=JSON.parse(options.body);
+      if(body.action==='send'){sent=true;assert.equal(body.body,'Synthetic follow-up');}
+      return {ok:true,status:200,json:async()=>({ok:true,messages:[]})};
+    };
+    const input=win.document.querySelector('.de-agent-input');
+    input.focus();input.value='Synthetic follow-up';input.dispatchEvent(new win.Event('input',{bubbles:true}));
+    win.document.querySelector('.de-agent-send').click();
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(sent,true);assert.equal(win.document.querySelector('.is-error'),null);
+  } finally {dom.window.close();}
+});
+
+test('AI answers render brochure title version and page citations as safe visible text',async()=>{
+ const dom=await boot('de-sales-agent.js');
+ try{
+  const win=dom.window;win.fetch=async url=>{assert.equal(url,'/api/sales-agent');return {ok:true,json:async()=>({ok:true,answer:'Synthetic approved curriculum.',action:'none',quickReplies:[],citations:[{title:'<img src=x onerror=alert(1)>',version:'2026',page:6},{title:'<img src=x onerror=alert(1)>',version:'2026',page:6}]})};};
+  const input=win.document.querySelector('.de-agent-input');input.focus();input.value='Synthetic curriculum question';input.dispatchEvent(new win.Event('input',{bubbles:true}));win.document.querySelector('.de-agent-send').click();
+  await new Promise(r=>setImmediate(r));const refs=win.document.querySelector('[aria-label="Approved public brochure sources"]');assert.ok(refs);assert.match(refs.textContent,/2026 · page 6/);assert.equal(refs.querySelector('img'),null);assert.equal(refs.querySelectorAll('p').length,1);
+ }finally{dom.window.close();}
+});

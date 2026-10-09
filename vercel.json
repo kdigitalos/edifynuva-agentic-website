@@ -1,0 +1,383 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "functions": {
+    "api/mcp.js": {
+      "includeFiles": "{data/program-catalog.json,sitemap.xml,*.html,programs/*.html,resources/**/*.html,demos/*.html}"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/payment.html",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/payment",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/resources",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/resources/fde",
+      "destination": "/fde-hub",
+      "permanent": true
+    },
+    {
+      "source": "/franchise",
+      "destination": "/for-organizations",
+      "permanent": false
+    },
+    {
+      "source": "/franchise.html",
+      "destination": "/for-organizations",
+      "permanent": false
+    },
+    {
+      "source": "/franchise-apply",
+      "destination": "/for-organizations",
+      "permanent": false
+    },
+    {
+      "source": "/franchise-apply.html",
+      "destination": "/for-organizations",
+      "permanent": false
+    },
+    {
+      "source": "/programs/workday-:path*",
+      "destination": "/programs",
+      "permanent": false
+    },
+    {
+      "source": "/courses/workday-:path*",
+      "destination": "/programs",
+      "permanent": false
+    },
+    {
+      "source": "/fde-knowledge-hub",
+      "destination": "/fde-hub",
+      "permanent": true
+    },
+    {
+      "source": "/fde-knowledge-hub.html",
+      "destination": "/fde-hub",
+      "permanent": true
+    },
+    {
+      "source": "/demos/servicenow-demo",
+      "destination": "/demos/servicenow-ai-agents-free-class",
+      "permanent": true
+    },
+    {
+      "source": "/demos/servicenow-demo.html",
+      "destination": "/demos/servicenow-ai-agents-free-class",
+      "permanent": true
+    },
+    {
+      "source": "/programs/servicenow-ai-agents-course",
+      "destination": "/programs/servicenow-admin-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/servicenow-ai-agents-course.html",
+      "destination": "/programs/servicenow-admin-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/testing-ai-agents-course",
+      "destination": "/programs/quality-engineering-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/testing-ai-agents-course.html",
+      "destination": "/programs/quality-engineering-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/full-stack-mern-course",
+      "destination": "/programs/fullstack-ai-agents-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/full-stack-mern-course.html",
+      "destination": "/programs/fullstack-ai-agents-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/python-course",
+      "destination": "/programs/python-ai-agents-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/ai-product-manager-owner-course",
+      "destination": "/programs/ai-product-owner-course",
+      "statusCode": 302
+    },
+    {
+      "source": "/programs/ai-product-manager-owner-course.html",
+      "destination": "/programs/ai-product-owner-course",
+      "statusCode": 302
+    },
+    {
+      "source": "/programs/python-course.html",
+      "destination": "/programs/python-ai-agents-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-admin-course",
+      "destination": "/programs/servicenow-admin-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-admin-course.html",
+      "destination": "/programs/servicenow-admin-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-development-course",
+      "destination": "/programs/servicenow-development-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-development-course.html",
+      "destination": "/programs/servicenow-development-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-masters-course",
+      "destination": "/programs/servicenow-platform-owner-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-masters-course.html",
+      "destination": "/programs/servicenow-platform-owner-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-csm-course",
+      "destination": "/programs/servicenow-csm-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-csm-course.html",
+      "destination": "/programs/servicenow-csm-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-itsm-course",
+      "destination": "/programs/servicenow-itsm-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-itsm-course.html",
+      "destination": "/programs/servicenow-itsm-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-hrsd-course",
+      "destination": "/programs/servicenow-hrsd-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-hrsd-course.html",
+      "destination": "/programs/servicenow-hrsd-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-grc-course",
+      "destination": "/programs/servicenow-grc-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/servicenow-grc-course.html",
+      "destination": "/programs/servicenow-grc-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-development-course",
+      "destination": "/programs/salesforce-development-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-development-course.html",
+      "destination": "/programs/salesforce-development-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-masters-course",
+      "destination": "/programs/salesforce-masters-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-masters-course.html",
+      "destination": "/programs/salesforce-masters-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-data-cloud-course",
+      "destination": "/programs/salesforce-data-cloud-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-data-cloud-course.html",
+      "destination": "/programs/salesforce-data-cloud-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-marketing-cloud-course",
+      "destination": "/programs/salesforce-marketing-cloud-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-marketing-cloud-course.html",
+      "destination": "/programs/salesforce-marketing-cloud-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-revenue-cloud-course",
+      "destination": "/programs/salesforce-revenue-cloud-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/salesforce-revenue-cloud-course.html",
+      "destination": "/programs/salesforce-revenue-cloud-course",
+      "permanent": true
+    },
+    {
+      "source": "/forward-deployed-ai-engineer-course",
+      "destination": "/programs/forward-deployed-ai-engineer-course",
+      "permanent": true
+    },
+    {
+      "source": "/forward-deployed-ai-engineer-course.html",
+      "destination": "/programs/forward-deployed-ai-engineer-course",
+      "permanent": true
+    },
+    {
+      "source": "/salesforce-forward-deployed-ai-engineer-course",
+      "destination": "/programs/salesforce-forward-deployed-ai-engineer-course",
+      "permanent": true
+    },
+    {
+      "source": "/salesforce-forward-deployed-ai-engineer-course.html",
+      "destination": "/programs/salesforce-forward-deployed-ai-engineer-course",
+      "permanent": true
+    },
+    {
+      "source": "/quality-engineering-course",
+      "destination": "/programs/quality-engineering-course",
+      "permanent": true
+    },
+    {
+      "source": "/quality-engineering-course.html",
+      "destination": "/programs/quality-engineering-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/workday-hcm-techno-functional-course",
+      "destination": "/programs/workday-hcm-course",
+      "permanent": true
+    },
+    {
+      "source": "/programs/workday-hcm-techno-functional-course.html",
+      "destination": "/programs/workday-hcm-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/workday-hcm-course",
+      "destination": "/programs/workday-hcm-course",
+      "permanent": true
+    },
+    {
+      "source": "/courses/workday-hcm-course.html",
+      "destination": "/programs/workday-hcm-course",
+      "permanent": true
+    },
+    {
+      "source": "/sub-programs/:slug",
+      "destination": "/courses/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/sub-programs/:slug.html",
+      "destination": "/courses/:slug",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(self), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self' https: data: blob:; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' https://rzp.io; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://*.freshworks.com https://widget.intercom.io https://js.intercomcdn.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' https://player.vimeo.com https://www.youtube.com https://www.youtube-nocookie.com https://intercom-sheets.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://*.freshworks.com https://api-iam.intercom.io https://*.intercom.io wss://*.intercom.io; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(png|jpg|jpeg|gif|webp|svg|ico|woff|woff2|ttf|eot)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

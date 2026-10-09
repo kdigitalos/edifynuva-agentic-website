@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.edifynuva.com/</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Edify Nuva — AI Training Institute</image:title>
+      <image:caption>Edify Nuva — AI Training Institute</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/placement</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/projects</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/servicenow-ai-agents-free-class</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/salesforce-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/data-analyst-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/fullstack-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/reactjs-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/java-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/devops-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/aws-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/alumni</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/about</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/contact</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/agentic-coe</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/blog</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/fde-hub</loc>
+    <lastmod>2026-09-18T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/learning-experience</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/for-organizations</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/events</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/job-roles</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/interview-guides</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/ebooks</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/blog/servicenow-ai-agent-studio</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/ebooks/agentic-engineers-handbook</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/events/free-demo-class</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/interview-guides/ai-engineer</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/job-roles/servicenow-administrator</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/blog/production-ai-agent-lifecycle</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/blog/semantic-models-for-ai-analytics</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/demos/servicenow-incident-triage-agent</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/job-roles/ai-engineer</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/job-roles/servicenow-ai-agent-specialist</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/job-roles/data-analyst-ai</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/interview-guides/servicenow-ai-agent-specialist</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/resources/interview-guides/data-analyst-ai</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/ai-data-engineering-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Data Engineering + AI — Edify Nuva</image:title>
+      <image:caption>Data Engineering + AI: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/datascience-ai-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>AI &amp; Data Science Masters — Edify Nuva</image:title>
+      <image:caption>AI &amp; Data Science Masters: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/ai-agentic-engineer-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>AI Engineer (GenAI &amp; Agentic) — Edify Nuva</image:title>
+      <image:caption>AI Engineer (GenAI &amp; Agentic): Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/business-analyst-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Modern Business Analyst with GenAI &amp; Agentic AI — Edify Nuva</image:title>
+      <image:caption>Modern Business Analyst programme for discovery, human–AI workflow design, agent specifications, evaluation and adoption.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/ai-cybersecurity-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Cyber Security + AI — Edify Nuva</image:title>
+      <image:caption>Cyber Security + AI: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/data-analyst-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Data Analyst + AI — Edify Nuva</image:title>
+      <image:caption>Data Analyst + AI: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/multicloud-devops-ai-agents-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Multi Cloud DevOps + AI — Edify Nuva</image:title>
+      <image:caption>Multi Cloud DevOps + AI: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/fullstack-ai-agents-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Full Stack + AI Agents — Edify Nuva</image:title>
+      <image:caption>Full Stack + AI Agents: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/python-ai-agents-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Python + AI Agents — Edify Nuva</image:title>
+      <image:caption>Python + AI Agents: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/full-stack-java-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Full Stack Java + AI Agents — Edify Nuva</image:title>
+      <image:caption>Full Stack Java + AI Agents: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/power-bi-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Power BI &amp; AI Agents — Edify Nuva</image:title>
+      <image:caption>Power BI &amp; AI Agents: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-agentforce-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce + Agentforce with AI Agents — Edify Nuva</image:title>
+      <image:caption>Salesforce + Agentforce with AI Agents: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-all-clouds-masters-course</loc>
+    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-platform-owner-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow Platform Owner &amp; Business Analyst — Edify Nuva</image:title>
+      <image:caption>ServiceNow Platform Owner &amp; Business Analyst: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-admin-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow Admin (CSA) — Edify Nuva</image:title>
+      <image:caption>ServiceNow Admin: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-development-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow Development (CAD) — Edify Nuva</image:title>
+      <image:caption>ServiceNow Development: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-itsm-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow ITSM — Edify Nuva</image:title>
+      <image:caption>ServiceNow ITSM: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/courses/servicenow-itom-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow ITOM — Edify Nuva</image:title>
+      <image:caption>ServiceNow ITOM: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-hrsd-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow HRSD — Edify Nuva</image:title>
+      <image:caption>ServiceNow HRSD: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-csm-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow CSM — Edify Nuva</image:title>
+      <image:caption>ServiceNow CSM: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/courses/servicenow-itam-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow ITAM — Edify Nuva</image:title>
+      <image:caption>ServiceNow ITAM: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-grc-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow GRC — Edify Nuva</image:title>
+      <image:caption>ServiceNow GRC: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-masters-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce Masters — Edify Nuva</image:title>
+      <image:caption>Salesforce Masters: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/courses/salesforce-admin-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce Admin — Edify Nuva</image:title>
+      <image:caption>Salesforce Admin: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-development-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce Development (Apex &amp; LWC) — Edify Nuva</image:title>
+      <image:caption>Salesforce Development: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-revenue-cloud-course</loc>
+    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce Revenue Cloud (CPQ) — Edify Nuva</image:title>
+      <image:caption>Salesforce Revenue Cloud: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-marketing-cloud-course</loc>
+    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce Marketing Cloud (SFMC) — Edify Nuva</image:title>
+      <image:caption>Salesforce Marketing Cloud: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-data-cloud-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce Data Cloud — Edify Nuva</image:title>
+      <image:caption>Salesforce Data Cloud: Enroll at Edify Nuva, India’s AI-native training institute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/privacy</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-platform-owner-course</loc>
+    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc><image:title>Salesforce Platform Owner Course — Edify Nuva</image:title><image:caption>Roadmap, governance, releases, adoption and value across Salesforce, Agentforce and Data 360.</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-solution-architect-course</loc>
+    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc><image:title>Salesforce Solution and Technical Architect Course — Edify Nuva</image:title><image:caption>Data, security, identity, integration, Agentforce and AIforce architecture.</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/terms</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/demos/ai-engineer-demo</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-solution-architect-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow Solution Architect — Edify Nuva</image:title>
+      <image:caption>ServiceNow platform architecture, CSDM, integrations, security, AI governance and Now Create delivery.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-forward-deployed-ai-engineer-course</loc>
+    <lastmod>2026-09-03T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow Forward Deployed AI Engineer — Edify Nuva</image:title>
+      <image:caption>ServiceNow platform, enterprise workflows, AI agents, governance and forward deployment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/salesforce-forward-deployed-ai-engineer-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Salesforce Forward Deployed AI Engineer — Edify Nuva</image:title>
+      <image:caption>Salesforce Agentforce, Data 360, enterprise integration, governance and forward deployment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/quality-engineering-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>Quality Engineering and AI Evaluation — Edify Nuva</image:title>
+      <image:caption>Manual testing, automation, API quality, AI evaluation, performance, security and release evidence.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/website-facts</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/forward-deployed-ai-engineer-course</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/what-is-a-forward-deployed-ai-engineer</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/how-to-become-fde-india</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/fde-skills-portfolio-checklist</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/fde-interview-questions</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/fde-vs-forward-deployed-software-engineer</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/fde-vs-applied-ai-engineer</loc>
+    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-spm-course</loc>
+    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc>
+      <image:title>ServiceNow Strategic Portfolio Management Course — Edify Nuva</image:title>
+      <image:caption>Strategy, demand, portfolio, project, resource, financial and governed AI-assisted ServiceNow SPM implementation.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/servicenow-masters-course</loc>
+    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url><loc>https://www.edifynuva.com/programs/ai-product-owner-course</loc><lastmod>2026-09-17</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><image:image><image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc><image:title>AI Product Manager &amp; Product Owner Course — Edify Nuva</image:title><image:caption>AI product discovery, strategy, integrated backlogs, evaluation gates, governed launches and production learning.</image:caption></image:image></url>
+  <url>
+    <loc>https://www.edifynuva.com/programs/ai-product-manager-course</loc>
+    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>

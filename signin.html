@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Sign In to Your Edify Nuva Learning Account</title>
+  <meta name="description" content="Sign in to continue your Edify Nuva class — lessons, capstones, mentor reviews, and your placement pipeline.">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="canonical" href="https://www.edifynuva.com/signin">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sign In to Your Edify Nuva Learning Account">
+  <meta property="og:description" content="Sign in to continue your Edify Nuva class — lessons, capstones, mentor reviews, and your placement pipeline.">
+  <meta property="og:url" content="https://www.edifynuva.com/signin">
+  <meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="images/favicon.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Edify Nuva learner sign-in will be connected to its own portal. -->
+
+  <style>
+    :root {
+      --canvas: #F0EEE9;
+      --warm: #F7F2EC;
+      --rule: #E7E1DA;
+      --ink: #0E0A14;
+      --ink2: #3B2E4A;
+      --mute: #6B5E74;
+      --hint: #B8ADB8;
+      --violet: #6B1FB8;
+      --magenta: #C7197A;
+      --blue: #1F3FCF;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); font-family: 'Inter Tight', system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+
+    .signin-shell { min-height: 100vh; display: grid; grid-template-columns: 1fr 1.05fr; }
+    .signin-left, .signin-right { display: flex; flex-direction: column; padding: 40px 56px; position: relative; }
+    .signin-left { background: var(--canvas); }
+    .signin-right { background: linear-gradient(135deg, #07040d 0%, #160a26 50%, #2a1644 100%); color: #fff; overflow: hidden; }
+
+    /* Right panel ambient orbs */
+    .signin-right::before, .signin-right::after { content: ""; position: absolute; border-radius: 50%; filter: blur(90px); pointer-events: none; }
+    .signin-right::before { width: 460px; height: 460px; background: rgba(107, 31, 184, 0.45); top: -140px; right: -120px; }
+    .signin-right::after { width: 380px; height: 380px; background: rgba(199, 25, 122, 0.28); bottom: -140px; left: -100px; }
+
+    /* Brand mark */
+    .signin-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 18px; letter-spacing: -0.01em; margin-bottom: 28px; }
+    .signin-brand img { width: 30px; height: 30px; border-radius: 6px; }
+
+    /* Eyebrow with leading dash */
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--violet); margin-bottom: 22px; }
+    .eyebrow::before { content: ""; width: 26px; height: 1.5px; background: currentColor; display: inline-block; }
+    .signin-right .eyebrow { color: rgba(255,255,255,0.92); }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 10px rgba(74,222,128,0.7); animation: livePulse 1.6s ease-out infinite; }
+    @keyframes livePulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+
+    /* Headlines */
+    .h-title { font-size: 44px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 16px; color: var(--ink); }
+    .h-title em { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; }
+    .signin-right .h-title { color: #fff; font-size: 46px; line-height: 1.05; }
+    .grad-italic { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; background: linear-gradient(90deg, #c084fc 0%, #f472b6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+    .h-sub { font-size: 14.5px; line-height: 1.6; color: var(--ink2); max-width: 440px; margin: 0 0 30px; }
+    .signin-right .h-sub { color: rgba(255,255,255,0.78); font-size: 15px; line-height: 1.7; max-width: 540px; margin-bottom: 32px; }
+
+    /* === LEFT: form === */
+    .signin-left-content { flex: 1; display: flex; flex-direction: column; justify-content: center; max-width: 440px; width: 100%; margin: 0 auto; padding: 8px 0; }
+
+    .signin-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: rgba(14,10,20,0.05); padding: 4px; border-radius: 12px; margin: 0 0 22px; }
+    .signin-tab { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 14px; border: none; background: transparent; cursor: pointer; border-radius: 9px; font: inherit; font-size: 13px; font-weight: 500; color: var(--ink2); transition: background .2s, color .2s; }
+    .signin-tab .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .5; }
+    .signin-tab .act { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.12em; opacity: 0.65; text-transform: uppercase; }
+    .signin-tab.active { background: var(--ink); color: #fff; }
+    .signin-tab.active .dot { background: #4ade80; opacity: 1; box-shadow: 0 0 6px rgba(74,222,128,0.7); }
+    .signin-tab.active .act { opacity: 0.7; }
+
+    .signin-social { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 22px; }
+    .signin-social-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 16px; background: #fff; border: 1px solid var(--rule); border-radius: 10px; font: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink); cursor: pointer; text-decoration: none; transition: border-color .18s, transform .18s, box-shadow .18s; }
+    .signin-social-btn:hover { border-color: var(--ink); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(20,15,10,0.08); }
+
+    .signin-divider { display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute); margin: 22px 0; }
+    .signin-divider::before, .signin-divider::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+
+    .signin-field { margin-bottom: 16px; }
+    .signin-label { display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute); margin-bottom: 7px; }
+    .signin-input { width: 100%; padding: 13px 14px; background: #fff; border: 1px solid var(--rule); border-radius: 10px; font: inherit; font-size: 14.5px; color: var(--ink); transition: border-color .2s, box-shadow .2s; }
+    .signin-input::placeholder { color: var(--hint); }
+    .signin-input:focus { outline: none; border-color: var(--violet); box-shadow: 0 0 0 3px rgba(107,31,184,0.12); }
+
+    .signin-pwd-wrap { position: relative; }
+    .signin-show { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mute); background: var(--warm); border: 1px solid var(--rule); padding: 5px 10px; cursor: pointer; border-radius: 6px; transition: all .15s; }
+    .signin-show:hover { color: var(--violet); border-color: var(--violet); }
+
+    .signin-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 14px 0 22px; font-size: 13.5px; }
+    .signin-checkbox { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; color: var(--ink); user-select: none; }
+    .signin-checkbox input { width: 16px; height: 16px; accent-color: var(--violet); cursor: pointer; }
+    .signin-forgot { color: var(--violet); text-decoration: none; font-weight: 600; }
+    .signin-forgot:hover { text-decoration: underline; }
+
+    .signin-submit { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 15px 18px; background: var(--ink); color: #fff; border: 1px solid var(--ink); border-radius: 10px; font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; transition: transform .18s, box-shadow .25s; }
+    .signin-submit:hover { transform: translateY(-1px); box-shadow: 0 14px 30px -10px rgba(107,31,184,0.45), 0 4px 14px -4px rgba(20,15,10,0.3); }
+    .signin-submit-arrow { font-size: 16px; line-height: 1; }
+
+    .signin-create { text-align: center; margin: 16px 0 0; font-size: 13.5px; color: var(--ink2); }
+    .signin-create a { color: var(--violet); text-decoration: none; font-weight: 600; }
+    .signin-create a:hover { text-decoration: underline; }
+
+    /* === RIGHT: marketing === */
+    .signin-right-content { flex: 1; display: flex; flex-direction: column; max-width: 600px; position: relative; z-index: 1; }
+
+    .cohort-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10); border-radius: 16px; padding: 22px; margin-bottom: 24px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+    .cohort-head { display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 14px; }
+    .cohort-pulse { display: inline-flex; align-items: center; gap: 8px; color: #4ade80; }
+    .cohort-pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 8px rgba(74,222,128,0.7); animation: livePulse 1.6s ease-out infinite; }
+    .cohort-name { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; color: #fff; }
+    .cohort-desc { font-size: 13.5px; line-height: 1.55; color: rgba(255,255,255,0.78); margin: 0 0 16px; }
+    .cohort-meta { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px dashed rgba(255,255,255,0.10); font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: rgba(255,255,255,0.7); }
+    .cohort-meta strong { color: #fff; font-weight: 700; }
+
+    .signin-quote { border-left: 2px solid rgba(167,139,250,0.85); padding: 4px 0 4px 18px; margin: 0 0 32px; }
+    .signin-quote-text { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,0.96); margin: 0 0 14px; }
+    .signin-quote-author { display: flex; align-items: center; gap: 12px; font-size: 13px; }
+    .signin-quote-avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--violet), var(--magenta)); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; color: #fff; flex-shrink: 0; }
+    .signin-quote-name { font-weight: 700; color: #fff; line-height: 1.2; }
+    .signin-quote-role { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-top: 4px; }
+
+    .signin-bigstats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.10); margin-top: auto; }
+    .signin-bigstat-n { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; background: linear-gradient(135deg, #818cf8, #c084fc 60%, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .signin-bigstat-l { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-top: 8px; line-height: 1.4; }
+
+    /* Footer rows */
+    .signin-foot { display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute); padding-top: 22px; margin-top: 28px; }
+    .signin-right .signin-foot { color: rgba(255,255,255,0.5); border-top: 1px solid rgba(255,255,255,0.08); margin-top: 22px; }
+    .signin-foot a { color: inherit; text-decoration: none; }
+    .signin-foot a:hover { color: var(--violet); }
+    .signin-right .signin-foot a:hover { color: #fff; }
+    .signin-foot-links { display: flex; gap: 22px; }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .signin-left, .signin-right { padding: 36px 36px; }
+      .h-title { font-size: 38px; }
+      .signin-right .h-title { font-size: 40px; }
+    }
+    @media (max-width: 880px) {
+      .signin-shell { grid-template-columns: 1fr; }
+      .signin-right { display: none; }
+      .signin-left { padding: 28px 22px; min-height: 100vh; }
+      .h-title { font-size: 32px; }
+    }
+  </style>
+  <meta property="og:site_name" content="Edify Nuva">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sign In to Your Edify Nuva Learning Account">
+  <meta name="twitter:description" content="Sign in to continue your Edify Nuva class — lessons, capstones, mentor reviews, and your placement pipeline.">
+  <meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">
+  <meta name="author" content="Edify Nuva">
+  <meta name="publisher" content="Edify Nuva">
+</head>
+
+<body>
+  <div class="signin-shell">
+
+    <!-- ============== LEFT: SIGN-IN FORM ============== -->
+    <div class="signin-left">
+      <a href="index.html" class="signin-brand">
+        <img src="images/favicon.webp" alt="Edify Nuva" width="30" height="30" decoding="async">
+        Edify Nuva
+      </a>
+
+      <div class="signin-left-content">
+        <div class="eyebrow">Welcome back</div>
+        <h1 class="h-title">Sign in to <em>continue</em><br>your class.</h1>
+        <p class="h-sub">Pick up where you left off — lessons, capstones, mentor reviews, and your placement pipeline.</p>
+
+        <!-- Tabs -->
+        <div class="signin-tabs" role="tablist">
+          <button type="button" class="signin-tab active" role="tab" aria-selected="true" data-tab="signin">
+            <span class="dot"></span>
+            <span>Existing learner</span>
+            <span class="act">Sign in</span>
+          </button>
+          <button type="button" class="signin-tab" role="tab" aria-selected="false" data-tab="signup">
+            <span class="dot"></span>
+            <span>New here</span>
+            <span class="act">Create account</span>
+          </button>
+        </div>
+
+        <!-- Social auth -->
+        <div class="signin-social">
+          <a class="signin-social-btn" href="#" data-oauth="google">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+              <path d="M17.6 9.2c0-.6-.05-1.2-.15-1.7H9v3.4h4.85c-.2 1.1-.85 2-1.8 2.6v2.15h2.9c1.7-1.55 2.65-3.85 2.65-6.45z" fill="#4285F4"/>
+              <path d="M9 18c2.45 0 4.5-.8 6-2.2l-2.9-2.15c-.8.55-1.85.85-3.1.85-2.4 0-4.4-1.6-5.15-3.75H.85v2.2C2.35 15.95 5.45 18 9 18z" fill="#34A853"/>
+              <path d="M3.85 10.75c-.2-.55-.3-1.15-.3-1.75 0-.6.1-1.2.3-1.75v-2.2H.85C.3 6.15 0 7.55 0 9c0 1.45.3 2.85.85 4.05L3.85 10.75z" fill="#FBBC05"/>
+              <path d="M9 3.55c1.35 0 2.55.45 3.5 1.35l2.55-2.55C13.5.85 11.45 0 9 0 5.45 0 2.35 2.05.85 4.95l3 2.2C4.6 5.15 6.6 3.55 9 3.55z" fill="#EA4335"/>
+            </svg>
+            Google
+          </a>
+          <a class="signin-social-btn" href="#" data-oauth="linkedin">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#0A66C2" aria-hidden="true">
+              <path d="M16.5 0H1.5A1.5 1.5 0 0 0 0 1.5v15A1.5 1.5 0 0 0 1.5 18h15a1.5 1.5 0 0 0 1.5-1.5v-15A1.5 1.5 0 0 0 16.5 0zM5.5 15h-3V7h3v8zM4 5.9c-.95 0-1.7-.75-1.7-1.7s.75-1.7 1.7-1.7 1.7.75 1.7 1.7S4.95 5.9 4 5.9zM15 15h-3v-4.2c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.05.15-.05.4-.05.6V15h-3V7h3v1c.4-.6 1.1-1.5 2.7-1.5 2 0 3.45 1.3 3.45 4.1V15z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <div class="signin-divider">Or use email</div>
+
+        <!-- The marketing site collects only a login hint. Passwords stay on the LMS/Auth0 domain. -->
+        <form id="signin-form" novalidate>
+          <div class="signin-field">
+            <label class="signin-label" for="signin-email">Email or phone</label>
+            <input id="signin-email" name="email" class="signin-input" type="text" placeholder="you@example.com  ·  +91 ..." autocomplete="username" required>
+          </div>
+          <p class="h-sub" style="margin:-2px 0 18px">You’ll enter your password only on our secure LMS sign-in page.</p>
+
+          <button type="submit" class="signin-submit">
+            Continue to secure LMS sign-in
+            <span class="signin-submit-arrow">&rarr;</span>
+          </button>
+
+          <p class="signin-create">New to Edify Nuva? <a href="#" id="signin-create-link">Create an account</a></p>
+        </form>
+      </div>
+
+      <div class="signin-foot">
+        <span>Edify Nuva · Hyderabad</span>
+      </div>
+    </div>
+
+    <!-- ============== RIGHT: MARKETING PANEL ============== -->
+    <div class="signin-right">
+      <div class="signin-right-content">
+        <div class="eyebrow"><span class="live-dot"></span> Learner platform</div>
+
+        <h2 class="h-title">
+          Learn AI.<br>
+          Build Agents.<br>
+          <span class="grad-italic">Lead Future.</span>
+        </h2>
+
+        <p class="h-sub">
+          100,000+ alumni community. 1,000+ hiring partners. <span data-program-total>36</span> approved programs.<br>
+          India's first AI-native training institute, established 2016.
+        </p>
+
+        <!-- Evergreen program callout: live batch dates and seat counts belong in the LMS. -->
+        <div class="cohort-card">
+          <div class="cohort-head">
+            <span class="cohort-pulse"><span class="cohort-pulse-dot"></span> AI-native learning</span>
+            <span>15 PROGRAM TRACKS</span>
+          </div>
+          <div class="cohort-name">AI Engineer &middot; GenAI &amp; Agentic AI</div>
+          <div class="cohort-desc">A complete 53-module curriculum. Ship a production multi-agent system with MCP &amp; A2A.</div>
+          <div class="cohort-meta">
+            <span>53 modules</span>
+            <span><strong>Projects</strong> &middot; mentor review</span>
+          </div>
+        </div>
+
+        <!-- Project-review principle (evergreen; no unverified personal outcome claim). -->
+        <div class="signin-quote">
+          <p class="signin-quote-text">"Build it. Test it. Explain the trade-offs. A project becomes portfolio evidence only when you can defend every decision."</p>
+          <div class="signin-quote-author">
+            <span class="signin-quote-avatar">DE</span>
+            <div>
+              <div class="signin-quote-name">Edify Nuva</div>
+              <div class="signin-quote-role">&rarr; Project review principle</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Big stats -->
+        <div class="signin-bigstats">
+          <div>
+            <div class="signin-bigstat-n">100K+</div>
+            <div class="signin-bigstat-l">Alumni community</div>
+          </div>
+          <div>
+            <div class="signin-bigstat-n">1,000+</div>
+            <div class="signin-bigstat-l">Active hiring partners</div>
+          </div>
+          <div>
+            <div class="signin-bigstat-n">4.8/5</div>
+            <div class="signin-bigstat-l">Average class rating</div>
+          </div>
+        </div>
+
+        <div class="signin-foot">
+          <span>&nbsp;</span>
+          <div class="signin-foot-links">
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html#your-rights">DPDP</a>
+            <a href="contact.html">Help</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var message = 'Learner sign-in is not yet connected for Edify Nuva. Please contact our admissions team for help.';
+      var form = document.getElementById('signin-form');
+      function showNotice() {
+        if (!form || document.getElementById('signin-error')) return;
+        var notice = document.createElement('div');
+        notice.id = 'signin-error';
+        notice.setAttribute('role', 'status');
+        notice.style.cssText = 'margin:14px 0;padding:11px 14px;background:#f5f3ff;border:1px solid #ddd6fe;border-radius:10px;color:#5b21b6;font-size:13px;line-height:1.5';
+        notice.textContent = message;
+        form.insertBefore(notice, form.firstChild);
+      }
+      showNotice();
+      if (form) form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        showNotice();
+      });
+      document.querySelectorAll('[data-oauth]').forEach(function (button) {
+        button.addEventListener('click', function (event) {
+          event.preventDefault();
+          showNotice();
+        });
+      });
+      var tabs = document.querySelectorAll('.signin-tab');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (item) {
+            item.classList.remove('active');
+            item.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('active');
+          tab.setAttribute('aria-selected', 'true');
+        });
+      });
+      var createLink = document.getElementById('signin-create-link');
+      if (createLink) createLink.addEventListener('click', function (event) {
+        event.preventDefault();
+        var signupTab = document.querySelector('.signin-tab[data-tab="signup"]');
+        if (signupTab) signupTab.click();
+        showNotice();
+      });
+    })();
+  </script>
+  <script defer src="js/site-governance.js?v=20261001-chat-enabled-v2"></script>
+</body>
+
+</html>
