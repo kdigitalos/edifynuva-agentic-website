@@ -24,3 +24,14 @@ test('Dev and staged website domains stay noindex while the canonical site can b
  assert.equal(blocked('dev.edifynuva.com'),true);
  assert.equal(blocked('www.edifynuva.com'),false);assert.equal(blocked('edifynuva.com'),false);
 });
+
+test('The staged Production host loads the same Ask Edify Nuva widget as the canonical site',async()=>{
+ const {readFileSync}=await import('node:fs');const {JSDOM}=await import('jsdom');
+ const dom=new JSDOM('<!doctype html><body></body>',{url:'https://edifynuva-agentic-website-production-staged.vercel.app/',runScripts:'outside-only'});
+ dom.window.matchMedia=()=>({matches:false,addEventListener(){}});
+ try{
+  dom.window.eval(readFileSync(new URL('../js/site-governance.js',import.meta.url),'utf8'));
+  assert.equal(dom.window.document.documentElement.getAttribute('data-de-sales-agent'),'prod');
+  assert.ok(dom.window.document.querySelector('script[src^="/js/de-sales-agent.js"]'));
+ }finally{dom.window.close();}
+});

@@ -331,9 +331,9 @@
   });
 
   // The owned Edify Nuva Sales Agent runs on Production, Dev and Test (plus
-  // localhost). Production requires OPENAI_API_KEY and OPENAI_SALES_AGENT_MODEL
-  // in its Vercel environment; without them the panel opens but every reply
-  // fails.
+  // localhost). The new Production project uses the private CRM visitor
+  // proxy for approved public knowledge; model credentials stay on AWS.
+  // The owned widget supports desktop, tablet and mobile layouts.
   //
   // Intercom stays Dev-only. It is reachable there on the paths the agent
   // excludes (privacy, terms, signin, payment, thankyou) where a human-support
@@ -344,7 +344,9 @@
     /^edifynuva-website-git-test-[a-z0-9-]+\.vercel\.app$/.test(hostname);
   var isDevHost = isAdmissionsDev || hostname === 'dev.edifynuva.com' ||
     /^edifynuva-website-git-dev-[a-z0-9-]+\.vercel\.app$/.test(hostname);
-  var isProdHost = hostname === 'edifynuva.com' ||
+  var isProdHost = hostname === 'edifynuva-agentic-website-production.vercel.app' ||
+    /^edifynuva-agentic-website-production-[a-z0-9-]+\.vercel\.app$/.test(hostname) ||
+    hostname === 'edifynuva.com' ||
     hostname === 'www.edifynuva.com' ||
     /^edifynuva-website-git-prod-[a-z0-9-]+\.vercel\.app$/.test(hostname);
   var isAgentHost = isTestHost || isDevHost || isProdHost;
@@ -354,7 +356,6 @@
   var desktopQuery = window.matchMedia('(min-width: 1024px) and (pointer: fine)');
 
   if (isAgentHost && !agentExcludedPath) {
-    if (!isAdmissionsDev && !desktopQuery.matches) return;
     var testControlStyle = document.createElement('style');
     testControlStyle.textContent = '.btn_whatsapp{display:none!important}';
     document.head.appendChild(testControlStyle);
