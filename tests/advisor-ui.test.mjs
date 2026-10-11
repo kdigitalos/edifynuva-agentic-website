@@ -297,3 +297,30 @@ test('video consultation opens a request and saves its purpose only after explic
     assert.match(doc.querySelector('.de-agent-messages').textContent, /video consultation request is saved/);
   } finally { dom.window.close(); }
 });
+
+test('website Email opens a fixed-recipient composer and sends only after review without a phone or consent fields',async()=>{
+ const dom=await boot('de-sales-agent.js');const requests=[];
+ try{
+  const win=dom.window,doc=win.document;let resolve;
+  win.fetch=async(url,options)=>{assert.equal(url,'/api/intake');requests.push(JSON.parse(options.body));return new Promise(r=>{resolve=r;});};
+  doc.querySelector('.de-agent-contact-email').click();const form=doc.querySelector('.de-agent-email-form');
+  assert.equal(requests.length,0);assert.equal(doc.querySelector('#de-email-to').value,'hello@edifynuva.com');assert.equal(doc.querySelector('#de-email-to').readOnly,true);
+  for(const name of ['phone','consent','responseChannel','marketingEmail','marketingWhatsApp'])assert.equal(form.elements.namedItem(name),null);
+  form.elements.namedItem('name').value='Synthetic Website Email';form.elements.namedItem('email').value='fixture@example.test';form.elements.namedItem('message').value='Synthetic enquiry only.';
+  form.dispatchEvent(new win.Event('submit',{bubbles:true,cancelable:true}));
+  form.dispatchEvent(new win.Event('submit',{bubbles:true,cancelable:true}));assert.equal(requests.length,1);
+  assert.equal(requests[0].formType,'website_email');assert.equal('to' in requests[0],false);assert.equal('consent' in requests[0],false);assert.equal(form.querySelector('[type=submit]').disabled,true);
+  resolve({ok:true,json:async()=>({ok:true,number:'LEAD-90003',emailDelivery:{status:'accepted'}})});await new Promise(r=>setImmediate(r));
+  assert.equal(doc.querySelector('.de-agent-email-form'),null);assert.match(doc.querySelector('.de-agent-messages').textContent,/email has been sent to hello@edifynuva.com/);
+ }finally{dom.window.close();}
+});
+test('email composer keeps an unsent draft and never reports delivery success for a saved lead alone',async()=>{
+ const dom=await boot('de-sales-agent.js');try{
+  const win=dom.window,doc=win.document;doc.querySelector('.de-agent-contact-email').click();const form=doc.querySelector('.de-agent-email-form');
+  form.elements.namedItem('name').value='Synthetic Website Email';form.elements.namedItem('email').value='fixture@example.test';form.elements.namedItem('subject').value='My edited subject';form.elements.namedItem('message').value='My edited draft';
+  doc.querySelector('.de-agent-close').click();doc.querySelector('.de-agent-contact-email').click();assert.equal(form.elements.namedItem('subject').value,'My edited subject');assert.equal(doc.querySelectorAll('.de-agent-email-form').length,1);
+  win.fetch=async()=>({ok:true,json:async()=>({ok:true,number:'LEAD-90004',emailDelivery:{status:'needs_review'}})});
+  form.dispatchEvent(new win.Event('submit',{bubbles:true,cancelable:true}));await new Promise(r=>setImmediate(r));
+  assert.match(form.querySelector('[role=status]').textContent,/email delivery could not be confirmed/);assert.equal(form.elements.namedItem('message').value,'My edited draft');assert.equal(form.querySelector('[type=submit]').disabled,true);assert.doesNotMatch(doc.querySelector('.de-agent-messages').textContent,/email has been sent/);
+ }finally{dom.window.close();}
+});

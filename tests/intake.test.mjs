@@ -187,3 +187,14 @@ test('dedicated Dev intake forwards approved program, email and attribution with
     globalThis.fetch=previous.fetch;
   }
 });
+
+test('website email proxy accepts email-only enquiries and forwards a fixed delivery contract without opt-ins',async()=>{
+ const oldKey=process.env.CRM_INTAKE_KEY,oldFetch=globalThis.fetch;process.env.CRM_INTAKE_KEY='synthetic';let saved,calls=0;
+ globalThis.fetch=async(_url,options)=>{calls++;saved=JSON.parse(options.body);return {ok:true,json:async()=>({ok:true,number:'LEAD-321',emailDelivery:{status:'accepted',secret:'never-forward'}})};};
+ try{
+  const value={formType:'website_email',submissionId:'a61f0000-0000-4000-8000-000000000003',name:'Synthetic Email',email:'fixture@example.test',subject:'Program question',message:'Synthetic question only.'};
+  const res=response();await handler(request(value),res);assert.equal(res.statusCode,200);assert.deepEqual(res.body.emailDelivery,{status:'accepted'});assert.equal(saved.leadType,'website_email');assert.deepEqual(saved.metadata.websiteEmail,{subject:value.subject,message:value.message});assert.deepEqual(saved.consentChannels,[]);assert.equal(saved.metadata.contactRequested,false);assert.equal(saved.phone,'');assert.equal('to' in saved,false);
+  for(const extra of [{to:'other@example.test'},{cc:['other@example.test']},{subject:'Subject\r\nBcc: other@example.test'},{message:'a'.repeat(2001)},{email:''}]){const denied=response();await handler(request({...value,...extra}),denied);assert.equal(denied.statusCode,400);}
+  assert.equal(calls,1);
+ }finally{globalThis.fetch=oldFetch;if(oldKey===undefined)delete process.env.CRM_INTAKE_KEY;else process.env.CRM_INTAKE_KEY=oldKey;}
+});

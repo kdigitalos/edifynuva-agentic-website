@@ -108,6 +108,7 @@ export default async function handler(req, res) {
   }
 
   const formType = String(body.formType || 'general').trim();
+  const isWebsiteEmail=formType==='website_email';
   const name = String(body.name || '').trim();
   const phone = String(body.phone || '').trim();
   const phoneCountryCode = String(body.phoneCountryCode || '').trim();
@@ -120,18 +121,20 @@ export default async function handler(req, res) {
   if (!name || name.length > 120) {
     return respond(res, 400, { ok: false, error: 'Please enter a valid name.' });
   }
-  if (!ALLOWED_COUNTRY_CODES.has(phoneCountryCode)) {
+  if (!isWebsiteEmail && !ALLOWED_COUNTRY_CODES.has(phoneCountryCode)) {
     return respond(res, 400, { ok: false, error: 'Please select a valid country code.' });
   }
-  if (!/^\+\d{1,4} [0-9 ()-]{6,15}$/.test(phone)) {
+  if (!isWebsiteEmail && !/^\+\d{1,4} [0-9 ()-]{6,15}$/.test(phone)) {
     return respond(res, 400, { ok: false, error: 'Please enter a valid mobile number.' });
   }
 
   const email = String(body.email || '').trim().toLowerCase();
   if (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return respond(res, 400, {ok:false,error:'Please enter a valid email.'});
-  if (!phone.startsWith(phoneCountryCode + ' ') || !/^\+[1-9]\d{7,14}$/.test(phone.replace(/[ ()-]/g,''))) return respond(res,400,{ok:false,error:'Please check the country code and mobile number.'});
+  if (!isWebsiteEmail && (!phone.startsWith(phoneCountryCode + ' ') || !/^\+[1-9]\d{7,14}$/.test(phone.replace(/[ ()-]/g,'')))) return respond(res,400,{ok:false,error:'Please check the country code and mobile number.'});
   // Enquiry and advisor forms defer communication consent to a separate process.
   // Preserve explicitly supplied legacy preferences without inferring opt-ins.
+  const emailSubject=String(body.subject || '').trim(),emailMessage=String(body.message || '').trim();
+  if(isWebsiteEmail && (!email || !body.submissionId || !emailSubject || emailSubject.length>160 || /[\r\n]/.test(emailSubject+name) || !emailMessage || emailMessage.length>2000 || ['to','cc','bcc','bodyHtml','communicationPreferences','consent'].some(key=>body[key]!==undefined)))return respond(res,400,{ok:false,error:'Please enter your name, a valid email address, subject and message.'});
   let preferences;
   try{preferences=parseCommunicationPreferences(body.communicationPreferences,{email,phone,contactRequested:body.consent===true});}catch(error){return respond(res,400,{ok:false,error:error.message});}
   const consentChannels=preferences?['email','whatsapp'].filter(c=>preferences.marketing[c]):[];
@@ -163,6 +166,10 @@ export default async function handler(req, res) {
     sourceLabel,
     pageUrl
   };
+
+  if(isWebsiteEmail){
+    Object.assign(upstreamPayload,{leadType:'website_email',notes:'Website email · '+emailSubject+'\n\n'+emailMessage,metadata:{...upstreamPayload.metadata,websiteEmail:{subject:emailSubject,message:emailMessage}}});
+  }
 
   if (formType === 'ai_advisor') {
     const programInterest = String(body.programInterest || '').trim().slice(0, 180);
@@ -201,7 +208,7 @@ export default async function handler(req, res) {
   }
 
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 10000);
+  const timeout = setTimeout(() => controller.abort(), isWebsiteEmail ? 40000 : 10000);
   const apiBase = crmApiBase();
   if (!apiBase) return respond(res, 503, { ok: false, error: 'The enquiry service is temporarily unavailable.' });
 
@@ -226,7 +233,8 @@ export default async function handler(req, res) {
       token: String(result.webChat.token || '').slice(0, 80),
       expiresAt: String(result.webChat.expiresAt || '').slice(0, 40)
     } : null;
-    return respond(res, 200, { ok: true, number: result.number, replayed:result.replayed === true, ...(webChat && webChat.token ? { webChat } : {}) });
+    const emailDelivery=isWebsiteEmail?{status:['accepted','needs_review','unavailable','rate_limited'].includes(result.emailDelivery?.status)?result.emailDelivery.status:'unavailable'}:null;
+    return respond(res, 200, { ok: true, number: result.number, replayed:result.replayed === true,...(emailDelivery?{emailDelivery}:{}), ...(webChat && webChat.token ? { webChat } : {}) });
   } catch (error) {
     console.error('CRM intake request failed:', error && error.name === 'AbortError' ? 'timeout' : 'network error');
     return respond(res, 502, { ok: false, error: 'Unable to submit right now. Please try again.' });
