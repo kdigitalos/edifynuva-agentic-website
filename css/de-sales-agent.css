@@ -8,6 +8,12 @@ html[data-de-sales-agent] body .btn_caller[data-de-shared-contact],html[data-de-
 .de-agent-root button,.de-agent-root textarea,.de-agent-root input,.de-agent-root select{font-family:inherit}
 .de-agent-root button:focus-visible,.de-agent-root input:focus-visible,.de-agent-root textarea:focus-visible,.de-agent-root select:focus-visible,.de-agent-root a:focus-visible,.de-agent-root summary:focus-visible{outline:3px solid #ab8bd7;outline-offset:3px}
 .de-agent-composer{position:relative;display:block;width:auto;margin:0;padding:0!important;border:0;background:transparent}
+.de-agent-contacts{display:flex;justify-content:flex-end;gap:8px;margin:0 8px 12px;padding:0}
+.de-agent-contact{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border:1px solid #e0dbe4;border-radius:999px;background:#fff;color:#43354f;text-decoration:none;font-size:13px;font-weight:650;line-height:1.2;box-shadow:0 4px 16px #21192b12;transition:background .15s,transform .15s}
+.de-agent-contact svg{width:19px;height:19px;flex:0 0 19px}
+.de-agent-contact:hover{background:#f4eff8;transform:translateY(-1px);text-decoration:none}
+.de-agent-contact-whatsapp{background:#eaf8ee;border-color:#cae9d3;color:#17693d}
+.de-agent-contact-whatsapp:hover{background:#ddf3e4}
 .de-agent-dock-label{display:flex;align-items:center;gap:8px;margin:0 0 8px 21px;width:fit-content;border-radius:999px;background:rgba(255,255,255,.94);padding:3px 9px;color:#43354f;font-size:11px;font-weight:700;box-shadow:0 1px 7px #21192b0d}.de-agent-dock-label span{font-weight:500;color:#80758b}
 .de-agent-inputrow{display:flex;align-items:center;gap:8px;min-height:74px;padding:10px 13px;border:1px solid #e0dbe4;border-radius:38px;background:#fff;box-shadow:0 10px 35px #21192b20,0 2px 6px #21192b10;transition:border-color .18s,box-shadow .18s}.de-agent-root.is-open .de-agent-inputrow{border-color:#c6b3de;box-shadow:0 12px 42px #21192b24,0 0 0 3px #6528af08}
 .de-agent-launcher{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:#f2ebfa;color:var(--de-agent-violet);cursor:pointer}.de-agent-launcher-mark{font-size:12px;letter-spacing:-.04em;font-weight:800}

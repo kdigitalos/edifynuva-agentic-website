@@ -30,7 +30,7 @@
       a.href='https://wa.me/919515175554'+(isAdmissionsDev?'?text='+encodeURIComponent('Edify Nuva Dev enquiry test only.'): '');
       a.setAttribute('aria-label',(isAdmissionsDev?'Dev WhatsApp test: ':'WhatsApp Edify Nuva: ')+'+91 9515175554');
       var label=(isAdmissionsDev?'Dev WhatsApp · ':'WhatsApp · ')+'+91 9515175554';
-      if(!a.classList.contains('btn_whatsapp')&&a.textContent!==label)a.textContent=label;
+      if(!a.classList.contains('btn_whatsapp')&&!a.classList.contains('de-agent-contact')&&a.textContent!==label)a.textContent=label;
     });
   }
   reconcileWhatsAppLinks(document);
