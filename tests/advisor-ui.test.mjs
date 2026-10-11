@@ -3,9 +3,9 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { JSDOM } from 'jsdom';
 
-async function boot(file, { stored = {}, availability = { enquiries: true, aiAdvisor: true, humanChat: true }, chatFetch, setup } = {}) {
+async function boot(file, { stored = {}, availability = { enquiries: true, aiAdvisor: true, humanChat: true }, chatFetch, setup, url = 'https://www.edifynuva.com/' } = {}) {
   const dom = new JSDOM('<!doctype html><body><header><a id="site-nav" href="/programs">Programs</a></header><main><button id="trigger">Book a demo</button></main></body>', {
-    url: 'https://www.edifynuva.com/', runScripts: 'outside-only', pretendToBeVisual: true
+    url, runScripts: 'outside-only', pretendToBeVisual: true
   });
   const win = dom.window;
   win.fetch = async (url) => {
@@ -236,4 +236,39 @@ test('AI answers render brochure title version and page citations as safe visibl
   const input=win.document.querySelector('.de-agent-input');input.focus();input.value='Synthetic curriculum question';input.dispatchEvent(new win.Event('input',{bubbles:true}));win.document.querySelector('.de-agent-send').click();
   await new Promise(r=>setImmediate(r));const refs=win.document.querySelector('[aria-label="Approved public brochure sources"]');assert.ok(refs);assert.match(refs.textContent,/2026 · page 6/);assert.equal(refs.querySelector('img'),null);assert.equal(refs.querySelectorAll('p').length,1);
  }finally{dom.window.close();}
+});
+
+test('course guidance carries approved page interest into an explicit request while analytics exclude learner details', async () => {
+  const events = [], requests = [];
+  const dom = await boot('de-sales-agent.js', {
+    url: 'https://www.edifynuva.com/programs/datascience-ai-course?utm_source=synthetic',
+    setup: win => { win.deTrack = (event, params) => events.push({ event, params }); }
+  });
+  try {
+    const win = dom.window, doc = win.document;
+    assert.match(doc.querySelector('.de-agent-invite-copy').textContent, /AI & Data Science/);
+    win.fetch = async (url, options) => {
+      assert.equal(url, '/api/intake'); requests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ ok: true, number: 'LEAD-90001' }) };
+    };
+    doc.querySelector('.de-agent-invite-advisor').click();
+    const form = doc.querySelector('.de-agent-form');
+    assert.equal(requests.length, 0, 'opening guidance cannot create a lead');
+    assert.equal(doc.activeElement.name, 'name');
+    assert.equal(form.querySelector('.de-agent-updates').open, false);
+    assert.equal(form.elements.namedItem('marketingEmail').checked, false);
+    assert.equal(form.elements.namedItem('marketingWhatsApp').checked, false);
+    form.elements.namedItem('name').value = 'Synthetic Widget Learner';
+    form.elements.namedItem('phone').value = '0000000000';
+    form.elements.namedItem('email').value = 'widget-test@example.test';
+    form.elements.namedItem('responseChannel').value = 'email';
+    form.elements.namedItem('consent').checked = true;
+    form.dispatchEvent(new win.Event('submit', { bubbles: true, cancelable: true }));
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(requests.length, 1);
+    assert.equal(requests[0].programInterest, '/programs/datascience-ai-course');
+    assert.deepEqual(requests[0].communicationPreferences.marketing, { email: false, whatsapp: false });
+    assert.ok(events.some(e => e.event === 'widget_enquiry_saved'));
+    assert.doesNotMatch(JSON.stringify(events), /Synthetic Widget Learner|0000000000|widget-test|utm_source|LEAD-/);
+  } finally { dom.window.close(); }
 });

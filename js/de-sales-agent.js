@@ -26,6 +26,7 @@
   var humanPollTimer = null;
   var services = { enquiries: true, aiAdvisor: true, humanChat: true };
   var conversationVersion = 0;
+  var currentProgram = null;
   var historyLifetime = 7 * 24 * 60 * 60 * 1000;
   var historyKeys = ['de_sales_agent_messages', 'de_sales_agent_human_token', 'de_sales_agent_human_seen', 'de_sales_agent_expires_at'];
 
@@ -72,6 +73,34 @@
       title: document.title,
       heading: heading ? heading.textContent.trim().slice(0, 240) : ''
     };
+  }
+
+  function trackWidget(event, intent) {
+    if (typeof window.deTrack !== 'function') return;
+    try { window.deTrack(event, { widget_surface: 'website_advisor', intent: intent || undefined, program_id: currentProgram ? currentProgram.route : undefined }); } catch (_) { /* Measurement must never interrupt an enquiry. */ }
+  }
+
+  function programQuestion(kind) {
+    if (!currentProgram) return kind === 'fit' ? 'Help me choose a program' : 'Explore AI programs';
+    return kind === 'fit' ? 'Help me decide whether ' + currentProgram.name + ' fits my background and career goals.' : 'What will I learn in ' + currentProgram.name + '? Use approved course information.';
+  }
+
+  function applyProgramContext(catalog) {
+    var path = location.pathname.replace(/\.html$/, '');
+    var entries = catalog && Array.isArray(catalog.programs) ? catalog.programs : [];
+    currentProgram = entries.find(function (program) { return program.status === 'active' && program.route === path && typeof program.name === 'string' && program.name.length <= 160; }) || null;
+    if (!currentProgram) return;
+    if (!lastProgramLink) lastProgramLink = currentProgram.route;
+    root.querySelector('.de-agent-invite-title').textContent = 'Interested in this program?';
+    root.querySelector('.de-agent-invite-copy').textContent = currentProgram.name;
+    root.querySelector('.de-agent-intro-title').textContent = 'Let’s explore ' + currentProgram.name;
+    root.querySelector('.de-agent-intro-copy').textContent = 'Ask about the curriculum, explore your fit, or request advisor guidance.';
+    root.querySelector('.de-agent-invite-fit').textContent = 'Is it right for me?';
+    var starters = root.querySelectorAll('.de-agent-starter');
+    starters[0].textContent = 'Is this program right for me?';
+    starters[1].textContent = 'What will I learn?';
+    var existingInterest = messageList.querySelector('.de-agent-form-interest');
+    if (existingInterest) existingInterest.textContent = 'Program interest: ' + currentProgram.name;
   }
 
   function saveConversation() {
@@ -233,9 +262,11 @@
     beginConversation(preserveClosed === true ? false : true);
     if (!services.enquiries) { addContactLinks(); return; }
     if (messageList.querySelector('.de-agent-form')) return;
+    trackWidget('widget_advisor_request_open', 'advisor');
     var form = element('form', 'de-agent-form');
     form.innerHTML = ''
-      + '<p class="de-agent-form-title">Continue with a human advisor</p>'
+      + '<p class="de-agent-form-title">Get personal program guidance</p>'
+      + '<p class="de-agent-form-interest"></p>'
       + '<p class="de-agent-form-note">Your latest question, AI recommendation and page interest will be shared in the Edify Nuva CRM Inbox. Never send payment information, passwords, PINs or OTPs.</p>'
       + '<label for="de-agent-name">Full name</label>'
       + '<input id="de-agent-name" name="name" autocomplete="name" maxlength="120" required>'
@@ -247,10 +278,15 @@
       + '</select><input id="de-agent-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" required></div>'
       + '<label><span>How should we respond?</span><select name="responseChannel" required><option value="">Choose a response channel</option><option value="calls">Phone call</option><option value="email">Email</option><option value="whatsapp">WhatsApp</option><option value="web">Website chat</option></select></label><fieldset style="border:1px solid #ddd;border-radius:8px;padding:10px"><legend>Optional program updates</legend><p style="font-size:12px;line-height:1.5">Separate from your enquiry response. Leave unchecked for no automated updates. You can opt out anytime.</p><label class="de-consent de-agent-consent"><input name="marketingEmail" type="checkbox"><span>I agree to automated program updates by email.</span></label><label class="de-consent de-agent-consent"><input name="marketingWhatsApp" type="checkbox"><span>I agree to automated program updates by WhatsApp.</span></label></fieldset>'
       + '<label class="de-agent-consent"><input name="consent" type="checkbox" required><span>I request a response about this enquiry. This does not sign me up for marketing.</span></label>'
-      + '<button class="de-agent-submit" type="submit">Start human chat</button>';
+      + '<details class="de-agent-updates"><summary>Optional program updates</summary></details>'
+      + '<button class="de-agent-submit" type="submit">Request advisor guidance</button>';
+    var optionalUpdates = form.querySelector('fieldset');
+    form.querySelector('.de-agent-updates').appendChild(optionalUpdates);
+    form.querySelector('.de-agent-form-interest').textContent = currentProgram ? 'Program interest: ' + currentProgram.name : '';
     form.addEventListener('submit', submitAdvisorRequest);
     messageList.appendChild(form);
-    scrollToLatest();
+    requestAnimationFrame(function () { messageList.scrollTop += form.getBoundingClientRect().top - messageList.getBoundingClientRect().top - 16; });
+    if (preserveClosed !== true) form.querySelector('[name="name"]').focus({ preventScroll: true });
   }
 
   function submitAdvisorRequest(event) {
@@ -285,12 +321,14 @@
     var signature=JSON.stringify(payload);
     if (!form._submission || form._submission.signature !== signature) form._submission={signature:signature,id:crypto.randomUUID()};
     payload.submissionId=form._submission.id;
+    trackWidget('widget_enquiry_submit', responseChannel);
     fetch(intakeEndpoint, {
       method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)
     }).then(function (response) {
       return response.json().catch(function () { return {}; }).then(function (body) { return { response: response, body: body }; });
     }).then(function (result) {
       if (!result.response.ok || !result.body.ok || !/^LEAD-\d+$/.test(result.body.number || '')) throw new Error(result.body.error || 'Unable to submit.');
+      trackWidget('widget_enquiry_saved', responseChannel);
       form.remove();
       if (result.body.webChat && result.body.webChat.token) {
         setHumanMode(result.body.webChat.token);
@@ -300,7 +338,8 @@
       }
     }).catch(function (error) {
       button.disabled = false;
-      button.textContent = 'Start human chat';
+      button.textContent = 'Request advisor guidance';
+      trackWidget('widget_enquiry_failed', responseChannel);
       addMessage('assistant', error.message || 'I could not send that request. Please call +91 9963471616.', 'is-error');
     }).finally(function () { setBusy(false); });
   }
@@ -313,6 +352,8 @@
     input.disabled = value || (!humanToken && !services.aiAdvisor) || (Boolean(humanToken) && !services.humanChat);
     sendButton.disabled = value || (root.classList.contains('is-open') && (input.disabled || !input.value.trim()));
     if (root) {
+      root.querySelector('.de-agent-invite-fit').disabled = value || !services.aiAdvisor;
+      root.querySelector('.de-agent-invite-advisor').disabled = value || !services.enquiries;
       root.querySelector('.de-agent-voice').disabled = value || input.disabled;
       root.querySelector('.de-agent-attach').disabled = value || input.disabled;
       root.querySelector('.de-agent-voice-start').disabled = value || input.disabled || !(window.SpeechRecognition || window.webkitSpeechRecognition);
@@ -485,8 +526,9 @@
       + '<div class="de-agent-title">Ask Edify Nuva</div><div class="de-agent-status">AI program advisor</div>'
       + '</div><button class="de-agent-handoff" type="button">Talk to an advisor</button><button class="de-agent-clear" type="button" title="Clear conversation from this browser">New chat</button><button class="de-agent-close" type="button" aria-label="Close advisor">×</button></header>'
       + '<div class="de-agent-messages" role="log" aria-live="polite" hidden></div>'
-      + '</section><div class="de-agent-starters" aria-label="Suggested questions" hidden></div>'
+      + '</section><div class="de-agent-starters" aria-label="Suggested questions" hidden><div class="de-agent-intro"><p class="de-agent-intro-kicker">YOUR AI PROGRAM ADVISOR</p><h2 class="de-agent-intro-title">Let’s find your next step.</h2><p class="de-agent-intro-copy">Compare programs, explore career fit, or talk to our admissions team.</p></div></div>'
       + '<button class="de-agent-dismiss" type="button" aria-label="Minimise advisor" hidden>×</button><footer class="de-agent-composer">'
+      + '<div class="de-agent-invite"><button class="de-agent-invite-close" type="button" aria-label="Hide advisor introduction">×</button><p class="de-agent-invite-title">Not sure which program to choose?</p><p class="de-agent-invite-copy">Let’s find a path that fits your goals.</p><div class="de-agent-invite-actions"><button type="button" class="de-agent-invite-fit">Find my program <span aria-hidden="true">↗</span></button><button type="button" class="de-agent-invite-advisor">Talk to an advisor</button></div></div>'
       + '<nav class="de-agent-contacts" aria-label="Contact Edify Nuva admissions"><a class="de-agent-contact de-agent-contact-call" href="tel:+919963471616" aria-label="Call Edify Nuva India at +91 9963471616" title="Call +91 9963471616"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 1.9Z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Call</span></a><a class="de-agent-contact de-agent-contact-whatsapp" href="https://wa.me/919515175554" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Edify Nuva at +91 9515175554" title="WhatsApp +91 9515175554"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.2 8L3 21l1.5-4.8A9 9 0 1 1 21 11.5Z" stroke-linejoin="round"/><path d="M8.5 7.5c.4 4 2.1 5.8 6 7l1-1.6-2-.9-.8.8a7.4 7.4 0 0 1-2.5-2.5l.8-.8-.9-2Z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp</span></a></nav>'
       + '<div class="de-agent-dock-label">Ask Edify Nuva <span>AI program advisor</span></div><div class="de-agent-inputrow">'
       + '<button class="de-agent-launcher" type="button" aria-label="Open Edify Nuva Program Advisor" aria-controls="de-agent-panel" aria-expanded="false"><span class="de-agent-launcher-mark">EN</span></button>'
@@ -500,6 +542,16 @@
     messageList = root.querySelector('.de-agent-messages');
     input = root.querySelector('.de-agent-input');
     sendButton = root.querySelector('.de-agent-send');
+    if (storageGet('de_sales_agent_invite_dismissed') === 'true') root.classList.add('invite-dismissed');
+    root.querySelector('.de-agent-invite-close').addEventListener('click', function () {
+      root.classList.add('invite-dismissed');
+      storageSet('de_sales_agent_invite_dismissed', 'true');
+      trackWidget('widget_invite_dismiss', 'dismiss');
+      root.querySelector('.de-agent-send').focus();
+    });
+    root.querySelector('.de-agent-invite-fit').addEventListener('click', function () { trackWidget('widget_intent_select', 'fit'); sendMessage(programQuestion('fit')); });
+    root.querySelector('.de-agent-invite-advisor').addEventListener('click', function () { addAdvisorForm(); });
+    root.querySelectorAll('.de-agent-contact').forEach(function (link) { link.addEventListener('click', function () { trackWidget('widget_contact_click', link.classList.contains('de-agent-contact-call') ? 'call' : 'whatsapp'); }); });
     var launcher = root.querySelector('.de-agent-launcher');
     var close = root.querySelector('.de-agent-close');
     var pageSurface = document.querySelector('main, [role="main"]');
@@ -521,6 +573,7 @@
       messageList.hidden = !hasConversation;
       root.querySelector('.de-agent-starters').hidden = !open || hasConversation;
       if (open && !wasOpen) {
+        trackWidget('widget_open');
         if (pageSurface) { previousInert = pageSurface.inert; previousBlur = pageSurface.classList.contains('de-agent-page-blur'); pageSurface.inert = true; pageSurface.classList.add('de-agent-page-blur'); }
         root.setAttribute('role', 'region'); root.setAttribute('aria-label', 'Ask Edify Nuva');
       }
@@ -597,9 +650,9 @@
     window.addEventListener('resize', updateViewport);
     if (window.visualViewport) { window.visualViewport.addEventListener('resize', updateViewport); window.visualViewport.addEventListener('scroll', updateViewport); }
     if (window.ResizeObserver) new ResizeObserver(updateViewport).observe(root.querySelector('.de-agent-composer'));
-    ['Help me choose a program', 'Explore AI programs', 'Talk to a human advisor'].forEach(function (label) {
+    ['Help me choose a program', 'Explore AI programs', 'Talk to a human advisor'].forEach(function (label, index) {
       var starter = element('button', 'de-agent-starter', label); starter.type = 'button';
-      starter.addEventListener('click', function () { if (/human|advisor/i.test(label)) addAdvisorForm(); else sendMessage(label); });
+      starter.addEventListener('click', function () { trackWidget('widget_intent_select', index === 2 ? 'advisor' : index === 0 ? 'fit' : 'curriculum'); if (index === 2) addAdvisorForm(); else sendMessage(programQuestion(index === 0 ? 'fit' : 'curriculum')); });
       root.querySelector('.de-agent-starters').appendChild(starter);
     });
     document.addEventListener('keydown', function (event) {
@@ -619,6 +672,7 @@
     input.placeholder = messages.length || humanToken ? 'Continue conversation…' : 'Ask Edify Nuva…';
     sendButton.setAttribute('aria-label', 'Expand Ask Edify Nuva');
     sendButton.disabled = false;
+    fetch('/data/program-catalog.json').then(function (response) { if (!response.ok) throw new Error('Program context unavailable'); return response.json(); }).then(applyProgramContext).catch(function () { /* General guidance remains available if the catalog cannot load. */ });
     fetch('/api/availability').then(function (response) {
       if (!response.ok) throw new Error('Availability check failed');
       return response.json();
