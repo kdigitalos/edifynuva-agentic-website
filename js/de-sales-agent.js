@@ -281,12 +281,7 @@
       + '<option value="+91">🇮🇳 +91</option><option value="+1">🇺🇸 +1</option><option value="+44">🇬🇧 +44</option>'
       + '<option value="+61">🇦🇺 +61</option><option value="+65">🇸🇬 +65</option><option value="+971">🇦🇪 +971</option>'
       + '</select><input id="de-agent-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" required></div>'
-      + '<label><span>How should we respond?</span><select name="responseChannel" required><option value="">Choose a response channel</option><option value="calls">Phone call</option><option value="email">Email</option><option value="whatsapp">WhatsApp</option><option value="web">Website chat</option></select></label><fieldset style="border:1px solid #ddd;border-radius:8px;padding:10px"><legend>Optional program updates</legend><p style="font-size:12px;line-height:1.5">Separate from your enquiry response. Leave unchecked for no automated updates. You can opt out anytime.</p><label class="de-consent de-agent-consent"><input name="marketingEmail" type="checkbox"><span>I agree to automated program updates by email.</span></label><label class="de-consent de-agent-consent"><input name="marketingWhatsApp" type="checkbox"><span>I agree to automated program updates by WhatsApp.</span></label></fieldset>'
-      + '<label class="de-agent-consent"><input name="consent" type="checkbox" required><span>I request a response about this enquiry. This does not sign me up for marketing.</span></label>'
-      + '<details class="de-agent-updates"><summary>Optional program updates</summary></details>'
       + '<button class="de-agent-submit" type="submit">Request advisor guidance</button>';
-    var optionalUpdates = form.querySelector('fieldset');
-    form.querySelector('.de-agent-updates').appendChild(optionalUpdates);
     form.querySelector('.de-agent-form-interest').textContent = currentProgram ? 'Program interest: ' + currentProgram.name : '';
     if (requestKind === 'video') prepareVideoRequest(form);
     form.addEventListener('submit', submitAdvisorRequest);
@@ -298,7 +293,7 @@
   function prepareVideoRequest(form) {
     form._requestKind = 'video';
     form.querySelector('.de-agent-form-title').textContent = 'Request a video consultation';
-    form.querySelector('.de-agent-form-note').textContent = 'Our admissions team will contact you using your chosen response channel to arrange a time and share a meeting link. Your page interest and conversation context will accompany this request.';
+    form.querySelector('.de-agent-form-note').textContent = 'Our admissions team will contact you to arrange a time and share a meeting link. Your page interest and conversation context will accompany this request.';
     form.querySelector('.de-agent-submit').textContent = 'Request video consultation';
   }
 
@@ -309,12 +304,11 @@
     var name = String(data.get('name') || '').trim();
     var localPhone = String(data.get('phone') || '').trim();
     var countryCode = String(data.get('phoneCountryCode') || '+91').trim();
-    if (!name || !/^[0-9 ()-]{6,15}$/.test(localPhone) || data.get('consent') !== 'on') {
-      addMessage('assistant', 'Please enter a valid name and mobile number, and confirm that we may contact you.', 'is-error');
+    if (!name || !/^[0-9 ()-]{6,15}$/.test(localPhone)) {
+      addMessage('assistant', 'Please enter a valid name and mobile number.', 'is-error');
       return;
     }
-    var responseChannel=String(data.get('responseChannel') || '');
-    if(!responseChannel || (responseChannel==='email' || data.get('marketingEmail')==='on') && !String(data.get('email') || '').trim()){addMessage('assistant','Choose a response channel and provide an email address for email contact.','is-error');return;}
+    var requestIntent = form._requestKind === 'video' ? 'video' : 'advisor';
     var button = form.querySelector('button[type="submit"]');
     var latestUserMessage = messages.slice().reverse().find(function (message) { return message.role === 'user'; });
     var latestAssistantMessage = messages.slice().reverse().find(function (message) { return message.role === 'assistant'; });
@@ -325,8 +319,7 @@
     var payload = {
       name:name,email:String(data.get('email') || '').trim(),phone:countryCode+' '+localPhone,phoneCountryCode:countryCode,
       source:'web',sourceLabel:'Edify Nuva AI Agent · '+location.pathname.slice(0,52),pageUrl:location.href,
-      communicationPreferences:{version:1,responseChannels:[responseChannel],marketing:{email:data.get('marketingEmail')==='on',whatsapp:data.get('marketingWhatsApp')==='on'}},
-      formType:'ai_advisor',consent:true,programInterest:lastProgramLink,
+      formType:'ai_advisor',programInterest:lastProgramLink,
       advisorQuestion:(form._requestKind === 'video' ? 'Video consultation requested. Please arrange a time and share a meeting link. ' : '') + (latestUserMessage ? latestUserMessage.content : ''),
       advisorRecommendation:latestAssistantMessage ? latestAssistantMessage.content : '',
       referrer:document.referrer,utmSource:query.get('utm_source') || '',utmMedium:query.get('utm_medium') || '',utmCampaign:query.get('utm_campaign') || ''
@@ -334,25 +327,25 @@
     var signature=JSON.stringify(payload);
     if (!form._submission || form._submission.signature !== signature) form._submission={signature:signature,id:crypto.randomUUID()};
     payload.submissionId=form._submission.id;
-    trackWidget('widget_enquiry_submit', responseChannel);
+    trackWidget('widget_enquiry_submit', requestIntent);
     fetch(intakeEndpoint, {
       method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)
     }).then(function (response) {
       return response.json().catch(function () { return {}; }).then(function (body) { return { response: response, body: body }; });
     }).then(function (result) {
       if (!result.response.ok || !result.body.ok || !/^LEAD-\d+$/.test(result.body.number || '')) throw new Error(result.body.error || 'Unable to submit.');
-      trackWidget('widget_enquiry_saved', responseChannel);
+      trackWidget('widget_enquiry_saved', requestIntent);
       form.remove();
       if (result.body.webChat && result.body.webChat.token) {
         setHumanMode(result.body.webChat.token);
-        addMessage('assistant', form._requestKind === 'video' ? 'Your video consultation request is saved. Our team will contact you using your selected response channel to arrange a time and share a meeting link. You can also continue this conversation here.' : 'You’re connected to the Edify Nuva advisor team. Send your next message here and a human advisor can continue from the CRM Inbox.');
+        addMessage('assistant', form._requestKind === 'video' ? 'Your video consultation request is saved. Our team will contact you to arrange a time and share a meeting link. You can also continue this conversation here.' : 'You’re connected to the Edify Nuva advisor team. Send your next message here and a human advisor can continue from the CRM Inbox.');
       } else {
-        addMessage('assistant', form._requestKind === 'video' ? 'Your video consultation request is saved. Our team will contact you using your selected response channel to arrange a time and share a meeting link.' : 'Thank you. Your advisor request has been sent to Edify Nuva. An advisor will follow up using your selected response channel.');
+        addMessage('assistant', form._requestKind === 'video' ? 'Your video consultation request is saved. Our team will contact you to arrange a time and share a meeting link.' : 'Thank you. Your advisor request has been sent to Edify Nuva. An advisor will follow up using the contact details you provided.');
       }
     }).catch(function (error) {
       button.disabled = false;
       button.textContent = form._requestKind === 'video' ? 'Request video consultation' : 'Request advisor guidance';
-      trackWidget('widget_enquiry_failed', responseChannel);
+      trackWidget('widget_enquiry_failed', requestIntent);
       addMessage('assistant', error.message || 'I could not send that request. Please call +91 9963471616.', 'is-error');
     }).finally(function () { setBusy(false); });
   }

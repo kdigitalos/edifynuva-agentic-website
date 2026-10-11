@@ -54,9 +54,9 @@ test('first click expands in place and blurs content while keeping navigation av
   assert.equal(doc.querySelector('.de-agent-starters').hidden,true);assert.equal(doc.querySelector('.de-agent-panel').hidden,true);assert.equal(input.value,'Unsent question');assert.equal(doc.activeElement,input);assert.equal(doc.querySelector('main').classList.contains('de-agent-page-blur'),false);assert.notEqual(doc.querySelector('main').inert,true);assert.equal(doc.body.style.overflow,'');
  }finally{dom.window.close();}
 });
-test('starter handoff shows response preferences with unchecked marketing options and submits nothing',async()=>{
+test('starter handoff omits channel and consent controls and submits nothing',async()=>{
  const dom=await boot('de-sales-agent.js');try{const doc=dom.window.document;doc.querySelector('.de-agent-launcher').click();doc.querySelectorAll('.de-agent-starter')[2].click();
-  assert.equal(doc.querySelector('.de-agent-panel').hidden,false);assert.ok(doc.querySelector('[name=responseChannel]'));assert.equal(doc.querySelector('[name=marketingEmail]').checked,false);assert.equal(doc.querySelector('[name=marketingWhatsApp]').checked,false);assert.equal(doc.querySelector('[name=consent]').checked,false);
+  assert.equal(doc.querySelector('.de-agent-panel').hidden,false);for (const name of ['responseChannel', 'marketingEmail', 'marketingWhatsApp', 'consent']) assert.equal(doc.querySelector('[name='+name+']'), null);
  }finally{dom.window.close();}
 });
 test('expanded in-page conversation closes and reopens without losing saved messages',async()=>{
@@ -255,19 +255,16 @@ test('course guidance carries approved page interest into an explicit request wh
     const form = doc.querySelector('.de-agent-form');
     assert.equal(requests.length, 0, 'opening guidance cannot create a lead');
     assert.equal(doc.activeElement.name, 'name');
-    assert.equal(form.querySelector('.de-agent-updates').open, false);
-    assert.equal(form.elements.namedItem('marketingEmail').checked, false);
-    assert.equal(form.elements.namedItem('marketingWhatsApp').checked, false);
+    for (const name of ['responseChannel', 'marketingEmail', 'marketingWhatsApp', 'consent']) assert.equal(form.elements.namedItem(name), null);
     form.elements.namedItem('name').value = 'Synthetic Widget Learner';
     form.elements.namedItem('phone').value = '0000000000';
     form.elements.namedItem('email').value = 'widget-test@example.test';
-    form.elements.namedItem('responseChannel').value = 'email';
-    form.elements.namedItem('consent').checked = true;
     form.dispatchEvent(new win.Event('submit', { bubbles: true, cancelable: true }));
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(requests.length, 1);
     assert.equal(requests[0].programInterest, '/programs/datascience-ai-course');
-    assert.deepEqual(requests[0].communicationPreferences.marketing, { email: false, whatsapp: false });
+    assert.equal('communicationPreferences' in requests[0], false);
+    assert.equal('consent' in requests[0], false);
     assert.ok(events.some(e => e.event === 'widget_enquiry_saved'));
     assert.doesNotMatch(JSON.stringify(events), /Synthetic Widget Learner|0000000000|widget-test|utm_source|LEAD-/);
   } finally { dom.window.close(); }
@@ -288,14 +285,12 @@ test('video consultation opens a request and saves its purpose only after explic
     assert.match(form.querySelector('.de-agent-form-note').textContent, /arrange a time and share a meeting link/);
     form.elements.namedItem('name').value = 'Synthetic Video Learner';
     form.elements.namedItem('phone').value = '0000000000';
-    form.elements.namedItem('responseChannel').value = 'calls';
-    form.elements.namedItem('consent').checked = true;
     form.dispatchEvent(new win.Event('submit', { bubbles: true, cancelable: true }));
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(requests.length, 1);
     assert.match(requests[0].advisorQuestion, /^Video consultation requested\./);
-    assert.deepEqual(requests[0].communicationPreferences.responseChannels, ['calls']);
-    assert.deepEqual(requests[0].communicationPreferences.marketing, { email: false, whatsapp: false });
+    assert.equal('communicationPreferences' in requests[0], false);
+    assert.equal('consent' in requests[0], false);
     assert.match(doc.querySelector('.de-agent-messages').textContent, /video consultation request is saved/);
   } finally { dom.window.close(); }
 });

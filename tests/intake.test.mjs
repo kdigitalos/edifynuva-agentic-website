@@ -31,7 +31,7 @@ function response() {
   };
 }
 
-test('maps a consented AI advisor handoff to the CRM lead contract', async () => {
+test('maps an advisor handoff without consent fields to the CRM lead and web chat contract', async () => {
   const previousKey = process.env.CRM_INTAKE_KEY;
   const previousFetch = globalThis.fetch;
   process.env.CRM_INTAKE_KEY = 'test-crm-key-not-sent';
@@ -57,7 +57,6 @@ test('maps a consented AI advisor handoff to the CRM lead contract', async () =>
       pageUrl: 'https://test.edifynuva.com/?utm_source=google',
       formType: 'ai_advisor',
       submissionId:'a61f0000-0000-4000-8000-000000000001',
-      consent: true,
       programInterest: '/programs/power-bi-course',
       advisorQuestion: 'Which analytics program suits me?',
       advisorRecommendation: 'Power BI + AI may fit your reporting goals.',
@@ -73,7 +72,11 @@ test('maps a consented AI advisor handoff to the CRM lead contract', async () =>
     assert.equal(payload.submissionId,'a61f0000-0000-4000-8000-000000000001');
     assert.equal(payload.metadata.programInterest, '/programs/power-bi-course');
     assert.match(payload.notes, /Latest learner question/);
-    assert.equal(payload.metadata.consent, true);
+    assert.equal(payload.metadata.consent, false);
+    assert.equal(payload.metadata.contactRequested, false);
+    assert.equal(payload.metadata.marketingConsent, false);
+    assert.deepEqual(payload.consentChannels, []);
+    assert.equal('communicationPreferences' in payload, false);
     assert.equal(crmRequest.options.headers['X-Intake-Key'], 'test-crm-key-not-sent');
   } finally {
     globalThis.fetch = previousFetch;
@@ -111,25 +114,6 @@ test('tags every CRM lead label with the Edify Nuva brand exactly once', async (
     ]);
   } finally {
     globalThis.fetch = previousFetch;
-    if (previousKey) process.env.CRM_INTAKE_KEY = previousKey;
-    else delete process.env.CRM_INTAKE_KEY;
-  }
-});
-
-test('rejects an AI advisor handoff without explicit consent', async () => {
-  const previousKey = process.env.CRM_INTAKE_KEY;
-  process.env.CRM_INTAKE_KEY = 'test-crm-key-not-sent';
-  try {
-    const res = response();
-    await handler(request({
-      name: 'Test Learner',
-      phone: '+91 9876543210',
-      phoneCountryCode: '+91',
-      formType: 'ai_advisor',
-      consent: false
-    }), res);
-    assert.equal(res.statusCode, 400);
-  } finally {
     if (previousKey) process.env.CRM_INTAKE_KEY = previousKey;
     else delete process.env.CRM_INTAKE_KEY;
   }
@@ -192,7 +176,10 @@ test('dedicated Dev intake forwards approved program, email and attribution with
     const deferred=response();await handler(request({...body,formType:'general',consent:undefined}),deferred);assert.equal(deferred.statusCode,200);
     assert.equal(payload.metadata.contactRequested,false);assert.equal(payload.metadata.marketingConsent,false);
     assert.deepEqual(payload.consentChannels,[]);assert.equal('communicationPreferences' in payload,false);
-    const denied=response();await handler(request({...body,formType:'ai_advisor',consent:false}),denied);assert.equal(denied.statusCode,400);
+    const advisor=response();await handler(request({...body,formType:'ai_advisor',consent:undefined}),advisor);assert.equal(advisor.statusCode,200);
+    assert.equal(payload.metadata.consent,false);assert.equal(payload.metadata.contactRequested,false);
+    assert.equal(payload.metadata.marketingConsent,false);assert.deepEqual(payload.consentChannels,[]);
+    assert.equal('communicationPreferences' in payload,false);
     process.env.CRM_API_BASE='https://crm.example.com/api';
     const wrongTarget=response();await handler(request(body),wrongTarget);assert.equal(wrongTarget.statusCode,503);
   } finally {

@@ -130,9 +130,8 @@ export default async function handler(req, res) {
   const email = String(body.email || '').trim().toLowerCase();
   if (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return respond(res, 400, {ok:false,error:'Please enter a valid email.'});
   if (!phone.startsWith(phoneCountryCode + ' ') || !/^\+[1-9]\d{7,14}$/.test(phone.replace(/[ ()-]/g,''))) return respond(res,400,{ok:false,error:'Please check the country code and mobile number.'});
-  // Standard lead forms record an enquiry only. Consent is collected separately;
-  // the advisor handoff continues to require its explicit response request.
-  if (process.env.WEBSITE_DEV_ENV === '1' && formType !== 'general' && body.consent !== true) return respond(res,400,{ok:false,error:'Please confirm that we may respond to this enquiry.'});
+  // Enquiry and advisor forms defer communication consent to a separate process.
+  // Preserve explicitly supplied legacy preferences without inferring opt-ins.
   let preferences;
   try{preferences=parseCommunicationPreferences(body.communicationPreferences,{email,phone,contactRequested:body.consent===true});}catch(error){return respond(res,400,{ok:false,error:error.message});}
   const consentChannels=preferences?['email','whatsapp'].filter(c=>preferences.marketing[c]):[];
@@ -166,10 +165,6 @@ export default async function handler(req, res) {
   };
 
   if (formType === 'ai_advisor') {
-    if (body.consent !== true) {
-      return respond(res, 400, { ok: false, error: 'Please confirm that we may contact you.' });
-    }
-
     const programInterest = String(body.programInterest || '').trim().slice(0, 180);
     const advisorQuestion = String(body.advisorQuestion || '').trim().slice(0, 500);
     const advisorRecommendation = String(body.advisorRecommendation || '').trim().slice(0, 1000);
@@ -200,7 +195,7 @@ export default async function handler(req, res) {
         utmSource,
         utmMedium,
         utmCampaign,
-        consent: true
+        consent: body.consent === true
       }
     });
   }
