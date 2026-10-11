@@ -246,12 +246,15 @@ test('course guidance carries approved page interest into an explicit request wh
   });
   try {
     const win = dom.window, doc = win.document;
-    assert.match(doc.querySelector('.de-agent-invite-copy').textContent, /AI & Data Science/);
+    assert.equal(doc.querySelector('.de-agent-invite'), null);
+    assert.equal(doc.querySelector('.de-agent-contacts').children.length, 4);
+    doc.querySelector('.de-agent-launcher').click();
+    assert.match(doc.querySelector('.de-agent-intro-title').textContent, /AI & Data Science/);
     win.fetch = async (url, options) => {
       assert.equal(url, '/api/intake'); requests.push(JSON.parse(options.body));
       return { ok: true, json: async () => ({ ok: true, number: 'LEAD-90001' }) };
     };
-    doc.querySelector('.de-agent-invite-advisor').click();
+    doc.querySelectorAll('.de-agent-starter')[2].click();
     const form = doc.querySelector('.de-agent-form');
     assert.equal(requests.length, 0, 'opening guidance cannot create a lead');
     assert.equal(doc.activeElement.name, 'name');
