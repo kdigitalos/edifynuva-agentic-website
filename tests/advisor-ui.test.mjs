@@ -127,11 +127,12 @@ test('enquiry form retains its reference after failure and uses a new one when d
     const form=win.document.getElementById('de_intake_form');
     form.elements.namedItem('name').value='Synthetic learner';
     form.elements.namedItem('phone').value='0000000000';
-    form.elements.namedItem('consent').checked=true;
-    form.elements.namedItem('responseChannel').value='calls';
     const submit=async()=>{form.dispatchEvent(new win.Event('submit',{bubbles:true,cancelable:true}));await new Promise(resolve=>setImmediate(resolve));};
     await submit();await submit();
     assert.equal(requests.length,2);
+    assert.equal(requests[0].formType,'general');
+    assert.equal('consent' in requests[0],false);
+    assert.equal('communicationPreferences' in requests[0],false);
     assert.match(requests[0].submissionId,/^[0-9a-f-]{36}$/i);
     assert.equal(requests[0].submissionId,requests[1].submissionId);
     form.elements.namedItem('name').value='Different synthetic learner';

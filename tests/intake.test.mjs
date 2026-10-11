@@ -189,7 +189,10 @@ test('dedicated Dev intake forwards approved program, email and attribution with
     assert.equal(payload.email,'synthetic@example.test');assert.equal(payload.programName,body.programName);
     assert.equal(payload.metadata.utm_source,'synthetic');assert.equal(payload.metadata.contactRequested,true);
     assert.equal(payload.metadata.marketingConsent,false);assert.deepEqual(payload.consentChannels,[]);
-    const denied=response();await handler(request({...body,consent:false}),denied);assert.equal(denied.statusCode,400);
+    const deferred=response();await handler(request({...body,formType:'general',consent:undefined}),deferred);assert.equal(deferred.statusCode,200);
+    assert.equal(payload.metadata.contactRequested,false);assert.equal(payload.metadata.marketingConsent,false);
+    assert.deepEqual(payload.consentChannels,[]);assert.equal('communicationPreferences' in payload,false);
+    const denied=response();await handler(request({...body,formType:'ai_advisor',consent:false}),denied);assert.equal(denied.statusCode,400);
     process.env.CRM_API_BASE='https://crm.example.com/api';
     const wrongTarget=response();await handler(request(body),wrongTarget);assert.equal(wrongTarget.statusCode,503);
   } finally {

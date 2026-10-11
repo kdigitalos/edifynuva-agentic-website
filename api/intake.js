@@ -130,7 +130,9 @@ export default async function handler(req, res) {
   const email = String(body.email || '').trim().toLowerCase();
   if (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return respond(res, 400, {ok:false,error:'Please enter a valid email.'});
   if (!phone.startsWith(phoneCountryCode + ' ') || !/^\+[1-9]\d{7,14}$/.test(phone.replace(/[ ()-]/g,''))) return respond(res,400,{ok:false,error:'Please check the country code and mobile number.'});
-  if (process.env.WEBSITE_DEV_ENV === '1' && body.consent !== true) return respond(res,400,{ok:false,error:'Please confirm that we may respond to this enquiry.'});
+  // Standard lead forms record an enquiry only. Consent is collected separately;
+  // the advisor handoff continues to require its explicit response request.
+  if (process.env.WEBSITE_DEV_ENV === '1' && formType !== 'general' && body.consent !== true) return respond(res,400,{ok:false,error:'Please confirm that we may respond to this enquiry.'});
   let preferences;
   try{preferences=parseCommunicationPreferences(body.communicationPreferences,{email,phone,contactRequested:body.consent===true});}catch(error){return respond(res,400,{ok:false,error:error.message});}
   const consentChannels=preferences?['email','whatsapp'].filter(c=>preferences.marketing[c]):[];

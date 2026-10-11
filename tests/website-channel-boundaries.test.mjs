@@ -22,7 +22,7 @@ test('website proxy forwards only explicit channel opt-ins with a versioned disc
   assert.equal(res.statusCode,200);assert.deepEqual(saved.consentChannels,['email']);assert.equal(saved.metadata.contactRequested,true);assert.match(saved.communicationPreferences.disclosureVersion,/20261008-v1/);
  }finally{globalThis.fetch=oldFetch;for(const k of Object.keys(process.env))if(!(k in old))delete process.env[k];Object.assign(process.env,old);}
 });
-test('both website forms require a response choice and have unchecked independent nurture choices',async()=>{
+test('lead forms defer consent while the advisor handoff keeps explicit channel choices',async()=>{
  for(const file of ['de-intake-form.js','de-sales-agent.js']){
   const dom=new JSDOM('<!doctype html><body></body>',{url:'https://edifynuva-admissions-website-dev.vercel.app/',runScripts:'outside-only',pretendToBeVisual:true});
   try{
@@ -32,8 +32,13 @@ test('both website forms require a response choice and have unchecked independen
    if(file.includes('intake'))dom.window.deIntake.open();
    else{const button=dom.window.document.querySelector('.de-agent-advisor');if(button)button.click();else{const quick=Array.from(dom.window.document.querySelectorAll('button')).find(b=>b.textContent.includes('human advisor'));assert.ok(quick);quick.click();}}
    const doc=dom.window.document;
-   assert.equal(doc.querySelector('[name=responseChannel]').value,'');assert.equal(doc.querySelector('[name=responseChannel]').required,true);
-   for(const name of ['marketingEmail','marketingWhatsApp'])assert.equal(doc.querySelector('[name='+name+']').checked,false);
+   if(file.includes('intake')){
+    for(const name of ['responseChannel','marketingEmail','marketingWhatsApp','consent'])assert.equal(doc.querySelector('[name='+name+']'),null);
+    assert.match(doc.querySelector('#de_intake_form').textContent,/Communication consent is captured separately/);
+   }else{
+    assert.equal(doc.querySelector('[name=responseChannel]').value,'');assert.equal(doc.querySelector('[name=responseChannel]').required,true);
+    for(const name of ['marketingEmail','marketingWhatsApp'])assert.equal(doc.querySelector('[name='+name+']').checked,false);
+   }
   }finally{dom.window.close();}
  }
 });

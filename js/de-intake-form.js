@@ -56,8 +56,6 @@
   var STYLE_CSS = [
     '.freshworks_form_overlay_content{max-height:calc(100dvh - 32px);overflow-y:auto;width:min(520px,calc(100vw - 24px))!important;box-sizing:border-box}',
     '#de_intake_form input,#de_intake_form select{min-width:0;box-sizing:border-box;width:100%}',
-    '#de_intake_form .de-consent{display:flex;flex-direction:row;align-items:flex-start;gap:8px;font-weight:400;font-size:12px;line-height:1.5}',
-    '#de_intake_form .de-consent input{width:18px;height:18px;flex:0 0 18px;padding:0;margin:2px 0 0}',
     '#de_intake_form{display:flex;flex-direction:column;gap:14px;padding:22px 24px 24px;font-family:inherit}',
     '#de_intake_form[hidden]{display:none}',
     '#de_intake_form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--ink,#0E0A14);font-weight:600;letter-spacing:.01em}',
@@ -114,13 +112,11 @@
     +   '</label>'
     +   '<label><span>Email (optional)</span><input name="email" type="email" autocomplete="email" maxlength="254"></label>'
     +   '<label><span>Program interest</span><select name="programName"><option value="">Help me choose</option></select></label>'
-    +   '<label><span>How should we respond?</span><select name="responseChannel" required><option value="">Choose a response channel</option><option value="calls">Phone call</option><option value="email">Email</option><option value="whatsapp">WhatsApp</option><option value="web">Website chat</option></select></label><fieldset style="border:1px solid #ddd;border-radius:8px;padding:10px"><legend>Optional program updates</legend><p style="font-size:12px;line-height:1.5">Separate from your enquiry response. Leave unchecked for no automated updates. You can opt out anytime.</p><label class="de-consent de-agent-consent"><input name="marketingEmail" type="checkbox"><span>I agree to automated program updates by email.</span></label><label class="de-consent de-agent-consent"><input name="marketingWhatsApp" type="checkbox"><span>I agree to automated program updates by WhatsApp.</span></label></fieldset>'
-    +   '<label class="de-consent"><input name="consent" type="checkbox" required><span>I request a response from Edify Nuva about this enquiry. This does not sign me up for marketing.</span></label>'
     +   '<label class="hp" aria-hidden="true">'
     +     'Referral hint <input name="de_referral_hint" type="text" tabindex="-1" autocomplete="new-password" />'
     +   '</label>'
-    +   '<p style="font-size:12px;line-height:1.5;margin:0">We use your details to respond to this enquiry. <a href="/privacy.html">Privacy notice</a>.</p>'
-    +   '<button type="submit">Request an advisor response</button>'
+    +   '<p style="font-size:12px;line-height:1.5;margin:0">We use your details to record this enquiry. Communication consent is captured separately. <a href="/privacy.html">Privacy notice</a>.</p>'
+    +   '<button type="submit">Submit enquiry</button>'
     +   '<div id="de_intake_status" role="status" aria-live="polite"></div>'
     + '</form>';
 
@@ -236,16 +232,12 @@
         return;
       }
 
-      if (data.get('consent') !== 'on') {status.textContent='Please confirm that we may respond to this enquiry.';status.className='err';return;}
       var email=String(data.get('email') || '').trim();
       if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='Please enter a valid email.';status.className='err';return;}
-      var responseChannel=String(data.get('responseChannel') || '');
-      if(!responseChannel || (responseChannel==='email' || data.get('marketingEmail')==='on') && !email){status.textContent='Choose a response channel and provide an email address for email contact.';status.className='err';return;}
       var payload = {
         email: email,
         programName: String(data.get('programName') || ''),
-        consent: true,
-        communicationPreferences:{version:1,responseChannels:[responseChannel],marketing:{email:data.get('marketingEmail')==='on',whatsapp:data.get('marketingWhatsApp')==='on'}},
+        formType: 'general',
         name: name,
         phone: countryCC + ' ' + localNum,
         phoneCountryCode: countryCC,
