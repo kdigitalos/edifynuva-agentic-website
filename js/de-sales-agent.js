@@ -258,11 +258,16 @@
     messageList.appendChild(links);
   }
 
-  function addAdvisorForm(preserveClosed) {
+  function addAdvisorForm(preserveClosed, requestKind) {
     beginConversation(preserveClosed === true ? false : true);
     if (!services.enquiries) { addContactLinks(); return; }
-    if (messageList.querySelector('.de-agent-form')) return;
-    trackWidget('widget_advisor_request_open', 'advisor');
+    var existingForm = messageList.querySelector('.de-agent-form');
+    if (existingForm) {
+      if (requestKind === 'video') prepareVideoRequest(existingForm);
+      existingForm.querySelector('[name="name"]').focus();
+      return;
+    }
+    trackWidget('widget_advisor_request_open', requestKind === 'video' ? 'video' : 'advisor');
     var form = element('form', 'de-agent-form');
     form.innerHTML = ''
       + '<p class="de-agent-form-title">Get personal program guidance</p>'
@@ -283,10 +288,18 @@
     var optionalUpdates = form.querySelector('fieldset');
     form.querySelector('.de-agent-updates').appendChild(optionalUpdates);
     form.querySelector('.de-agent-form-interest').textContent = currentProgram ? 'Program interest: ' + currentProgram.name : '';
+    if (requestKind === 'video') prepareVideoRequest(form);
     form.addEventListener('submit', submitAdvisorRequest);
     messageList.appendChild(form);
     requestAnimationFrame(function () { messageList.scrollTop += form.getBoundingClientRect().top - messageList.getBoundingClientRect().top - 16; });
     if (preserveClosed !== true) form.querySelector('[name="name"]').focus({ preventScroll: true });
+  }
+
+  function prepareVideoRequest(form) {
+    form._requestKind = 'video';
+    form.querySelector('.de-agent-form-title').textContent = 'Request a video consultation';
+    form.querySelector('.de-agent-form-note').textContent = 'Our admissions team will contact you using your chosen response channel to arrange a time and share a meeting link. Your page interest and conversation context will accompany this request.';
+    form.querySelector('.de-agent-submit').textContent = 'Request video consultation';
   }
 
   function submitAdvisorRequest(event) {
@@ -314,7 +327,7 @@
       source:'web',sourceLabel:'Edify Nuva AI Agent · '+location.pathname.slice(0,52),pageUrl:location.href,
       communicationPreferences:{version:1,responseChannels:[responseChannel],marketing:{email:data.get('marketingEmail')==='on',whatsapp:data.get('marketingWhatsApp')==='on'}},
       formType:'ai_advisor',consent:true,programInterest:lastProgramLink,
-      advisorQuestion:latestUserMessage ? latestUserMessage.content : '',
+      advisorQuestion:(form._requestKind === 'video' ? 'Video consultation requested. Please arrange a time and share a meeting link. ' : '') + (latestUserMessage ? latestUserMessage.content : ''),
       advisorRecommendation:latestAssistantMessage ? latestAssistantMessage.content : '',
       referrer:document.referrer,utmSource:query.get('utm_source') || '',utmMedium:query.get('utm_medium') || '',utmCampaign:query.get('utm_campaign') || ''
     };
@@ -332,13 +345,13 @@
       form.remove();
       if (result.body.webChat && result.body.webChat.token) {
         setHumanMode(result.body.webChat.token);
-        addMessage('assistant', 'You’re connected to the Edify Nuva advisor team. Send your next message here and a human advisor can continue from the CRM Inbox.');
+        addMessage('assistant', form._requestKind === 'video' ? 'Your video consultation request is saved. Our team will contact you using your selected response channel to arrange a time and share a meeting link. You can also continue this conversation here.' : 'You’re connected to the Edify Nuva advisor team. Send your next message here and a human advisor can continue from the CRM Inbox.');
       } else {
-        addMessage('assistant', 'Thank you. Your advisor request has been sent to Edify Nuva. An advisor will follow up using the number you provided.');
+        addMessage('assistant', form._requestKind === 'video' ? 'Your video consultation request is saved. Our team will contact you using your selected response channel to arrange a time and share a meeting link.' : 'Thank you. Your advisor request has been sent to Edify Nuva. An advisor will follow up using your selected response channel.');
       }
     }).catch(function (error) {
       button.disabled = false;
-      button.textContent = 'Request advisor guidance';
+      button.textContent = form._requestKind === 'video' ? 'Request video consultation' : 'Request advisor guidance';
       trackWidget('widget_enquiry_failed', responseChannel);
       addMessage('assistant', error.message || 'I could not send that request. Please call +91 9963471616.', 'is-error');
     }).finally(function () { setBusy(false); });
@@ -354,6 +367,7 @@
     if (root) {
       root.querySelector('.de-agent-invite-fit').disabled = value || !services.aiAdvisor;
       root.querySelector('.de-agent-invite-advisor').disabled = value || !services.enquiries;
+      root.querySelector('.de-agent-contact-video').disabled = value;
       root.querySelector('.de-agent-voice').disabled = value || input.disabled;
       root.querySelector('.de-agent-attach').disabled = value || input.disabled;
       root.querySelector('.de-agent-voice-start').disabled = value || input.disabled || !(window.SpeechRecognition || window.webkitSpeechRecognition);
@@ -529,7 +543,9 @@
       + '</section><div class="de-agent-starters" aria-label="Suggested questions" hidden><div class="de-agent-intro"><p class="de-agent-intro-kicker">YOUR AI PROGRAM ADVISOR</p><h2 class="de-agent-intro-title">Let’s find your next step.</h2><p class="de-agent-intro-copy">Compare programs, explore career fit, or talk to our admissions team.</p></div></div>'
       + '<button class="de-agent-dismiss" type="button" aria-label="Minimise advisor" hidden>×</button><footer class="de-agent-composer">'
       + '<div class="de-agent-invite"><button class="de-agent-invite-close" type="button" aria-label="Hide advisor introduction">×</button><p class="de-agent-invite-title">Not sure which program to choose?</p><p class="de-agent-invite-copy">Let’s find a path that fits your goals.</p><div class="de-agent-invite-actions"><button type="button" class="de-agent-invite-fit">Find my program <span aria-hidden="true">↗</span></button><button type="button" class="de-agent-invite-advisor">Talk to an advisor</button></div></div>'
-      + '<nav class="de-agent-contacts" aria-label="Contact Edify Nuva admissions"><a class="de-agent-contact de-agent-contact-call" href="tel:+919963471616" aria-label="Call Edify Nuva India at +91 9963471616" title="Call +91 9963471616"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 1.9Z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Call</span></a><a class="de-agent-contact de-agent-contact-whatsapp" href="https://wa.me/919515175554" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Edify Nuva at +91 9515175554" title="WhatsApp +91 9515175554"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.2 8L3 21l1.5-4.8A9 9 0 1 1 21 11.5Z" stroke-linejoin="round"/><path d="M8.5 7.5c.4 4 2.1 5.8 6 7l1-1.6-2-.9-.8.8a7.4 7.4 0 0 1-2.5-2.5l.8-.8-.9-2Z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp</span></a></nav>'
+      + '<nav class="de-agent-contacts" aria-label="Contact Edify Nuva admissions"><a class="de-agent-contact de-agent-contact-call" href="tel:+919963471616" aria-label="Call Edify Nuva India at +91 9963471616" title="Call +91 9963471616"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 1.9Z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Call</span></a><a class="de-agent-contact de-agent-contact-whatsapp" href="https://wa.me/919515175554" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Edify Nuva at +91 9515175554" title="WhatsApp +91 9515175554"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.2 8L3 21l1.5-4.8A9 9 0 1 1 21 11.5Z" stroke-linejoin="round"/><path d="M8.5 7.5c.4 4 2.1 5.8 6 7l1-1.6-2-.9-.8.8a7.4 7.4 0 0 1-2.5-2.5l.8-.8-.9-2Z" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp</span></a>'
+      + '<a class="de-agent-contact de-agent-contact-email" href="mailto:hello@edifynuva.com?subject=Edify%20Nuva%20program%20enquiry" aria-label="Email Edify Nuva at hello@edifynuva.com" title="Email hello@edifynuva.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Email</span></a>'
+      + '<button type="button" class="de-agent-contact de-agent-contact-video" aria-label="Request a video consultation with an Edify Nuva advisor" title="Request a video consultation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="5" width="13" height="14" rx="3"/><path d="m15 10 7-4v12l-7-4Z" stroke-linejoin="round"/></svg><span>Video</span></button></nav>'
       + '<div class="de-agent-dock-label">Ask Edify Nuva <span>AI program advisor</span></div><div class="de-agent-inputrow">'
       + '<button class="de-agent-launcher" type="button" aria-label="Open Edify Nuva Program Advisor" aria-controls="de-agent-panel" aria-expanded="false"><span class="de-agent-launcher-mark">EN</span></button>'
       + '<textarea class="de-agent-input" rows="1" maxlength="2000" placeholder="Ask anything…" aria-label="Message Edify Nuva AI" aria-controls="de-agent-panel"></textarea>'
@@ -551,7 +567,8 @@
     });
     root.querySelector('.de-agent-invite-fit').addEventListener('click', function () { trackWidget('widget_intent_select', 'fit'); sendMessage(programQuestion('fit')); });
     root.querySelector('.de-agent-invite-advisor').addEventListener('click', function () { addAdvisorForm(); });
-    root.querySelectorAll('.de-agent-contact').forEach(function (link) { link.addEventListener('click', function () { trackWidget('widget_contact_click', link.classList.contains('de-agent-contact-call') ? 'call' : 'whatsapp'); }); });
+    root.querySelectorAll('.de-agent-contact').forEach(function (link) { link.addEventListener('click', function () { trackWidget('widget_contact_click', link.classList.contains('de-agent-contact-call') ? 'call' : link.classList.contains('de-agent-contact-whatsapp') ? 'whatsapp' : link.classList.contains('de-agent-contact-email') ? 'email' : 'video'); }); });
+    root.querySelector('.de-agent-contact-video').addEventListener('click', function () { addAdvisorForm(false, 'video'); });
     var launcher = root.querySelector('.de-agent-launcher');
     var close = root.querySelector('.de-agent-close');
     var pageSurface = document.querySelector('main, [role="main"]');

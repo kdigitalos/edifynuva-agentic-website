@@ -272,3 +272,30 @@ test('course guidance carries approved page interest into an explicit request wh
     assert.doesNotMatch(JSON.stringify(events), /Synthetic Widget Learner|0000000000|widget-test|utm_source|LEAD-/);
   } finally { dom.window.close(); }
 });
+
+test('video consultation opens a request and saves its purpose only after explicit submission', async () => {
+  const dom = await boot('de-sales-agent.js');
+  const requests = [];
+  try {
+    const win = dom.window, doc = win.document;
+    win.fetch = async (url, options) => {
+      assert.equal(url, '/api/intake'); requests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ ok: true, number: 'LEAD-90002' }) };
+    };
+    doc.querySelector('.de-agent-contact-video').click();
+    const form = doc.querySelector('.de-agent-form');
+    assert.equal(requests.length, 0);
+    assert.match(form.querySelector('.de-agent-form-note').textContent, /arrange a time and share a meeting link/);
+    form.elements.namedItem('name').value = 'Synthetic Video Learner';
+    form.elements.namedItem('phone').value = '0000000000';
+    form.elements.namedItem('responseChannel').value = 'calls';
+    form.elements.namedItem('consent').checked = true;
+    form.dispatchEvent(new win.Event('submit', { bubbles: true, cancelable: true }));
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(requests.length, 1);
+    assert.match(requests[0].advisorQuestion, /^Video consultation requested\./);
+    assert.deepEqual(requests[0].communicationPreferences.responseChannels, ['calls']);
+    assert.deepEqual(requests[0].communicationPreferences.marketing, { email: false, whatsapp: false });
+    assert.match(doc.querySelector('.de-agent-messages').textContent, /video consultation request is saved/);
+  } finally { dom.window.close(); }
+});

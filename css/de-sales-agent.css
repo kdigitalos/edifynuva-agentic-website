@@ -29,15 +29,24 @@ html[data-de-sales-agent] body .btn_caller[data-de-shared-contact],html[data-de-
 .de-agent-updates summary{cursor:pointer;padding:8px 0}
 .de-agent-updates fieldset{margin:6px 0 12px;background:#fcfafe}
 .de-agent-updates fieldset legend{display:none}
-.de-agent-contacts{display:flex;justify-content:flex-end;gap:16px;margin:0 8px 16px;padding:0}
+.de-agent-contacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 6px 16px;padding:0}
 .de-agent-contact{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border:1px solid #e0dbe4;border-radius:999px;background:#fff;color:#43354f;text-decoration:none;font-size:13px;font-weight:650;line-height:1.2;box-shadow:0 4px 16px #21192b12;transition:background .15s,transform .15s}
 .de-agent-contact svg{width:19px;height:19px;flex:0 0 19px}
 .de-agent-contact:hover{background:#f4eff8;transform:translateY(-1px);text-decoration:none}
 .de-agent-contact-whatsapp{background:#eaf8ee;border-color:#cae9d3;color:#17693d}
 .de-agent-contact-whatsapp:hover{background:#ddf3e4}
+.de-agent-contact{gap:5px;min-width:0;padding:10px 7px;font-size:11.5px;cursor:pointer}
+.de-agent-contact svg{width:18px;height:18px;flex:0 0 18px}
+.de-agent-contact-email{background:#eef3ff;border-color:#d7e2fc;color:#3453a0}
+.de-agent-contact-video{background:#fff1f7;border-color:#f2d4e4;color:#a03975}
+.de-agent-contact:disabled{opacity:.5;cursor:wait}
+.de-agent-contact-email:hover{background:#e2ebff}
+.de-agent-contact-video:hover{background:#fce4ef}
 /* Decorative rings never intercept clicks or change the touch targets. */
 .de-agent-contact{position:relative;isolation:isolate;--de-contact-ring:101,40,175}
 .de-agent-contact-whatsapp{--de-contact-ring:30,140,76}
+.de-agent-contact-email{--de-contact-ring:52,83,160}
+.de-agent-contact-video{--de-contact-ring:160,57,117}
 .de-agent-contact::before,.de-agent-contact::after{content:"";position:absolute;inset:-4px;border:1px solid rgba(var(--de-contact-ring),.28);border-radius:inherit;pointer-events:none}
 .de-agent-contact::before{box-shadow:0 0 0 3px rgba(var(--de-contact-ring),.045)}
 .de-agent-contact::after{opacity:0;animation:deContactRing 2.4s ease-out 2}
@@ -83,5 +92,6 @@ html[data-de-sales-agent] body .btn_caller[data-de-shared-contact],html[data-de-
 @media(max-width:600px){.de-agent-root,.de-agent-root.is-open{right:12px;left:auto;width:calc(100vw - 24px)}.de-agent-root:not(.is-open){width:min(330px,calc(100vw - 24px))}.de-agent-root.is-open .de-agent-inputrow{padding-left:12px}.de-agent-starter{font-size:13px;padding:11px 16px}.de-agent-page-blur{filter:blur(5px)}.de-agent-panel{height:min(470px,calc(var(--de-agent-viewport,100dvh) - var(--de-agent-composer-height,120px) - 76px))}}
 @media(prefers-reduced-motion:reduce){.de-agent-root,.de-agent-page-blur{transition:none!important}}
 @media(prefers-reduced-motion:reduce){.de-agent-contact::after{animation:none!important}}
+@media(max-width:600px){.de-agent-contact{flex-direction:column;gap:5px;min-height:60px;padding:8px 3px;font-size:10.5px}.de-agent-contacts{gap:10px}}
 @media(max-width:600px){.de-agent-invite{padding:14px 16px;margin-bottom:14px;border-radius:17px}.de-agent-invite-copy{margin-bottom:10px}.de-agent-invite-title{font-size:14px}.de-agent-invite-actions button{padding:9px 7px}.de-agent-intro{padding:14px 16px}.de-agent-intro-title{font-size:20px}.de-agent-intro-copy{font-size:12px}}
 @media(max-height:650px){.de-agent-root:not(.is-open) .de-agent-invite{display:none}.de-agent-intro{padding:10px 14px}.de-agent-intro-kicker{display:none}.de-agent-intro-title{font-size:18px}.de-agent-intro-copy{display:none}.de-agent-starters{gap:5px}}
