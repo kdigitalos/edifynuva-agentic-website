@@ -80,4 +80,4 @@ html[data-de-sales-agent] body .btn_caller[data-de-shared-contact],html[data-de-
 @media(prefers-reduced-motion:reduce){.de-agent-contact::after{animation:none!important}}
 @media(max-width:600px){.de-agent-contact{flex-direction:column;gap:5px;min-height:60px;padding:8px 3px;font-size:10.5px}.de-agent-contacts{gap:10px}}
 @media(max-width:600px){.de-agent-intro{padding:14px 16px}.de-agent-intro-title{font-size:20px}.de-agent-intro-copy{font-size:12px}}
-@media(max-height:650px){.de-agent-root:not(.is-open) .de-agent-intro{padding:10px 14px}.de-agent-intro-kicker{display:none}.de-agent-intro-title{font-size:18px}.de-agent-intro-copy{display:none}.de-agent-starters{gap:5px}}
+@media(max-height:650px){.de-agent-intro{padding:10px 14px}.de-agent-intro-kicker{display:none}.de-agent-intro-title{font-size:18px}.de-agent-intro-copy{display:none}.de-agent-starters{gap:5px}}
