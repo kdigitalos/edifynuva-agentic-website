@@ -18,6 +18,7 @@ html[data-de-sales-agent] body .btn_caller[data-de-shared-contact],html[data-de-
 .de-agent-invite-actions button:hover:not(:disabled){filter:brightness(.96)}
 .de-agent-invite-actions button:disabled{opacity:.5;cursor:not-allowed}
 .de-agent-root.is-open .de-agent-invite,.de-agent-root.has-conversation .de-agent-invite,.de-agent-root.invite-dismissed .de-agent-invite{display:none}
+.de-agent-root.has-conversation .de-agent-dismiss{display:none}
 .de-agent-intro{margin:0 0 9px;padding:18px 20px;max-width:100%;border:1px solid #eee4f3;border-radius:18px;background:#ffffffed;box-shadow:0 8px 28px #21192b0e}
 .de-agent-intro-kicker{margin:0 0 8px;font-size:10px;font-weight:700;letter-spacing:.1em;color:#795190}
 .de-agent-intro-title{margin:0 0 7px;font-size:24px;line-height:1.25;letter-spacing:-.025em;color:#33233e}
