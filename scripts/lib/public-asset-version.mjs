@@ -15,6 +15,6 @@ export function versionAssetUrls(text,version) {
   text=text.replace(/(\b(?:src|href)\s*=\s*["'])([^"']+\.(?:js|css)(?:\?[^"']*)?)(["'])/gi,
     (all,start,url,end)=>local(url)?start+stamp(url)+end:all);
   // Also cover the governance script's dynamically inserted public assets.
-  return text.replace(/(["'])((?:\/{1}|\.{1,2}\/)*(?:js|css)\/[^"'\s]+\.(?:js|css)(?:\?[^"'\s]*)?)\1/g,
+  return text.replace(/(["'])((?:(?:\/{1}|\.{1,2}\/)*(?:js|css)\/[^"'\s]+\.(?:js|css)|de-intake-form\.js)(?:\?[^"'\s]*)?)\1/g,
     (all,quote,url)=>quote+stamp(url)+quote);
 }

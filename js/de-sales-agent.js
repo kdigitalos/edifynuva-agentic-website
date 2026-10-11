@@ -14,6 +14,7 @@
   var input;
   var sendButton;
   var toggleWidget;
+  var mobileWidgetQuery = window.matchMedia ? window.matchMedia('(max-width: 768px)') : {matches:false};
   var selectedNote = null;
   var noteVersion = 0;
   var recognition = null;
@@ -622,6 +623,7 @@
     var suppressDockFocus = false;
 
     function toggle(open, focusInput) {
+      if (open && mobileWidgetQuery.matches) return;
       var expiry = Number(storageGet('de_sales_agent_expires_at'));
       if (open && expiry && expiry <= Date.now()) resetConversation();
       var wasOpen = root.classList.contains('is-open');
@@ -647,9 +649,19 @@
       sendButton.setAttribute('aria-label', open ? 'Send message' : 'Expand Ask Edify Nuva');
       sendButton.disabled = busy || (open && (input.disabled || !input.value.trim()));
       if (open && focusInput !== false) input.focus();
-      if (!open) { stopVoice(); root.querySelector('.de-agent-tools').hidden = true; suppressDockFocus = true; input.focus(); suppressDockFocus = false; }
+      if (!open) { stopVoice(); root.querySelector('.de-agent-tools').hidden = true; if (focusInput !== false) { suppressDockFocus = true; input.focus(); suppressDockFocus = false; } }
     }
     toggleWidget = toggle;
+    function syncMobileWidget() {
+      if (mobileWidgetQuery.matches) {
+        toggle(false, false);
+        if (root.contains(document.activeElement)) document.activeElement.blur();
+      }
+      root.inert = mobileWidgetQuery.matches;
+    }
+    syncMobileWidget();
+    if (mobileWidgetQuery.addEventListener) mobileWidgetQuery.addEventListener('change', syncMobileWidget);
+    else if (mobileWidgetQuery.addListener) mobileWidgetQuery.addListener(syncMobileWidget);
     launcher.addEventListener('click', function () { toggle(!root.classList.contains('is-open')); });
     close.addEventListener('click', function () { toggle(false); });
     root.querySelector('.de-agent-dismiss').addEventListener('click', function () { toggle(false); });

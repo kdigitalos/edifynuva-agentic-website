@@ -1,6 +1,6 @@
 :root{--de-agent-violet:#6528af;--de-agent-ink:#21192b;--de-agent-muted:#766d81;--de-agent-rule:#e7e2eb;--de-agent-warm:#f7f4fa}
-.btn_whatsapp{display:none!important}
-html[data-de-sales-agent] body .btn_caller[data-de-shared-contact],html[data-de-sales-agent] body .btn_whatsapp{display:none!important}
+@media(min-width:769px){.btn_whatsapp{display:none!important}html[data-de-sales-agent] body .btn_caller[data-de-shared-contact],html[data-de-sales-agent] body .btn_whatsapp{display:none!important}}
+@media(max-width:768px){.de-agent-root{display:none!important}html body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))!important}html body .btn_whatsapp,html body .btn_caller{height:calc(60px + env(safe-area-inset-bottom,0px))!important;padding-bottom:env(safe-area-inset-bottom,0px)!important}}
 .de-agent-root,.de-agent-root *{box-sizing:border-box}
 .de-agent-root{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px) + var(--de-agent-keyboard,0px));z-index:99990;transform:translateX(-50%);width:min(780px,calc(100vw - 48px));font-family:Inter,Arial,sans-serif;color:var(--de-agent-ink);text-align:left;line-height:1.5}
 .de-agent-root [hidden]{display:none!important}

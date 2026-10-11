@@ -54,6 +54,18 @@ test('first click expands in place and blurs content while keeping navigation av
   assert.equal(doc.querySelector('.de-agent-starters').hidden,true);assert.equal(doc.querySelector('.de-agent-panel').hidden,true);assert.equal(input.value,'Unsent question');assert.equal(doc.activeElement,input);assert.equal(doc.querySelector('main').classList.contains('de-agent-page-blur'),false);assert.notEqual(doc.querySelector('main').inert,true);assert.equal(doc.body.style.overflow,'');
  }finally{dom.window.close();}
 });
+test('switching to mobile closes the desktop advisor and restores the page without losing the draft',async()=>{
+ const query={matches:false};let change;
+ const dom=await boot('de-sales-agent.js',{setup:win=>{win.matchMedia=()=>({...query,get matches(){return query.matches;},addEventListener(_event,listener){change=listener;}});}});
+ try{
+  const doc=dom.window.document,root=doc.querySelector('.de-agent-root'),input=doc.querySelector('.de-agent-input');
+  input.focus();input.value='Unsent desktop question';assert.equal(doc.querySelector('main').inert,true);
+  query.matches=true;change();
+  assert.equal(root.inert,true);assert.equal(root.classList.contains('is-open'),false);assert.notEqual(doc.querySelector('main').inert,true);assert.equal(doc.querySelector('main').classList.contains('de-agent-page-blur'),false);assert.equal(input.value,'Unsent desktop question');
+  doc.querySelector('.de-agent-launcher').click();assert.equal(root.classList.contains('is-open'),false);
+  query.matches=false;change();assert.equal(root.inert,false);input.focus();assert.equal(root.classList.contains('is-open'),true);assert.equal(input.value,'Unsent desktop question');
+ }finally{dom.window.close();}
+});
 test('starter handoff omits channel and consent controls and submits nothing',async()=>{
  const dom=await boot('de-sales-agent.js');try{const doc=dom.window.document;doc.querySelector('.de-agent-launcher').click();doc.querySelectorAll('.de-agent-starter')[2].click();
   assert.equal(doc.querySelector('.de-agent-panel').hidden,false);for (const name of ['responseChannel', 'marketingEmail', 'marketingWhatsApp', 'consent']) assert.equal(doc.querySelector('[name='+name+']'), null);

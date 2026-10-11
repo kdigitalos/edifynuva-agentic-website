@@ -357,7 +357,7 @@
 
   if (isAgentHost && !agentExcludedPath) {
     var testControlStyle = document.createElement('style');
-    testControlStyle.textContent = '.btn_whatsapp{display:none!important}';
+    testControlStyle.textContent = '@media(min-width:769px){.btn_whatsapp{display:none!important}}';
     document.head.appendChild(testControlStyle);
     var agentStyle = document.createElement('link');
     agentStyle.rel = 'stylesheet';
