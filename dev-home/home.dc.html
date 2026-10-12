@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en"><head><base href="/"><title>Edify Nuva · FDE Homepage Dev Review</title><meta name="description" content="Dev preview of the new Edify Nuva homepage, programs, campus and learner experience."><meta name="robots" content="noindex,nofollow,noarchive"><link rel="canonical" href="https://edifynuva-admissions-website-dev.vercel.app/"><meta property="og:title" content="Edify Nuva · FDE Homepage Dev Review"><meta property="og:description" content="New homepage review in the isolated Dev website."><meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/css/resources.css"><link rel="stylesheet" href="/css/site-header.css"><link rel="stylesheet" href="/dev-home/review.css"><script defer src="/dev-home/assets/react-18.3.1.min.js"></script><script defer src="/dev-home/assets/react-dom-18.3.1.min.js"></script><script defer src="/dev-home/bridge.js"></script><script defer src="/dev-home/assets/dc-runtime.js"></script><script defer src="/js/resources.js"></script><script defer src="/js/de-intake-form.js"></script><script defer src="/js/site-governance.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+<body><de-resource-header></de-resource-header>
+<x-dc>
+<helmet>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<style>/* latin-ext */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/92137e88-821a-4090-bb44-51bc3ad8e67b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/193245c5-2ca5-438d-8e59-3cd8566f69a2.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/cb833181-aa8e-4dcf-b774-27bb59cc2cb0.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/1dce1232-b60c-4617-96f6-82359b0db901.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/ee63db69-1fa8-4d1b-8aad-a41cf1bb0d60.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/38348797-e06b-438e-baa2-8d6e1a3e65f6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/12481405-81f9-4eb7-b81a-fa4c475d3c55.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/e2be2cb0-66d6-4def-9163-65e24d208ba3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/3310edef-ef2c-4ee2-9887-5e55c38ea782.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/8bf78fff-06be-4b3d-8bbe-243ce60f2ff6.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/dev-home/assets/e403b67a-569b-434b-b733-9cd102a84a60.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/ee63db69-1fa8-4d1b-8aad-a41cf1bb0d60.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/38348797-e06b-438e-baa2-8d6e1a3e65f6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/12481405-81f9-4eb7-b81a-fa4c475d3c55.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/e2be2cb0-66d6-4def-9163-65e24d208ba3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/3310edef-ef2c-4ee2-9887-5e55c38ea782.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/8bf78fff-06be-4b3d-8bbe-243ce60f2ff6.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/e403b67a-569b-434b-b733-9cd102a84a60.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/dev-home/assets/ee63db69-1fa8-4d1b-8aad-a41cf1bb0d60.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/dev-home/assets/38348797-e06b-438e-baa2-8d6e1a3e65f6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/dev-home/assets/12481405-81f9-4eb7-b81a-fa4c475d3c55.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/dev-home/assets/e2be2cb0-66d6-4def-9163-65e24d208ba3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/dev-home/assets/3310edef-ef2c-4ee2-9887-5e55c38ea782.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/dev-home/assets/8bf78fff-06be-4b3d-8bbe-243ce60f2ff6.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/dev-home/assets/e403b67a-569b-434b-b733-9cd102a84a60.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/dev-home/assets/ee63db69-1fa8-4d1b-8aad-a41cf1bb0d60.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/dev-home/assets/38348797-e06b-438e-baa2-8d6e1a3e65f6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/dev-home/assets/12481405-81f9-4eb7-b81a-fa4c475d3c55.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/dev-home/assets/e2be2cb0-66d6-4def-9163-65e24d208ba3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/dev-home/assets/3310edef-ef2c-4ee2-9887-5e55c38ea782.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/dev-home/assets/8bf78fff-06be-4b3d-8bbe-243ce60f2ff6.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/dev-home/assets/e403b67a-569b-434b-b733-9cd102a84a60.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/dev-home/assets/ee63db69-1fa8-4d1b-8aad-a41cf1bb0d60.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/dev-home/assets/38348797-e06b-438e-baa2-8d6e1a3e65f6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/dev-home/assets/12481405-81f9-4eb7-b81a-fa4c475d3c55.woff2") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/dev-home/assets/e2be2cb0-66d6-4def-9163-65e24d208ba3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/dev-home/assets/3310edef-ef2c-4ee2-9887-5e55c38ea782.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/dev-home/assets/8bf78fff-06be-4b3d-8bbe-243ce60f2ff6.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/dev-home/assets/e403b67a-569b-434b-b733-9cd102a84a60.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/112da014-1dc1-4643-8974-6ae5812c3336.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/93a0d757-09f0-4a79-968d-c7623eb74224.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/6cfdde5f-f8e1-4efb-a5ce-32245684c187.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/c8e4c632-5081-40aa-8ed3-ff3cc365aa70.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/e89ce201-3abc-4b36-b9b4-c055da4c9e69.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/dev-home/assets/a09c4f2b-2cd9-4805-a0fa-0165a2018c87.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+html,body{margin:0;background:#F7F2EC;color:#0E0A14;font-family:'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#6B1FB8;text-decoration:none}
+a:hover{color:#C7197A}
+@keyframes en-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes en-marquee-r{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes en-pulse{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+</helmet>
+
+
+<div style="min-height:100vh;background:#F7F2EC">
+
+
+
+<main id="main-content"><section data-screen-label="Hero" style="max-width:1240px;margin:0 auto;padding:72px 32px 56px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
+    <div style="min-width:0">
+      <div style="display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid #E7E1DA;border-radius:999px;background:#fff;font-size:13px;font-weight:600;color:#3B2E4A">
+        <span style="width:8px;height:8px;border-radius:50%;background:#C7197A;animation:en-pulse 1.6s infinite"></span>
+        Flagship program · Admissions open
+      </div>
+      <h1 style="margin:22px 0 0;font-size:clamp(44px,6vw,84px);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance">Become a <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">Forward Deployed</span> AI Engineer.</h1>
+      <p style="margin:24px 0 0;max-width:560px;font-size:19px;line-height:1.55;color:#3B2E4A;text-wrap:pretty">Own the journey from an ambiguous enterprise problem to an adopted production AI system: discovery, agents, MCP integration, evals and governance, shipped into Salesforce, ServiceNow and the customer's own stack.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+        <a href="#apply" data-home-enquiry="true" style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;font-weight:600;font-size:16px" style-hover="color:#fff;filter:brightness(1.08)">Apply for the next cohort <span>→</span></a>
+        <a href="#brochure" style="display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;border:1.5px solid #0E0A14;color:#0E0A14;font-weight:600;font-size:16px" style-hover="background:#0E0A14;color:#fff">Download brochure</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;font-size:14.5px;color:#3B2E4A">
+        <span>Also as platform tracks:</span>
+        <a href="#platform-fde" style="display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid #E7E1DA;color:#0E0A14;font-weight:600" style-hover="border-color:#C7197A;color:#0E0A14"><i style="width:8px;height:8px;border-radius:50%;background:#C7197A"></i>Salesforce FDE</a>
+        <a href="#platform-fde" style="display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid #E7E1DA;color:#0E0A14;font-weight:600" style-hover="border-color:#1F3FCF;color:#0E0A14"><i style="width:8px;height:8px;border-radius:50%;background:#1F3FCF"></i>ServiceNow FDE</a>
+      </div>
+    </div>
+
+    <aside style="min-width:0;max-width:520px;width:100%;justify-self:end;background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:16px;box-shadow:0 30px 60px -40px rgba(42,16,84,.35)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:2px 4px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Featured programs</div>
+        <a href="programs.html" style="font-size:14px;font-weight:600">Explore all 36 →</a>
+      </div>
+      <div style="display:grid;gap:6px">
+        <sc-for list="{{ featured }}" as="p" hint-placeholder-count="5">
+          <div style="border-radius:16px;border:1.5px solid {{ p.border }};background:{{ p.bg }};overflow:hidden">
+            <button sc-camel-on-click="{{ p.toggle }}" style="width:100%;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border:0;background:none;font:inherit;color:#0E0A14;text-align:left;cursor:pointer">
+              <span style="width:34px;height:34px;border-radius:10px;background:{{ p.tint }};display:grid;place-items:center">
+                <sc-if value="{{ p.hasLogo }}" hint-placeholder-val="{{ false }}"><span style="width:24px;height:24px;background-image:url({{ p.logo }});background-size:contain;background-repeat:no-repeat;background-position:center"></span></sc-if>
+                <sc-if value="{{ p.noLogo }}" hint-placeholder-val="{{ false }}"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:{{ p.color }}">{{ p.mono }}</span></sc-if>
+              </span>
+              <span style="min-width:0">
+                <span style="display:block;font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.25">{{ p.name }}</span>
+                <span style="display:block;font-size:12.5px;color:#6B5E74;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ p.tags }}</span>
+              </span>
+              <span style="display:flex;align-items:center;gap:10px">
+                <sc-if value="{{ p.hot }}" hint-placeholder-val="{{ false }}"><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#FDE8F1;color:#A3115F;font-size:12px;font-weight:700;white-space:nowrap"><i style="width:6px;height:6px;border-radius:50%;background:#C7197A;animation:en-pulse 1.6s infinite"></i>Hiring now</span></sc-if>
+                <span style="width:26px;height:26px;border-radius:50%;background:{{ p.chevBg }};color:{{ p.chevFg }};display:grid;place-items:center;font-size:15px;font-weight:700">{{ p.chev }}</span>
+              </span>
+            </button>
+            <sc-if value="{{ p.open }}" hint-placeholder-val="{{ false }}">
+              <div style="padding:0 14px 14px 58px">
+                <p style="margin:0;font-size:14.5px;line-height:1.55;color:#3B2E4A;text-wrap:pretty">{{ p.desc }}</p>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px">
+                  <sc-for list="{{ p.chips }}" as="c" hint-placeholder-count="3">
+                    <span style="padding:5px 10px;border-radius:8px;background:#fff;border:1px solid #E7E1DA;font-size:12.5px;font-weight:600;color:#3B2E4A">{{ c }}</span>
+                  </sc-for>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px">
+                  <a href="{{ p.href }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:14px" style-hover="background:{{ p.color }};color:#fff">View program →</a>
+                  <span style="font-size:13px;color:#6B5E74">Role after: <b style="color:#0E0A14">{{ p.role }}</b></span>
+                </div>
+              </div>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+      <a href="#apply" data-home-enquiry="true" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding:11px 14px;border-radius:12px;background:#F7F2EC;color:#0E0A14" style-hover="color:#0E0A14;background:#F0EEE9">
+        <span style="font-size:14px"><b>Not sure which?</b> <span style="color:#6B5E74">Free 20-min counselling call</span></span>
+        <span style="font-weight:700;color:#6B1FB8">→</span>
+      </a>
+    </aside>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:64px;border-top:1px solid #E7E1DA">
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">100K+</div><div style="font-size:14px;color:#6B5E74;margin-top:4px">alumni community</div></div>
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">1,000+</div><div style="font-size:14px;color:#6B5E74;margin-top:4px">hiring partners</div></div>
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">4.8<span style="font-size:20px;color:#6B5E74">/5</span></div><div style="font-size:14px;color:#6B5E74;margin-top:4px">avg class rating</div></div>
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">2016</div><div style="font-size:14px;color:#6B5E74;margin-top:4px">established</div></div>
+  </div>
+</section>
+
+<section data-screen-label="Logos" style="border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;background:#F0EEE9;padding:36px 0;overflow:hidden">
+  <div style="max-width:1240px;margin:0 auto 22px;padding:0 32px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><div style="font-size:20px;font-weight:700;letter-spacing:-.01em">Our alumni work at</div><a href="alumni.html" style="font-size:14.5px;font-weight:600">See alumni stories →</a></div>
+  <div style="-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)">{{ marquee }}</div>
+</section>
+
+<section data-screen-label="What is an FDE" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px;align-items:start">
+    <div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">What is a Forward Deployed Engineer?</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">An engineer who works <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">inside the customer</span> until the software works there too.</h2>
+      <p style="margin:20px 0 0;font-size:17px;line-height:1.65;color:#3B2E4A;text-wrap:pretty">A Forward Deployed Engineer (FDE) is embedded with a client team to turn a product or AI model into a working system on that client's real data, legacy systems and security rules. They write production code, sit in business conversations, and stay until the deployment is adopted.</p>
+      <p style="margin:14px 0 0;font-size:17px;line-height:1.65;color:#3B2E4A;text-wrap:pretty">Palantir created the role in 2011 for complex government and defence deployments. With enterprise AI moving from pilots to production, OpenAI, Anthropic, Google, Salesforce and ServiceNow partners now hire for it.</p>
+    </div>
+    <div style="background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:28px;min-width:0;overflow-x:auto">
+      <div style="font-size:18px;font-weight:700;letter-spacing:-.01em">How it differs from related roles</div>
+      <sc-raw-table style="width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px;min-width:420px">
+        <sc-raw-thead>
+          <sc-raw-tr>
+            <sc-raw-th style="text-align:left;padding:10px 8px 10px 0;font-weight:600;color:#6B5E74;border-bottom:1px solid #E7E1DA"></sc-raw-th>
+            <sc-raw-th style="text-align:center;padding:10px 6px;font-weight:600;color:#6B5E74;border-bottom:1px solid #E7E1DA">Ships production code</sc-raw-th>
+            <sc-raw-th style="text-align:center;padding:10px 6px;font-weight:600;color:#6B5E74;border-bottom:1px solid #E7E1DA">Embedded with customer</sc-raw-th>
+            <sc-raw-th style="text-align:center;padding:10px 6px;font-weight:600;color:#6B5E74;border-bottom:1px solid #E7E1DA">Owns the outcome</sc-raw-th>
+          </sc-raw-tr>
+        </sc-raw-thead>
+        <sc-raw-tbody>
+          <sc-raw-tr><sc-raw-td style="padding:14px 8px 14px 0;border-bottom:1px solid #F0EEE9;font-weight:600">Software engineer</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#1F3FCF;font-weight:700">●</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#B8ADB8">–</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#B8ADB8">–</sc-raw-td></sc-raw-tr>
+          <sc-raw-tr><sc-raw-td style="padding:14px 8px 14px 0;border-bottom:1px solid #F0EEE9;font-weight:600">Solutions / sales engineer</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#B8ADB8">–</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#1F3FCF;font-weight:700">◐</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#B8ADB8">–</sc-raw-td></sc-raw-tr>
+          <sc-raw-tr><sc-raw-td style="padding:14px 8px 14px 0;border-bottom:1px solid #F0EEE9;font-weight:600">Consultant</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#B8ADB8">–</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#1F3FCF;font-weight:700">●</sc-raw-td><sc-raw-td style="text-align:center;border-bottom:1px solid #F0EEE9;color:#1F3FCF;font-weight:700">◐</sc-raw-td></sc-raw-tr>
+          <sc-raw-tr style="background:#F7F2EC"><sc-raw-td style="padding:14px 8px 14px 10px;font-weight:700;color:#6B1FB8;border-radius:10px 0 0 10px">Forward Deployed Engineer</sc-raw-td><sc-raw-td style="text-align:center;color:#C7197A;font-weight:700">●</sc-raw-td><sc-raw-td style="text-align:center;color:#C7197A;font-weight:700">●</sc-raw-td><sc-raw-td style="text-align:center;color:#C7197A;font-weight:700;border-radius:0 10px 10px 0">●</sc-raw-td></sc-raw-tr>
+        </sc-raw-tbody>
+      </sc-raw-table>
+      <div style="font-size:12.5px;color:#6B5E74;margin-top:14px">● core to the role · ◐ partly · – usually not</div>
+      <div style="margin-top:22px;padding-top:18px;border-top:1px solid #E7E1DA;font-size:14.5px;line-height:1.55;color:#3B2E4A">FDE roles are engineering roles, not sales roles: a review of 1,000 FDE job postings found none were quota-carrying.</div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Why now" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="max-width:760px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Why this role, why now</div>
+    <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">AI moved from demos to deployment. <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">Hiring followed.</span></h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:44px">
+    <div style="padding:30px;border-radius:22px;background:#fff;border:1px solid #E7E1DA">
+      <div style="font-size:clamp(48px,5vw,68px);font-weight:800;letter-spacing:-.04em;line-height:1;background:linear-gradient(90deg,#1F3FCF,#6B1FB8);-webkit-background-clip:text;background-clip:text;color:transparent">1,000%+</div>
+      <p style="margin:14px 0 0;font-size:15.5px;line-height:1.55;color:#3B2E4A">Year-on-year growth in Forward Deployed Engineer hiring. One of the fastest-growing roles ever in the tech industry.</p>
+    </div>
+    <div style="padding:30px;border-radius:22px;background:#fff;border:1px solid #E7E1DA">
+      <div style="font-size:clamp(48px,5vw,68px);font-weight:800;letter-spacing:-.04em;line-height:1;background:linear-gradient(90deg,#6B1FB8,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent">1,000</div>
+      <p style="margin:14px 0 0;font-size:15.5px;line-height:1.55;color:#3B2E4A">Forward Deployed Engineers Salesforce has publicly committed to hire. EY launched dedicated FDE roles in April 2026.</p>
+    </div>
+    <div style="padding:30px;border-radius:22px;background:#0E0A14;color:#fff">
+      <div style="font-size:clamp(48px,5vw,68px);font-weight:800;letter-spacing:-.04em;line-height:1;color:#FF85B2">~95%</div>
+      <p style="margin:14px 0 0;font-size:15.5px;line-height:1.55;color:#E7E1DA">of enterprise GenAI pilots deliver no measurable financial return (MIT), because models are not wired into real data and workflows. That last mile is the FDE's job.</p>
+    </div>
+  </div>
+  <p style="margin:16px 0 0;font-size:12.5px;color:#6B5E74;line-height:1.55">Sources: Perspective AI analysis of 1,000 FDE job posts and Live Data Technologies via Paraform (2026); Christian &amp; Timbers, Jun 2026; MIT research cited by Gain America, 2026.</p>
+</section>
+
+<section data-screen-label="Two tracks" style="max-width:1240px;margin:0 auto;padding:96px 32px">
+  <div style="max-width:760px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">How the program runs</div>
+    <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Two tracks, run in parallel. <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">One deployment at the end.</span></h2>
+    <p style="margin:18px 0 0;font-size:17px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">Forward deployed work is never build first, talk later. You learn the engineering and the customer side together, on the same problem, every week.</p>
+    <div style="margin-top:28px">
+      <div style="display:flex;height:14px;border-radius:999px;overflow:hidden;gap:3px">
+        <div style="flex:60;background:#C7197A"></div><div style="flex:30;background:#1F3FCF"></div><div style="flex:10;background:#B8ADB8"></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-size:14px;color:#3B2E4A">
+        <span><b style="color:#C7197A">~60%</b> customer-facing</span><span><b style="color:#1F3FCF">~30%</b> deployment code</span><span><b style="color:#6B5E74">~10%</b> internal</span>
+      </div>
+      <div style="font-size:12.5px;color:#6B5E74;margin-top:6px">Typical FDE week, from industry analyses of 2026 job postings.</div>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:48px">
+    <div style="background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:20px">
+      <div style="display:flex;align-items:center;gap:12px"><span style="width:38px;height:38px;border-radius:12px;background:#1F3FCF;color:#fff;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:13px">A</span><div><div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74;font-weight:600">Technical track</div><div style="font-size:22px;font-weight:700;letter-spacing:-.01em">Build &amp; integrate</div></div></div>
+      <div style="display:grid;gap:0">
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">Agents with Claude Agent SDK, OpenAI Agents SDK &amp; LangGraph</div>
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">RAG, memory &amp; context engineering on customer data</div>
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">MCP servers into Salesforce, ServiceNow, SAP &amp; legacy APIs</div>
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">Eval harnesses, red-teaming &amp; regression suites</div>
+      </div>
+    </div>
+    <div style="background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:20px">
+      <div style="display:flex;align-items:center;gap:12px"><span style="width:38px;height:38px;border-radius:12px;background:#C7197A;color:#fff;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:13px">B</span><div><div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74;font-weight:600">Client-facing track</div><div style="font-size:22px;font-weight:700;letter-spacing:-.01em">Discover &amp; deliver</div></div></div>
+      <div style="display:grid;gap:0">
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">Sponsor, stakeholder &amp; process discovery</div>
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">Use-case scoring, value case &amp; cost model</div>
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">Guardrails, success metrics &amp; acceptance criteria</div>
+        <div style="padding:13px 0;border-top:1px solid #E7E1DA;font-size:15.5px;line-height:1.45">Staged rollout, hypercare &amp; 90-day value review</div>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:20px;border-radius:22px;padding:30px 32px;background:#0E0A14;color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;align-items:center">
+    <div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#D1A8FF">Where they meet</div>
+      <div style="font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:8px">Deployment practicum</div>
+    </div>
+    <p style="margin:0;font-size:16px;line-height:1.6;color:#E7E1DA;text-wrap:pretty">A live customer-style mission: discovery to a production agent system, integrated through MCP, evaluated, governed and adopted, with the evidence to prove it.</p>
+  </div>
+</section>
+
+<section id="platform-fde" data-screen-label="Platform FDE tracks" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+    <div style="max-width:720px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Platform FDE tracks</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Deploy AI agents on the platforms <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">enterprises already run.</span></h2>
+    </div>
+    <p style="margin:0;max-width:420px;font-size:16px;line-height:1.6;color:#3B2E4A">The same forward deployed method, built on Salesforce or ServiceNow. Pick the platform your target employers and clients use.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px;margin-top:44px">
+      <article style="background:#fff;border:1px solid #E7E1DA;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;min-width:0">
+        <div style="height:6px;background:linear-gradient(90deg,#6B1FB8,#C7197A)"></div>
+        <div style="padding:32px;display:flex;flex-direction:column;gap:18px;flex:1">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#C7197A">Salesforce · Agentforce 360</span>
+            <span style="font-size:13px;color:#6B5E74;font-weight:600">12 sections · 50 modules</span>
+          </div>
+          <h3 style="margin:0;font-size:clamp(26px,2.6vw,34px);line-height:1.08;letter-spacing:-.025em;font-weight:700">Salesforce Forward Deployed AI Engineer</h3>
+          <p style="margin:0;font-size:16px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">Deliver trusted Salesforce agentic solutions with Agentforce, Data 360, AIforce, MCP, evaluation, governance and customer adoption, ending in a squad residency.</p>
+          <div style="display:grid">
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#C7197A;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Agentforce 360 engineering</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Agent Builder · actions · Agent Script · Prompt Builder · Testing Center</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#C7197A;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Data 360 grounding</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Unified profiles · Zero Copy · retrievers · Data Library</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#C7197A;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">AIforce, MCP &amp; integrations</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Headless Toolkit · Slack · MuleSoft · Agent Fabric</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#C7197A;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Evaluation, trust &amp; governance</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Evals · red-teaming · Trust Layer · Guardian · Command Center</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#C7197A;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Forward deployed delivery</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Vision-lock · build · launch · value evidence · squad residency</div></div></div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px">
+            <a href="programs/salesforce-forward-deployed-ai-engineer-course.html#curriculum" style="display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;background:#C7197A;color:#fff;font-weight:600;font-size:15px" style-hover="color:#fff;filter:brightness(1.1)">View curriculum <span>→</span></a>
+            <a href="#brochure" data-home-enquiry="true" data-home-program="Salesforce Forward Deployed AI Engineer" style="display:inline-flex;align-items:center;padding:13px 20px;border-radius:999px;border:1.5px solid #0E0A14;color:#0E0A14;font-weight:600;font-size:15px" style-hover="background:#0E0A14;color:#fff">Brochure</a>
+          </div>
+        </div>
+      </article>
+      <article style="background:#fff;border:1px solid #E7E1DA;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;min-width:0">
+        <div style="height:6px;background:linear-gradient(90deg,#1F3FCF,#6B1FB8)"></div>
+        <div style="padding:32px;display:flex;flex-direction:column;gap:18px;flex:1">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#1F3FCF">ServiceNow · Now Assist &amp; AI Agents</span>
+            <span style="font-size:13px;color:#6B5E74;font-weight:600">12 sections · 48 modules</span>
+          </div>
+          <h3 style="margin:0;font-size:clamp(26px,2.6vw,34px);line-height:1.08;letter-spacing:-.025em;font-weight:700">ServiceNow Forward Deployed AI Engineer</h3>
+          <p style="margin:0;font-size:16px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">Deliver ServiceNow AI solutions with Now Assist, AI Agent Studio, MCP, Workflow Data Fabric, governance, evaluation and production launch. CSA and CAD aligned.</p>
+          <div style="display:grid">
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#1F3FCF;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Now Assist &amp; Skill Kit</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Skills · prompts · Now LLM · Now Assist Guardian</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#1F3FCF;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">AI Agent Studio &amp; Agent Fabric</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Agents · tools · orchestration · MCP · third-party agents</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#1F3FCF;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Data &amp; integrations</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Workflow Data Fabric · zero copy · IntegrationHub · APIs</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#1F3FCF;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Governance &amp; evaluation</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">AI Control Tower · evals · red-teaming · rollback</div></div></div>
+          <div style="display:grid;grid-template-columns:10px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E7E1DA"><i style="width:10px;height:10px;border-radius:3px;background:#1F3FCF;margin-top:6px"></i><div><div style="font-size:15.5px;font-weight:600">Forward deployed delivery</div><div style="font-size:14px;color:#6B5E74;margin-top:3px;line-height:1.45">Vision-lock · build · launch · value evidence · career support</div></div></div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px">
+            <a href="programs/servicenow-forward-deployed-ai-engineer-course.html#curriculum" style="display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;background:#1F3FCF;color:#fff;font-weight:600;font-size:15px" style-hover="color:#fff;filter:brightness(1.1)">View curriculum <span>→</span></a>
+            <a href="#brochure" data-home-enquiry="true" data-home-program="ServiceNow Forward Deployed AI Engineer" style="display:inline-flex;align-items:center;padding:13px 20px;border-radius:999px;border:1.5px solid #0E0A14;color:#0E0A14;font-weight:600;font-size:15px" style-hover="background:#0E0A14;color:#fff">Brochure</a>
+          </div>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section data-screen-label="Roles and salary" style="background:#fff;border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;margin-top:96px">
+  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+      <div style="max-width:680px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Market pay · 2026</div>
+        <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">What Forward Deployed Engineers earn.</h2>
+      </div>
+      <div style="display:flex;gap:6px;padding:4px;border-radius:999px;background:#F0EEE9">
+        <button sc-camel-on-click="{{ setIN }}" style="{{ tabIN }}">India</button>
+        <button sc-camel-on-click="{{ setGL }}" style="{{ tabGL }}">Global</button>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:44px">
+      <sc-for list="{{ bands }}" as="b" hint-placeholder-count="3">
+        <div style="border:1px solid #E7E1DA;border-radius:20px;padding:28px;background:#F7F2EC;display:flex;flex-direction:column;gap:10px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">{{ b.label }}</div>
+          <div style="font-size:clamp(30px,3vw,40px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.05">{{ b.range }}</div>
+          <div style="font-size:14.5px;line-height:1.5;color:#3B2E4A">{{ b.note }}</div>
+        </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:10px">
+      <span style="font-size:14px;font-weight:600;color:#3B2E4A;margin-right:6px">Titles you will see on job posts</span>
+      <span style="padding:8px 14px;border-radius:999px;border:1px solid #E7E1DA;font-size:14px">Forward Deployed Engineer</span>
+      <span style="padding:8px 14px;border-radius:999px;border:1px solid #E7E1DA;font-size:14px">Forward Deployed AI Engineer</span>
+      <span style="padding:8px 14px;border-radius:999px;border:1px solid #E7E1DA;font-size:14px">Applied AI Engineer</span>
+      <span style="padding:8px 14px;border-radius:999px;border:1px solid #E7E1DA;font-size:14px">Deployment Solutions Engineer</span>
+      <span style="padding:8px 14px;border-radius:999px;border:1px solid #E7E1DA;font-size:14px">Salesforce FDE</span>
+      <span style="padding:8px 14px;border-radius:999px;border:1px solid #E7E1DA;font-size:14px">ServiceNow FDE</span>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Placement" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:48px;align-items:start">
+    <div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Placement support</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Career support, <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">built into the program.</span></h2>
+      <p style="margin:18px 0 0;font-size:17px;line-height:1.6;color:#3B2E4A;max-width:480px;text-wrap:pretty">Career preparation runs alongside the curriculum, backed by a network of 1,000+ hiring partners.</p>
+      <a href="placement.html" style="display:inline-flex;margin-top:26px;font-weight:600;font-size:15px">How placement works →</a>
+    </div>
+    <div style="display:grid;gap:0;border-top:1px solid #E7E1DA">
+      <div style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #E7E1DA"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#C7197A;padding-top:3px">01</span><div><div style="font-size:18px;font-weight:700">Resume rewrite</div><div style="font-size:15px;color:#3B2E4A;margin-top:4px;line-height:1.5">Rebuilt around the role you are targeting and the projects you shipped.</div></div></div>
+      <div style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #E7E1DA"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#C7197A;padding-top:3px">02</span><div><div style="font-size:18px;font-weight:700">GitHub portfolio &amp; LinkedIn</div><div style="font-size:15px;color:#3B2E4A;margin-top:4px;line-height:1.5">Your capstone and labs published and reviewed, with an optimised profile.</div></div></div>
+      <div style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #E7E1DA"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#C7197A;padding-top:3px">03</span><div><div style="font-size:18px;font-weight:700">Mock interviews</div><div style="font-size:15px;color:#3B2E4A;margin-top:4px;line-height:1.5">Technical and client-facing rounds with mentor feedback.</div></div></div>
+      <div style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #E7E1DA"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#C7197A;padding-top:3px">04</span><div><div style="font-size:18px;font-weight:700">Recruiter introductions</div><div style="font-size:15px;color:#3B2E4A;margin-top:4px;line-height:1.5">Role-fit introductions to hiring partners where available.</div></div></div>
+      <p style="margin:16px 0 0;font-size:13px;color:#6B5E74;line-height:1.55">Employment is not guaranteed; outcomes depend on the learner, employer decisions, experience, location, role fit and market conditions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="apply" data-screen-label="Admission" style="max-width:1240px;margin:0 auto;padding:96px 32px">
+  <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Admission process</div>
+  <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;max-width:760px;text-wrap:balance">Four steps from application to <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">day one.</span></h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:48px">
+    <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+      <div style="position:relative;padding:28px 24px 26px;border-radius:18px;background:#fff;border:1px solid #E7E1DA">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#C7197A">{{ s.n }}</div>
+        <div style="font-size:20px;font-weight:700;margin-top:18px;letter-spacing:-.01em">{{ s.t }}</div>
+        <p style="margin:10px 0 0;font-size:15px;line-height:1.55;color:#3B2E4A">{{ s.d }}</p>
+      </div>
+    </sc-for>
+  </div>
+  <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+    <a href="contact.html" data-home-enquiry="true" style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;font-weight:600" style-hover="color:#fff;filter:brightness(1.08)">Start your application <span>→</span></a>
+    <span style="font-size:14px;color:#6B5E74">Or call +91 9963471616 · Mon–Sun, 7 AM–9 PM</span>
+  </div>
+</section>
+
+<section data-screen-label="All programs" style="background:#F0EEE9;border-top:1px solid #E7E1DA">
+  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+      <div style="max-width:640px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Not the right fit?</div>
+        <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700">36 programs across four families.</h2>
+      </div>
+      <a href="programs.html" style="font-weight:600;font-size:15px">View all programs →</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:44px">
+      <sc-for list="{{ families }}" as="f" hint-placeholder-count="4">
+        <div style="background:#fff;border-radius:18px;padding:26px;border:1px solid #E7E1DA">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+            <div style="font-size:19px;font-weight:700">{{ f.name }}</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#6B5E74">{{ f.count }}</div>
+          </div>
+          <div style="height:3px;border-radius:2px;margin:14px 0 8px;background:{{ f.color }}"></div>
+          <div style="display:grid">
+            <sc-for list="{{ f.items }}" as="p" hint-placeholder-count="5">
+              <a href="{{ p.href }}" style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #F0EEE9;font-size:14.5px;color:#0E0A14;line-height:1.35" style-hover="color:#6B1FB8">{{ p.name }}<span style="color:#B8ADB8">→</span></a>
+            </sc-for>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Testimonials" style="background:#0E0A14;color:#fff">
+  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#D1A8FF">Hiring partners</div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:14px">
+      <h2 style="margin:0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;max-width:720px;text-wrap:balance">What the teams hiring our graduates <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">say.</span></h2>
+      <div style="display:flex;gap:28px;flex-wrap:wrap">
+        <div><div style="font-size:30px;font-weight:700;letter-spacing:-.02em">1,000+</div><div style="font-size:13px;color:#B8ADB8">hiring partners</div></div>
+        <div><div style="font-size:30px;font-weight:700;letter-spacing:-.02em">4.8<span style="font-size:17px;color:#B8ADB8">/5</span></div><div style="font-size:13px;color:#B8ADB8">avg class rating</div></div>
+      </div>
+    </div>
+
+    <sc-if value="{{ quotesReady }}" hint-placeholder-val="{{ false }}">
+    <figure style="margin:44px 0 0;display:flex;flex-wrap:wrap;border-radius:24px;overflow:hidden;background:#1A1422;border:1px solid #2C2236">
+      <div style="position:relative;flex:1 1 300px;min-height:340px;background:#2C2236">
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1F3FCF,#6B1FB8 55%,#C7197A);display:grid;place-items:center;font-size:64px;font-weight:700;color:rgba(255,255,255,.9)">{{ feat.ini }}</div>
+        <div role="img" aria-label="{{ feat.name }}" style="position:absolute;inset:0;background-image:{{ feat.bgImg }};background-size:cover;background-position:center"></div>
+        <div style="position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:12px;background:#fff">
+          <span style="width:26px;height:26px;background-image:url({{ feat.logo }});background-size:contain;background-repeat:no-repeat;background-position:center"></span>
+          <span style="font-size:14px;font-weight:700;color:#0E0A14">{{ feat.co }}</span>
+        </div>
+      </div>
+      <div style="padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:26px;flex:2 1 420px;min-width:0">
+        <div style="font-family:'Instrument Serif',serif;font-size:72px;line-height:.6;color:#C7197A;height:30px">“</div>
+        <blockquote style="margin:0;font-family:'Instrument Serif',serif;font-size:clamp(26px,2.8vw,38px);line-height:1.22;letter-spacing:-.01em;text-wrap:pretty">{{ feat.text }}</blockquote>
+        <figcaption style="margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+          <div>
+            <div style="font-size:17px;font-weight:700">{{ feat.name }}</div>
+            <div style="font-size:14px;color:#B8ADB8;margin-top:2px">{{ feat.role }}, {{ feat.co }}</div>
+          </div>
+          <div style="display:flex;gap:8px">
+            <button sc-camel-on-click="{{ prevQuote }}" aria-label="Previous" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #2C2236;background:transparent;color:#fff;font:inherit;font-size:18px;cursor:pointer">←</button>
+            <button sc-camel-on-click="{{ nextQuote }}" aria-label="Next" style="width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0E0A14;font:inherit;font-size:18px;cursor:pointer">→</button>
+          </div>
+        </figcaption>
+      </div>
+    </figure>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:12px">
+      <sc-for list="{{ quoteCards }}" as="q" hint-placeholder-count="0">
+        <button sc-camel-on-click="{{ q.select }}" style="display:flex;flex-direction:column;gap:16px;padding:22px;border-radius:18px;background:{{ q.bg }};border:1.5px solid {{ q.border }};color:#fff;font:inherit;text-align:left;cursor:pointer">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+            <span style="display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border-radius:9px;background:#fff">
+              <span style="width:20px;height:20px;background-image:url({{ q.logo }});background-size:contain;background-repeat:no-repeat;background-position:center"></span>
+              <span style="font-size:12.5px;font-weight:700;color:#0E0A14">{{ q.co }}</span>
+            </span>
+            <span style="color:#FF85B2;font-size:13px;letter-spacing:1px">★★★★★</span>
+          </div>
+          <div style="font-size:15px;line-height:1.55;color:#E7E1DA;text-wrap:pretty">“{{ q.short }}”</div>
+          <div style="margin-top:auto;display:flex;align-items:center;gap:12px">
+            <span role="img" aria-label="{{ q.name }}" style="width:42px;height:42px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff;background-color:#6B1FB8;background-image:{{ q.bgImg }};background-size:cover;background-position:center">{{ q.iniSmall }}</span>
+            <div style="min-width:0">
+              <div style="font-size:14.5px;font-weight:600">{{ q.name }}</div>
+              <div style="font-size:12.5px;color:#B8ADB8">{{ q.role }}</div>
+            </div>
+          </div>
+        </button>
+      </sc-for>
+    </div>
+    </sc-if>
+
+    <div style="margin-top:96px;padding-top:56px;border-top:1px solid #2C2236;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+      <div style="max-width:680px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#D1A8FF">Alumni</div>
+        <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">A few of our <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">100,000+</span> alumni.</h2>
+      </div>
+      <a href="alumni.html" style="color:#D1A8FF;font-weight:600;font-size:15px">View all alumni →</a>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:32px">
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <sc-for list="{{ alumTracks }}" as="t" hint-placeholder-count="6">
+          <button sc-camel-on-click="{{ t.select }}" style="display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;border:1.5px solid {{ t.border }};background:{{ t.bg }};color:{{ t.fg }};font:inherit;font-size:14px;font-weight:600;cursor:pointer">{{ t.label }}</button>
+        </sc-for>
+      </div>
+    </div>
+
+    <sc-if value="{{ quotesReady }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:22px;align-items:flex-start">
+      <article style="flex:1 1 340px;min-width:0;max-width:100%;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:#1A1422;border:1px solid #2C2236">
+        <div style="position:relative;aspect-ratio:4/4.2;background-color:#2C2236;background-image:url({{ spot.photo }});background-size:auto 128%;background-position:center top;background-repeat:no-repeat">
+          <div style="position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(14,10,20,.72);backdrop-filter:blur(8px);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase"><i style="width:7px;height:7px;border-radius:50%;background:#FF85B2"></i>Alumni spotlight</div>
+          <a href="{{ spot.url }}" target="_blank" rel="noopener" aria-label="{{ spot.name }} on LinkedIn" style="position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:9px;background:#0A66C2;color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;font-family:Arial,sans-serif" style-hover="color:#fff;filter:brightness(1.15)">in</a>
+        </div>
+        <div style="padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1">
+          <div style="font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.15">{{ spot.name }}</div>
+          <div style="font-size:15px;color:#E7E1DA">{{ spot.roleLine }}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+            <sc-if value="{{ spot.hasCo }}" hint-placeholder-val="{{ false }}">
+              <span style="display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:10px;background:#fff">
+                <sc-if value="{{ spot.hasLogo }}" hint-placeholder-val="{{ false }}"><span style="width:22px;height:22px;background-image:url({{ spot.logo }});background-size:contain;background-repeat:no-repeat;background-position:center"></span></sc-if>
+                <sc-if value="{{ spot.noLogo }}" hint-placeholder-val="{{ false }}"><span style="width:22px;height:22px;border-radius:6px;background:#F0EEE9;display:grid;place-items:center;font-size:10px;font-weight:800;color:#3B2E4A">{{ spot.ci }}</span></sc-if>
+                <span style="font-size:13.5px;font-weight:700;color:#0E0A14">{{ spot.co }}</span>
+              </span>
+            </sc-if>
+            <sc-if value="{{ spot.hasProg }}" hint-placeholder-val="{{ false }}">
+              <a href="{{ spot.progHref }}" style="display:inline-flex;align-items:center;padding:7px 12px;border-radius:10px;border:1px solid #3B2E4A;font-size:13px;font-weight:600;color:#D1A8FF" style-hover="color:#FF85B2;border-color:#FF85B2">{{ spot.prog }} →</a>
+            </sc-if>
+          </div>
+          <div style="margin-top:8px;padding-top:16px;border-top:1px solid #2C2236;display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <div style="flex:1;height:3px;border-radius:2px;background:#2C2236;overflow:hidden"><div style="height:100%;width:{{ spotPct }};background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A)"></div></div>
+            <div style="display:flex;gap:6px">
+              <button sc-camel-on-click="{{ spotPrev }}" aria-label="Previous alumnus" style="width:38px;height:38px;border-radius:50%;border:1.5px solid #3B2E4A;background:transparent;color:#fff;font:inherit;font-size:16px;cursor:pointer">←</button>
+              <button sc-camel-on-click="{{ spotNext }}" aria-label="Next alumnus" style="width:38px;height:38px;border-radius:50%;border:0;background:#fff;color:#0E0A14;font:inherit;font-size:16px;cursor:pointer">→</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div style="flex:999 1 480px;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px;align-content:start">
+        <sc-for list="{{ alumni }}" as="a" hint-placeholder-count="0">
+          <button sc-camel-on-click="{{ a.select }}" style="position:relative;aspect-ratio:4/5;padding:0;border-radius:16px;overflow:hidden;border:2px solid {{ a.ring }};background-color:#2C2236;background-image:url({{ a.photo }});background-size:auto 128%;background-position:center top;background-repeat:no-repeat;cursor:pointer;font:inherit;color:#fff;text-align:left;opacity:{{ a.op }}">
+            <span style="position:absolute;inset:auto 0 0 0;padding:34px 10px 10px;background:linear-gradient(180deg,rgba(14,10,20,0),rgba(14,10,20,.9) 60%)">
+              <span style="display:block;font-size:13.5px;font-weight:700;line-height:1.25">{{ a.name }}</span>
+              <span style="display:block;font-size:11.5px;color:#FF85B2;font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ a.coLine }}</span>
+            </span>
+          </button>
+        </sc-for>
+      </div>
+    </div>
+    </sc-if>
+    <sc-if value="{{ hasMoreAlumni }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;justify-content:center;margin-top:22px">
+        <button sc-camel-on-click="{{ toggleAlumni }}" style="padding:13px 24px;border-radius:999px;border:1.5px solid #6B1FB8;background:transparent;color:#fff;font:inherit;font-weight:600;font-size:15px;cursor:pointer">{{ alumniBtn }}</button>
+      </div>
+    </sc-if>
+  </div>
+</section>
+
+<section data-screen-label="Events" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+    <div style="max-width:700px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Events</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Summits, hackathons and <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">full rooms.</span></h2>
+    </div>
+    <p style="margin:0;max-width:420px;font-size:16px;line-height:1.6;color:#3B2E4A">Learners meet industry leaders, build under pressure and present their work at events on campus in Gachibowli.</p>
+  </div>
+
+  <article style="margin-top:40px;display:flex;flex-wrap:wrap;border-radius:24px;overflow:hidden;background:#0E0A14;color:#fff">
+    <div style="flex:3 1 420px;min-width:0;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;min-height:380px">
+      <div style="grid-row:span 2;background-image:url(&quot;/dev-home/images/campus/summit-1.webp&quot;);background-size:cover;background-position:center;background-color:#E7E1DA"></div>
+      <div style="background-image:url(&quot;/dev-home/images/campus/summit-2.webp&quot;);background-size:cover;background-position:center;background-color:#E7E1DA"></div>
+      <div style="background-image:url(&quot;/dev-home/images/campus/summit-3.webp&quot;);background-size:cover;background-position:center 30%;background-color:#E7E1DA"></div>
+    </div>
+    <div style="flex:2 1 300px;min-width:0;padding:clamp(26px,3.5vw,40px);display:flex;flex-direction:column;gap:16px">
+      <span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#D7F25B;color:#0E0A14;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase">Summit</span>
+      <h3 style="margin:0;font-size:clamp(26px,2.6vw,36px);line-height:1.08;letter-spacing:-.02em;font-weight:700">AI Education Summit</h3>
+      <p style="margin:0;font-size:15.5px;line-height:1.6;color:#E7E1DA">"Send a team. Build for impact." Industry leaders, educators and learners on stage at Arenesha AI Hub, with humanoid and quadruped robots on the floor.</p>
+      <div style="display:grid;gap:0;margin-top:auto;border-top:1px solid #2C2236">
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #2C2236;font-size:14.5px"><span style="color:#B8ADB8">Date</span><span style="font-weight:600">Friday, 2 October 2026</span></div>
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #2C2236;font-size:14.5px"><span style="color:#B8ADB8">Venue</span><span style="font-weight:600;text-align:right">Arenesha AI Hub, Gachibowli</span></div>
+      </div>
+    </div>
+  </article>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:16px">
+    <article style="border-radius:22px;overflow:hidden;background:#fff;border:1px solid #E7E1DA">
+      <div style="position:relative;aspect-ratio:16/9;background-image:url(&quot;/dev-home/images/campus/w09.webp&quot;);background-size:cover;background-position:center 62%;background-color:#E7E1DA"><span style="position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.94);font-size:13px;font-weight:700;color:#0E0A14">KitHack Hackathon 2026</span></div>
+      <div style="padding:22px 24px">
+        <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#C7197A;font-weight:700">Hackathon</div>
+        <div style="font-size:20px;font-weight:700;margin-top:8px;letter-spacing:-.01em">KitHack Hackathon 2026</div>
+        <p style="margin:8px 0 0;font-size:15px;line-height:1.55;color:#3B2E4A">Student teams building and presenting working solutions, hosted on campus.</p>
+      </div>
+    </article>
+    <article style="border-radius:22px;overflow:hidden;background:#fff;border:1px solid #E7E1DA">
+      <div style="position:relative;aspect-ratio:16/9;background-image:url(&quot;/dev-home/images/campus/w15.webp&quot;);background-size:cover;background-position:center 70%;background-color:#E7E1DA"><span style="position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.94);font-size:13px;font-weight:700;color:#0E0A14">Career session</span></div>
+      <div style="padding:22px 24px">
+        <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#1F3FCF;font-weight:700">Community</div>
+        <div style="font-size:20px;font-weight:700;margin-top:8px;letter-spacing:-.01em">Student career sessions</div>
+        <p style="margin:8px 0 0;font-size:15px;line-height:1.55;color:#3B2E4A">Packed-house sessions where mentors and hiring leaders talk through roles, skills and what employers expect.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section data-screen-label="Campus" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+    <div style="max-width:700px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Campus · Hyderabad</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Learn where <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">Hyderabad's tech</span> works.</h2>
+    </div>
+    <a href="contact.html" style="display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:15px" style-hover="background:#6B1FB8;color:#fff">Book a campus visit →</a>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(calc((100% - 36px) / 4), (860px - 100%) * 999, calc((100% - 12px) / 2)),1fr));grid-auto-rows:220px;gap:12px;margin-top:40px">
+    <div style="position:relative;grid-row:span 2;border-radius:22px;overflow:hidden;background-image:url(&quot;/dev-home/images/campus/building.webp&quot;);background-size:cover;background-position:center 40%;background-color:#E7E1DA">
+      <div style="position:absolute;inset:auto 0 0 0;padding:60px 20px 20px;background:linear-gradient(180deg,rgba(14,10,20,0),rgba(14,10,20,.85));color:#fff">
+        <div style="font-size:19px;font-weight:700">MEENAKSHI TECH PARK</div>
+        <div style="font-size:13.5px;color:#E7E1DA;margin-top:4px;line-height:1.45">11th Floor, B-Block, Gachibowli, Hyderabad 500032</div>
+      </div>
+    </div>
+    <div style="position:relative;grid-row:span 2;border-radius:22px;overflow:hidden;background-image:url(&quot;/dev-home/images/campus/cd.webp&quot;);background-size:cover;background-position:center;background-color:#E7E1DA"><span style="position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.94);font-size:13px;font-weight:700;color:#0E0A14">Project labs</span></div>
+    <div style="position:relative;border-radius:22px;overflow:hidden;background-image:url(&quot;/dev-home/images/campus/cb.webp&quot;);background-size:cover;background-position:center;background-color:#E7E1DA"><span style="position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.94);font-size:13px;font-weight:700;color:#0E0A14">Classrooms</span></div>
+    <div style="position:relative;border-radius:22px;overflow:hidden;background-image:url(&quot;/dev-home/images/campus/cc.webp&quot;);background-size:cover;background-position:center;background-color:#E7E1DA"><span style="position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.94);font-size:13px;font-weight:700;color:#0E0A14">Learner lounge</span></div>
+    <div style="position:relative;border-radius:22px;overflow:hidden;background-image:url(&quot;/dev-home/images/campus/counselling.webp&quot;);background-size:cover;background-position:center 60%;background-color:#E7E1DA"><span style="position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.94);font-size:13px;font-weight:700;color:#0E0A14">Counselling rooms</span></div>
+    <div style="border-radius:22px;padding:22px;background:#fff;border:1px solid #E7E1DA;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0">
+      <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#6B5E74;font-weight:600">Visit us</div>
+      <div style="font-size:18px;font-weight:700;line-height:1.35">Mon–Sun · 7 AM–9 PM<br><span style="font-size:14.5px;font-weight:500;color:#3B2E4A">Please confirm your visit first</span></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a href="tel:+919963471616" style="display:inline-flex;align-items:center;padding:10px 14px;line-height:1;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:13.5px" style-hover="background:#6B1FB8;color:#fff">Call</a>
+        <a href="https://maps.google.com/?q=Meenakshi+Tech+Park+Gachibowli+Hyderabad" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;padding:10px 14px;line-height:1;border-radius:999px;border:1.5px solid #0E0A14;color:#0E0A14;font-weight:600;font-size:13.5px" style-hover="background:#0E0A14;color:#fff">Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="In the media" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="max-width:760px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:#6B1FB8">Edify in the media</div>
+    <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Covered by the press <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">since 2017.</span></h2>
+    <p style="margin:16px 0 0;font-size:17px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">Edify is part of the education division of Arenesha AI Hub.</p>
+  </div>
+
+  <div style="margin-top:40px;border-radius:28px;background:#0E0A14;color:#fff;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;align-items:stretch">
+    <div style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px;min-height:340px">
+      <div role="img" aria-label="Learners at the Edify campus, Gachibowli" style="position:relative;border-radius:16px;overflow:hidden;background:#1B1424 url(&quot;/dev-home/images/campus/w11a.webp&quot;) center/cover no-repeat">
+        <span style="position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:6px 10px;border-radius:8px;background:#fff;color:#0E0A14;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px">Gachibowli campus</span>
+      </div>
+      <div style="display:grid;grid-template-rows:auto minmax(0,1fr);gap:12px">
+        <div style="position:relative;border-radius:16px;overflow:hidden;aspect-ratio:848/480;background:#1B1424 url(&quot;/dev-home/images/media/tv5-summit-frame.png&quot;) center/cover no-repeat">
+          <span style="position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:6px 10px;border-radius:8px;background:#fff;color:#0E0A14;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px">TV5 News</span>
+        </div>
+        <div style="border-radius:16px;padding:18px;background:linear-gradient(135deg,#1F3FCF,#6B1FB8 55%,#C7197A);display:flex;flex-direction:column;justify-content:flex-end;gap:6px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#fff">Gachibowli · 2 Oct 2026</span>
+          <span style="font-size:17px;font-weight:700;line-height:1.3">Unitree G1 humanoid, student robot projects and a hackathon</span>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#CFC4DA">Featured · October 2026</div>
+      <h3 style="margin:0;font-size:clamp(26px,2.6vw,36px);line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wrap:balance">Arenesha AI Hub's AI Education Summit 2026</h3>
+      <p style="margin:0;font-size:16px;line-height:1.6;color:#E7E1DA;text-wrap:pretty">Telugu and English outlets, TV and print covered the summit at our Gachibowli campus, along with the hands-on AI training run through RoboEdify.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:auto">
+        <a href="https://www.123telugu.com/telugu/news/arenesha-ai-hub-hosts-ai-education-summit-2026-in-hyderabad-ng.html" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);color:#fff" style-hover="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff"><span style="font-size:15.5px;font-weight:700;letter-spacing:-.01em">123telugu ↗</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#CFC4DA">Telugu · 5 Oct</span></a>
+        <a href="https://www.bigtvlive.com/science-technology/humanoid-robot-grab-the-attention-in-ai-education-summit-2026-in-gachibowli-know-details.html" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);color:#fff" style-hover="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff"><span style="font-size:15.5px;font-weight:700;letter-spacing:-.01em">BigTV Live ↗</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#CFC4DA">Telugu · 5 Oct</span></a>
+        <a href="https://telugu.asianetnews.com/gallery/jobs/career-guidance/hyderabad-ai-education-summit-2026-unitree-g1-humanoid-robot-steals-the-show-t060214" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);color:#fff" style-hover="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff"><span style="font-size:15.5px;font-weight:700;letter-spacing:-.01em">Asianet News ↗</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#CFC4DA">Telugu · 6 Oct</span></a>
+        <a href="https://www.teluguvox.com/lifestyle/12839-arenesha-ai-hub-hosts-ai-education-summit-2026-hyderabad-humanoid-robot.html" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);color:#fff" style-hover="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff"><span style="font-size:15.5px;font-weight:700;letter-spacing:-.01em">TeluguVox ↗</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#CFC4DA">English · 6 Oct</span></a>
+        <a href="https://prime9news.com/latest-news/ai-summit-humanoid-robot-gachibowli" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);color:#fff" style-hover="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff"><span style="font-size:15.5px;font-weight:700;letter-spacing:-.01em">Prime9 News ↗</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#CFC4DA">Telugu · 2 Oct</span></a>
+        <a href="https://www.dailymotion.com/video/xbgpehu" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);color:#fff" style-hover="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff"><span style="font-size:15.5px;font-weight:700;letter-spacing:-.01em">ETV Bharat ↗</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#CFC4DA">Video</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:48px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:#6B5E74;margin-bottom:8px">Earlier coverage</div>
+    <a href="https://www.business-standard.com/article/news-ani/andhra-it-minister-inaugurates-16-companies-in-amravati-118011700474_1.html" target="_blank" rel="noopener" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:6px 24px;align-items:baseline;padding:20px 4px;border-top:1px solid #E7E1DA;color:#0E0A14" style-hover="color:#6B1FB8;background:#fff">
+      <span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Instrument Serif',serif;font-size:24px;line-height:1.1">Business Standard</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">17 Jan 2018 · ANI report</span></span>
+      <span style="grid-column:span 2;font-size:17px;font-weight:600;line-height:1.45;text-wrap:pretty">Andhra IT minister inaugurates 16 companies in Amravati <span style="color:#6B1FB8">↗</span></span>
+    </a>
+    <a href="https://yourstory.com/2018/07/passion-vs-pay-organisation-building-lessons" target="_blank" rel="noopener" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:6px 24px;align-items:baseline;padding:20px 4px;border-top:1px solid #E7E1DA;color:#0E0A14" style-hover="color:#6B1FB8;background:#fff">
+      <span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Instrument Serif',serif;font-size:24px;line-height:1.1">YourStory</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">31 Jul 2018 · Opinion</span></span>
+      <span style="grid-column:span 2;font-size:17px;font-weight:600;line-height:1.45;text-wrap:pretty">Passion vs pay: important lessons for organisation building <span style="color:#6B1FB8">↗</span></span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=U_TeK_D0tgc" target="_blank" rel="noopener" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:6px 24px;align-items:baseline;padding:20px 4px;border-top:1px solid #E7E1DA;color:#0E0A14" style-hover="color:#6B1FB8;background:#fff">
+      <span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Instrument Serif',serif;font-size:24px;line-height:1.1">TV5 News</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">17 May 2018 · Video</span></span>
+      <span style="grid-column:span 2;font-size:17px;font-weight:600;line-height:1.45;text-wrap:pretty">Edify offers jobs to unemployed graduates in Hyderabad <span style="color:#6B1FB8">↗</span></span>
+    </a>
+    <a href="https://startupsuccessstories.in/this-hyderabad-based-start-up-addresses-the-concept-of-a-secure-job-in-the-fast-flipping-field-of-technology/" target="_blank" rel="noopener" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:6px 24px;align-items:baseline;padding:20px 4px;border-top:1px solid #E7E1DA;color:#0E0A14" style-hover="color:#6B1FB8;background:#fff">
+      <span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Instrument Serif',serif;font-size:24px;line-height:1.1">Startup Success Stories</span><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">4 Oct 2017 · CEO interview</span></span>
+      <span style="grid-column:span 2;font-size:17px;font-weight:600;line-height:1.45;text-wrap:pretty">This Hyderabad Based Start-up Addresses the Concept of a Secure Job in the Fast Flipping Field of Technology <span style="color:#6B1FB8">↗</span></span>
+    </a>
+    <div style="border-top:1px solid #E7E1DA"></div>
+  </div>
+</section>
+
+<section data-screen-label="FAQ" style="max-width:900px;margin:0 auto;padding:96px 32px 0">
+  <div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap">
+      <div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Frequently asked</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Questions learners ask first.</h2>
+      </div>
+      <a href="contact.html" style="display:inline-flex;font-weight:600;font-size:15px">Talk to an advisor →</a>
+    </div>
+    <div style="display:grid;border-top:1px solid #E7E1DA;margin-top:40px">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
+        <div style="border-bottom:1px solid #E7E1DA">
+          <button sc-camel-on-click="{{ f.toggle }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;background:none;border:0;cursor:pointer;font:inherit;font-size:18px;font-weight:600;color:#0E0A14;text-align:left"><span style="flex:1;min-width:0">{{ f.q }}</span><span style="font-size:22px;color:#6B1FB8;flex-shrink:0">{{ f.icon }}</span></button>
+          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+            <p style="margin:0 0 22px;font-size:15.5px;line-height:1.65;color:#3B2E4A;max-width:640px;text-wrap:pretty">{{ f.a }}</p>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="brochure" data-screen-label="Brochure" style="max-width:1240px;margin:0 auto;padding:96px 32px 48px">
+  <div style="border-radius:28px;padding:clamp(32px,5vw,64px);background:linear-gradient(120deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px;align-items:center">
+    <div>
+      <h2 style="margin:0;font-size:clamp(30px,3.4vw,48px);line-height:1.04;letter-spacing:-.028em;font-weight:700">Get the full program brochure.</h2>
+      <p style="margin:14px 0 0;font-size:17px;line-height:1.55;color:#fff;max-width:480px">Curriculum, projects, schedule, fees and career support for the Forward Deployed AI Engineer program.</p>
+    </div>
+    <form aria-label="Request FDE brochure" sc-camel-on-submit="{{ submit }}" style="display:grid;gap:10px">
+      <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+        <div style="padding:22px;border-radius:16px;background:rgba(255,255,255,.14);font-size:17px;font-weight:600">Your brochure request is saved. Our admissions team will follow up. Reference: {{ reference }}</div>
+      </sc-if>
+      <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+          <input name="name" aria-label="Full name" autocomplete="name" maxlength="120" required="required" placeholder="Full name" style="padding:15px 16px;border-radius:12px;border:0;font:inherit;font-size:15px;color:#0E0A14">
+          <select name="phoneCountryCode" aria-label="Country code" style="padding:12px;border-radius:12px;border:0;font:inherit"><option value="+91">India +91</option><option value="+1">US / Canada +1</option><option value="+44">UK +44</option><option value="+61">Australia +61</option><option value="+65">Singapore +65</option><option value="+971">UAE +971</option></select><input name="phone" aria-label="Phone / WhatsApp" autocomplete="tel-national" maxlength="20" required="required" type="tel" placeholder="Phone / WhatsApp" style="padding:15px 16px;border-radius:12px;border:0;font:inherit;font-size:15px;color:#0E0A14">
+        </div>
+        <input name="email" aria-label="Email" autocomplete="email" maxlength="254" required="required" type="email" placeholder="Email" style="padding:15px 16px;border-radius:12px;border:0;font:inherit;font-size:15px;color:#0E0A14">
+        <input name="website" type="hidden"><sc-if value="{{ hasError }}"><p role="alert" style="padding:12px;background:#fff;color:#9b123b;border-radius:10px">{{ error }}</p></sc-if><button type="submit" sc-camel-disabled="{{ busy }}" style="padding:16px;border-radius:12px;border:0;background:#0E0A14;color:#fff;font:inherit;font-weight:600;font-size:16px;cursor:pointer">{{ submitLabel }}</button>
+      </sc-if>
+    </form>
+  </div>
+</section>
+
+<section data-screen-label="Contact" style="max-width:1240px;margin:0 auto;padding:48px 32px 96px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px">
+    <div style="padding:30px;border-radius:20px;background:#fff;border:1px solid #E7E1DA">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Flagship campus · Hyderabad</div>
+      <div style="font-size:20px;font-weight:700;margin-top:12px;line-height:1.35">11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad 500032</div>
+      <div style="font-size:15px;color:#3B2E4A;margin-top:10px">Mon–Sun · 7 AM–9 PM · please confirm your visit first</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
+        <a href="tel:+919963471616" style="padding:11px 18px;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:14px" style-hover="background:#6B1FB8;color:#fff">Call +91 9963471616</a>
+        <a href="https://wa.me/919515175554" style="padding:11px 18px;border-radius:999px;border:1.5px solid #0E0A14;color:#0E0A14;font-weight:600;font-size:14px" style-hover="background:#0E0A14;color:#fff">WhatsApp</a>
+      </div>
+    </div>
+    <div style="padding:30px;border-radius:20px;background:#fff;border:1px solid #E7E1DA">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Live online · Global</div>
+      <div style="font-size:20px;font-weight:700;margin-top:12px;line-height:1.35">Weekend and evening classes on IST and PST</div>
+      <div style="font-size:15px;color:#3B2E4A;margin-top:10px;line-height:1.55">Online classes ship the same production projects as the on-campus track. US desk +1 256 388 7766.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
+        <a href="contact.html" data-home-enquiry="true" style="padding:11px 18px;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:14px" style-hover="background:#6B1FB8;color:#fff">Book an advisor call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Million CTA" style="max-width:1240px;margin:0 auto;padding:24px 32px 72px">
+  <div style="border-radius:28px;padding:clamp(32px,5vw,64px);background:linear-gradient(110deg,#1F3FCF,#6B1FB8 50%,#D14B8F);color:#fff;display:flex;flex-wrap:wrap;gap:32px 56px;align-items:center;justify-content:space-between">
+    <h2 style="flex:1 1 460px;min-width:0;margin:0;font-size:clamp(34px,4.2vw,60px);line-height:1.02;letter-spacing:-.035em;font-weight:800;text-wrap:balance">One million <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em">AI-native</span> professionals by 2027. Let's put you in that number.</h2>
+    <div style="flex:1 1 340px;min-width:0;max-width:520px">
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#fff;text-wrap:pretty">Book a 20-minute advisor call. We'll map your current role to the right program, talk honestly about timelines, and walk you through a real class's project.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
+        <a href="contact.html" data-home-enquiry="true" style="display:inline-flex;align-items:center;gap:8px;padding:16px 24px;border-radius:14px;background:#fff;color:#0E0A14;font-weight:700;font-size:16px" style-hover="color:#0E0A14;background:#F7F2EC">Book an advisor call →</a>
+        <a href="#brochure" style="display:inline-flex;align-items:center;padding:16px 24px;border-radius:14px;border:1.5px solid rgba(255,255,255,.55);color:#fff;font-weight:700;font-size:16px" style-hover="color:#fff;border-color:#fff;background:rgba(255,255,255,.1)">Download brochure</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main><footer data-screen-label="Footer" style="background:#0E0A14;color:#fff">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,72px) clamp(20px,4vw,32px) 0">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px;padding-bottom:48px;border-bottom:1px solid #2C2236">
+      <div style="max-width:620px">
+        <div style="font-size:clamp(30px,3.4vw,48px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Learn AI. Deploy Agents. <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;background:linear-gradient(90deg,#8FA3FF,#D1A8FF 50%,#FF85B2);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">Own Outcomes.</span></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a href="contact.html" style="padding:14px 22px;border-radius:999px;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;font-weight:600;font-size:15px" style-hover="color:#fff;filter:brightness(1.1)">Book a counselling call</a>
+        <a href="https://wa.me/919515175554" target="_blank" rel="noopener" style="padding:14px 22px;border-radius:999px;border:1.5px solid #3B2E4A;color:#fff;font-weight:600;font-size:15px" style-hover="border-color:#fff;color:#fff">WhatsApp us →</a>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:40px 48px;padding:52px 0">
+      <div style="display:flex;flex-direction:column;gap:18px;flex:1 1 300px;min-width:0">
+        <a href="/" style="display:flex;align-items:center;gap:10px;color:#fff">
+          <img src="/dev-home/images/logo-80.webp" alt="" style="width:40px;height:auto;aspect-ratio:140/128;object-fit:contain">
+          <span style="font-weight:700;font-size:20px;letter-spacing:-.01em">Edify Nuva</span>
+        </a>
+        <p style="margin:0;font-size:15px;line-height:1.6;color:#B8ADB8;max-width:340px">AI-native, mentor-led training from Hyderabad, built around practical projects and evidence learners can explain.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="padding:6px 11px;border-radius:999px;border:1px solid #2C2236;font-size:12.5px;color:#E7E1DA">Established 2016</span>
+          <span style="padding:6px 11px;border-radius:999px;border:1px solid #2C2236;font-size:12.5px;color:#E7E1DA">36 programs</span>
+          <span style="padding:6px 11px;border-radius:999px;border:1px solid #2C2236;font-size:12.5px;color:#E7E1DA">Hyderabad · India</span>
+        </div>
+      </div>
+      <div style="flex:999 1 600px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:36px 28px">
+      <nav aria-label="Programs" style="display:flex;flex-direction:column;gap:11px;min-width:0">
+        <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#B8ADB8;font-weight:600;margin-bottom:4px">Programs</div>
+        <a href="programs.html?category=servicenow" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">ServiceNow</a>
+        <a href="programs.html?category=salesforce" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Salesforce</a>
+        <a href="programs.html?category=ai" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">AI &amp; Data</a>
+        <a href="programs.html?category=application" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Application Stack</a>
+        <a href="programs.html" style="font-size:15px;color:#FF85B2;font-weight:600" style-hover="color:#fff">Explore all 36 →</a>
+      </nav>
+      <nav aria-label="Learn" style="display:flex;flex-direction:column;gap:11px;min-width:0">
+        <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#B8ADB8;font-weight:600;margin-bottom:4px">Learn</div>
+        <a href="/programs/forward-deployed-ai-engineer-course.html#curriculum" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Roadmaps</a>
+        <a href="learning-experience.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Learning Experience</a>
+        <a href="projects.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Project Gallery</a>
+        <a href="demos.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Free Demos</a>
+        <a href="placement.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Placement Support</a>
+      </nav>
+      <nav aria-label="Resources" style="display:flex;flex-direction:column;gap:11px;min-width:0">
+        <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#B8ADB8;font-weight:600;margin-bottom:4px">Resources</div>
+        <a href="fde-hub.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">FDE Hub</a>
+        <a href="blog.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Journal</a>
+        <a href="job-roles.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Job Roles</a>
+        <a href="interview-guides.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Interview Guides</a>
+        <a href="ebooks.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Ebooks</a>
+      </nav>
+      <nav aria-label="Company" style="display:flex;flex-direction:column;gap:11px;min-width:0">
+        <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#B8ADB8;font-weight:600;margin-bottom:4px">Company</div>
+        <a href="for-organizations.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">For Organizations</a>
+        <a href="agentic-coe.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Agentic COE</a>
+        <a href="about.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">About</a>
+        <a href="alumni.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Alumni</a>
+        <a href="contact.html" style="font-size:15px;color:#E7E1DA;font-weight:500" style-hover="color:#fff">Contact</a>
+      </nav>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <div style="flex:1 1 190px;min-width:0;padding:20px 22px;background:#140F1B;border:1px solid #2C2236;border-radius:16px"><div style="font-size:12px;color:#B8ADB8;font-weight:600">India desk</div><a href="tel:+919963471616" style="display:block;margin-top:6px;font-size:16px;font-weight:600;color:#fff" style-hover="color:#FF85B2">+91 99634 71616</a></div>
+      <div style="flex:1 1 190px;min-width:0;padding:20px 22px;background:#140F1B;border:1px solid #2C2236;border-radius:16px"><div style="font-size:12px;color:#B8ADB8;font-weight:600">US desk</div><a href="tel:+12563887766" style="display:block;margin-top:6px;font-size:16px;font-weight:600;color:#fff" style-hover="color:#FF85B2">+1 256 388 7766</a></div>
+      <div style="flex:1 1 190px;min-width:0;padding:20px 22px;background:#140F1B;border:1px solid #2C2236;border-radius:16px"><div style="font-size:12px;color:#B8ADB8;font-weight:600">Email</div><a href="mailto:hello@edifynuva.com" style="display:block;margin-top:6px;font-size:16px;font-weight:600;color:#fff" style-hover="color:#FF85B2">hello@edifynuva.com</a></div>
+      <div style="flex:1 1 190px;min-width:0;padding:20px 22px;background:#140F1B;border:1px solid #2C2236;border-radius:16px"><div style="font-size:12px;color:#B8ADB8;font-weight:600">Campus · Gachibowli, Hyderabad</div><div style="margin-top:6px;font-size:16px;font-weight:600">Mon–Sun · 7 AM–9 PM IST</div></div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding:28px 0 32px">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <a href="https://www.linkedin.com/company/edifyainuva/" target="_blank" rel="noopener noreferrer" aria-label="Edify Nuva on LinkedIn" title="LinkedIn" style="width:38px;height:38px;border-radius:50%;border:1px solid #2C2236;display:grid;place-items:center;color:#E7E1DA;font-size:13px;font-weight:700" style-hover="background:#fff;color:#0E0A14;border-color:#fff">in</a>
+        <a href="https://www.youtube.com/@edifynuva" target="_blank" rel="noopener noreferrer" aria-label="Edify Nuva on YouTube" title="YouTube" style="width:38px;height:38px;border-radius:50%;border:1px solid #2C2236;display:grid;place-items:center;color:#E7E1DA;font-size:13px;font-weight:700" style-hover="background:#fff;color:#0E0A14;border-color:#fff">▶</a>
+        <a href="https://www.instagram.com/edifynuva/" target="_blank" rel="noopener noreferrer" aria-label="Edify Nuva on Instagram" title="Instagram" style="width:38px;height:38px;border-radius:50%;border:1px solid #2C2236;display:grid;place-items:center;color:#E7E1DA;font-size:13px;font-weight:700" style-hover="background:#fff;color:#0E0A14;border-color:#fff">IG</a>
+        <a href="https://www.facebook.com/edifynuva" target="_blank" rel="noopener noreferrer" aria-label="Edify Nuva on Facebook" title="Facebook" style="width:38px;height:38px;border-radius:50%;border:1px solid #2C2236;display:grid;place-items:center;color:#E7E1DA;font-size:13px;font-weight:700" style-hover="background:#fff;color:#0E0A14;border-color:#fff">f</a>
+        <a href="https://x.com/edifynuva" target="_blank" rel="noopener noreferrer" aria-label="Edify Nuva on X" title="X" style="width:38px;height:38px;border-radius:50%;border:1px solid #2C2236;display:grid;place-items:center;color:#E7E1DA;font-size:13px;font-weight:700" style-hover="background:#fff;color:#0E0A14;border-color:#fff">X</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;font-size:13.5px;color:#B8ADB8">
+        <span>© 2016–2026 Edify Nuva · Hyderabad, Telangana · India</span>
+        <a href="privacy.html" style="color:#B8ADB8" style-hover="color:#fff">Privacy</a>
+        <a href="terms.html" style="color:#B8ADB8" style-hover="color:#fff">Terms</a>
+        <a href="website-facts.html" style="color:#B8ADB8" style-hover="color:#fff">Content standards</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;cohortDate&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;2026-11-16&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Cohort&quot;},&quot;showCountdown&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Cohort&quot;}}">
+const ALUMNI = [{"id":"deekshitha-gowravaram","name":"Deekshitha Gowravaram","role":"Senior Software Engineer","co":"VoltusWave","url":"https://www.linkedin.com/in/deekshitha-gowravaram-977771145/","photo":"/dev-home/images/alumni/deekshitha-gowravaram.webp","logo":"","ci":"V","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"sahithi-mathe","name":"Sahithi Mathe","role":"Senior Analyst","co":"UnitedHealth Group","url":"https://www.linkedin.com/in/sahithi-mathe-72b7ba62/","photo":"/dev-home/images/alumni/sahithi-mathe.webp","logo":"","ci":"UG","prog":"Modern Business Analyst with GenAI","progHref":"programs/business-analyst-course.html","track":"Business & Product"},{"id":"suman-kulkarni","name":"Suman Kulkarni","role":"Lead Administrator","co":"Wipro","url":"https://www.linkedin.com/in/suman-kulkarni-0a721263/","photo":"/dev-home/images/alumni/suman-kulkarni.webp","logo":"/dev-home/images/brands/wipro.svg","ci":"W","prog":"Multi Cloud DevOps & AI","progHref":"programs/multicloud-devops-ai-agents-course.html","track":"DevOps & Cloud"},{"id":"ravikiran-garimella","name":"Ravikiran Garimella","role":"Manager","co":"Sandoz","url":"https://www.linkedin.com/in/ravikirangarimella/","photo":"/dev-home/images/alumni/ravikiran-garimella.webp","logo":"","ci":"S","prog":"AI Product Manager","progHref":"programs/ai-product-manager-course.html","track":"Business & Product"},{"id":"sai-krishna-u","name":"Sai Krishna U","role":"DevOps and Cloud Engineer","co":"Deloitte","url":"https://www.linkedin.com/in/sai-krishna-u-b7a444150/","photo":"/dev-home/images/alumni/sai-krishna-u.webp","logo":"/dev-home/images/brands/deloitte.webp","ci":"D","prog":"Multi Cloud DevOps & AI","progHref":"programs/multicloud-devops-ai-agents-course.html","track":"DevOps & Cloud"},{"id":"shivani-singh","name":"Shivani Singh","role":"Senior Analyst Data Scientist","co":"Infosys","url":"https://www.linkedin.com/in/shivani-singh-30/","photo":"/dev-home/images/alumni/shivani-singh.webp","logo":"/dev-home/images/brands/infosys.svg","ci":"I","prog":"AI & Data Science","progHref":"programs/datascience-ai-course.html","track":"Data & AI"},{"id":"gopi-neelam","name":"Gopi Neelam","role":"Android Developer","co":"Virtusa","url":"https://www.linkedin.com/in/gopi-neelam-27196570/","photo":"/dev-home/images/alumni/gopi-neelam.webp","logo":"","ci":"V","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"jagadeesh-samatham","name":"Jagadeesh Samatham","role":"Senior Software Engineer","co":"FocalCXM","url":"https://www.linkedin.com/in/jagadeesh-samatham-5053b584/","photo":"/dev-home/images/alumni/jagadeesh-samatham.webp","logo":"","ci":"F","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"meghna-basak","name":"Meghna Basak","role":"UI/UX Design Lead","co":"IGT","url":"https://www.linkedin.com/in/meghna-basak-aaa50891/","photo":"/dev-home/images/alumni/meghna-basak.webp","logo":"","ci":"I","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"sukanya-umbarkar","name":"Sukanya Umbarkar","role":"Associate Business Intelligence","co":"Tech Mahindra","url":"https://www.linkedin.com/in/sukanya-umbarkar-117b78229/","photo":"/dev-home/images/alumni/sukanya-umbarkar.webp","logo":"/dev-home/images/brands/techmahindra.ico","ci":"TM","prog":"Power BI & AI Agents","progHref":"programs/power-bi-course.html","track":"Data & AI"},{"id":"abhisek-mishra","name":"Abhisek Mishra","role":"DevOps Engineer","co":"TCS","url":"https://www.linkedin.com/in/abhisek-mishra-69b27717b/","photo":"/dev-home/images/alumni/abhisek-mishra.webp","logo":"/dev-home/images/brands/tcs.svg","ci":"T","prog":"Multi Cloud DevOps & AI","progHref":"programs/multicloud-devops-ai-agents-course.html","track":"DevOps & Cloud"},{"id":"phani-priya","name":"Phani Priya","role":"DevOps Engineer","co":"Capgemini","url":"https://www.linkedin.com/in/phani-priya-57696114b/","photo":"/dev-home/images/alumni/phani-priya.webp","logo":"/dev-home/images/brands/capgemini.ico","ci":"C","prog":"Multi Cloud DevOps & AI","progHref":"programs/multicloud-devops-ai-agents-course.html","track":"DevOps & Cloud"},{"id":"vineet-upadhyay","name":"Vineet Upadhyay","role":"Software Development Engineer","co":"The Citco Group Limited","url":"https://www.linkedin.com/in/vineet-upadhyay/","photo":"/dev-home/images/alumni/vineet-upadhyay.webp","logo":"","ci":"TC","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"manjala-anilkumar","name":"Manjala Anilkumar","role":"Senior DevOps Engineer","co":"Searce","url":"https://www.linkedin.com/in/manjala-anilkumar-devops/","photo":"/dev-home/images/alumni/manjala-anilkumar.webp","logo":"","ci":"S","prog":"Multi Cloud DevOps & AI","progHref":"programs/multicloud-devops-ai-agents-course.html","track":"DevOps & Cloud"},{"id":"rahul-paniyala","name":"Rahul Paniyala","role":"Senior DevOps Engineer","co":"Wipro","url":"https://www.linkedin.com/in/rahul-paniyala-18b1a4109/","photo":"/dev-home/images/alumni/rahul-paniyala.webp","logo":"/dev-home/images/brands/wipro.svg","ci":"W","prog":"Multi Cloud DevOps & AI","progHref":"programs/multicloud-devops-ai-agents-course.html","track":"DevOps & Cloud"},{"id":"sadhan-reddy-maddula","name":"Sadhan Reddy Maddula","role":"Lead Software Engineer","co":"Optum","url":"https://www.linkedin.com/in/sadhan-reddy-maddula-572837158/","photo":"/dev-home/images/alumni/sadhan-reddy-maddula.webp","logo":"","ci":"O","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"satish-korlapati","name":"Satish Korlapati","role":"Technology Lead","co":"Infosys","url":"https://www.linkedin.com/in/satish-korlapati-184665125/","photo":"/dev-home/images/alumni/satish-korlapati.webp","logo":"/dev-home/images/brands/infosys.svg","ci":"I","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"krupa-varma","name":"Krupa Varma","role":"Senior Software Analyst","co":"Accenture","url":"https://www.linkedin.com/in/krupa-varma-299637108/","photo":"/dev-home/images/alumni/krupa-varma.webp","logo":"/dev-home/images/brands/accenture.svg","ci":"A","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"bala-venkata-bharadwaj-morla","name":"Bala Venkata Bharadwaj Morla","role":"Software Engineer","co":"TCPWave","url":"https://www.linkedin.com/in/bala-venkata-bharadwaj-morla-06602820a/","photo":"/dev-home/images/alumni/bala-venkata-bharadwaj-morla.webp","logo":"","ci":"T","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"bhargav-kumar-murala","name":"Bhargav Kumar Murala","role":"Associate Consultant","co":"HCLTech","url":"https://www.linkedin.com/in/bhargav-kumar-murala/","photo":"/dev-home/images/alumni/bhargav-kumar-murala.webp","logo":"/dev-home/images/brands/hcl.webp","ci":"H","prog":"Salesforce BA / Consultant","progHref":"programs/salesforce-masters-course.html","track":"Salesforce & ServiceNow"},{"id":"srikanth-anantharam","name":"Srikanth Anantharam","role":"Senior Software Engineer","co":"Wipro","url":"https://www.linkedin.com/in/srikanth-anantharam-8a5b35129/","photo":"/dev-home/images/alumni/srikanth-anantharam.webp","logo":"/dev-home/images/brands/wipro.svg","ci":"W","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"vinod-kumar-nakka","name":"Vinod Kumar Nakka","role":"Software Developer","co":"Intelmor","url":"https://www.linkedin.com/in/vinod-kumar-nakka-8378b8218/","photo":"/dev-home/images/alumni/vinod-kumar-nakka.webp","logo":"","ci":"I","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"dinesh-chilupuri","name":"Dinesh Chilupuri","role":"DevOps Engineer","co":"","url":"https://www.linkedin.com/in/dineshchilupuri/","photo":"/dev-home/images/alumni/dinesh-chilupuri.webp","logo":"","ci":"","prog":"Multi Cloud DevOps & AI","progHref":"programs/multicloud-devops-ai-agents-course.html","track":"DevOps & Cloud"},{"id":"sahil-patnaik","name":"Sahil Patnaik","role":"","co":"","url":"https://www.linkedin.com/in/sahil-patnaik-520b4726a/","photo":"/dev-home/images/alumni/sahil-patnaik.webp","logo":"","ci":"","prog":"","progHref":"","track":""},{"id":"mani-kumar","name":"Mani Kumar","role":"","co":"","url":"https://www.linkedin.com/in/mani-kumar-971094221/","photo":"/dev-home/images/alumni/mani-kumar.webp","logo":"","ci":"","prog":"","progHref":"","track":""},{"id":"amarendra-varma","name":"Amarendra Varma","role":"Senior Software Engineer","co":"","url":"https://www.linkedin.com/in/amarendra-varma-6281101a5/","photo":"/dev-home/images/alumni/amarendra-varma.webp","logo":"","ci":"","prog":"FullStack & AI Agents","progHref":"programs/fullstack-ai-agents-course.html","track":"Software & Full Stack"},{"id":"abdul-kabeer","name":"Abdul Kabeer","role":"","co":"","url":"https://www.linkedin.com/in/abdul-kabeer/","photo":"/dev-home/images/alumni/abdul-kabeer.webp","logo":"","ci":"","prog":"","progHref":"","track":""},{"id":"shaik-sibash-pasha","name":"Shaik Sibash Pasha","role":"AI Engineer","co":"","url":"https://www.linkedin.com/in/shaik-sibash-pasha/","photo":"/dev-home/images/alumni/shaik-sibash-pasha.webp","logo":"","ci":"","prog":"AI Engineer · GenAI & Agentic","progHref":"programs/ai-agentic-engineer-course.html","track":"Data & AI"}];
+const ALUM_TRACKS = ['All alumni', 'Software & Full Stack', 'DevOps & Cloud', 'Data & AI', 'Business & Product', 'Salesforce & ServiceNow'];
+const FEAT = [{"name":"Forward Deployed AI Engineer","tags":"Agents · MCP · RAG · evals","hot":true,"color":"#6B1FB8","tint":"#F3EBFC","mono":"FDE","logo":"","href":"programs/forward-deployed-ai-engineer-course.html","desc":"Own the journey from an ambiguous enterprise problem to an adopted production AI system, embedded with the customer.","chips":["Claude & OpenAI Agent SDKs","MCP servers","Eval harnesses","Deployment practicum"],"role":"Forward Deployed AI Engineer"},{"name":"Salesforce Forward Deployed AI Engineer","tags":"Agentforce · Data 360 · Trust Layer","hot":false,"color":"#C7197A","tint":"#FDECF4","mono":"SF","logo":"/dev-home/images/brands/salesforce.webp","href":"programs/salesforce-forward-deployed-ai-engineer-course.html","desc":"Deliver trusted Salesforce agentic solutions with Agentforce, Data 360, AIforce, MCP, evaluation and governance.","chips":["12 sections","50 modules","Squad residency"],"role":"Salesforce FD AI Engineer"},{"name":"ServiceNow Forward Deployed AI Engineer","tags":"AI Agent Studio · Agent Fabric · Control Tower","hot":true,"color":"#1F3FCF","tint":"#EBEFFD","mono":"SN","logo":"/dev-home/images/brands/servicenow.webp","href":"programs/servicenow-forward-deployed-ai-engineer-course.html","desc":"Now Assist, AI Agent Studio, MCP, Workflow Data Fabric and AI Control Tower through to production launch.","chips":["12 sections","48 modules","CSA · CAD aligned"],"role":"ServiceNow FD AI Engineer"},{"name":"AI Engineer · GenAI & Agentic","tags":"RAG · agents · MCP","hot":false,"color":"#6B1FB8","tint":"#F3EBFC","mono":"AI","logo":"","href":"programs/ai-agentic-engineer-course.html","desc":"Production agents with FastAPI, RAG, agent SDKs, MCP, evaluations and guardrails.","chips":["RAG","Agent SDKs","Guardrails"],"role":"AI Engineer"},{"name":"FullStack & AI Agents","tags":"APIs · AI-native interfaces","hot":false,"color":"#B07D1F","tint":"#FBF3E2","mono":"FS","logo":"","href":"programs/fullstack-ai-agents-course.html","desc":"Next.js and Python AI products with RAG, agents and evaluations.","chips":["Next.js","Python APIs","Agent features"],"role":"Full Stack AI Developer"}];
+const QUOTES = [{"text":"Edify Nuva's AI Engineer grads land production-ready on day one. Their RAG and agent orchestration maps exactly to what we deploy.","name":"Priya Reddy","role":"Talent Lead","co":"Microsoft","logo":"/dev-home/images/brands/microsoft.webp","photo":"/dev-home/images/partners/professional-01.webp"},{"text":"When we need Agentforce-ready talent, Edify Nuva is our first call. Their classes know Apex, LWC, and the agent layer cold.","name":"Rajiv Kumar","role":"Hiring Manager","co":"Salesforce","logo":"/dev-home/images/brands/salesforce.webp","photo":"/dev-home/images/partners/featured-professional.webp"},{"text":"We've onboarded 80+ Edify Nuva alumni in 18 months. Lowest ramp time we've seen for ServiceNow plus AI agent practices.","name":"Anita Sharma","role":"Senior Manager","co":"Deloitte","logo":"/dev-home/images/brands/deloitte.webp","photo":"/dev-home/images/partners/professional-03.webp"},{"text":"Their data engineering track produces engineers who write production-grade Spark and Airflow on day one. Genuinely rare.","name":"Vikram Iyer","role":"Director","co":"Infosys","logo":"/dev-home/images/brands/infosys.svg","photo":"/dev-home/images/partners/professional-02.webp"},{"text":"What sets Edify Nuva apart is the AI agent layer baked into every track. Our enterprise clients ask for exactly this profile.","name":"Suresh Menon","role":"Practice Lead","co":"Accenture","logo":"/dev-home/images/brands/accenture.svg","photo":"/dev-home/images/partners/professional-04.webp"},{"text":"Their Cyber Security and AI Agents course is genuinely ahead of the curve. We've tripled hiring from their classes this year.","name":"Deepak Pillai","role":"Senior Architect","co":"TCS","logo":"/dev-home/images/brands/tcs.svg","photo":"/dev-home/images/partners/professional-05.webp"},{"text":"Edify Nuva's full-stack grads close tickets twice as fast in the first 90 days. Our internal metrics back this up clearly.","name":"Lakshmi Nair","role":"VP Engineering","co":"Wipro","logo":"/dev-home/images/brands/wipro.svg","photo":"/dev-home/images/partners/professional-06.webp"},{"text":"We needed AI engineers who understand RAG, vector DBs, and agent flows in production. Edify Nuva delivers consistently.","name":"Meera Krishnan","role":"Head of AI","co":"HCLTech","logo":"/dev-home/images/brands/hcl.webp","photo":"/dev-home/images/partners/professional-01.webp"},{"text":"Best DevOps plus AI agent training pipeline we've sourced from in India. Their projects are production work, not toy code.","name":"Karthik Subramanian","role":"Engineering Director","co":"Cognizant","logo":"/dev-home/images/brands/cognizant.ico","photo":"/dev-home/images/partners/professional-02.webp"},{"text":"Their full-stack and DevOps grads understand AWS deeply enough to be productive from the start. Rare in entry-level pipelines.","name":"Naveen Rao","role":"Software Dev Manager","co":"Amazon","logo":"/dev-home/images/brands/amazon.webp","photo":"/dev-home/images/partners/featured-professional.webp"},{"text":"Enterprise platforms plus AI agents is exactly the talent gap we've been struggling to close. Edify Nuva is filling it for us reliably.","name":"Anjali Desai","role":"Practice Head","co":"LTIMindtree","logo":"/dev-home/images/brands/ltimindtree.webp","photo":"/dev-home/images/partners/professional-03.webp"},{"text":"The ServiceNow programme is comprehensive — admin, developer, plus AI agent flows. Grads come pre-trained for enterprise.","name":"Rahul Bhatt","role":"Solutions Lead","co":"Mphasis","logo":"/dev-home/images/brands/mphasis.webp","photo":"/dev-home/images/partners/professional-05.webp"}];
+class Component extends DCLogic {
+  state = { now: Date.now(), region: 'IN', sent: false, busy: false, error: '', reference: '', faq: 0 };
+  componentDidMount() { this.t = setInterval(() => this.setState({ now: Date.now() }), 1000); }
+  componentWillUnmount() { clearInterval(this.t); }
+  renderVals() {
+    const dateStr = this.props.cohortDate ?? '2026-11-16';
+    const target = new Date(dateStr + 'T10:00:00+05:30').getTime();
+    let ms = Math.max(0, target - this.state.now);
+    const p = n => String(n).padStart(2, '0');
+    const cd = { d: p(Math.floor(ms / 864e5)), h: p(Math.floor(ms / 36e5) % 24), m: p(Math.floor(ms / 6e4) % 60), s: p(Math.floor(ms / 1e3) % 60) };
+    const cohortLabel = isNaN(target) ? dateStr : new Date(target).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+    const IN = this.state.region === 'IN';
+    const tab = on => ({ padding: '9px 18px', borderRadius: 999, border: 0, cursor: 'pointer', font: 'inherit', fontSize: 14, fontWeight: 600, background: on ? '#0E0A14' : 'transparent', color: on ? '#fff' : '#3B2E4A' });
+    const bands = IN ? [
+      { label: 'Entry · 0–2 years', range: '₹18–28 LPA', note: 'AI startups, GCCs and product companies. Freshers entering via IT-services AI practices typically start nearer ₹10–18 LPA.' },
+      { label: 'Mid · 3–6 years', range: '₹28–55 LPA', note: 'SaaS companies, consulting firms and enterprise AI delivery teams. The most active hiring band.' },
+      { label: 'Senior · global-remote', range: '₹55–90 LPA+', note: 'Principal and lead roles, global labs hiring into India and global-remote contracts.' }
+    ] : [
+      { label: 'Median base · US postings', range: '$173,816', note: 'Median salary across 1,000 forward deployed engineer job postings. 70% also mention equity.' },
+      { label: 'Frontier-lab total comp', range: '$300K–550K', note: 'Where posted total-compensation bands cluster for FDE roles in 2026.' },
+      { label: 'Principal roles', range: '$1M+', note: 'Principal FDE roles at OpenAI and Anthropic reportedly clear $1M total compensation.' }
+    ];
+    const salarySource = IN ? "Sources: OwnYourCareer OYC Labs bands via 360 Digital Transformation and BuildFastWithAI (Aug 2026). Glassdoor's mixed India sample averages nearer ₹13 LPA." : 'Sources: Bloomberry analysis of 1,000 FDE postings; Perspective AI and Gain America analyses of 2026 postings.';
+    const B = (n, f) => ({ n, f: f ? '/dev-home/images/brands/' + f : null });
+    const rowA = [B('Microsoft','microsoft.webp'), B('Amazon','amazon.webp'), B('Salesforce','salesforce.webp'), B('ServiceNow','servicenow.webp'), B('Deloitte','deloitte.webp'), B('Accenture','accenture.svg'), B('Adobe','adobe.webp'), B('IBM'), B('PepsiCo','pepsico.ico'), B('Cognizant','cognizant.ico')];
+    const rowB = [B('Infosys','infosys.svg'), B('TCS','tcs.svg'), B('Wipro','wipro.svg'), B('Capgemini','capgemini.ico'), B('HCLTech','hcl.webp'), B('Tech Mahindra','techmahindra.ico'), B('LTIMindtree','ltimindtree.webp'), B('Mphasis','mphasis.webp'), B('Cyient')];
+    const chip = (x, i) => React.createElement('div', { key: i, style: { display: 'flex', alignItems: 'center', gap: 12, padding: '12px 20px 12px 14px', borderRadius: 14, background: '#fff', border: '1px solid #E7E1DA', flexShrink: 0 } },
+      x.f ? React.createElement('img', { src: x.f, alt: '', style: { width: 28, height: 28, objectFit: 'contain' } }) : React.createElement('span', { style: { width: 28, height: 28, borderRadius: 8, background: '#F0EEE9', display: 'grid', placeItems: 'center', fontSize: 12, fontWeight: 700, color: '#3B2E4A' } }, x.n.slice(0, 2).toUpperCase()),
+      React.createElement('span', { style: { fontSize: 16, fontWeight: 600, color: '#0E0A14', whiteSpace: 'nowrap', letterSpacing: '-.005em' } }, x.n));
+    const track = (list, anim, dur) => React.createElement('div', { style: { display: 'flex', gap: 12, width: 'max-content', animation: anim + ' ' + dur + 's linear infinite' } }, list.concat(list).map(chip));
+    const marquee = React.createElement('div', { style: { display: 'grid', gap: 12 } }, track(rowA, 'en-marquee', 55), track(rowB, 'en-marquee-r', 60));
+    const L = (name, href) => ({ name, href: 'programs/' + href + '.html' });
+    const families = [
+      { name: 'AI & Data', count: '8', color: '#6B1FB8', items: [L('AI Engineer · GenAI & Agentic','ai-agentic-engineer-course'), L('AI & Data Science','datascience-ai-course'), L('Data Engineering & AI','ai-data-engineering-course'), L('AI Product Manager','ai-product-manager-course'), L('AI Product Owner','ai-product-owner-course')] },
+      { name: 'Applications', count: '7', color: '#C69A3A', items: [L('Python & AI Agents','python-ai-agents-course'), L('FullStack & AI Agents','fullstack-ai-agents-course'), L('Multi Cloud DevOps & AI','multicloud-devops-ai-agents-course'), L('Cyber Security & AI Agents','ai-cybersecurity-course'), L('Modern Business Analyst with GenAI','business-analyst-course')] },
+      { name: 'ServiceNow', count: '11', color: '#1F3FCF', items: [L('ServiceNow Masters','servicenow-masters-course'), L('ServiceNow Forward Deployed AI Engineer','servicenow-forward-deployed-ai-engineer-course'), L('ServiceNow AI Platform Admin (ITSM)','servicenow-admin-course'), L('ServiceNow AI Platform Developer (ITSM)','servicenow-development-course'), L('ServiceNow Solution Architect','servicenow-solution-architect-course')] },
+      { name: 'Salesforce', count: '10', color: '#C7197A', items: [L('Salesforce Masters','salesforce-all-clouds-masters-course'), L('Salesforce Forward Deployed AI Engineer','salesforce-forward-deployed-ai-engineer-course'), L('Salesforce Admin & Agentforce','salesforce-agentforce-course'), L('Salesforce Dev (Apex & LWC)','salesforce-development-course'), L('Salesforce Data 360','salesforce-data-cloud-course')] }
+    ];
+    return {
+      cd, cohortLabel, showCountdown: this.props.showCountdown ?? true,
+      tabIN: tab(IN), tabGL: tab(!IN),
+      setIN: () => this.setState({ region: 'IN' }), setGL: () => this.setState({ region: 'GL' }),
+      bands, salarySource, marquee, families,
+      steps: [
+        { n: '01', t: 'Apply online', d: 'Share your background, current role and the outcome you want from the program.' },
+        { n: '02', t: 'Counselling call', d: 'A 20-minute advisor call maps your current role to the right program and timeline.' },
+        { n: '03', t: 'Readiness check', d: 'A short programming and problem-solving check confirms the track fits where you are.' },
+        { n: '04', t: 'Enrol & onboard', d: 'Confirm your seat, choose campus or online, and join your cohort on day one.' }
+      ],
+      quotesReady: true,
+      featured: FEAT.map((p, i) => { const open = (this.state.feat ?? -1) === i; return { ...p, open, hasLogo: !!p.logo, noLogo: !p.logo, border: open ? p.color : '#EFE9E1', bg: open ? p.tint : '#fff', chev: open ? '−' : '+', chevBg: open ? p.color : '#F0EEE9', chevFg: open ? '#fff' : '#3B2E4A', toggle: () => this.setState(s => ({ feat: (s.feat ?? -1) === i ? -1 : i })) }; }),
+      feat: (q => ({ ...q, ini: q.name.split(' ').map(w => w[0]).join(''), bgImg: q.photo ? 'url(' + q.photo + ')' : 'none', slotId: 'quote-' + q.name.toLowerCase().replace(/[^a-z]+/g, '-') }))(QUOTES[this.state.q ?? 0]),
+      prevQuote: () => this.setState(s => ({ q: ((s.q ?? 0) + QUOTES.length - 1) % QUOTES.length })),
+      nextQuote: () => this.setState(s => ({ q: ((s.q ?? 0) + 1) % QUOTES.length })),
+      quoteCards: QUOTES.map((q, i) => ({ ...q, i })).filter(q => q.i !== (this.state.q ?? 0)).slice(0, 6).map(q => ({ ...q, short: q.text, bgImg: q.photo ? 'url(' + q.photo + ')' : 'none', iniSmall: q.photo ? '' : q.name.split(' ').map(w => w[0]).join(''), bg: '#140F1B', border: '#2C2236', select: () => this.setState({ q: q.i }) })),
+      ...(() => {
+        const tr = this.state.alumTrack || 'All alumni';
+        const pool = tr === 'All alumni' ? ALUMNI : ALUMNI.filter(a => a.track === tr);
+        const n = pool.length;
+        const auto = Math.floor(this.state.now / 6000);
+        const limit = this.state.allAlumni ? n : Math.min(n, 8);
+        const si = this.state.spot != null ? ((this.state.spot % limit) + limit) % limit : auto % limit;
+        const deco = a => ({ ...a, roleLine: a.role || 'Edify Nuva alumnus', coLine: a.co || a.role || 'Edify Nuva alumnus', hasCo: !!a.co, hasLogo: !!a.logo, noLogo: !!a.co && !a.logo, hasProg: !!a.prog });
+        return {
+          alumStats: { profiles: ALUMNI.length, companies: new Set(ALUMNI.filter(a => a.co).map(a => a.co)).size },
+          alumTracks: ALUM_TRACKS.map(t => { const on = t === tr; return { label: t, count: t === 'All alumni' ? ALUMNI.length : ALUMNI.filter(a => a.track === t).length, bg: on ? '#fff' : 'transparent', fg: on ? '#0E0A14' : '#E7E1DA', border: on ? '#fff' : '#2C2236', select: () => this.setState({ alumTrack: t, allAlumni: false, spot: 0 }) }; }).filter(t => t.count > 0),
+          spot: deco(pool[si]),
+          spotCount: String(si + 1).padStart(2, '0') + ' / ' + String(limit).padStart(2, '0'),
+          spotPct: ((si + 1) / limit * 100) + '%',
+          spotPrev: () => this.setState({ spot: si - 1 }),
+          spotNext: () => this.setState({ spot: si + 1 }),
+          alumni: pool.slice(0, limit).map((a, i) => ({ ...deco(a), ring: i === si ? '#FF85B2' : 'transparent', op: i === si ? 1 : .88, select: () => this.setState({ spot: i }) })),
+          hasMoreAlumni: n > 8,
+          alumniBtn: this.state.allAlumni ? 'Show fewer' : 'Show more',
+          toggleAlumni: () => this.setState(s => ({ allAlumni: !s.allAlumni }))
+        };
+      })(),
+      faqs: [{"q":"What is Edify Nuva?","a":"Edify Nuva is an AI-native training institute established in 2016 and headquartered in Hyderabad. We train graduates and working professionals in AI engineering, AI agents, ServiceNow, Salesforce, full-stack development, data science, DevOps and business analysis."},{"q":"Who is the Forward Deployed AI Engineer program for?","a":"Engineers who want to embed with customers and ship production AI agents. Some programming experience is recommended; a counselling call confirms whether this program or another track fits you."},{"q":"Can I study online?","a":"Yes. Live online classes run on IST and PST timezones with the same instructors, production projects and career-support process as the Hyderabad campus."},{"q":"Does Edify Nuva provide placement support?","a":"Every program includes career preparation such as portfolio and profile review, interview practice and role-fit introductions where available. Employment is not guaranteed."},{"q":"Which course should I choose?","a":"It depends on your background and goal. ServiceNow or Salesforce for enterprise-platform roles, AI Engineer or Data Science to build LLM applications, Full Stack to ship end-to-end products. A free 20-minute advisor call maps your background to the right program."},{"q":"How much does a Forward Deployed Engineer earn in India?","a":"Published 2026 market bands put FDE pay in India at roughly ₹18–28 LPA for 0–2 years, ₹28–55 LPA for 3–6 years and ₹55–90 LPA or more for senior and global-remote roles. Freshers joining through IT-services AI practices typically start nearer ₹10–18 LPA. These are market estimates, not guaranteed outcomes."},{"q":"Where is the campus?","a":"11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad, Telangana 500032. Call +91 9963471616, Mon–Sun, 7 AM–9 PM."}].map((f, i) => ({ ...f, open: this.state.faq === i, icon: this.state.faq === i ? '−' : '+', toggle: () => this.setState(s => ({ faq: s.faq === i ? -1 : i })) })),
+      sent: this.state.sent, notSent: !this.state.sent, busy: this.state.busy, error: this.state.error, hasError: !!this.state.error, reference: this.state.reference, submitLabel: this.state.busy ? 'Saving your request…' : 'Request brochure',
+      submit: e => window.deHomepageSubmitBrochure(e, this)
+    };
+  }
+}
+</script>
+
+
+</body></html>

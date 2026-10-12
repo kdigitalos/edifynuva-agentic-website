@@ -17,7 +17,8 @@
     "cms:preview": "npm run cms:sync && npm run cms:validate && npm run cms:apply && npm run check",
     "dev:local": "node --env-file=.env.local scripts/dev-local.mjs",
     "check:brand": "python3 scripts/audit_brand.py",
-    "build:production": "node scripts/check-production-build.mjs && node scripts/build-production.mjs"
+    "build:production": "node scripts/check-production-build.mjs && node scripts/build-production.mjs",
+    "build:homepage-dev": "node scripts/check-production-build.mjs && node scripts/check-homepage-dev.mjs && node scripts/build-production.mjs && node scripts/build-homepage-dev.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/node": "^2.0.0",

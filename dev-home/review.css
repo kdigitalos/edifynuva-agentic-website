@@ -1,0 +1,1 @@
+html{scroll-behavior:smooth}body{margin:0}#dc-root{height:auto!important}main{min-width:0}main img{max-width:100%}main button:focus-visible,main a:focus-visible{outline:3px solid #1f3fcf;outline-offset:4px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}main *,main *:before{animation:none!important;transition:none!important}}
