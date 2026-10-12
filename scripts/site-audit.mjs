@@ -213,7 +213,14 @@ if (/noindex/i.test(aiDemo)) failures.push('demos/ai-engineer-demo.html: should 
 if (!sitemap.includes('https://www.edifynuva.com/demos/ai-engineer-demo</loc>')) failures.push('sitemap.xml: AI Engineer demo is missing');
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 if (!/"dayOfWeek":\s*\[\s*"Monday",\s*"Tuesday",\s*"Wednesday",\s*"Thursday",\s*"Friday",\s*"Saturday",\s*"Sunday"\s*\]/.test(home)) failures.push('index.html: campus structured data does not include Sunday');
-if ((home.match(/class="enroll-item[^"\n]*"[^>]*data-platform=/g) || []).length !== 5) failures.push('index.html: expected five enriched featured-program rows');
+if (/<x-dc>/i.test(home)) {
+  try {
+    const featured = JSON.parse(home.match(/const FEAT = (\[[\s\S]*?\]);/)?.[1] || 'null');
+    if (!Array.isArray(featured) || featured.length !== 5 || featured.some(p => !activePrograms.some(program => program.name === p.name && program.route === '/' + p.href.replace(/\.html$/, '')))) {
+      failures.push('index.html: expected five featured programs from the approved catalogue');
+    }
+  } catch { failures.push('index.html: featured program data is invalid'); }
+} else if ((home.match(/class="enroll-item[^"\n]*"[^>]*data-platform=/g) || []).length !== 5) failures.push('index.html: expected five enriched featured-program rows');
 const guidedJourneys = fs.readFileSync(path.join(root, 'js', 'guided-journeys.js'), 'utf8');
 if (!/categories=\['servicenow','salesforce','ai','application'\]/.test(guidedJourneys)) failures.push('guided-journeys.js: Programs explorer must include all four active families');
 if (/workday:'Workday'/.test(guidedJourneys)) failures.push('guided-journeys.js: paused Workday family must not be available for comparison');
