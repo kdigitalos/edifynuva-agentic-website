@@ -11,11 +11,14 @@
     }
     var form = event.currentTarget;
     var values = new FormData(form);
+    var countryCode = String(values.get('phoneCountryCode') || '+91');
+    var nationalPhone = String(values.get('phone') || '').trim();
+    if (nationalPhone.indexOf(countryCode) === 0) nationalPhone = nationalPhone.slice(countryCode.length).trim();
     var payload = {
       name: String(values.get('name') || '').trim(),
       email: String(values.get('email') || '').trim(),
-      phone: String(values.get('phone') || '').trim(),
-      phoneCountryCode: String(values.get('phoneCountryCode') || '+91'),
+      phone: countryCode + ' ' + nationalPhone,
+      phoneCountryCode: countryCode,
       website: String(values.get('website') || ''),
       programName: 'Forward Deployed AI Engineer',
       sourceLabel: 'Dev homepage brochure request',
@@ -39,13 +42,15 @@
       });
       var result = await response.json();
       if (!response.ok || !result.ok || !/^LEAD-\d+$/.test(result.number || '')) {
-        throw new Error('Your request could not be saved. Please try again.');
+        var failure = new Error('Your request could not be saved. Please try again.');
+        if (response.status >= 400 && response.status < 500 && typeof result.error === 'string' && result.error.length <= 200) failure.userMessage = result.error;
+        throw failure;
       }
       component.setState({ sent: true, reference: result.number, error: '' });
     } catch (error) {
       component.setState({ error: error.name === 'AbortError'
         ? 'Saving timed out. Please retry; the same reference prevents a duplicate.'
-        : 'Your request could not be saved. Please try again.' });
+        : error.userMessage || 'Your request could not be saved. Please try again.' });
     } finally {
       clearTimeout(timeout);
       component._homeSubmitting = false;
