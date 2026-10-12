@@ -125,6 +125,8 @@ $(document).ready(function () {
       </div>
     `;
     $contentCallers.each(function () {
+      // The shared country chooser owns its content and mobile layout.
+      if (this.closest('[data-de-shared-call-panel]')) return;
       this.innerHTML = callerHtml;
     });
   }
