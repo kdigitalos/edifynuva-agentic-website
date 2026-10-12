@@ -175,9 +175,8 @@
   var isAnalyticsHost = !isAdmissionsDev && (isProductionAnalyticsHost || hostname === 'dev.edifynuva.com' ||
     /^edifynuva-website-git-(?:dev|prod)-[a-z0-9-]+\.vercel\.app$/.test(hostname));
 
-  // Storage is denied until the visitor explicitly allows analytics.
-  // Advertising remains denied for every choice. Restore a valid saved choice
-  // before loading the Google tag so returning visitors use the correct state.
+  // Analytics preference UI is paused. Keep storage denied for every visitor,
+  // including returning visitors with an older saved grant.
   window.deAnalyticsAllowed = false;
   if (isAnalyticsHost) {
     window.dataLayer = window.dataLayer || [];
@@ -190,30 +189,8 @@
       analytics_storage: 'denied',
       wait_for_update: 500
     });
-    var consentKey = 'edify_nuva_analytics_consent_v1';
-    var consentLifetime = 180 * 24 * 60 * 60 * 1000;
-    function savedConsent() {
-      try {
-        var record = JSON.parse(window.localStorage.getItem(consentKey));
-        if (record && record.version === 1 &&
-            (record.choice === 'granted' || record.choice === 'denied') &&
-            typeof record.savedAt === 'number' && record.savedAt <= Date.now() &&
-            Date.now() - record.savedAt < consentLifetime) return record.choice;
-      } catch (_) { /* A blocked store never implies permission. */ }
-      return null;
-    }
-    var analyticsChoice = savedConsent();
-    function updateAnalyticsConsent(choice) {
-      window.deAnalyticsAllowed = choice === 'granted';
-      window.gtag('consent', 'update', {
-        analytics_storage: window.deAnalyticsAllowed ? 'granted' : 'denied',
-        ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
-      });
-    }
-    if (analyticsChoice) updateAnalyticsConsent(analyticsChoice);
-
     function removeAnalyticsCookies() {
-      // Remove only GA cookies belonging to this site when permission is withdrawn.
+      // Remove accessible legacy GA cookies while preserving unrelated site cookies.
       document.cookie.split(';').forEach(function (cookie) {
         var name = cookie.split('=')[0].trim();
         if (!/^_ga(?:_|$)/.test(name)) return;
@@ -223,64 +200,7 @@
         });
       });
     }
-    function mountAnalyticsChoices() {
-      if (document.getElementById('de-analytics-choice')) return;
-      var style = document.createElement('style');
-      style.textContent = '#de-analytics-choice{position:fixed;left:20px;bottom:78px;z-index:10002;box-sizing:border-box;width:min(540px,calc(100vw - 40px));max-height:calc(100dvh - 110px);overflow:auto;padding:22px;border:1px solid #d7cfdf;border-radius:18px;background:#fff;color:#17121e;box-shadow:0 12px 48px #17121e26;font:15px/1.5 "Inter Tight",Arial,sans-serif}#de-analytics-choice[hidden]{display:none}#de-analytics-choice h2{font:700 22px/1.2 "Inter Tight",Arial,sans-serif;margin:0 0 10px;color:#17121e}#de-analytics-choice p{font:inherit;margin:0 0 14px;color:#51475e}#de-analytics-choice a{color:#6b1fb8;text-decoration:underline}#de-analytics-choice .de-analytics-actions{display:flex;flex-wrap:wrap;gap:10px}#de-analytics-choice button,#de-analytics-settings{font:600 14px/1.3 "Inter Tight",Arial,sans-serif;border:1px solid #6b1fb8;border-radius:10px;padding:11px 16px;background:#fff;color:#5c2199;cursor:pointer}#de-analytics-choice button{flex:1}#de-analytics-choice button:hover,#de-analytics-settings:hover{background:#f4eefb}#de-analytics-choice button:focus-visible,#de-analytics-settings:focus-visible{outline:3px solid #1f3fcf;outline-offset:3px}#de-analytics-status{font-size:13px!important}#de-analytics-close{display:block;margin-top:12px;width:100%}#de-analytics-close[hidden]{display:none}@media(max-width:768px){#de-analytics-choice{left:12px;bottom:118px;width:calc(100vw - 24px);max-height:calc(100dvh - 142px);padding:18px}}';
-      document.head.appendChild(style);
-      var panel = document.createElement('section');
-      panel.id = 'de-analytics-choice';
-      panel.setAttribute('aria-labelledby', 'de-analytics-heading');
-      panel.hidden = !!analyticsChoice;
-      panel.innerHTML = '<h2 id="de-analytics-heading">Analytics cookies</h2><p>May we use Google Analytics cookies to understand how visitors use our website and improve our programs? You can use the site either way. Advertising cookies stay off. <a href="/privacy#analytics">Privacy details</a>.</p><p id="de-analytics-status" aria-live="polite"></p><div class="de-analytics-actions"><button type="button" data-choice="denied">Decline analytics</button><button type="button" data-choice="granted">Allow analytics</button></div><button type="button" id="de-analytics-close" hidden>Close settings</button>';
-      // Preferences are available inline on Privacy, rather than as a floating widget.
-      var settings = document.getElementById('de-analytics-settings');
-      if (settings) {
-        settings.hidden = false;
-        settings.setAttribute('aria-controls', panel.id);
-      }
-      function renderChoice() {
-        if (settings) settings.setAttribute('aria-expanded', String(!panel.hidden));
-        panel.querySelector('#de-analytics-status').textContent = analyticsChoice
-          ? 'Your current choice: analytics cookies ' + (analyticsChoice === 'granted' ? 'allowed.' : 'declined.')
-          : 'Your choice is saved on this browser for up to 180 days.';
-        panel.querySelector('#de-analytics-close').hidden = !analyticsChoice;
-      }
-      if (settings) settings.addEventListener('click', function () {
-        panel.hidden = false;
-        renderChoice();
-        panel.querySelector('[data-choice="denied"]').focus();
-      });
-      function closeChoices() { panel.hidden = true; renderChoice(); if (settings) settings.focus(); }
-      panel.querySelector('#de-analytics-close').addEventListener('click', closeChoices);
-      panel.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && analyticsChoice) { event.preventDefault(); closeChoices(); }
-      });
-      panel.querySelectorAll('[data-choice]').forEach(function (button) {
-        button.addEventListener('click', function () {
-          analyticsChoice = button.getAttribute('data-choice');
-          try {
-            window.localStorage.setItem(consentKey, JSON.stringify({ version: 1, choice: analyticsChoice, savedAt: Date.now() }));
-          } catch (_) { /* Honor the choice for this page even when storage is blocked. */ }
-          updateAnalyticsConsent(analyticsChoice);
-          if (analyticsChoice === 'denied') removeAnalyticsCookies();
-          closeChoices();
-        });
-      });
-      document.body.appendChild(panel);
-      renderChoice();
-      window.addEventListener('storage', function (event) {
-        if (event.key !== consentKey && event.key !== null) return;
-        analyticsChoice = savedConsent();
-        updateAnalyticsConsent(analyticsChoice);
-        if (analyticsChoice !== 'granted') removeAnalyticsCookies();
-        panel.hidden = !!analyticsChoice;
-        renderChoice();
-      });
-    }
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', mountAnalyticsChoices, { once: true });
-    } else mountAnalyticsChoices();
+    removeAnalyticsCookies();
 
     window.gtag('set', 'ads_data_redaction', true);
     window.gtag('set', 'url_passthrough', false);

@@ -2,7 +2,7 @@
 
 ## Objective
 
-Measure how visitors discover a suitable Edify Nuva program and request an advisor conversation. The implementation uses GA4 Consent Mode. Analytics storage defaults to denied and changes to granted only after an explicit visitor choice. Advertising consent stays denied. A versioned, expiring local preference remembers the choice for 180 days; The inline Manage analytics preferences control on the Privacy page supports withdrawal; no floating Cookie settings widget is shown. With consent, Google Analytics can use its first-party cookies. No CRM identifiers or form-field values are sent as analytics parameters.
+Measure how visitors discover a suitable Edify Nuva program and request an advisor conversation. The implementation uses GA4 advanced Consent Mode with analytics and advertising storage always denied while the preference UI is paused. No analytics popup or settings control is shown. Previous saved grants are ignored and accessible legacy GA cookies are cleared. Limited cookieless measurements remain available. No CRM identifiers or form-field values are sent as analytics parameters.
 
 ## KPI map
 
@@ -76,7 +76,7 @@ Mark `generate_lead` as the primary key event. Keep `advisor_request_open` as a 
 - Search terms are normalized, limited to ten words and capped at 64 characters.
 - Event names are capped at 40 characters, parameter names at 40 characters and parameter values at 100 characters.
 - Attribution uses only the current route and one-step same-origin referrer; no browser storage is used.
-- GTM, LinkedIn Insight, advertising personalization and remarketing remain disabled.
+- Production GTM loads in denied-storage consent mode. LinkedIn Insight, advertising personalization and remarketing remain disabled.
 
 ## Review cadence
 
