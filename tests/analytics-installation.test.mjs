@@ -5,9 +5,11 @@ import { JSDOM } from 'jsdom';
 
 const source = readFileSync(new URL('../js/site-governance.js', import.meta.url), 'utf8');
 
-function runtime(hostname, { record, blockStorage = false } = {}) {
-  const dom = new JSDOM('<!doctype html><html><head></head><body></body></html>', {
-    url: `https://${hostname}/privacy`,
+function runtime(hostname, { record, blockStorage = false, path = '/privacy' } = {}) {
+  const privacyControl = path === '/privacy'
+    ? '<button type="button" id="de-analytics-settings" hidden>Manage analytics preferences</button>' : '';
+  const dom = new JSDOM(`<!doctype html><html><head></head><body>${privacyControl}</body></html>`, {
+    url: `https://${hostname}${path}`,
     runScripts: 'outside-only'
   });
   dom.window.matchMedia = () => ({ matches: false, addEventListener() {} });
@@ -34,6 +36,12 @@ for (const hostname of ['edifynuva.com', 'www.edifynuva.com']) {
     assert.equal(queue.some(message => message[0] === 'config'), false);
     assert.equal(queue.filter(message => message.event === 'gtm.js').length, 1);
     assert.equal(window.deAnalyticsAllowed, false);
+    const home = runtime(hostname, { path: '/' });
+    assert.equal(home.window.document.querySelector('#de-analytics-settings'), null);
+    assert.equal(home.window.document.querySelector('#de-analytics-choice').hidden, false);
+    choice(home, 'denied');
+    assert.equal(home.window.document.querySelector('#de-analytics-choice').hidden, true);
+    home.window.close();
     window.gtag('event', 'program_directory_filter', { result_count: 4 });
     assert.equal(queue.at(-1)[1], 'program_directory_filter');
     dom.window.close();

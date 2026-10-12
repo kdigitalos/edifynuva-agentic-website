@@ -226,31 +226,32 @@
     function mountAnalyticsChoices() {
       if (document.getElementById('de-analytics-choice')) return;
       var style = document.createElement('style');
-      style.textContent = '#de-analytics-choice{position:fixed;left:20px;bottom:78px;z-index:10002;box-sizing:border-box;width:min(540px,calc(100vw - 40px));max-height:calc(100dvh - 110px);overflow:auto;padding:22px;border:1px solid #d7cfdf;border-radius:18px;background:#fff;color:#17121e;box-shadow:0 12px 48px #17121e26;font:15px/1.5 "Inter Tight",Arial,sans-serif}#de-analytics-choice[hidden]{display:none}#de-analytics-choice h2{font:700 22px/1.2 "Inter Tight",Arial,sans-serif;margin:0 0 10px;color:#17121e}#de-analytics-choice p{font:inherit;margin:0 0 14px;color:#51475e}#de-analytics-choice a{color:#6b1fb8;text-decoration:underline}#de-analytics-choice .de-analytics-actions{display:flex;flex-wrap:wrap;gap:10px}#de-analytics-choice button,#de-analytics-settings{font:600 14px/1.3 "Inter Tight",Arial,sans-serif;border:1px solid #6b1fb8;border-radius:10px;padding:11px 16px;background:#fff;color:#5c2199;cursor:pointer}#de-analytics-choice button{flex:1}#de-analytics-choice button:hover,#de-analytics-settings:hover{background:#f4eefb}#de-analytics-choice button:focus-visible,#de-analytics-settings:focus-visible{outline:3px solid #1f3fcf;outline-offset:3px}#de-analytics-settings{position:fixed;left:20px;bottom:20px;z-index:9997;box-shadow:0 2px 12px #17121e18}#de-analytics-status{font-size:13px!important}#de-analytics-close{display:block;margin-top:12px;width:100%}#de-analytics-close[hidden]{display:none}@media(max-width:768px){#de-analytics-choice{left:12px;bottom:118px;width:calc(100vw - 24px);max-height:calc(100dvh - 142px);padding:18px}#de-analytics-settings{left:12px;bottom:70px;padding:8px 12px}}';
+      style.textContent = '#de-analytics-choice{position:fixed;left:20px;bottom:78px;z-index:10002;box-sizing:border-box;width:min(540px,calc(100vw - 40px));max-height:calc(100dvh - 110px);overflow:auto;padding:22px;border:1px solid #d7cfdf;border-radius:18px;background:#fff;color:#17121e;box-shadow:0 12px 48px #17121e26;font:15px/1.5 "Inter Tight",Arial,sans-serif}#de-analytics-choice[hidden]{display:none}#de-analytics-choice h2{font:700 22px/1.2 "Inter Tight",Arial,sans-serif;margin:0 0 10px;color:#17121e}#de-analytics-choice p{font:inherit;margin:0 0 14px;color:#51475e}#de-analytics-choice a{color:#6b1fb8;text-decoration:underline}#de-analytics-choice .de-analytics-actions{display:flex;flex-wrap:wrap;gap:10px}#de-analytics-choice button,#de-analytics-settings{font:600 14px/1.3 "Inter Tight",Arial,sans-serif;border:1px solid #6b1fb8;border-radius:10px;padding:11px 16px;background:#fff;color:#5c2199;cursor:pointer}#de-analytics-choice button{flex:1}#de-analytics-choice button:hover,#de-analytics-settings:hover{background:#f4eefb}#de-analytics-choice button:focus-visible,#de-analytics-settings:focus-visible{outline:3px solid #1f3fcf;outline-offset:3px}#de-analytics-status{font-size:13px!important}#de-analytics-close{display:block;margin-top:12px;width:100%}#de-analytics-close[hidden]{display:none}@media(max-width:768px){#de-analytics-choice{left:12px;bottom:118px;width:calc(100vw - 24px);max-height:calc(100dvh - 142px);padding:18px}}';
       document.head.appendChild(style);
       var panel = document.createElement('section');
       panel.id = 'de-analytics-choice';
       panel.setAttribute('aria-labelledby', 'de-analytics-heading');
       panel.hidden = !!analyticsChoice;
       panel.innerHTML = '<h2 id="de-analytics-heading">Analytics cookies</h2><p>May we use Google Analytics cookies to understand how visitors use our website and improve our programs? You can use the site either way. Advertising cookies stay off. <a href="/privacy#analytics">Privacy details</a>.</p><p id="de-analytics-status" aria-live="polite"></p><div class="de-analytics-actions"><button type="button" data-choice="denied">Decline analytics</button><button type="button" data-choice="granted">Allow analytics</button></div><button type="button" id="de-analytics-close" hidden>Close settings</button>';
-      var settings = document.createElement('button');
-      settings.type = 'button';
-      settings.id = 'de-analytics-settings';
-      settings.textContent = 'Cookie settings';
-      settings.setAttribute('aria-controls', panel.id);
+      // Preferences are available inline on Privacy, rather than as a floating widget.
+      var settings = document.getElementById('de-analytics-settings');
+      if (settings) {
+        settings.hidden = false;
+        settings.setAttribute('aria-controls', panel.id);
+      }
       function renderChoice() {
-        settings.setAttribute('aria-expanded', String(!panel.hidden));
+        if (settings) settings.setAttribute('aria-expanded', String(!panel.hidden));
         panel.querySelector('#de-analytics-status').textContent = analyticsChoice
           ? 'Your current choice: analytics cookies ' + (analyticsChoice === 'granted' ? 'allowed.' : 'declined.')
           : 'Your choice is saved on this browser for up to 180 days.';
         panel.querySelector('#de-analytics-close').hidden = !analyticsChoice;
       }
-      settings.addEventListener('click', function () {
+      if (settings) settings.addEventListener('click', function () {
         panel.hidden = false;
         renderChoice();
         panel.querySelector('[data-choice="denied"]').focus();
       });
-      function closeChoices() { panel.hidden = true; renderChoice(); settings.focus(); }
+      function closeChoices() { panel.hidden = true; renderChoice(); if (settings) settings.focus(); }
       panel.querySelector('#de-analytics-close').addEventListener('click', closeChoices);
       panel.addEventListener('keydown', function (event) {
         if (event.key === 'Escape' && analyticsChoice) { event.preventDefault(); closeChoices(); }
@@ -267,7 +268,6 @@
         });
       });
       document.body.appendChild(panel);
-      document.body.appendChild(settings);
       renderChoice();
       window.addEventListener('storage', function (event) {
         if (event.key !== consentKey && event.key !== null) return;

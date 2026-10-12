@@ -2,7 +2,7 @@
 
 ## Objective
 
-Measure how visitors discover a suitable Edify Nuva program and request an advisor conversation. The implementation uses GA4 Consent Mode. Analytics storage defaults to denied and changes to granted only after an explicit visitor choice. Advertising consent stays denied. A versioned, expiring local preference remembers the choice for 180 days; Cookie settings supports withdrawal. With consent, Google Analytics can use its first-party cookies. No CRM identifiers or form-field values are sent as analytics parameters.
+Measure how visitors discover a suitable Edify Nuva program and request an advisor conversation. The implementation uses GA4 Consent Mode. Analytics storage defaults to denied and changes to granted only after an explicit visitor choice. Advertising consent stays denied. A versioned, expiring local preference remembers the choice for 180 days; The inline Manage analytics preferences control on the Privacy page supports withdrawal; no floating Cookie settings widget is shown. With consent, Google Analytics can use its first-party cookies. No CRM identifiers or form-field values are sent as analytics parameters.
 
 ## KPI map
 
