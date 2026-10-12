@@ -5,6 +5,22 @@ import {randomUUID} from 'node:crypto';
 import test from 'node:test';
 import {JSDOM} from 'jsdom';
 const bridge=readFileSync(new URL('../dev-home/bridge.js',import.meta.url),'utf8');
+test('Dev advisor form stays out of page layout until opened, and closes again',async()=>{
+ const css=readFileSync(new URL('../dev-home/review.css',import.meta.url),'utf8');
+ const intake=readFileSync(new URL('../js/de-intake-form.js',import.meta.url),'utf8');
+ const dom=new JSDOM('<!doctype html><head><style>'+css+'</style></head><body></body>',{url:'https://edifynuva-admissions-website-dev.vercel.app/',runScripts:'outside-only'});
+ try{
+  dom.window.fetch=async()=>({ok:true,json:async()=>({programs:[]})});
+  dom.window.eval(intake);dom.window.document.dispatchEvent(new dom.window.Event('DOMContentLoaded'));
+  const overlay=dom.window.document.querySelector('#freshworks_form_overlay');
+  assert.equal(dom.window.getComputedStyle(overlay).display,'none');
+  dom.window.deIntake.open();
+  assert.equal(dom.window.getComputedStyle(overlay).display,'flex');
+  assert.equal(dom.window.getComputedStyle(overlay).position,'fixed');
+  dom.window.deIntake.close();
+  assert.equal(dom.window.getComputedStyle(overlay).display,'none');
+ }finally{dom.window.close();}
+});
 function boot(host='edifynuva-admissions-website-dev.vercel.app'){
  const dom=new JSDOM('<!doctype html><form><input name="name" value="Synthetic homepage review"><input name="phone" value="2025550142"><input name="email" value="homepage-review@example.test"><select name="phoneCountryCode"><option value="+1" selected>US +1</option></select></form>',{url:`https://${host}/`,runScripts:'outside-only'});
  dom.window.crypto.randomUUID=randomUUID;dom.window.AbortController=AbortController;dom.window.eval(bridge);

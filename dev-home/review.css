@@ -1,1 +1,8 @@
 html{scroll-behavior:smooth}body{margin:0}#dc-root{height:auto!important}main{min-width:0}main img{max-width:100%}main button:focus-visible,main a:focus-visible{outline:3px solid #1f3fcf;outline-offset:4px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}main *,main *:before{animation:none!important;transition:none!important}}
+#freshworks_form_overlay{display:none;position:fixed;inset:0;z-index:100150;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;background:rgba(14,10,20,.55);overflow:auto}
+#freshworks_form_overlay[aria-hidden="true"]{display:none!important}
+#freshworks_form_overlay[aria-hidden="false"]{display:flex!important}
+#freshworks_form_overlay .freshworks_form_overlay_content{width:min(520px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:#fff;color:#0e0a14;border-radius:20px;box-shadow:0 24px 70px rgba(14,10,20,.3)}
+#freshworks_form_overlay .freshworks_form_overlay_header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #e7e1da}
+#freshworks_form_overlay .h4title{margin:0;font-size:24px;line-height:1.25}
+#freshworks_form_overlay .freshworks_form_overlay_close_button{width:44px;height:44px;flex:none;border:1px solid #e7e1da;border-radius:12px;background:#fff;font:24px/1 sans-serif;cursor:pointer}
