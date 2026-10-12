@@ -43,13 +43,16 @@
   mobileContactStyle.textContent = '@keyframes deCallPulse{0%,100%{transform:scale(1);box-shadow:0 8px 24px rgba(199,25,122,.4)}50%{transform:scale(1.08);box-shadow:0 14px 36px rgba(199,25,122,.55),0 0 0 10px rgba(199,25,122,.15)}}@keyframes deCallShake{0%,55%,100%{transform:rotate(0) scale(1)}10%{transform:rotate(-18deg) scale(1.18)}20%{transform:rotate(16deg) scale(1.18)}30%{transform:rotate(-14deg) scale(1.18)}40%{transform:rotate(12deg) scale(1.18)}50%{transform:rotate(0) scale(1)}}@media (min-width:769px){html body:not(#de-whatsapp-mobile-only) .btn_whatsapp{display:none!important}html body .btn_caller[data-de-shared-contact]{position:fixed!important;right:26px!important;bottom:24px!important;left:auto!important;top:auto!important;width:64px!important;height:64px!important;margin:0!important;padding:0!important;border:0!important;border-radius:50%!important;display:flex!important;align-items:center!important;justify-content:center!important;background:linear-gradient(135deg,#1f3fcf 0%,#6b1fb8 50%,#c7197a 100%)!important;box-shadow:0 8px 24px rgba(199,25,122,.4)!important;z-index:9998!important;cursor:pointer!important;text-decoration:none!important;animation:deCallPulse 2.4s ease-in-out infinite!important;animation-delay:1.2s!important}html body .btn_caller[data-de-shared-contact]:hover{transform:scale(1.1)!important;animation-play-state:paused!important}html body .btn_caller[data-de-shared-contact] span{position:absolute!important;right:100%!important;top:50%!important;width:140px!important;height:38px!important;margin:0!important;padding:0 14px!important;border:1.5px solid #6b46e5!important;border-right:0!important;border-radius:12px 0 0 12px!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;background:#fff!important;color:#16151c!important;font:600 15px/1 "Inter Tight",Arial,sans-serif!important;white-space:nowrap!important;transform:translateY(-50%)!important;box-shadow:0 4px 12px rgba(0,0,0,.08)!important}html body .btn_caller[data-de-shared-contact] img{position:static!important;display:block!important;width:32px!important;height:32px!important;object-fit:contain!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))!important;animation:deCallShake 2.8s ease-in-out infinite!important;animation-delay:1.4s!important;transform-origin:center!important}html body .btn_caller[data-de-shared-contact]:focus-visible{outline:3px solid #1f3fcf!important;outline-offset:4px!important}}@media (max-width:768px){html,body{max-width:100vw!important;overflow-x:hidden!important}html body{padding-bottom:60px!important}html body .btn_whatsapp,html body .btn_caller{position:fixed!important;bottom:0!important;top:auto!important;width:50%!important;height:60px!important;margin:0!important;padding:0 12px!important;border:0!important;border-radius:0!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;box-sizing:border-box!important;color:#fff!important;text-decoration:none!important;font:600 16.5px/1.2 "Inter Tight",Arial,sans-serif!important;box-shadow:0 -6px 20px rgba(0,0,0,.18)!important;z-index:10000!important;cursor:pointer!important}html body .btn_whatsapp{left:0!important;right:auto!important;background:linear-gradient(135deg,#25d366 0%,#128c7e 100%)!important}html body .btn_caller{left:50%!important;right:0!important;background:linear-gradient(135deg,#1f3fcf 0%,#6b1fb8 55%,#c7197a 100%)!important}html body .btn_caller::before{content:""!important;position:absolute!important;left:0!important;top:18%!important;width:1px!important;height:64%!important;background:rgba(255,255,255,.22)!important}html body .btn_whatsapp span,html body .btn_caller span{position:static!important;display:inline-flex!important;align-items:center!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:#fff!important;font:600 16.5px/1.2 "Inter Tight",Arial,sans-serif!important;letter-spacing:.01em!important;transform:none!important}html body .btn_whatsapp span::before{content:none!important;display:none!important}html body .btn_whatsapp img,html body .btn_caller img{position:static!important;display:block!important;width:30px!important;height:30px!important;object-fit:contain!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.2))!important}}@media (prefers-reduced-motion:reduce){html body .btn_caller[data-de-shared-contact],html body .btn_caller[data-de-shared-contact] img{animation:none!important}}';
   document.head.appendChild(mobileContactStyle);
   var callPanelStyle = document.createElement('style');
-  callPanelStyle.textContent = '@keyframes deCallPanelRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media (min-width:769px){html body .modal_caller[data-de-shared-call-panel]{display:none!important;position:fixed!important;right:24px!important;bottom:102px!important;left:auto!important;top:auto!important;width:320px!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:18px!important;overflow:hidden!important;background:#fff!important;box-shadow:0 28px 64px -18px rgba(20,15,10,.42),0 0 0 1px rgba(20,14,30,.05)!important;z-index:9999!important;transform:none!important}html body .modal_caller[data-de-shared-call-panel].active{display:block!important;animation:deCallPanelRise .22s cubic-bezier(.2,.8,.2,1) both!important}html body .modal_caller[data-de-shared-call-panel] .head_caller{position:relative!important;width:100%!important;height:auto!important;margin:0!important;padding:18px 52px 18px 22px!important;box-sizing:border-box!important;border-radius:0!important;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%)!important}html body .modal_caller[data-de-shared-call-panel] .contact_txt_caller{position:static!important;display:block!important;color:#fff!important;font:700 15.5px/1.25 "Inter Tight",Arial,sans-serif!important;letter-spacing:-.01em!important}html body .modal_caller[data-de-shared-call-panel] .close_call_btn_caller{position:absolute!important;right:14px!important;top:50%!important;left:auto!important;bottom:auto!important;width:30px!important;height:30px!important;margin:0!important;padding:0!important;border:0!important;border-radius:50%!important;display:flex!important;align-items:center!important;justify-content:center!important;background:rgba(255,255,255,.18)!important;background-image:none!important;color:#fff!important;font:400 27px/1 Arial,sans-serif!important;box-shadow:none!important;transform:translateY(-50%)!important;cursor:pointer!important;text-decoration:none!important;transition:background .15s ease!important}html body .modal_caller[data-de-shared-call-panel] .close_call_btn_caller:hover,html body .modal_caller[data-de-shared-call-panel] .close_call_btn_caller:focus-visible{background:rgba(255,255,255,.34)!important}html body .modal_caller[data-de-shared-call-panel] .content_caller{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:22px!important;width:auto!important;margin:0!important;padding:26px 22px 24px!important;box-sizing:border-box!important;text-align:center!important;background:#fff!important}html body .modal_caller[data-de-shared-call-panel] .de-call-country{display:block!important;margin:0!important;padding:0!important;color:inherit!important;text-transform:none!important;font:inherit!important;letter-spacing:normal!important}html body .modal_caller[data-de-shared-call-panel] .de-call-country-label{display:flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;margin:0 0 9px!important;color:#777386!important;font:600 11px/1.2 "JetBrains Mono",monospace!important;letter-spacing:.16em!important;text-transform:uppercase!important}html body .modal_caller[data-de-shared-call-panel] .de-call-flag{display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:17px!important;line-height:1!important;letter-spacing:0!important}html body .modal_caller[data-de-shared-call-panel] .popupNumber{display:block!important;margin:0!important;padding:0!important;background:linear-gradient(100deg,#3348dc 0%,#7131d4 52%,#db218f 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;font:800 28px/1.05 "Inter Tight",Arial,sans-serif!important;letter-spacing:-.02em!important;text-decoration:none!important;transition:opacity .15s ease!important}html body .modal_caller[data-de-shared-call-panel] .popupNumber:hover{opacity:.82!important}}@media (max-width:768px){html body .modal_caller[data-de-shared-call-panel]{display:none!important}}@media (prefers-reduced-motion:reduce){html body .modal_caller[data-de-shared-call-panel].active{animation:none!important}}';
+  callPanelStyle.textContent = '@keyframes deCallPanelRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}html body .modal_caller[data-de-shared-call-panel]{display:none!important;position:fixed!important;right:24px!important;bottom:102px!important;left:auto!important;top:auto!important;width:320px!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:18px!important;overflow:hidden!important;background:#fff!important;box-shadow:0 28px 64px -18px rgba(20,15,10,.42),0 0 0 1px rgba(20,14,30,.05)!important;z-index:100010!important;transform:none!important}html body .modal_caller[data-de-shared-call-panel].active{display:block!important;animation:deCallPanelRise .22s cubic-bezier(.2,.8,.2,1) both!important}html body .modal_caller[data-de-shared-call-panel] .head_caller{position:relative!important;width:100%!important;height:auto!important;margin:0!important;padding:18px 52px 18px 22px!important;box-sizing:border-box!important;border-radius:0!important;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%)!important}html body .modal_caller[data-de-shared-call-panel] .contact_txt_caller{position:static!important;display:block!important;color:#fff!important;font:700 15.5px/1.25 "Inter Tight",Arial,sans-serif!important;letter-spacing:-.01em!important}html body .modal_caller[data-de-shared-call-panel] .close_call_btn_caller{position:absolute!important;right:14px!important;top:50%!important;left:auto!important;bottom:auto!important;width:30px!important;height:30px!important;margin:0!important;padding:0!important;border:0!important;border-radius:50%!important;display:flex!important;align-items:center!important;justify-content:center!important;background:rgba(255,255,255,.18)!important;background-image:none!important;color:#fff!important;font:400 27px/1 Arial,sans-serif!important;box-shadow:none!important;transform:translateY(-50%)!important;cursor:pointer!important;text-decoration:none!important;transition:background .15s ease!important}html body .modal_caller[data-de-shared-call-panel] .close_call_btn_caller:hover,html body .modal_caller[data-de-shared-call-panel] .close_call_btn_caller:focus-visible{background:rgba(255,255,255,.34)!important}html body .modal_caller[data-de-shared-call-panel] .content_caller{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:22px!important;width:auto!important;margin:0!important;padding:26px 22px 24px!important;box-sizing:border-box!important;text-align:center!important;background:#fff!important}html body .modal_caller[data-de-shared-call-panel] .de-call-country{display:block!important;margin:0!important;padding:0!important;color:inherit!important;text-transform:none!important;font:inherit!important;letter-spacing:normal!important}html body .modal_caller[data-de-shared-call-panel] .de-call-country-label{display:flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;margin:0 0 9px!important;color:#777386!important;font:600 11px/1.2 "JetBrains Mono",monospace!important;letter-spacing:.16em!important;text-transform:uppercase!important}html body .modal_caller[data-de-shared-call-panel] .de-call-flag{display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:17px!important;line-height:1!important;letter-spacing:0!important}html body .modal_caller[data-de-shared-call-panel] .popupNumber{display:block!important;margin:0!important;padding:0!important;background:linear-gradient(100deg,#3348dc 0%,#7131d4 52%,#db218f 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;font:800 28px/1.05 "Inter Tight",Arial,sans-serif!important;letter-spacing:-.02em!important;text-decoration:none!important;transition:opacity .15s ease!important}html body .modal_caller[data-de-shared-call-panel] .popupNumber:hover{opacity:.82!important}html body .modal_caller[data-de-shared-call-panel].de-call-from-advisor{bottom:180px!important}@media (max-width:768px){html body .modal_caller[data-de-shared-call-panel],html body .modal_caller[data-de-shared-call-panel].de-call-from-advisor{right:12px!important;bottom:76px!important;width:min(320px,calc(100vw - 24px))!important;max-height:calc(100dvh - 100px)!important;overflow:auto!important}}@media (prefers-reduced-motion:reduce){html body .modal_caller[data-de-shared-call-panel].active{animation:none!important}}';
   document.head.appendChild(callPanelStyle);
+
+  var callPanelTrigger = null;
+  var callTriggerSelector = ".btn_caller[data-de-shared-contact],.de-agent-contact-call";
 
   function closeCallPanel(returnFocus) {
     var panel = document.querySelector('.modal_caller[data-de-shared-call-panel]');
-    var caller = document.querySelector('.btn_caller[data-de-shared-contact]');
-    if (!panel) return;
+    var caller = callPanelTrigger;
+    if (!panel || !panel.classList.contains('active')) return;
     panel.classList.remove('active');
     panel.setAttribute('aria-hidden', 'true');
     if (caller) caller.setAttribute('aria-expanded', 'false');
@@ -65,6 +68,7 @@
     }
     if (!panel.hasAttribute('data-de-shared-call-panel')) {
       panel.setAttribute('data-de-shared-call-panel', 'true');
+      panel.id = 'de-call-options';
       panel.setAttribute('role', 'dialog');
       panel.setAttribute('aria-label', 'Call Edify Nuva');
       panel.setAttribute('aria-hidden', 'true');
@@ -76,21 +80,24 @@
       });
     }
 
-    callerWidget.setAttribute('aria-haspopup', 'dialog');
-    callerWidget.setAttribute('aria-expanded', panel.classList.contains('active') ? 'true' : 'false');
-    if (!callerWidget.hasAttribute('data-de-call-panel-bound')) {
-      callerWidget.setAttribute('data-de-call-panel-bound', 'true');
-      callerWidget.addEventListener('click', function (event) {
-        if (mobileContactQuery.matches) return;
-        event.preventDefault();
-        event.stopPropagation();
-        panel.classList.add('active');
-        panel.setAttribute('aria-hidden', 'false');
-        callerWidget.setAttribute('aria-expanded', 'true');
-        var closeButton = panel.querySelector('.close_call_btn_caller');
-        if (closeButton && typeof closeButton.focus === 'function') closeButton.focus();
-      }, true);
+    if (callerWidget) {
+      callerWidget.setAttribute('aria-haspopup', 'dialog');
+      callerWidget.setAttribute('aria-controls', panel.id);
+      callerWidget.setAttribute('aria-expanded', 'false');
     }
+    return panel;
+  }
+  function openCallPanel(trigger) {
+    var panel = ensureCallPanel();
+    if (callPanelTrigger) callPanelTrigger.setAttribute('aria-expanded', 'false');
+    callPanelTrigger = trigger;
+    trigger.setAttribute('aria-haspopup', 'dialog');
+    trigger.setAttribute('aria-controls', panel.id);
+    trigger.setAttribute('aria-expanded', 'true');
+    panel.classList.toggle('de-call-from-advisor', trigger.classList.contains('de-agent-contact-call'));
+    panel.classList.add('active');
+    panel.setAttribute('aria-hidden', 'false');
+    panel.querySelector('.close_call_btn_caller').focus();
   }
   function removeDesktopWhatsAppWidget() {
     if (mobileContactQuery.matches) return;
@@ -120,38 +127,43 @@
       document.body.appendChild(callerWidget);
     }
     callerWidget.setAttribute('data-de-shared-contact', 'call');
-    callerWidget.setAttribute('aria-label', 'Call Edify Nuva India at +91 9963471616');
+    callerWidget.setAttribute('aria-label', 'Open call options');
     if (callerWidget.tagName !== 'A') {
       callerWidget.setAttribute('role', 'button');
       callerWidget.setAttribute('tabindex', '0');
-    }
-    if (!callerWidget.hasAttribute('data-de-mobile-call-bound')) {
-      callerWidget.setAttribute('data-de-mobile-call-bound', 'true');
-      callerWidget.addEventListener('click', function (event) {
-        if (!mobileContactQuery.matches) return;
-        event.preventDefault();
-        window.location.href = 'tel:+919963471616';
-      });
-      callerWidget.addEventListener('keydown', function (event) {
-        if (!mobileContactQuery.matches || (event.key !== 'Enter' && event.key !== ' ')) return;
-        event.preventDefault();
-        window.location.href = 'tel:+919963471616';
-      });
     }
     ensureCallPanel(callerWidget);
     removeDesktopWhatsAppWidget();
   }
 
+  // Capture legacy Call controls before their older direct-dial handlers.
   document.addEventListener('click', function (event) {
-    if (mobileContactQuery.matches) return;
+    var trigger = event.target.closest && event.target.closest(callTriggerSelector);
+    if (!trigger) return;
+    event.preventDefault();
+    if (trigger.classList.contains('btn_caller')) event.stopPropagation();
+    openCallPanel(trigger);
+  }, true);
+  document.addEventListener('click', function (event) {
     var panel = document.querySelector('.modal_caller[data-de-shared-call-panel].active');
     if (!panel || panel.contains(event.target)) return;
-    if (event.target.closest && event.target.closest('.btn_caller[data-de-shared-contact]')) return;
+    if (event.target.closest && event.target.closest(callTriggerSelector)) return;
     closeCallPanel(false);
   });
   document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape') closeCallPanel(true);
-  });
+    var trigger = event.target.closest && event.target.closest(callTriggerSelector);
+    if (trigger && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault();
+      event.stopPropagation();
+      openCallPanel(trigger);
+      return;
+    }
+    if (event.key === 'Escape' && document.querySelector('.modal_caller[data-de-shared-call-panel].active')) {
+      event.preventDefault();
+      event.stopPropagation();
+      closeCallPanel(true);
+    }
+  }, true);
   var desktopWhatsAppObserver = new MutationObserver(function (mutations) {
     if (mobileContactQuery.matches) return;
     mutations.forEach(function (mutation) {
