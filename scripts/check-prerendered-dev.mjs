@@ -30,9 +30,7 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  if(!graph.some(x=>x['@type']==='EducationalOrganization'))fail(path+': missing organisation');
  if(item.route!=='/'){
   if(!d.body.hasAttribute('data-de-course-layout')||!d.querySelector('.de-course-hero-grid')||!d.querySelector('.de-course-snapshot'))fail(path+': missing shared course layout');
-  const nav=d.querySelector('nav[aria-label="Program sections"]');
-  if(!nav||nav.querySelectorAll('a[href]').length!==12)fail(path+': missing section navigation');
-  for(const a of nav.querySelectorAll('a[href]')){const u=new URL(a.getAttribute('href'),origin);if(u.pathname!==item.route||!d.getElementById(u.hash.slice(1)))fail(path+': invalid local navigation target');}
+  if(d.querySelector('nav[aria-label="Program sections"]'))fail(path+': removed section navigation remains');
   const c=JSON.parse(readFileSync('dev-home/course-data/'+item.slug+'.json','utf8'));
   const course=graph.find(x=>x['@type']==='Course');
   if(course?.url!==canonical||course?.name!==item.programName)fail(path+': invalid Course identity');
