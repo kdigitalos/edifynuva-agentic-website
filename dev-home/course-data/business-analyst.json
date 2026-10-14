@@ -1,0 +1,708 @@
+{
+  "slug": "business-analyst",
+  "name": "Modern Business Analyst with GenAI",
+  "brochureProgram": "Modern Business Analyst with GenAI",
+  "hero": {
+    "eyebrow": "Discovery · Agent specs · UAT · Governance",
+    "titlePre": "Become a",
+    "titleA": "Modern GenAI",
+    "titleB": "Business Analyst.",
+    "summaryText": "Turn ambiguous enterprise problems into testable, governed human–AI solutions, and be the BA for the AI solution.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Discovery & requirements",
+        "m": "Stakeholders · process · BRD / FDD / RTM · BPMN",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "GenAI for BA work",
+        "m": "Drafting · synthesis · test scenarios · human verification",
+        "hot": ""
+      },
+      {
+        "t": "Agent specification",
+        "m": "10-section Agent Spec · HITL gates · autonomy dial",
+        "hot": ""
+      },
+      {
+        "t": "Evaluation & governance",
+        "m": "Eval sets · red-team · go/no-go · value scorecard",
+        "hot": ""
+      },
+      {
+        "t": "Five stackable certificates · career support",
+        "m": "Defended portfolio, viva and Elite Partner introductions",
+        "hot": "Hiring now"
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our AI-native BA alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What does a modern Business Analyst do?",
+    "lead": "A modern Business Analyst turns an ambiguous business need into a specification an AI-enabled system can be built and accepted against.",
+    "body": "The classic craft — stakeholders, process, requirements, acceptance — still holds. What is new is that the thing being specified may reason, act and get things wrong: so the analyst also specifies the agent’s boundaries, the human approval, the evidence that closes a story, and the conditions under which the system must stop and ask.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Stakeholders — Power/Interest & RACI",
+          "As-is process reality (BPMN)",
+          "Data reality & system landscape",
+          "Problem frame & KPI baseline"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "SPECIFY",
+        "items": [
+          "Requirements — BRD / FDD / RTM",
+          "10-section Agent Specification",
+          "Human-in-the-loop control points",
+          "Acceptance criteria & evidence"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "PROVE",
+        "items": [
+          "Versioned evaluation sets & red-team",
+          "UAT & go / no-go recommendation",
+          "Adoption & change (ADKAR)",
+          "Benefit — value scorecard & ROI"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Modern Business Analyst with GenAI Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "The Modern Business Analyst in an AI-Native Enterprise",
+        "d": "Build the operating model of a modern BA before entering solution work.",
+        "modules": [
+          {
+            "n": "01.1",
+            "t": "Topics",
+            "tag": "Foundation",
+            "topics": [
+              "What Business Analysis is & why organisations need it",
+              "Traditional, Agile, Digital & Agentic BA",
+              "BA vs PO, PM, Scrum Master, Solution Architect & FDE",
+              "Application & product lifecycles",
+              "Waterfall, Agile & Hybrid; Scrum & Kanban",
+              "Outcome ownership vs document ownership"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "GenAI, Agentic AI & Enterprise AI Foundations for BAs",
+        "d": "Develop a durable mental model for AI-enabled enterprise solutions.",
+        "modules": [
+          {
+            "n": "02.1",
+            "t": "Topics",
+            "tag": "AI",
+            "topics": [
+              "AI, ML, DL, Generative AI & LLMs",
+              "Tokens, context windows, structured outputs, hallucinations",
+              "Deterministic software vs probabilistic AI",
+              "Agent anatomy: model, instructions, context, memory, tools, policies, feedback",
+              "RAG & enterprise grounding; APIs & tool execution",
+              "Assist → Bounded Autonomy; HITL / HOTL / HIC; MCP & A2A awareness"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Enterprise Discovery & Stakeholder Intelligence",
+        "d": "Move beyond the first feature request and discover the actual operating problem.",
+        "modules": [
+          {
+            "n": "03.1",
+            "t": "Topics",
+            "tag": "Hands-on",
+            "topics": [
+              "Discovery purpose, scope & entry criteria",
+              "Stakeholder registers incl. AI actors as digital workers",
+              "Power–interest, influence–impact & AI-aware RACI",
+              "Personas, empathy maps, JTBD & agent capability profiles",
+              "Interviews, laddering, Five Whys, contextual inquiry",
+              "Trust-calibration questions, never-do rules & boundaries"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Problem Framing, Outcomes & AI Opportunity Prioritization",
+        "d": "Convert discovery evidence into a measurable and defensible opportunity.",
+        "modules": [
+          {
+            "n": "04.1",
+            "t": "Topics",
+            "tag": "AI",
+            "topics": [
+              "Symptoms vs root causes; problem & opportunity statements",
+              "Current-state baselines, objectives, OKRs & KPIs",
+              "Automation suitability: rules, workflow, RPA, analytics, ML, GenAI, agents",
+              "AI Opportunity Canvas & Autonomy & Escalation Canvas",
+              "Value–feasibility–risk scoring; MoSCoW, WSJF, RICE, Kano",
+              "Crawl–Walk–Run roadmaps & portfolio sequencing"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Process Analysis & Human–AI Workflow Design",
+        "d": "Understand how work actually happens, redesign it, then decide where agents belong.",
+        "modules": [
+          {
+            "n": "05.1",
+            "t": "Topics",
+            "tag": "Hands-on",
+            "topics": [
+              "Process-analysis principles & SIPOC",
+              "BPMN 2.0: swimlanes, handoffs, gateways, events",
+              "An explicit lane for the AI agent",
+              "Value Stream Mapping, DOWNTIME waste, Fishbone, Pareto",
+              "As-Is & To-Be; eliminate–simplify–standardise–automate–delegate–elevate",
+              "Single-agent, router, planner–executor & reviewer patterns; approval gates"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Agile Requirements, Backlogs & Agent Specifications",
+        "d": "Translate business understanding into a complete, traceable solution contract.",
+        "modules": [
+          {
+            "n": "06.1",
+            "t": "Topics",
+            "tag": "AI",
+            "topics": [
+              "Business, stakeholder, solution & transition requirements",
+              "Epics, features, user stories; 3Cs & INVEST",
+              "Given–When–Then + negative, permission, boundary, exception criteria",
+              "Deterministic acceptance vs behavioural AI criteria",
+              "The full 10-section Agent Specification; tool contracts & permissions",
+              "RAG requirements: sources, freshness, permissions, citations, fallback"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Data, Integration & Solution Literacy for BA–FDE Collaboration",
+        "d": "Enough technical fluency to collaborate credibly with engineers and FDEs.",
+        "modules": [
+          {
+            "n": "07.1",
+            "t": "Topics",
+            "tag": "Hands-on",
+            "topics": [
+              "Systems of record, engagement, intelligence & action",
+              "ERDs, data dictionaries, quality, lineage & master data",
+              "SQL concepts for analysis & validation",
+              "APIs, endpoints, methods, status codes & JSON",
+              "REST, webhooks, events, queues; OAuth, service accounts, RBAC",
+              "RAG source/ingestion/chunking/retrieval/permission/citation architecture"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Prototyping, Conversational UX & Walking Skeletons",
+        "d": "Make assumptions visible before full development.",
+        "modules": [
+          {
+            "n": "08.1",
+            "t": "Topics",
+            "tag": "AI",
+            "topics": [
+              "Sketches, wireframes, mockups & interactive prototypes",
+              "Figma awareness; traceability wireframe → requirement",
+              "Conversational & agentic UX; approval queues & escalation inboxes",
+              "Confidence, rationale, citations & action previews",
+              "Suggested / approved / executed states; boundary cards & activity feeds",
+              "Thin walking skeleton; representative & adversarial inputs; planted-error drills"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Testing, UAT, Evaluations & AI Safety",
+        "d": "One unified quality approach for deterministic apps and probabilistic AI.",
+        "modules": [
+          {
+            "n": "09.1",
+            "t": "Topics",
+            "tag": "AI",
+            "topics": [
+              "Shift-left quality, test levels & the test pyramid",
+              "Cases from acceptance criteria; happy, negative, boundary, exception",
+              "UAT planning, execution & sign-off",
+              "Versioned eval sets, data cards; normal, edge, adversarial, fairness slices",
+              "Deterministic, human & LLM-as-judge graders; prompt injection & tool misuse",
+              "Planted-error supervision UAT, catch-rate & action-specific autonomy sign-off"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Change, Trust, Training & Adoption",
+        "d": "Prepare people to work safely and effectively with AI-enabled workflows.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Topics",
+            "tag": "Hands-on",
+            "topics": [
+              "Why adoption determines value; change-impact assessment",
+              "ADKAR as planning & diagnostic framework",
+              "Sponsor, manager, champion & super-user roles; message houses",
+              "Role-based training & 70–20–10; guides, job aids, microlearning",
+              "Training users to supervise AI; approval / override / escalation drills",
+              "Over-trust, under-trust & calibrated trust; adoption & sentiment metrics"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Go-Live, Observability, AgentOps & Production Support",
+        "d": "Support progressive, observable and reversible deployment.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Topics",
+            "tag": "AI",
+            "topics": [
+              "Go-live as a business event; readiness across six dimensions",
+              "Go, Conditional Go, Hold & No-Go; pilot, phased, parallel, shadow",
+              "Deployment ladder: offline → shadow → limited → expanded → bounded",
+              "Rollback & manual fallback; day-one runbooks & Super Care",
+              "Logs, metrics, version-stamped traces; alert & drift design",
+              "Full / degraded / scoped kill switches; Contain → Communicate → Diagnose → Correct → Learn"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Value Realization, Governance & Continuous Improvement",
+        "d": "Keep the solution valuable and controlled after go-live.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Topics",
+            "tag": "AI",
+            "topics": [
+              "KPI hierarchies & value scorecards; leading, lagging & trust metrics",
+              "Feedback loops, benefits reviews & failure clustering",
+              "ROI, TCO, conservative benefit claims & cost per successful task",
+              "Governed releases, re-evaluation & autonomy promotion/reduction",
+              "NIST AI RMF & ISO/IEC 42001 awareness; AI registers, owners & risk tiers",
+              "Evidence chains, fleet-readiness & the pathway to AI Product Owner / FDE"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "The analyst & consultant toolkit,",
+    "h2b": "one real engagement.",
+    "items": [
+      "BPMN / Lucidchart",
+      "Visio / Miro",
+      "Jira",
+      "Azure DevOps",
+      "Confluence",
+      "Excel / Sheets",
+      "Power BI",
+      "SQL basics",
+      "Postman / APIs",
+      "Figma (flows)",
+      "ChatGPT / Claude",
+      "MS Copilot",
+      "Notebook LM",
+      "RAG assistants",
+      "Agent builders",
+      "Eval sets",
+      "Red-teaming",
+      "UAT evidence",
+      "ADKAR / OCM",
+      "Value / ROI models"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "run engagements.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Edify Nuva Agentic CRM — the continuous project",
+        "d": "One enterprise scenario threaded through every module: run discovery workshops, map as-is/to-be BPMN, write the BRD/FDD/RTM chain, specify the agent, evaluate it, and defend a go/no-go — end to end on the Edify Nuva Agentic CRM.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "BPMN",
+          "BRD / FDD / RTM",
+          "Agent Spec",
+          "Go / No-Go"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "AI Opportunity & Autonomy Canvas",
+        "d": "Qualify a candidate AI opportunity against value, feasibility and risk — score suitability, set the autonomy dial, and practice the judgment to defer or reject one that a rule or workflow serves better.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Suitability",
+          "AI Readiness",
+          "Business Case",
+          "Guardrails"
+        ]
+      },
+      {
+        "tag": "Design & prove",
+        "t": "To-Be Human–AI Workflow & evaluation set",
+        "d": "Redesign the process as a BPMN with an explicit agent lane, HITL approval gates and escalation triggers — then prove it with a versioned evaluation set, red-team report and UAT before recommending go-live.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Agent lane",
+          "HITL gates",
+          "Eval set",
+          "Red-team"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your implementation engagement in a controlled project environment.",
+        "d": "Pick a real partner workflow. Run the engagement end to end — workshops, to-be design, backlog, UAT and a governed AI rollout plan — and defend it before a review panel.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Modern Business Analyst with GenAI & Agentic AI",
+      "to": "Spandana Bala",
+      "body": "For successfully specifying, evaluating and governing a deployment-ready human–AI solution — discovery, BRD / FDD / RTM, a 10-section Agent Specification, versioned evaluation set and a defended go/no-go — on the continuous Edify Nuva Agentic CRM project, awarded on a defended portfolio and viva.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Skills-focused institute credential",
+        "d": "Five stackable phase certificates plus the final Modern BA credential — named to the specific artifact chain you built and defended path — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project name, the partner org, and a link to the deployed agent-specification artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded on the artifact chain: discovery, specification, agent spec, evaluation deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Business Analyst (GenAI)",
+        "d": "Elicit, model and validate requirements with AI-accelerated discovery and documentation."
+      },
+      {
+        "t": "AI Business Analyst",
+        "d": "Specify, evaluate and govern AI-enabled solutions — agent specs, eval criteria, guardrails."
+      },
+      {
+        "t": "Sr / Lead Business Analyst",
+        "d": "Own discovery and traceability on major programs; mentor analysts on AI-native practice."
+      },
+      {
+        "t": "Product Analyst",
+        "d": "Turn product questions into evidence — funnels, adoption, experiment design and insight."
+      },
+      {
+        "t": "AI Product Owner (path)",
+        "d": "Backlog ownership, acceptance criteria and value measurement for AI-enabled products."
+      },
+      {
+        "t": "Functional Consultant",
+        "d": "Run discovery and process design on enterprise platform engagements — vendor-neutral."
+      },
+      {
+        "t": "Process Lead / Process Analyst",
+        "d": "Own BPMN process architecture and the human–AI redesign of core workflows."
+      },
+      {
+        "t": "UAT / Business Acceptance Lead",
+        "d": "Design acceptance evidence, run UAT and sign off go / no-go with confidence."
+      },
+      {
+        "t": "Change & Adoption Specialist",
+        "d": "ADKAR-based adoption, training users to supervise AI, and value tracking after go-live."
+      },
+      {
+        "t": "Forward Deployed AI Engineer (bridge)",
+        "d": "The technical bridge route — add Python, SQL, APIs and cloud to become an FDE."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an engagement from discovery to value — map the process, write requirements developers build without rework, run the workshop, accept against criteria, and govern AI use cases with guardrails and metrics."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a technical or coding background?",
+        "a": "No. There is no production-coding prerequisite. You build enough data, API and RAG fluency to collaborate credibly with engineers and FDEs — you’re assessed on whether your functional solution is valuable, clear, buildable, testable and governable, not on writing production code. An optional foundational phase supports learners who want extra business, data and technology literacy first."
+      },
+      {
+        "q": "Isn’t this just a documentation-heavy BA course with \"AI\" bolted on?",
+        "a": "No — that’s the whole point of the distinction. Beyond using GenAI to do BA work faster (Job 1), you learn to be the BA for an AI solution (Job 2): discovering, qualifying, specifying, validating and governing agent behaviour. Job 2 is the durable differentiator, and most of the program lives there."
+      },
+      {
+        "q": "Do I actually specify agents, or is it theory?",
+        "a": "You produce the artifacts. Across the program you write a complete 10-section Agent Specification, design a To-Be workflow with an agent lane and HITL gates, build a versioned evaluation set with a red-team report, and make a real go / conditional-go / hold / no-go recommendation with an autonomy sign-off — all on the continuous Edify Nuva Agentic CRM project."
+      },
+      {
+        "q": "What’s the time commitment?",
+        "a": "Cohort schedules and expected weekly commitment are confirmed by an advisor before enrolment."
+      },
+      {
+        "q": "Will I get a certificate recruiters care about?",
+        "a": "You earn five stackable phase certificates plus the final Modern Business Analyst with GenAI & Agentic AI credential — awarded on a defended portfolio and viva, not a multiple-choice quiz. The credential names the specific artifact chain you built, which is exactly the evidence hiring managers and FDE squads ask to see."
+      },
+      {
+        "q": "Can this lead to AI Product Owner or Forward Deployed AI Engineer roles?",
+        "a": "Yes. This is the functional and analytical pathway into the FDE ecosystem — you graduate strong in discovery, opportunity qualification, workflow, specification, evaluation and value. Progression to AI Product Ownership is direct; the FDE route adds a technical bridge (Python, SQL, APIs, Git, cloud). We’re honest that the course alone doesn’t make you a production AI/Data/DevOps engineer — those need the corresponding specialist track."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus in Hyderabad; live online cohorts with recordings through the Edify Nuva LMS; and weekend cohorts for working professionals. Every format runs the same continuous project, review gates and final viva."
+      },
+      {
+        "q": "What if I fall behind?",
+        "a": "We’d rather pause your cohort than push you through. You can freeze your seat and rejoin the next cohort without paying again, and artifact clinics run every week for anyone who needs to catch up on a deliverable."
+      },
+      {
+        "q": "How does this differ from an IIBA or CBAP certification?",
+        "a": "A CBAP-style credential certifies knowledge of a body of knowledge. This programme is built around producing artifacts: a discovery pack, a BPMN model, an Agent Spec, a human-control design, an evaluation set and an acceptance record. It complements a knowledge certification rather than replacing it, and we make no claim of equivalence."
+      },
+      {
+        "q": "Do I need to be technical?",
+        "a": "No production coding is required. You do need enough fluency in data, APIs, retrieval and evaluation to specify agent behaviour and challenge an architect’s answer. An optional foundational phase covers that literacy first if you want it."
+      },
+      {
+        "q": "What comes after this programme?",
+        "a": "The designed next rung is AI Product Owner, where you move from producing evidence to deciding what gets funded and how much autonomy it earns. Some analysts instead go deeper into Quality Engineering, or across into Forward Deployed AI Engineering."
+      },
+      {
+        "q": "Is the credential accredited or a regulatory qualification?",
+        "a": "No. It is a Edify Nuva programme credential — not an external licence, a certification equivalence or a regulatory approval. It states what you built, defended and were graded on, verifiable on a public page."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Every AI project needs someone to define what good looks like.",
+    "h2b": "That is the modern BA.",
+    "stats": [
+      {
+        "n": "12",
+        "d": "Curriculum modules, from discovery to a deployment-ready portfolio."
+      },
+      {
+        "n": "20+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Business Analysts earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹6–12 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹12–24 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹24–40 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$85K–110K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$110K–140K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$140K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Business Analyst (GenAI)",
+      "AI Business Analyst",
+      "Sr / Lead Business Analyst",
+      "Product Analyst",
+      "AI Product Owner (path)",
+      "Functional Consultant"
+    ]
+  }
+}

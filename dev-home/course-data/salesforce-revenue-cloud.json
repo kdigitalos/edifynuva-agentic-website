@@ -1,0 +1,1116 @@
+{
+  "slug": "salesforce-revenue-cloud",
+  "name": "Salesforce Revenue Cloud",
+  "brochureProgram": "Salesforce Revenue Cloud",
+  "hero": {
+    "eyebrow": "CPQ · Billing · Revenue recognition · Quoting agents",
+    "titlePre": "Become a",
+    "titleA": "Salesforce Revenue",
+    "titleB": "Cloud Consultant.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Configure CPQ, billing and revenue recognition in Revenue Cloud, then automate quoting with Agentforce for faster, accurate deals.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Revenue Lifecycle Management",
+        "m": "Product Catalog Management · pricing procedures · Transaction Manager",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Quoting & CPQ",
+        "m": "Configurator · rules · discounting · approvals · quote documents",
+        "hot": ""
+      },
+      {
+        "t": "Contracts, Orders & Amendments",
+        "m": "Contract lifecycle · order management · renewals · asset lifecycle",
+        "hot": ""
+      },
+      {
+        "t": "Billing & Revenue Recognition",
+        "m": "Invoicing · payments · usage · ASC 606 & IFRS 15 · ERP integration",
+        "hot": ""
+      },
+      {
+        "t": "Agentforce for Revenue & AIforce",
+        "m": "Quoting agents · Prompt Builder · Slackforce · Claudeforce",
+        "hot": "New '26"
+      },
+      {
+        "t": "Salesforce CPQ (Legacy) & Migration",
+        "m": "CPQ Specialist · migration to Revenue Cloud · career support",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our Salesforce & Agentforce alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Salesforce Revenue Cloud program?",
+    "lead": "A Revenue Cloud specialist configures the whole quote-to-cash lifecycle — catalog, pricing, quoting, contracts, orders, billing and revenue recognition — and now the Agentforce agents that quote, renew and collect.",
+    "body": "Most CPQ courses end at a quote PDF. This program ends only when your catalog prices correctly under rules and discounts, quotes flow to contracts, orders, invoices and recognised revenue, the ERP reconciles, and Agentforce quoting agents run under approval guardrails.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "CATALOG & PRICE",
+        "items": [
+          "Product Catalog Management & bundles",
+          "Attributes, qualification & configuration rules",
+          "Price books, pricing procedures & discount schedules",
+          "Approvals & deal desk policy"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "QUOTE & CONTRACT",
+        "items": [
+          "Quote configurator & Transaction Manager",
+          "Quote documents, e-signature & templates",
+          "Contracts, obligations & amendments",
+          "Orders, assets & renewals"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "BILL & RECOGNISE",
+        "items": [
+          "Billing schedules, invoicing & payments",
+          "Usage, subscriptions & collections",
+          "Revenue recognition — ASC 606 / IFRS 15",
+          "ERP integration, reporting & Agentforce quoting"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Salesforce Revenue Cloud Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Salesforce Platform & the 2026 Revenue Stack",
+        "d": "Where Revenue Cloud sits in the four-layer stack, the products that exist today and where a revenue specialist works in each.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "CRM Fundamentals & the Customer 360 Apps",
+            "tag": "THEORY",
+            "topics": [
+              "Leads, accounts, opportunities and products as revenue data",
+              "Customer 360 apps and how Revenue connects to Sales, Service and Commerce",
+              "Editions, licences and Revenue Cloud packaging",
+              "Revenue Cloud career pathways and certifications"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
+            "tag": "NEW '26",
+            "topics": [
+              "Data 360 — integration, federation and harmonization",
+              "Customer 360 — apps, semantics and workflow intelligence",
+              "Agentforce — quoting, renewal and collections agents",
+              "AIforce — Claudeforce, Slackforce and Coworker for sellers and deal desks"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "The Revenue Cloud Product Family",
+            "tag": "THEORY",
+            "topics": [
+              "Revenue Cloud (Revenue Lifecycle Management) on the core platform",
+              "Salesforce CPQ and Billing — installed packages",
+              "Industries CPQ / OmniStudio (overview)",
+              "Choosing the right product for a customer"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Salesforce Core Essentials for Revenue",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Opportunities, products, price books and quotes in core",
+              "Flow Builder and approval processes basics",
+              "Reports and dashboards for pipeline and bookings",
+              "Setting up a Developer Edition org"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Salesforce Guardian, Zero Data Retention & the Trust Layer — Revenue View",
+            "tag": "NEW '26",
+            "topics": [
+              "Guardian and Zero Data Retention for pricing data",
+              "Einstein Trust Layer — masking, audit trail",
+              "Approval and margin controls as AI guardrails",
+              "What finance and audit will ask"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Quote-to-Cash Process Foundations",
+        "d": "Know the business process before you configure it.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Quote-to-Cash End to End",
+            "tag": "THEORY",
+            "topics": [
+              "Lead-to-quote, quote-to-order, order-to-cash",
+              "Roles — sales, deal desk, finance, legal, operations",
+              "Subscription, usage and one-time revenue models",
+              "KPIs — bookings, billings, ARR, DSO"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Pricing Strategy & Deal Desk",
+            "tag": "THEORY",
+            "topics": [
+              "List, contracted and negotiated pricing",
+              "Discounting policy and approval matrices",
+              "Deal desk operating model",
+              "Margin protection"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Contract Lifecycle & Legal Basics",
+            "tag": "THEORY",
+            "topics": [
+              "Contract types, terms and obligations",
+              "Amendments, co-terming and renewals",
+              "E-signature and clause libraries",
+              "Compliance and audit trail"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Revenue Recognition Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "ASC 606 and IFRS 15 five-step model",
+              "Performance obligations and allocation",
+              "Deferred revenue and schedules",
+              "Why finance owns the last mile"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Product Catalog Management",
+        "d": "Model products so pricing, quoting and billing follow automatically.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Catalog Structure & Products",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Catalogs, categories and products",
+              "Product selling models — one-time, term, evergreen, usage",
+              "Product classifications and attributes",
+              "Product relationships and components"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Bundles & Configuration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Bundles, options and component groups",
+              "Attribute-based configuration",
+              "Configuration rules and constraints",
+              "Testing the configurator"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Qualification & Availability Rules",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Product qualification rules",
+              "Availability by segment, region and channel",
+              "Decision tables in Revenue Cloud",
+              "Rule testing and documentation"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Catalog Governance & Data Loading",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Catalog design standards",
+              "Loading catalog data at scale",
+              "Versioning and change management",
+              "Catalog quality for agents"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Pricing & Discounting",
+        "d": "Pricing procedures that price right every time.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Price Books & Price Book Entries",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Standard and custom price books",
+              "Currency and multi-currency pricing",
+              "Tiered and volume pricing",
+              "Price book governance"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Pricing Procedures & Pricing Elements",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Pricing procedures and steps",
+              "Pricing elements, adjustments and attribute-based pricing",
+              "Decision tables for pricing",
+              "Debugging pricing outcomes"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Discount Schedules, Promotions & Approvals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Discount schedules and tiers",
+              "Promotions and coupons",
+              "Approval processes and advanced approvals",
+              "Margin visibility for sellers"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Usage & Subscription Pricing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Usage-based pricing and rate cards",
+              "Subscription terms and proration",
+              "Ramp deals and co-terming",
+              "Testing complex pricing scenarios"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Quoting & Transaction Manager",
+        "d": "From opportunity to signed quote.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Quote Creation & the Configurator",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Creating quotes from opportunities",
+              "Product Configurator and Transaction Manager",
+              "Quote line editing and adjustments",
+              "Quote validation"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Quote Documents & E-Signature",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Document templates and generation",
+              "Terms and conditions",
+              "E-signature integration",
+              "Quote versioning"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Approvals, Deal Desk Workflows & Slack",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Approval routing on quotes",
+              "Deal desk collaboration in Slack",
+              "Escalations and SLAs",
+              "Audit trail"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Agentforce Quoting Agent",
+            "tag": "AI",
+            "topics": [
+              "Quoting agent — bundle, price and draft from a natural-language ask",
+              "Actions on catalog, pricing and quote APIs",
+              "Approval guardrails and margin limits",
+              "Testing Center and go-live"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Contracts, Orders & Asset Lifecycle",
+        "d": "Turn signed quotes into contracts, orders and managed assets.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Contract Management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Contracts and contract line items",
+              "Obligations and entitlements",
+              "Contract activation and lifecycle",
+              "Reporting on contract value"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Order Management & Fulfilment",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Orders and order products from quotes",
+              "Order activation and fulfilment status",
+              "Order Management integration (overview)",
+              "Exceptions and holds"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Amendments, Renewals & Asset Lifecycle",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Asset creation and asset lifecycle",
+              "Amend, renew and cancel flows",
+              "Co-terming and mid-term changes",
+              "Renewal opportunities and forecasting"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Agentforce Renewal Agent",
+            "tag": "AI",
+            "topics": [
+              "Renewal agent — identify, price and draft renewals",
+              "Grounding in asset and usage data from Data 360",
+              "Guardrails and human handoff",
+              "Measuring renewal uplift"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Billing, Invoicing & Payments",
+        "d": "Bill accurately and collect on time.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Billing Setup & Billing Schedules",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Billing policies and treatments",
+              "Billing schedules and schedule groups",
+              "Billing periods and proration",
+              "Billing for one-time, term and usage"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Invoicing & Credit Management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Invoice generation and runs",
+              "Invoice lines, taxes and adjustments",
+              "Credit and debit memos",
+              "Invoice delivery"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Payments, Collections & Dunning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Payment gateways and methods",
+              "Payment application and allocation",
+              "Collections and dunning",
+              "Agentforce collections agent (overview)"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Usage Rating & Consumption Billing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Usage ingestion and rating",
+              "Rate cards and tiered usage",
+              "Usage summaries and invoicing",
+              "Data 360 for usage data"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Revenue Recognition & Finance Integration",
+        "d": "The last mile finance owns — make it reconcile.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Revenue Recognition Configuration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Revenue treatments and policies",
+              "Revenue schedules and recognition rules",
+              "Deferred revenue and allocation",
+              "Period close"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Finance Reporting & Reconciliation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Bookings, billings and revenue reporting",
+              "Deferred revenue waterfall",
+              "Reconciling to ERP and GL",
+              "Audit evidence"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "ERP Integration Patterns",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Integrating SAP, Oracle, NetSuite and Workday Financials",
+              "MuleSoft and integration patterns",
+              "Data mapping and error handling",
+              "Testing end to end"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Tax, Compliance & Multi-Entity",
+            "tag": "THEORY",
+            "topics": [
+              "Tax engines — Avalara, Vertex",
+              "Multi-currency and multi-entity",
+              "Regulatory and e-invoicing requirements",
+              "Controls and segregation of duties"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Salesforce CPQ (Legacy) & Migration",
+        "d": "Support the installed base and lead the migration.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Salesforce CPQ Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Products, bundles and product rules",
+              "Price rules and discount schedules",
+              "Quote templates and approvals",
+              "Contracted pricing and renewals"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Salesforce Billing Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Billing rules and invoice scheduling",
+              "Payments and revenue schedules",
+              "Common configurations",
+              "Known limitations"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Migration to Revenue Cloud",
+            "tag": "NEW '26",
+            "topics": [
+              "Assessment and migration strategy",
+              "Catalog and pricing migration",
+              "Coexistence and cutover",
+              "Change management for sellers and finance"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "CPQ Specialist Certification Alignment",
+            "tag": "THEORY",
+            "topics": [
+              "CPQ Specialist exam objectives",
+              "Revenue Cloud Consultant objectives",
+              "Practice scenarios",
+              "Study plan"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Agentforce for Revenue & AIforce",
+        "d": "Run quote-to-cash with agents — and govern them.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Agentforce for Revenue Overview",
+            "tag": "NEW '26",
+            "topics": [
+              "Quoting, renewal and collections agents",
+              "Atlas Reasoning Engine, Koa and model choice",
+              "Flex Credits and consumption for revenue agents",
+              "Build vs job-ready agents"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Building Revenue Agents in Agent Builder",
+            "tag": "AI",
+            "topics": [
+              "Topics, instructions and actions for quoting use cases",
+              "Flow and Apex actions on catalog, pricing, quote and billing APIs",
+              "Grounding in Data 360 usage and entitlement data",
+              "Testing Center and evaluation"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Prompt Builder for Revenue Content",
+            "tag": "AI",
+            "topics": [
+              "Quote summaries and proposal narratives",
+              "Renewal and collections outreach",
+              "Versioning and approvals",
+              "Trust Layer and pricing confidentiality"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "AIforce for Sellers & Deal Desks",
+            "tag": "NEW '26",
+            "topics": [
+              "Claudeforce — Salesforce in Claude for sellers",
+              "Slackforce Surfaces — deal desk and approvals in Slack",
+              "Agentforce Coworker in Revenue Cloud",
+              "Rollout and adoption"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "Governance & Guardrails for Pricing AI",
+            "tag": "AI",
+            "topics": [
+              "Approval and margin guardrails",
+              "Audit trail and Agent Fabric inventory",
+              "Segregation of duties for agents",
+              "Evidence for finance and audit"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Analytics, Forecasting & RevOps",
+        "d": "Prove bookings, billings and revenue — and forecast them.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Revenue Reporting & Dashboards",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Bookings, billings and ARR dashboards",
+              "Quote and discount analytics",
+              "Renewal and churn reporting",
+              "Executive dashboards"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Forecasting & Revenue Intelligence",
+            "tag": "AI",
+            "topics": [
+              "Collaborative forecasts and forecast types",
+              "Einstein forecasting and Revenue Intelligence",
+              "Tableau Next for revenue",
+              "Slackforce Surfaces for pipeline reviews"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "RevOps Operating Model",
+            "tag": "THEORY",
+            "topics": [
+              "Sales, finance and operations alignment",
+              "Process governance and KPIs",
+              "Release management for pricing changes",
+              "Continuous improvement"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Certifications & Career",
+        "d": "One end-to-end quote-to-cash build with agents, and a portfolio employers can verify.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Quote-to-Cash on Revenue Cloud with Agentforce",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Product catalog, pricing procedures and approvals",
+              "Quotes to contracts, orders, invoices and recognised revenue",
+              "Agentforce quoting and renewal agents under guardrails",
+              "ERP reconciliation, dashboards and a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Revenue Cloud Consultant Accredited Professional",
+              "Salesforce CPQ Specialist",
+              "Administrator and Agentforce Specialist",
+              "Exam strategy and practice questions"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Portfolio of catalog, pricing, billing and agent artefacts",
+              "Resume rewrite around quote-to-cash outcomes",
+              "Revenue Cloud interview scenarios",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "25+ Salesforce & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Salesforce",
+      "Sales Cloud",
+      "Service Cloud",
+      "Marketing Cloud",
+      "Data Cloud",
+      "Experience Cloud",
+      "Agentforce",
+      "Atlas Reasoning",
+      "Einstein",
+      "Flow Builder",
+      "Apex",
+      "LWC",
+      "SOQL / SOSL",
+      "OmniStudio",
+      "Salesforce CPQ",
+      "Visualforce",
+      "MuleSoft",
+      "Tableau",
+      "Heroku",
+      "Salesforce CLI",
+      "Workbench",
+      "Trailhead",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Git",
+      "GitHub",
+      "AWS",
+      "Slack",
+      "DevOps Center",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Service Cloud agent on Agentforce",
+        "d": "Build an end-to-end Service Cloud workspace — Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarises cases, drafts replies, and closes tier-1 tickets without a human in the loop.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live Service Cloud org",
+            "d": " with Case, Account, and Contact workflows wired through Flow Builder and entitlements."
+          },
+          {
+            "n": "02",
+            "t": "Omni-Channel intake",
+            "d": " from web, email, WhatsApp, and Slack — routed to the right queue with skills-based assignment."
+          },
+          {
+            "n": "03",
+            "t": "Agentforce agent",
+            "d": " grounded on Data Cloud knowledge that summarises cases, drafts customer replies, and auto-fills work notes."
+          },
+          {
+            "n": "04",
+            "t": "Atlas Reasoning agent",
+            "d": " that closes recurring tier-1 cases — password resets, return RMAs, status questions — with zero human touch."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~58% case deflection"
+          },
+          {
+            "k": "Avg. resolution",
+            "v": "−45%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Summit Partner panel"
+          }
+        ],
+        "chips": [
+          "Service Cloud",
+          "Agentforce",
+          "Data Cloud",
+          "Atlas Reasoning",
+          "Flow Builder"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Sales Cloud + Einstein revenue copilot",
+        "d": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Sales Cloud",
+          "Einstein",
+          "Agentforce",
+          "CPQ"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Data Cloud unification stream",
+        "d": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data Cloud",
+          "MuleSoft",
+          "Marketing Cloud",
+          "Atlas Reasoning"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI Salesforce agent in a controlled project environment.",
+        "d": "Pick a real partner workflow. Deploy a production agent into a Salesforce org — Agentforce + Atlas Reasoning + Data Cloud — that handles cases, drafts updates, and accelerates service & sales resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Salesforce Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent‑Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the Salesforce Summit / Crest Partner ecosystem and mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Revenue Cloud Consultant",
+        "d": "Design and deliver quote-to-cash implementations on Revenue Cloud."
+      },
+      {
+        "t": "Salesforce CPQ Specialist / Administrator",
+        "d": "Configure catalog, pricing, rules and quote templates."
+      },
+      {
+        "t": "Salesforce Billing Specialist",
+        "d": "Own billing schedules, invoicing, payments and collections."
+      },
+      {
+        "t": "Revenue Recognition Analyst (Salesforce)",
+        "d": "Configure and reconcile ASC 606 / IFRS 15 revenue schedules."
+      },
+      {
+        "t": "Deal Desk / Pricing Operations Analyst",
+        "d": "Run pricing policy, approvals and discount governance."
+      },
+      {
+        "t": "Revenue Operations (RevOps) Manager",
+        "d": "Align sales, finance and operations on one revenue system."
+      },
+      {
+        "t": "Agentforce for Revenue Specialist",
+        "d": "Deploy quoting, renewal and collections agents under guardrails."
+      },
+      {
+        "t": "Quote-to-Cash Business Analyst",
+        "d": "Translate revenue processes into Revenue Cloud configuration."
+      },
+      {
+        "t": "ERP Integration Consultant (Q2C)",
+        "d": "Integrate Revenue Cloud with SAP, Oracle, NetSuite and Workday."
+      },
+      {
+        "t": "Revenue Cloud Solution Architect (career path)",
+        "d": "Grow toward architecting enterprise quote-to-cash solutions."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take quote-to-cash from catalog to recognised revenue — model products and pricing, quote and contract, bill and collect, reconcile with the ERP, and run Agentforce quoting and renewal agents inside approval guardrails."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior CRM/Sales experience?",
+        "a": "No on both counts. About 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero Salesforce or CRM exposure is assumed. The opening modules cover the platform data model, Setup, and declarative tooling from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real Salesforce dev org to build on?",
+        "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
+        "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
+        "a": "You actually build. The Agentforce track is hands-on — you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a real dev org. Nothing in the agent track is theory-only."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Quote-to-cash is where revenue leaks.",
+    "h2b": "Revenue Cloud consultants close the gap.",
+    "stats": [
+      {
+        "n": "48",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Revenue Cloud Consultants earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹6–11 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹12–26 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹26–42 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$95K–125K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$125K–160K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$160K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Revenue Cloud Consultant",
+      "Salesforce CPQ Specialist / Administrator",
+      "Salesforce Billing Specialist",
+      "Revenue Recognition Analyst (Salesforce)",
+      "Deal Desk / Pricing Operations Analyst",
+      "Revenue Operations (RevOps) Manager"
+    ]
+  }
+}

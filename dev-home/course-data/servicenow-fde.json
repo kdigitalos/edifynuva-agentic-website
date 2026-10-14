@@ -1,0 +1,1073 @@
+{
+  "slug": "servicenow-fde",
+  "name": "ServiceNow Forward Deployed AI Engineer",
+  "brochureProgram": "ServiceNow Forward Deployed AI Engineer",
+  "hero": {
+    "eyebrow": "AI Agent Studio · Now Assist · MCP · Customer-embedded delivery",
+    "titlePre": "Become a",
+    "titleA": "ServiceNow AI",
+    "titleB": "Forward Deployed Engineer.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Embed with ServiceNow customers to take AI agents and Now Assist from discovery to an adopted production system, with evals and governance.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Now Platform & ITSM Foundations",
+        "m": "Platform admin · scripting · Flow Designer · ITSM processes",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Now Assist & Skill Kit",
+        "m": "Skills · prompts · Now LLM · Now Assist Guardian",
+        "hot": ""
+      },
+      {
+        "t": "AI Agent Studio & Agent Fabric",
+        "m": "Agents · tools · orchestration · MCP · third-party agents",
+        "hot": ""
+      },
+      {
+        "t": "Data, Integrations & RaptorDB",
+        "m": "Workflow Data Fabric · zero copy · IntegrationHub · APIs",
+        "hot": ""
+      },
+      {
+        "t": "Governance & Evaluation",
+        "m": "AI Control Tower · evals · red-teaming · rollback",
+        "hot": "New '26"
+      },
+      {
+        "t": "Forward Deployed Delivery",
+        "m": "Vision-lock · build · launch · value evidence · career support",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our ServiceNow alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What does a ServiceNow Forward Deployed AI Engineer do?",
+    "lead": "They embed with the customer and own the AI build end to end: scope the mission with sponsors, design against ServiceNow best practice, build Now Assist skills and AI agents in AI Agent Studio, connect them to the customer's data and third-party agents through Workflow Data Fabric, AI Agent Fabric and MCP, and launch to production under AI Control Tower with evaluation evidence and rollback plans.",
+    "body": "Most AI courses stop at demos. This program ends only when you can ship an AI solution a customer runs in production — and prove it is safe, governed and paying back.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DISCOVER & VISION-LOCK",
+        "items": [
+          "Sponsor, stakeholder & process discovery",
+          "AI use-case scoring & Assist-unit economics",
+          "As-is / to-be process maps & data readiness",
+          "Guardrails, success metrics & acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD & CONNECT",
+        "items": [
+          "Now Assist skills & prompt design",
+          "AI agents, tools & orchestration in AI Agent Studio",
+          "Workflow Data Fabric, IntegrationHub & MCP",
+          "AI Agent Fabric & third-party agent interoperability"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "EVALUATE & LAUNCH",
+        "items": [
+          "Evaluation sets, red-teaming & Now Assist Guardian",
+          "AI Control Tower registration & policies",
+          "Update sets, pipelines, rollback & go-live",
+          "Adoption, value dashboards & 90-day review"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best ServiceNow Forward Deployed AI Engineer Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "ServiceNow AI Platform & the 2026 Stack",
+        "d": "What the ServiceNow AI Platform is after the Zurich release, how it differs from a ticketing tool, and where the forward deployed AI engineer works in it.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "Enterprise Workflow Platforms & the Now Platform",
+            "tag": "THEORY",
+            "topics": [
+              "SaaS, PaaS and enterprise workflow platforms",
+              "Now Platform architecture and the current capability map",
+              "Workflows — Technology, Employee, Customer, Creator and Industry",
+              "Release cadence, Store apps and entitlement awareness"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The ServiceNow AI Platform Stack",
+            "tag": "NEW '26",
+            "topics": [
+              "Now Assist and Now LLM — the generative layer",
+              "AI Agent Studio, Orchestrator and the Autonomous Workforce",
+              "AI Agent Fabric, MCP and Workflow Data Fabric",
+              "AI Control Tower and Now Assist Guardian — the governance layer"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Instances, PDIs & Production-Shaped Labs",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Personal Developer Instance setup and Now Assist / Agent Studio plugins",
+              "Customer instance stacks — dev, test, prod and clones",
+              "Production-shaped lab data and separation of duties",
+              "Navigating Zurich: Next Experience, workspaces and Studio"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "The Forward Deployed AI Engineer Role",
+            "tag": "THEORY",
+            "topics": [
+              "FDE vs developer vs consultant vs architect",
+              "Customer-embedded delivery and mission ownership",
+              "Working with sponsors, platform owners and partner teams",
+              "Career path and the certification map — CSA, CAD, Now Assist, AI agents"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Platform Administration Essentials",
+        "d": "The configuration every AI solution inherits — tables, forms, security and data.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Tables, Forms, Lists & Data Model",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Tables, extensions and dictionary",
+              "Forms, form designer, UI policies and client scripts (overview)",
+              "Lists, filters and reference fields",
+              "Task table hierarchy and CMDB basics"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Users, Groups, Roles & ACLs",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Users, groups and roles",
+              "Access control rules and evaluation order",
+              "Scoped applications and cross-scope access",
+              "Security implications for agents and Now Assist"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Import Sets, Transform Maps & Data Quality",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Import sets and transform maps",
+              "Coalescing and data sources",
+              "Data quality and stewardship for AI grounding",
+              "Performance Analytics and reporting basics"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Update Sets, Scoped Apps & Instance Hygiene",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Update sets and application scope",
+              "Moving configuration between instances",
+              "Upgrade readiness and Instance Scan",
+              "Documentation and change discipline"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Scripting & Flow Designer",
+        "d": "Enough code to build tools agents call and to review what the platform generates.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "JavaScript for the Now Platform",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ES modules and ECMAScript 2021 mode",
+              "GlideRecord, GlideSystem and GlideAjax",
+              "Client vs server scripting",
+              "Debugging and logging"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Business Rules, Script Includes & Scheduled Jobs",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Business rules and execution order",
+              "Script includes and reusable APIs",
+              "Scheduled jobs and events",
+              "Performance and best practice"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Flow Designer & IntegrationHub",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Flows, subflows and actions",
+              "IntegrationHub spokes and REST steps",
+              "Decision tables and error handling",
+              "Flows as tools for AI agents"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Build Agent & AI-Assisted Development",
+            "tag": "NEW '26",
+            "topics": [
+              "Build Agent — describing apps and flows in natural language",
+              "Now Assist for Creator — code generation and explanation",
+              "Reviewing, hardening and testing generated artefacts",
+              "Guardrails for AI-assisted development"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "ITSM Process Foundations",
+        "d": "The domain most AI use cases live in — know the processes before you automate them.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Incident, Problem & Change",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Incident lifecycle, assignment and major incident",
+              "Problem management and known errors",
+              "Change models, CAB and risk assessment",
+              "ITIL 4 alignment"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Request, Catalog & Knowledge",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Service catalog, items and variables",
+              "Request fulfilment and approvals",
+              "Knowledge management and article lifecycle",
+              "Employee Center and portals"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "CMDB, SLAs & Service Operations Workspace",
+            "tag": "HANDS-ON",
+            "topics": [
+              "CMDB and CSDM basics",
+              "SLA definitions and Performance Analytics",
+              "Service Operations Workspace and agent workspaces",
+              "Where Now Assist and agents plug in"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Now Create & Implementation Methodology",
+            "tag": "THEORY",
+            "topics": [
+              "Now Create phases and deliverables",
+              "Vision-lock and success criteria",
+              "OOB-first design decisions",
+              "Partner delivery models"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Now Assist & Generative AI Skills",
+        "d": "Configure, extend and build Now Assist skills with the right model and the right guardrails.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Now Assist Across Workflows",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Now Assist for ITSM, HRSD, CSM, SecOps and Creator",
+              "Summarization, resolution notes, knowledge drafting",
+              "AI Search and Now Assist in Virtual Agent",
+              "Assist units and consumption"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Now LLM, Bring-Your-Own-Model & Model Choice",
+            "tag": "NEW '26",
+            "topics": [
+              "Now LLM service and domain-specific models",
+              "Bring-your-own-model — Azure OpenAI, Google, Anthropic and others",
+              "Model choice, latency, cost and data residency",
+              "Generative AI Controller"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Now Assist Skill Kit & Prompt Design",
+            "tag": "AI",
+            "topics": [
+              "Creating custom skills with Skill Kit",
+              "Prompt engineering, grounding and output schemas",
+              "Testing skills with sample data",
+              "Publishing and versioning skills"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Now Assist Guardian & Responsible AI",
+            "tag": "AI",
+            "topics": [
+              "Prompt injection and offensiveness protection",
+              "Data masking and sensitive data handling",
+              "Responsible AI principles applied to skills",
+              "Documenting controls for AI Control Tower"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "AI Agent Studio & Orchestration",
+        "d": "Build agents that do real work — with tools, triggers, memory and teams.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "AI Agent Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "Agents vs skills vs flows — when to use each",
+              "Agent anatomy — role, instructions, tools, triggers",
+              "Planning, reasoning and memory",
+              "Human-in-the-loop patterns"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Building Agents in AI Agent Studio",
+            "tag": "AI",
+            "topics": [
+              "Creating agents and defining instructions",
+              "Tools — flows, scripts, record operations, web APIs",
+              "Triggers and conversational entry points",
+              "Testing and tracing in Studio"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Multi-Agent Orchestration",
+            "tag": "AI",
+            "topics": [
+              "AI Agent Orchestrator and agent teams",
+              "Task decomposition and handoffs",
+              "Use-case libraries and out-of-the-box agents",
+              "Failure handling and fallbacks"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Autonomous Workforce, Otto & EmployeeWorks",
+            "tag": "NEW '26",
+            "topics": [
+              "Otto and the assistive-to-autonomous spectrum",
+              "Autonomous Workforce concepts and controls",
+              "Employee and customer experiences with agents",
+              "Designing for trust and adoption"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Agent Design Patterns for ITSM",
+            "tag": "AI",
+            "topics": [
+              "Triage and categorisation agents",
+              "Remediation and self-healing agents",
+              "Change risk and knowledge agents",
+              "Escalation and closure patterns"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Data, Integrations & Workflow Data Fabric",
+        "d": "Ground agents in the truth and connect them to the customer's estate.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Workflow Data Fabric & Zero Copy",
+            "tag": "NEW '26",
+            "topics": [
+              "Workflow Data Fabric architecture on RaptorDB",
+              "Zero-copy connectors — Snowflake, Databricks, BigQuery",
+              "data.world governance and catalog",
+              "Grounding agents in federated data"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "REST, Scripted APIs & IntegrationHub Spokes",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Inbound REST and Scripted REST APIs",
+              "Outbound REST, credentials and MID Server",
+              "IntegrationHub spokes and custom spokes",
+              "Error handling and observability"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Knowledge, Search & Retrieval for AI",
+            "tag": "AI",
+            "topics": [
+              "AI Search configuration and indexing",
+              "Knowledge grounding for Now Assist and agents",
+              "Document intelligence",
+              "Measuring retrieval quality"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Enterprise Integration Patterns for AI",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Event-driven and API-led patterns",
+              "Integrating with ITOM, SecOps and HR systems",
+              "Identity, SSO and API security",
+              "Testing integrations end to end"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "AI Agent Fabric, MCP & Interoperability",
+        "d": "Make ServiceNow agents work with everyone else's — safely.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "AI Agent Fabric",
+            "tag": "NEW '26",
+            "topics": [
+              "AI Agent Fabric architecture and partners — Microsoft, Google, Anthropic, NVIDIA",
+              "Registering and connecting third-party agents",
+              "Agent-to-agent protocols and A2A",
+              "Governance across agent boundaries"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "MCP on the Now Platform",
+            "tag": "NEW '26",
+            "topics": [
+              "ServiceNow MCP server — exposing governed actions",
+              "Building MCP tools from flows and APIs",
+              "Consuming external MCP servers from ServiceNow agents",
+              "Security, scopes and auditing MCP calls"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "External Coding Agents & Copilots",
+            "tag": "NEW '26",
+            "topics": [
+              "Claude Code, GitHub Copilot and Cursor with the MCP server",
+              "Microsoft Copilot and Google Agentspace interoperability",
+              "Guardrails for external agents acting on ServiceNow",
+              "Developer productivity patterns"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Cross-Platform Use Cases",
+            "tag": "AI",
+            "topics": [
+              "ServiceNow + Salesforce Agentforce handoffs",
+              "ServiceNow + Workday employee journeys",
+              "ITSM + SecOps + ITOM multi-agent flows",
+              "Designing shared value metrics"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Evaluation, Testing & Observability",
+        "d": "Prove it works before the customer finds out it does not.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Evaluation Strategy for AI Solutions",
+            "tag": "AI",
+            "topics": [
+              "Golden datasets and evaluation sets",
+              "Accuracy, safety, latency and cost metrics",
+              "Offline vs online evaluation",
+              "Acceptance criteria for skills and agents"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Red-Teaming & Safety Testing",
+            "tag": "AI",
+            "topics": [
+              "Prompt injection and jailbreak testing",
+              "Data leakage and permission bypass tests",
+              "Bias and harmful output checks",
+              "Documenting findings and fixes"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "ATF, Regression & Release Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Automated Test Framework for platform changes",
+              "Regression testing agents across releases",
+              "Test data management",
+              "Release gates"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Observability, Tracing & Cost Monitoring",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Agent traces, logs and analytics",
+              "Assist-unit consumption monitoring",
+              "Performance Analytics for AI KPIs",
+              "Alerting and incident response for AI"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "AI Control Tower & Governance",
+        "d": "The layer customers audit against — learn the controls and the evidence.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "AI Control Tower",
+            "tag": "NEW '26",
+            "topics": [
+              "AI asset inventory — ServiceNow and third-party",
+              "Risk, compliance and policy management",
+              "Value and performance metrics",
+              "Workflows for approvals and exceptions"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Responsible AI, Risk & Compliance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "EU AI Act, NIST AI RMF and ISO 42001 basics",
+              "Integrated Risk Management for AI",
+              "Data privacy and residency",
+              "Audit evidence packs"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Security Operations & Agent Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Securing agents, tools and credentials",
+              "Vault, secrets and least privilege",
+              "SecOps integration for AI incidents",
+              "Access reviews for non-human identities"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Governance Operating Model",
+            "tag": "THEORY",
+            "topics": [
+              "AI governance board and decision rights",
+              "Policies for building and buying agents",
+              "Working with the platform owner and CoE",
+              "Reporting to leadership"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Forward Deployed Delivery — Vision-Lock to Production",
+        "d": "The engagement model — how you embed, deliver and hand over.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Discovery, Use-Case Scoring & Vision-Lock",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Sponsor and stakeholder discovery",
+              "AI readiness assessment and use-case scoring",
+              "Assist-unit economics and business case",
+              "Vision-lock document and success metrics"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Agile Delivery, Backlog & UAT",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Epics, stories and acceptance criteria for AI features",
+              "Sprint planning and WSJF prioritisation",
+              "UAT design for agents",
+              "Demo and feedback loops"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Deployment, Rollback & Go-Live",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Update sets, app repo and pipelines",
+              "Feature flags and staged rollouts",
+              "Rollback plans and hypercare",
+              "Go-live communications and training"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "Adoption, Value Realisation & 90-Day Review",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Adoption metrics and OCM",
+              "Value dashboards and KPIs",
+              "90-day review and next-wave backlog",
+              "Handover to run teams"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Certifications & Career",
+        "d": "One customer-embedded AI mission, shipped to a production-shaped instance with evidence.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Customer-Embedded AI Mission",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Vision-lock pack with use-case scoring and guardrails",
+              "Now Assist skills and multi-agent solution in AI Agent Studio grounded via Workflow Data Fabric",
+              "MCP exposure to an external coding agent and Agent Fabric interoperability",
+              "Evaluation, red-team results, AI Control Tower registration and a value dashboard with a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Certified System Administrator (CSA)",
+              "Certified Application Developer (CAD)",
+              "Now Assist and AI Agents micro-certifications",
+              "ITSM Implementation Specialist (stretch)"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Portfolio of agents, evaluations and delivery artefacts",
+              "Resume rewrite around shipped AI outcomes",
+              "FDE and Applied AI interview practice",
+              "Warm introductions to ServiceNow Elite Partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "The FDE toolkit,",
+    "h2b": "one real engagement.",
+    "items": [
+      "ServiceNow",
+      "Now Create",
+      "Agile 2.0",
+      "Visual Task Boards",
+      "Flow Designer",
+      "Service Catalog",
+      "Knowledge Management",
+      "CMDB / CSDM",
+      "Performance Analytics",
+      "Report Designer",
+      "Now Assist",
+      "AI Agent Studio",
+      "AI Control Tower",
+      "Virtual Agent",
+      "ATF (UAT evidence)",
+      "BPMN / Lucidchart",
+      "Visio / Miro",
+      "Jira",
+      "Azure DevOps",
+      "Confluence",
+      "Excel / Sheets",
+      "PowerPoint / Decks",
+      "Otto AI",
+      "Personal Dev Instance"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "run engagements.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "ITSM implementation blueprint",
+        "d": "Run a full Now Create engagement on a live scenario — discovery workshops, as-is/to-be BPMN maps, OOB-first design decisions, prioritized story backlog and a findings deck you present and defend.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Now Create",
+          "BPMN",
+          "Process Workshop",
+          "ITSM"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "AI use-case portfolio & Now Assist rollout",
+        "d": "Assess AI readiness, score and prioritize candidate use cases with Assist-unit economics, and specify a Now Assist rollout — guardrails, acceptance tests and value metrics — as a governed product decision.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Now Assist",
+          "AI Readiness",
+          "Business Case",
+          "Guardrails"
+        ]
+      },
+      {
+        "tag": "AI delivery",
+        "t": "Backlog to go-live as Forward Deployed AI Engineer",
+        "d": "Own a release end to end — prioritized backlog with WSJF, sprint and UAT plan, acceptance evidence against criteria, go-live communications and a value dashboard for the 90-day review.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Backlog",
+          "UAT",
+          "Release",
+          "Value Dashboard"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your implementation engagement in a controlled project environment.",
+        "d": "Pick a real partner workflow. Run the engagement end to end — workshops, to-be design, backlog, UAT and a governed Now Assist rollout plan — and defend it before a review panel.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready ServiceNow Engineer",
+      "to": "Spandana Bala",
+      "body": "For successfully running an end-to-end implementation engagement — discovery, process design, backlog, UAT and a governed AI rollout plan — on the ServiceNow Now Assist + AI Agent Studio platform, evaluated against the 2026 Agent‑Ready rubric and CSA, CAD and Now Assist competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the ServiceNow Elite Partner ecosystem and mapped to CSA, CAD and the Now Assist / AI Agent Studio skill path — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Now Assist + AI Agent Studio artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: ITSM design, Flow Designer build, Now Assist deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Forward Deployed AI Engineer (ServiceNow)",
+        "d": "Embed with customers to design, build and ship governed AI solutions."
+      },
+      {
+        "t": "AI Agent Engineer (Now Platform)",
+        "d": "Build, evaluate and tune agents, tools and orchestration in AI Agent Studio."
+      },
+      {
+        "t": "Now Assist Developer / Specialist",
+        "d": "Configure and extend Now Assist skills with Skill Kit and Now LLM."
+      },
+      {
+        "t": "ServiceNow AI Solution Consultant",
+        "d": "Run Now Create AI engagements from vision-lock to production launch."
+      },
+      {
+        "t": "ServiceNow Integration & MCP Engineer",
+        "d": "Workflow Data Fabric, IntegrationHub, MCP server and Agent Fabric connectivity."
+      },
+      {
+        "t": "AI Governance & Control Tower Specialist",
+        "d": "Own AI inventory, policy, evaluation evidence and compliance."
+      },
+      {
+        "t": "ServiceNow Developer (AI-native)",
+        "d": "Platform development with Build Agent and AI-assisted tooling."
+      },
+      {
+        "t": "Applied AI / GenAI Solutions Engineer",
+        "d": "Integrate LLM and agent capabilities into enterprise workflows safely."
+      },
+      {
+        "t": "ServiceNow Technical Consultant",
+        "d": "Deliver ITSM and AI configuration for partner engagements."
+      },
+      {
+        "t": "AI Solution Architect (career path)",
+        "d": "Grow toward architecting multi-agent, multi-platform solutions."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an AI mission from vision-lock to production — score the use case, build Now Assist skills and agents, ground them in the customer's data, connect them through Agent Fabric and MCP, evaluate and red-team them, register them in AI Control Tower, and prove value at the 90-day review."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior ServiceNow experience?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero ServiceNow exposure is assumed. The opening modules cover the platform model, tables, and GlideScript from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real ServiceNow developer instance to work on?",
+        "a": "Yes. Every learner provisions a free Personal Developer Instance (PDI) from the start and keeps it for the full program. Every lab, project, and the project are built on your own live tenant — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Which ServiceNow modules and AI tools will I actually build with?",
+        "a": "Core: ITSM, Service Portal, IntegrationHub, Flow Designer. AI track: Now Assist (case summaries, work-note generation, code assist), AI Agent Studio for agentic flows, Predictive Intelligence for classification, and Virtual Agent for conversational intake."
+      },
+      {
+        "q": "Will I be ready for CSA, CAD and Now Assist certifications?",
+        "a": "Yes. The curriculum is mapped to CSA, CAD, CIS-ITSM, and the Now Assist / AI Agent Studio skill paths — with the AI-delivery sections built on the domains employers assess for FDE roles (build, tuning, guardrails, launch). Note ServiceNow now requires CIS-Data Foundations before CIS-ITSM; we cover that material in the platform and CMDB sections."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Enterprises are deploying AI agents on ServiceNow.",
+    "h2b": "They need engineers embedded with them.",
+    "stats": [
+      {
+        "n": "48",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "24+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What ServiceNow FDEs earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹15–25 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹25–50 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹50–85 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$140K–180K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$180K–250K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$250K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Forward Deployed AI Engineer (ServiceNow)",
+      "AI Agent Engineer (Now Platform)",
+      "Now Assist Developer / Specialist",
+      "ServiceNow AI Solution Consultant",
+      "ServiceNow Integration & MCP Engineer",
+      "AI Governance & Control Tower Specialist"
+    ]
+  }
+}

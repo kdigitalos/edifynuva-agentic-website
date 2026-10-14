@@ -1,0 +1,816 @@
+{
+  "slug": "ai-product-manager",
+  "name": "AI Product Manager",
+  "brochureProgram": "AI Product Manager",
+  "hero": {
+    "eyebrow": "Discovery · Strategy · Economics · Launch",
+    "titlePre": "Become an",
+    "titleA": "AI Product Manager.",
+    "titleB": "",
+    "summaryText": "Pick a consequential problem, set a defensible AI product strategy, prove quality, trust and economics, then lead launch and growth.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "A defensible opportunity thesis",
+        "m": "Segment · consequential job · focused entry wedge · evidence",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "An AI product strategy",
+        "m": "Positioning · principles · non-goals · differentiation · outcomes",
+        "hot": ""
+      },
+      {
+        "t": "A product-system & evaluation case",
+        "m": "Data · model · RAG · agent · build–buy–partner · evidence",
+        "hot": ""
+      },
+      {
+        "t": "An investment-ready launch plan",
+        "m": "Unit economics · pricing · GTM · adoption · operations",
+        "hot": ""
+      },
+      {
+        "t": "Applied Certificate · board defence",
+        "m": "Live Product Investment Board and individual viva",
+        "hot": "Hiring now"
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our AI product alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is an AI Product Manager?",
+    "lead": "An AI Product Manager decides which customer problem and AI product an organisation should pursue, why that product can create durable value, and how it should be validated, launched and improved.",
+    "body": "The role combines traditional product discovery and strategy with working fluency in data, models, RAG, agents, evaluation, human oversight, security, economics and lifecycle operations. Unlike an AI Product Owner, the Product Manager is centred on market selection, business viability, launch and growth.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DISCOVER",
+        "items": [
+          "Market structure, segments & ICP",
+          "JTBD, workflows & alternatives",
+          "Buyer, user & affected stakeholders",
+          "Opportunity thesis & entry wedge"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "DESIGN",
+        "items": [
+          "Product strategy, positioning & non-goals",
+          "Human-centred AI experience & prototype",
+          "Product-system & build–buy–partner trade-offs",
+          "Agent workflows, autonomy & controls"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "LAUNCH",
+        "items": [
+          "Representative evaluation & release evidence",
+          "Unit economics, pricing & packaging",
+          "GTM, design partners & adoption",
+          "Roadmap, growth & product operations"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best AI Product Manager Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "AI Product Management in the AI Era",
+        "d": "Product management as continuous ownership of customer and business outcomes — and the uncertainty introduced by data, model behaviour, variable cost and trust.",
+        "modules": [
+          {
+            "n": "01.1",
+            "t": "Topics",
+            "tag": "Foundation",
+            "topics": [
+              "PM vs PO vs project manager vs Platform Owner vs tech lead",
+              "AI-native, AI-enabled, internal & platform product models",
+              "Uncertainty — data, behaviour, cost & trust",
+              "Product operating models for AI",
+              "Workshop: deconstruct three AI products"
+            ]
+          },
+          {
+            "n": "01.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "AI Product Manager Role Charter",
+              "Product Teardown"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "AI, ML, GenAI and Agentic AI Foundations",
+        "d": "Working fluency in predictive ML, foundation models, GenAI, multimodality, RAG, tools and agents — plus hallucination, bias, drift, over-automation, latency and cost.",
+        "modules": [
+          {
+            "n": "02.1",
+            "t": "Topics",
+            "tag": "Foundation",
+            "topics": [
+              "Predictive ML, foundation models & GenAI",
+              "Tokens, embeddings, prompting & RAG",
+              "Tools, agents & model adaptation",
+              "Failure modes — hallucination, drift, over-automation",
+              "Lab: classify 20 opportunities; defend the simplest solution"
+            ]
+          },
+          {
+            "n": "02.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "AI Suitability & Solution Decision Canvas"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Market Intelligence, Customer and Workflow Discovery",
+        "d": "Market structure, segmentation, ICP, buyers and affected stakeholders — JTBD, switching forces, workflow observation, competitive intelligence and willingness-to-pay research.",
+        "modules": [
+          {
+            "n": "03.1",
+            "t": "Topics",
+            "tag": "Discover",
+            "topics": [
+              "Segmentation, ICP, user vs buyer vs economic buyer",
+              "Jobs-to-be-Done & switching forces",
+              "Workflow observation & service blueprints",
+              "Alternatives analysis & willingness-to-pay",
+              "Lab: five interviews, workflow map, research limitations"
+            ]
+          },
+          {
+            "n": "03.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Research Repository",
+              "Workflow Map",
+              "Customer Insight Brief"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Opportunity, Wedge and Product Strategy",
+        "d": "Compare opportunities on urgency, value, data advantage, competition, feasibility and trust — select a focused entry wedge and define the strategy narrative.",
+        "modules": [
+          {
+            "n": "04.1",
+            "t": "Topics",
+            "tag": "Strategy",
+            "topics": [
+              "Opportunity scoring & wedge selection",
+              "Vision, diagnosis, guiding policy & coherent actions",
+              "Positioning, principles, non-goals & differentiation",
+              "Defensibility & data advantage",
+              "Workshop: investment-committee simulation — three wedges"
+            ]
+          },
+          {
+            "n": "04.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Opportunity Thesis",
+              "AI Product Strategy Narrative",
+              "Product Metric Tree"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Human-Centred AI Experience and Prototyping",
+        "d": "Assistant, copilot, recommender, generator, workflow and agentic experiences — expectations, confidence, sources, controls and graceful failure.",
+        "modules": [
+          {
+            "n": "05.1",
+            "t": "Topics",
+            "tag": "Design",
+            "topics": [
+              "Experience patterns — assistant to agentic",
+              "Communicating confidence, sources & limitations",
+              "Edit, approve, reject, undo & escalate controls",
+              "Graceful failure, accessibility & multilingual support",
+              "Lab: prototype + trust and recovery testing"
+            ]
+          },
+          {
+            "n": "05.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "AI Experience Blueprint",
+              "Prototype & Test Findings"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Data, Architecture, Platforms and Interoperability",
+        "d": "Data readiness, vendor-neutral architecture, cloud vs private vs hybrid, model routing, vendor dependency — with product-level MCP and A2A awareness.",
+        "modules": [
+          {
+            "n": "06.1",
+            "t": "Topics",
+            "tag": "Design",
+            "topics": [
+              "Data ownership, quality, freshness & lineage",
+              "Reading vendor-neutral AI architecture",
+              "Cloud / private / hybrid & model routing",
+              "MCP & A2A awareness; identity & delegated consent",
+              "Lab: three architectures, two vendor proposals"
+            ]
+          },
+          {
+            "n": "06.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Product-System Architecture",
+              "Build–Buy–Partner Decision Memo"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Agentic Products and Human-Agent Operating Models",
+        "d": "Deterministic workflows vs LLM workflows vs agents — objectives, tools, memory, stop conditions, permissions, budgets, recovery and orchestration patterns.",
+        "modules": [
+          {
+            "n": "07.1",
+            "t": "Topics",
+            "tag": "Design",
+            "topics": [
+              "Workflow vs agent decision",
+              "Objective, instructions, context, memory & tools",
+              "Routing, parallel, evaluator–optimizer & handoff patterns",
+              "Autonomy levels, approval queues & segregation of duties",
+              "Lab: bounded enterprise agent with approvals & escalation"
+            ]
+          },
+          {
+            "n": "07.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Agent Workflow",
+              "Tool Contract",
+              "Autonomy Matrix",
+              "Exception Playbook"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "AI Evaluation, Experimentation and Product Analytics",
+        "d": "Quality across model, retrieval, generation, tool use, safety, experience and business outcomes — offline evaluation connected to live product analytics.",
+        "modules": [
+          {
+            "n": "08.1",
+            "t": "Topics",
+            "tag": "Evaluate",
+            "topics": [
+              "Normal, edge, adversarial, multilingual & high-impact cases",
+              "Deterministic, rubric, model-based & human graders",
+              "Trace review & error taxonomy",
+              "Shadow tests, staged rollouts, A/B & rollback thresholds",
+              "Lab: 30–50-case suite; compare two variants; recommend"
+            ]
+          },
+          {
+            "n": "08.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Evaluation Dataset",
+              "Trace Review",
+              "Error Taxonomy",
+              "Quality–Cost–Latency Scorecard"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Responsible AI, Security, Privacy and Regulation",
+        "d": "Benefits and risks for users, affected people, business and society — oversight, transparency, redress, prompt injection, excessive agency and safe decommissioning.",
+        "modules": [
+          {
+            "n": "09.1",
+            "t": "Topics",
+            "tag": "Govern",
+            "topics": [
+              "Impact mapping & human oversight",
+              "Privacy, minimisation, permissions & auditability",
+              "Prompt injection, jailbreaks & insecure tool use",
+              "Model / vendor risk, safe change & decommissioning",
+              "Lab: product risk committee & red-team review"
+            ]
+          },
+          {
+            "n": "09.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "AI Impact Assessment",
+              "Risk Register",
+              "Control Map",
+              "Governance RACI",
+              "Incident Plan"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "AI Economics, Pricing, Packaging and Go-to-Market",
+        "d": "The AI cost stack, cost per successful task, gross margin and business case — seat, usage, outcome and hybrid pricing, design partners and enterprise buying.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Topics",
+            "tag": "Commercial",
+            "topics": [
+              "Cost per request, workflow & successful task",
+              "Gross margin & quality–cost trade-offs",
+              "Seat / usage / outcome / tiered / hybrid pricing",
+              "Design partners, paid pilots, procurement & enablement",
+              "Lab: base, expected & stress scenarios; defend pricing"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "AI Business Case",
+              "Unit-Economics Model",
+              "Pricing Hypothesis",
+              "Go-to-Market Brief"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Roadmaps, Delivery, Launch, Growth and Product Operations",
+        "d": "Outcome- and evidence-gated roadmaps, staged rollout, enablement and change — diagnosing activation, retention, churn, quality, cost, drift and incidents.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Topics",
+            "tag": "Operate",
+            "topics": [
+              "Outcome roadmaps with evidence gates",
+              "Staged rollout, flags & support readiness",
+              "Activation, retention, expansion & churn diagnosis",
+              "Model, vendor, prompt & policy change management",
+              "Workshop: recover a stalled AI product"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Twelve-Month Outcome Roadmap",
+              "Release & Adoption Plan",
+              "Product Operations Dashboard"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Portfolio, Interview and Board Defence",
+        "d": "Integrate customer, market, product, system, evaluation, governance and commercial evidence into one investment decision — defended before a live board.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Topics",
+            "tag": "Capstone",
+            "topics": [
+              "Executive memo, demo & limitations disclosure",
+              "Product sense, metrics & strategy interview cases",
+              "System trade-off, evaluation & pricing cases",
+              "Live Product Investment Board & individual defence",
+              "30/60/90-day AI product plan"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Portfolio artifact",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Complete Capstone Portfolio",
+              "Executive Investment Memo",
+              "30/60/90-Day Plan"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "The analyst & consultant toolkit,",
+    "h2b": "one real engagement.",
+    "items": [
+      "Jira",
+      "Azure DevOps",
+      "Linear",
+      "Notion / Confluence",
+      "Miro / FigJam",
+      "Figma",
+      "Model studios",
+      "Agent SDKs / ADK",
+      "LangGraph",
+      "Copilot Studio",
+      "AI Agent Studio",
+      "Agentforce",
+      "LangSmith",
+      "Langfuse",
+      "Promptfoo",
+      "Phoenix",
+      "Excel / Sheets",
+      "SQL demos",
+      "Power BI",
+      "Governance templates"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "run engagements.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "AI Career & Learner Success Product — the capstone",
+        "d": "Act as the AI Product Manager leading one focused product wedge — course discovery, a grounded programme assistant, an at-risk learner copilot, a counsellor-assist workflow — from market thesis to an investment-ready launch plan defended before a live board.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Opportunity thesis",
+          "Prototype",
+          "Unit economics",
+          "10 gates"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Alternative enterprise capstones",
+        "d": "ServiceNow incident resolution, Salesforce lead qualification, Workday employee support, an HRMS onboarding agent, a cross-platform employee-service product — or your own approved domain product.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "ServiceNow",
+          "Salesforce",
+          "Workday",
+          "Your domain"
+        ]
+      },
+      {
+        "tag": "Evaluate & release",
+        "t": "Evaluation, economics & board defence",
+        "d": "Run a 30–50-case evaluation suite comparing two product-system variants, model base / expected / stress economics, defend pricing and pilot terms, and present the executive investment memo with a limitations disclosure.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Eval suite",
+          "Cost per task",
+          "Pricing",
+          "Board memo"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your implementation engagement in a controlled project environment.",
+        "d": "Pick a real partner workflow. Run the engagement end to end — workshops, to-be design, backlog, UAT and a governed AI rollout plan — and defend it before a review panel.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Applied Certificate — AI Product Manager",
+      "to": "Spandana Bala",
+      "body": "For demonstrating the ability to select a customer and market opportunity, define an AI product strategy, make informed product-system trade-offs, establish evaluation and governance evidence, model commercial viability, and present an investment-ready launch and growth plan.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Skills-focused institute credential",
+        "d": "Awarded on a live Product Investment Board defence — minimum 70% overall, with evaluation and responsible-AI minimums path — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project name, the partner org, and a link to the deployed agent-specification artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded on the evidence chain: market, strategy, system, evaluation, economics deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "AI Product Manager",
+        "d": "Own market selection, product strategy, economics, launch and growth for AI products."
+      },
+      {
+        "t": "GenAI Product Manager",
+        "d": "Lead GenAI assistants, copilots and RAG products from thesis to market."
+      },
+      {
+        "t": "Agentic AI Product Manager",
+        "d": "Own bounded agent products — autonomy, controls, economics and adoption."
+      },
+      {
+        "t": "Technical Product Manager — AI/ML",
+        "d": "Bridge product strategy and system trade-offs with engineering teams."
+      },
+      {
+        "t": "Product Manager — AI Applications",
+        "d": "Ship AI-enabled application products with evaluation and governance evidence."
+      },
+      {
+        "t": "AI Product Strategy Consultant",
+        "d": "Advise organisations on AI product selection, viability and roadmaps."
+      },
+      {
+        "t": "Product Lead — AI-enabled domain",
+        "d": "Own an enterprise domain product line built on AI capability."
+      },
+      {
+        "t": "Associate PM / AI Product Analyst (entry)",
+        "d": "Honest early-career targets while building product evidence."
+      },
+      {
+        "t": "AI Product Owner (adjacent)",
+        "d": "The delivery-ownership counterpart — backlog, increments and releases."
+      },
+      {
+        "t": "AI Platform Owner (path)",
+        "d": "The senior enterprise specialisation — shared services for many teams."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an engagement from discovery to value — map the process, write requirements developers build without rework, run the workshop, accept against criteria, and govern AI use cases with guardrails and metrics."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need coding or machine-learning experience?",
+        "a": "No production coding is required. You will develop enough fluency in data, models, RAG, agents, APIs, identity, evaluation and observability to make product decisions and collaborate credibly with technical teams. Optional technical studios can add APIs, SQL, notebooks and simple evaluation scripts."
+      },
+      {
+        "q": "How is this different from the AI Product Owner course?",
+        "a": "The AI Product Owner course focuses on Product Goal, team backlog, AI requirements, acceptance evidence, controlled rollout and the next increment. This programme focuses on customer segment, market choice, product strategy, product-system trade-offs, economics, pricing, go-to-market, adoption and growth."
+      },
+      {
+        "q": "Must I complete AI Product Owner first?",
+        "a": "No. Existing Product Managers, founders, experienced consultants and customer-facing technologists may enter through a readiness assessment. AI Product Owner is the recommended progression for learners coming from Modern Business Analysis or delivery roles."
+      },
+      {
+        "q": "Can a fresh graduate become an AI Product Manager after this course?",
+        "a": "A fresh graduate can build the same portfolio, but should initially target Product Analyst, Associate Product Manager, AI Business Analyst, Product Operations, Junior Product Owner or implementation roles. The AI Product Manager title usually becomes more credible with workplace product evidence."
+      },
+      {
+        "q": "Will I build a real product?",
+        "a": "You will take one focused product wedge from customer and market evidence through prototype, architecture, agent controls, evaluation, governance, economics, GTM, roadmap and an executive investment decision. The capstone is production-style evidence, not only a presentation."
+      },
+      {
+        "q": "Is prompt engineering part of the curriculum?",
+        "a": "Yes, at product-decision level. You learn how prompts, context, structured outputs, retrieval and tools affect behaviour, quality and cost. Prompting is one component of a much larger product system and is not the primary programme outcome."
+      },
+      {
+        "q": "Will I learn AI agents and multi-agent systems?",
+        "a": "Yes. You will learn when an agent is appropriate, how tools and permissions should be defined, how autonomy should be bounded, how people and agents divide work, and how exceptions, auditability and recovery are designed. The programme does not train you as a production agent engineer."
+      },
+      {
+        "q": "How important are evaluations?",
+        "a": "Evaluation is pass-critical. Every learner builds a representative dataset, rubric, trace review, error taxonomy, thresholds and a launch recommendation. Attractive demos do not replace repeatable product evidence."
+      },
+      {
+        "q": "Does the programme cover pricing and go-to-market?",
+        "a": "Yes. You model the AI cost stack, cost per successful outcome, pricing and packaging options, pilot terms, enterprise buying, positioning, onboarding, adoption and product operations."
+      },
+      {
+        "q": "What is the time commitment?",
+        "a": "The program uses live studios, critiques and review gates, with a Foundation route for learners who need product or AI foundations. An advisor confirms the current cohort schedule and expected commitment before enrolment."
+      },
+      {
+        "q": "What certificate will I receive?",
+        "a": "Learners who meet the attendance, artifact, evaluation, governance, capstone and individual-defence requirements earn the Edify Nuva Applied Certificate — AI Product Manager."
+      },
+      {
+        "q": "Does the programme guarantee placement?",
+        "a": "No. Career support can include role mapping, portfolio reviews, resume and LinkedIn preparation, interview practice and introductions where available. Interviews, offers, salaries, employers, locations and timelines are not guaranteed."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "AI capability is everywhere.",
+    "h2b": "Products that win need a PM who owns the outcome.",
+    "stats": [
+      {
+        "n": "12",
+        "d": "Curriculum modules, from foundations to a launch-ready portfolio."
+      },
+      {
+        "n": "20+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What AI Product Managers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹15–25 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹28–50 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹50–80 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$140K–180K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$180K–230K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$250K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "AI Product Manager",
+      "GenAI Product Manager",
+      "Agentic AI Product Manager",
+      "Technical Product Manager — AI/ML",
+      "Product Manager — AI Applications",
+      "AI Product Strategy Consultant"
+    ]
+  }
+}

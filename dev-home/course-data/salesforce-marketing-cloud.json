@@ -1,0 +1,1138 @@
+{
+  "slug": "salesforce-marketing-cloud",
+  "name": "Salesforce Marketing Cloud",
+  "brochureProgram": "Salesforce Marketing Cloud",
+  "hero": {
+    "eyebrow": "Journeys · Data 360 · Agentforce for Marketing",
+    "titlePre": "Become a",
+    "titleA": "Salesforce Marketing",
+    "titleB": "Cloud Consultant.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Build journeys, segments and campaigns in Marketing Cloud, then use Data 360 and Agentforce for Marketing to personalise at scale.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Marketing Cloud Engagement",
+        "m": "Email Studio · Journey Builder · Mobile · Content Builder · Automation Studio",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "AMPscript, SQL & Data Extensions",
+        "m": "Personalisation code · queries · data model · Contact Builder",
+        "hot": ""
+      },
+      {
+        "t": "Marketing Cloud Growth & Advanced",
+        "m": "Flow-based journeys · Data 360 · Einstein · unified profiles",
+        "hot": ""
+      },
+      {
+        "t": "Account Engagement & B2B",
+        "m": "Pardot · lead scoring · nurture · Sales Cloud alignment",
+        "hot": ""
+      },
+      {
+        "t": "Agentforce for Marketing & AIforce",
+        "m": "Campaign agents · Prompt Builder · Slackforce Surfaces · Claudeforce",
+        "hot": "New '26"
+      },
+      {
+        "t": "Personalization, Analytics & Career",
+        "m": "Real-time decisions · Intelligence · Tableau Next · certifications",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our Salesforce & Agentforce alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Salesforce Marketing Cloud program?",
+    "lead": "A Marketing Cloud specialist turns customer data into governed, measurable cross-channel journeys — and now runs them with Agentforce for Marketing agents grounded in Data 360.",
+    "body": "Most Marketing Cloud courses end at sending an email. This program ends only when your journeys run on unified profiles across email, mobile, web and ads, your segments and content are built with Agentforce and Einstein, and your campaign results are reported through Marketing Cloud Intelligence and Slackforce Surfaces.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DATA & AUDIENCE",
+        "items": [
+          "Data extensions, Contact Builder & Data 360 profiles",
+          "Segments, SQL queries & Einstein segmentation",
+          "Consent, preferences & deliverability",
+          "Lead scoring & grading in Account Engagement"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD & ORCHESTRATE",
+        "items": [
+          "Email, mobile & content with AMPscript",
+          "Journey Builder & Flow-based journeys",
+          "Automation Studio & Engagement Studio",
+          "Agentforce Campaign & content agents"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "PERSONALISE & MEASURE",
+        "items": [
+          "Personalization & real-time decisions",
+          "Einstein send-time, engagement & content selection",
+          "Intelligence, Tableau Next & Slackforce Surfaces",
+          "Attribution, ROI & optimisation loops"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Salesforce Marketing Cloud Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Salesforce Platform & the 2026 Marketing Stack",
+        "d": "Where Marketing Cloud sits in the four-layer stack, the editions that exist today and where a marketing specialist works in each.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "CRM Fundamentals & the Customer 360 Apps",
+            "tag": "THEORY",
+            "topics": [
+              "Leads, contacts, accounts and campaigns as marketing data",
+              "Customer 360 apps and how marketing connects to Sales, Service and Commerce",
+              "Editions, licences, super messages and Data 360 credits",
+              "Marketing Cloud career pathways and certifications"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
+            "tag": "NEW '26",
+            "topics": [
+              "Data 360 — integration, federation and harmonization",
+              "Customer 360 — apps, semantics and workflow intelligence",
+              "Agentforce — Marketing agents in the digital workforce",
+              "AIforce — Claudeforce, Slackforce and Coworker for marketing teams"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "The Marketing Cloud Product Family",
+            "tag": "THEORY",
+            "topics": [
+              "Marketing Cloud Growth and Advanced on the core platform",
+              "Marketing Cloud Engagement (ExactTarget lineage)",
+              "Account Engagement (Pardot), Personalization and Intelligence",
+              "Choosing the right edition for a customer"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Salesforce Core Essentials for Marketers",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Navigating Lightning, campaigns and campaign members",
+              "Reports, dashboards and list views",
+              "Flow Builder basics for Growth edition journeys",
+              "Setting up a Developer Edition org"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Salesforce Guardian, Zero Data Retention & the Trust Layer — Marketing View",
+            "tag": "NEW '26",
+            "topics": [
+              "Guardian and Zero Data Retention for generated content",
+              "Einstein Trust Layer — masking, toxicity, audit",
+              "Brand safety and consent as AI guardrails",
+              "What legal and brand teams will ask"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Marketing Cloud Engagement Setup & Administration",
+        "d": "Accounts, users, sending and the configuration every campaign inherits.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Account Structure & Business Units",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Enterprise 2.0 accounts and business units",
+              "Users, roles and permissions",
+              "Marketing Cloud Connect to Sales and Service Cloud",
+              "Setup and administration checklists"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Sender Authentication & Deliverability",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Sender Authentication Package, SPF, DKIM and DMARC",
+              "IP warming and reputation",
+              "Reply mail management and bounce handling",
+              "List hygiene and deliverability monitoring"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Subscribers, Preferences & Consent",
+            "tag": "HANDS-ON",
+            "topics": [
+              "All Subscribers, lists and publication lists",
+              "Preference centres and profile centres",
+              "Unsubscribe handling and suppression",
+              "GDPR, DPDP, CAN-SPAM and CASL obligations"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Marketing Cloud Connect & Synchronised Data",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Connecting Sales and Service Cloud",
+              "Synchronised data extensions",
+              "Sending to Salesforce reports and campaigns",
+              "Tracking data back to CRM"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Email Studio & Content Builder",
+        "d": "Build, test and send email that renders, delivers and converts.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Content Builder Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Content blocks, templates and layouts",
+              "Images, folders and approvals",
+              "Dynamic content and personalisation strings",
+              "Mobile-responsive design"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Email Studio & Sending",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Send flows, send classifications and delivery profiles",
+              "A/B testing and test sends",
+              "Send logs and tracking",
+              "Triggered sends"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Einstein for Email",
+            "tag": "AI",
+            "topics": [
+              "Einstein Send Time Optimization",
+              "Einstein Engagement Scoring and Frequency",
+              "Einstein Content Selection and Copy Insights",
+              "Reading Einstein recommendations"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Agentforce Content & Prompt Builder for Email",
+            "tag": "AI",
+            "topics": [
+              "Generating subject lines, body copy and variants with Agentforce",
+              "Prompt Builder templates grounded in brand and campaign data",
+              "Brand guardrails and approval flows",
+              "Testing generated content"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Data Model, Data Extensions & SQL",
+        "d": "The data foundation — model it well and every journey, segment and agent works.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Data Extensions & Contact Builder",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data extensions vs lists",
+              "Sendable, standard and filtered data extensions",
+              "Contact Builder, attribute groups and data designer",
+              "Contact model and Contact Key strategy"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "SQL Query Activities",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SELECT, JOIN and WHERE on data extensions",
+              "Data views — _Sent, _Open, _Click, _Bounce, _Job",
+              "Segmentation and suppression queries",
+              "Performance and troubleshooting"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Imports, Automation Studio & File Drops",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Import activities and file transfers",
+              "Automation Studio schedules and triggers",
+              "Scripts, filters and verification activities",
+              "Error handling and notifications"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Data Quality & Governance for Marketing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Deduplication and identity in Marketing Cloud",
+              "Data retention policies",
+              "Data quality for AI — why bad data breaks agents",
+              "Documentation and naming standards"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "AMPscript, SSJS & Personalisation Code",
+        "d": "Personalise at scale — the skill that separates senior Marketing Cloud roles.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "AMPscript Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Syntax, variables and functions",
+              "Lookup, LookupRows and data extension functions",
+              "Conditional content and loops",
+              "Debugging AMPscript"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Advanced AMPscript & Dynamic Content",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Personalisation from related data",
+              "Date, string and encryption functions",
+              "CloudPages and landing pages",
+              "Smart Capture forms"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Server-Side JavaScript & Guide Template Language",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SSJS core and platform libraries",
+              "WSProxy for API calls",
+              "Guide Template Language basics",
+              "When to use AMPscript vs SSJS"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "AI-Assisted Personalisation Code",
+            "tag": "AI",
+            "topics": [
+              "Using Agentforce Coworker and Claude to draft and explain AMPscript",
+              "Reviewing and testing generated code",
+              "Common pitfalls in AI-generated personalisation",
+              "Documentation and reuse"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Journey Builder & Mobile Studio",
+        "d": "Orchestrate cross-channel journeys that respond to customer behaviour.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Journey Builder Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Entry sources — data extensions, API events, Salesforce data",
+              "Activities — email, SMS, push, wait, decision split",
+              "Journey settings and contact re-entry",
+              "Testing and validating journeys"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Advanced Journeys & Salesforce Activities",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Einstein splits and Path Optimizer",
+              "Sales and Service Cloud activities — create lead, update contact, create case",
+              "Journey versioning and analytics",
+              "Transactional messaging API"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Mobile Studio — SMS, Push & WhatsApp",
+            "tag": "HANDS-ON",
+            "topics": [
+              "MobileConnect and keywords",
+              "MobilePush and in-app messaging",
+              "WhatsApp-first business messaging",
+              "Mobile compliance and opt-in"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Journey Strategy & Lifecycle Design",
+            "tag": "THEORY",
+            "topics": [
+              "Welcome, nurture, win-back and lifecycle journeys",
+              "Mapping journeys to customer stages",
+              "KPIs per journey",
+              "Governance of journey sprawl"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Marketing Cloud Growth & Advanced on Data 360",
+        "d": "The new Marketing Cloud on the core platform — where new implementations are heading.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Growth & Advanced Edition Fundamentals",
+            "tag": "NEW '26",
+            "topics": [
+              "Architecture on the Salesforce platform and Data 360",
+              "Editions, features and licensing",
+              "Campaigns, content and brand in the core UI",
+              "Migration considerations from Engagement"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Flow-Based Journeys",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Building journeys with Flow Builder",
+              "Segments as entry and decision points",
+              "Email, SMS and WhatsApp in Flow journeys",
+              "Testing and monitoring flows"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Data 360 for Marketers",
+            "tag": "NEW '26",
+            "topics": [
+              "Data streams, unified profiles and segments",
+              "Zero Copy — Snowflake, BigQuery, AWS — for marketing data",
+              "Calculated Insights for lifetime value and engagement",
+              "Activation to Marketing Cloud, ads and commerce"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Einstein & Agentforce in Growth Edition",
+            "tag": "AI",
+            "topics": [
+              "Einstein segment creation and content generation",
+              "Agentforce Campaign Agent — brief to journey",
+              "Guardrails, approvals and brand controls",
+              "Measuring agent-built campaigns"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "Migration & Coexistence Strategy",
+            "tag": "THEORY",
+            "topics": [
+              "Engagement vs Growth decision framework",
+              "Coexistence patterns",
+              "Data migration and journey rebuild",
+              "Stakeholder communication"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Account Engagement (Pardot) & B2B Marketing",
+        "d": "Lead-to-revenue for B2B — scoring, nurture and sales alignment.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Account Engagement Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Prospects, lists and segmentation",
+              "Forms, landing pages and tracking",
+              "Sales Cloud connector and sync",
+              "Business units and permissions"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Scoring, Grading & Automation Rules",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Scoring models and grading profiles",
+              "Automation rules, dynamic lists and completion actions",
+              "Lead assignment and MQL handoff",
+              "Einstein Behavior Scoring"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Engagement Studio & Nurture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Engagement programs and branching logic",
+              "Email templates and A/B testing",
+              "Account-based marketing basics",
+              "Reporting on nurture performance"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "B2B Marketing Analytics & Sales Alignment",
+            "tag": "HANDS-ON",
+            "topics": [
+              "B2BMA dashboards and campaign influence",
+              "Multi-touch attribution",
+              "Working with sales and Piper / Hunter agents",
+              "Pipeline reporting"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Personalization & Real-Time Decisions",
+        "d": "Decide per customer, in the moment, across web, mobile and app.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Personalization Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "Marketing Cloud Personalization (Interaction Studio lineage) and Data 360 Personalization",
+              "Sitemaps, catalogs and events",
+              "Segments and triggers",
+              "Architecture and privacy"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Web & Mobile Campaigns",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Web templates and campaigns",
+              "Mobile SDK and in-app personalisation",
+              "Server-side campaigns and APIs",
+              "Testing and QA"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Einstein Decisions & Next-Best-Action",
+            "tag": "AI",
+            "topics": [
+              "Einstein Decisions and recipes",
+              "Next-best-action and offer arbitration",
+              "Real-time triggers from Data 360 data actions",
+              "Measuring lift"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Cross-Channel Orchestration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Personalization with Journey Builder and Growth journeys",
+              "Ads and commerce activation",
+              "Consistency across channels",
+              "Governance of decisions"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Agentforce for Marketing & AIforce",
+        "d": "Run marketing with agents — and govern them.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Agentforce for Marketing Overview",
+            "tag": "NEW '26",
+            "topics": [
+              "Marketing agents announced with Agentforce 360",
+              "Campaign, segment and content agents — what they do",
+              "Atlas Reasoning Engine, Koa and model choice",
+              "Flex Credits and consumption for marketing agents"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Building Marketing Agents in Agent Builder",
+            "tag": "AI",
+            "topics": [
+              "Topics, instructions and actions for marketing use cases",
+              "Flow and prompt template actions",
+              "Grounding in Data 360 and brand content",
+              "Testing Center and go-live criteria"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Prompt Builder for Marketing Content",
+            "tag": "AI",
+            "topics": [
+              "Brand-grounded prompt templates",
+              "Segment descriptions and creative briefs",
+              "Versioning and approvals",
+              "Trust Layer and brand safety"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "AIforce for Marketing Teams",
+            "tag": "NEW '26",
+            "topics": [
+              "Claudeforce — Salesforce in Claude for marketers",
+              "Slackforce Surfaces — live campaign performance in Slack",
+              "Agentforce Coworker in Marketing Cloud",
+              "Rollout, adoption and governance"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "Responsible AI in Marketing",
+            "tag": "AI",
+            "topics": [
+              "Consent, personalisation ethics and dark patterns",
+              "Bias in segmentation and content",
+              "Agent Fabric inventory and policy",
+              "Governance evidence for brand and legal"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Analytics, Intelligence & Optimisation",
+        "d": "Prove it worked — and make the next campaign better.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Marketing Cloud Reporting & Analytics Builder",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Standard reports and tracking",
+              "Analytics Builder and Datorama Reports",
+              "Journey and email analytics",
+              "Exporting to CRM and BI"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Marketing Cloud Intelligence & Tableau Next",
+            "tag": "NEW '26",
+            "topics": [
+              "Intelligence (Datorama) data streams and harmonisation",
+              "Cross-channel dashboards",
+              "Tableau Next and Tableau Knowledge for marketing",
+              "Slackforce Surfaces for leadership"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Attribution, ROI & Experimentation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Attribution models and campaign influence",
+              "ROI and CAC / LTV reporting",
+              "A/B and multivariate testing programs",
+              "Optimisation loops"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "Deliverability, Compliance & Operations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Deliverability monitoring and remediation",
+              "Compliance audits and consent evidence",
+              "Runbooks and incident handling",
+              "Release management in Marketing Cloud"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Certifications & Career",
+        "d": "One end-to-end campaign program on unified data, with agents, and a portfolio employers can verify.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Lifecycle Program on Data 360 with Agentforce",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Unified audience in Data 360 with Zero Copy source and segments",
+              "Cross-channel journey in Journey Builder and a Flow-based journey in Growth edition",
+              "Content and segments built with Agentforce for Marketing under brand guardrails",
+              "Intelligence dashboard and Slackforce Surface with a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Marketing Cloud Email Specialist",
+              "Marketing Cloud Administrator and Account Engagement Specialist",
+              "Marketing Cloud Consultant and Data Cloud Consultant (stretch)",
+              "Agentforce Specialist and AI Associate"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Portfolio of journeys, code, dashboards and agent evaluations",
+              "Resume rewrite around campaign and revenue outcomes",
+              "Marketing Cloud interview scenarios",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "25+ Salesforce & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Salesforce",
+      "Sales Cloud",
+      "Service Cloud",
+      "Marketing Cloud",
+      "Data Cloud",
+      "Experience Cloud",
+      "Agentforce",
+      "Atlas Reasoning",
+      "Einstein",
+      "Flow Builder",
+      "Apex",
+      "LWC",
+      "SOQL / SOSL",
+      "OmniStudio",
+      "Salesforce CPQ",
+      "Visualforce",
+      "MuleSoft",
+      "Tableau",
+      "Heroku",
+      "Salesforce CLI",
+      "Workbench",
+      "Trailhead",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Git",
+      "GitHub",
+      "AWS",
+      "Slack",
+      "DevOps Center",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Service Cloud agent on Agentforce",
+        "d": "Build an end-to-end Service Cloud workspace — Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarises cases, drafts replies, and closes tier-1 tickets without a human in the loop.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live Service Cloud org",
+            "d": " with Case, Account, and Contact workflows wired through Flow Builder and entitlements."
+          },
+          {
+            "n": "02",
+            "t": "Omni-Channel intake",
+            "d": " from web, email, WhatsApp, and Slack — routed to the right queue with skills-based assignment."
+          },
+          {
+            "n": "03",
+            "t": "Agentforce agent",
+            "d": " grounded on Data Cloud knowledge that summarises cases, drafts customer replies, and auto-fills work notes."
+          },
+          {
+            "n": "04",
+            "t": "Atlas Reasoning agent",
+            "d": " that closes recurring tier-1 cases — password resets, return RMAs, status questions — with zero human touch."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~58% case deflection"
+          },
+          {
+            "k": "Avg. resolution",
+            "v": "−45%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Summit Partner panel"
+          }
+        ],
+        "chips": [
+          "Service Cloud",
+          "Agentforce",
+          "Data Cloud",
+          "Atlas Reasoning",
+          "Flow Builder"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Sales Cloud + Einstein revenue copilot",
+        "d": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Sales Cloud",
+          "Einstein",
+          "Agentforce",
+          "CPQ"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Data Cloud unification stream",
+        "d": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data Cloud",
+          "MuleSoft",
+          "Marketing Cloud",
+          "Atlas Reasoning"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI Salesforce agent in a controlled project environment.",
+        "d": "Pick a real partner workflow. Deploy a production agent into a Salesforce org — Agentforce + Atlas Reasoning + Data Cloud — that handles cases, drafts updates, and accelerates service & sales resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Salesforce Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent‑Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the Salesforce Summit / Crest Partner ecosystem and mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Marketing Cloud Specialist / Developer",
+        "d": "Build emails, journeys, AMPscript and SQL across Engagement."
+      },
+      {
+        "t": "Marketing Cloud Administrator",
+        "d": "Own setup, users, deliverability, connectors and governance."
+      },
+      {
+        "t": "Marketing Cloud Consultant",
+        "d": "Design and deliver Marketing Cloud implementations for partners."
+      },
+      {
+        "t": "Marketing Automation Specialist (Account Engagement)",
+        "d": "Scoring, nurture and B2B lead-to-revenue programs."
+      },
+      {
+        "t": "Marketing Data 360 / CDP Specialist",
+        "d": "Unified profiles, segments and activation for marketing."
+      },
+      {
+        "t": "Personalization Specialist",
+        "d": "Web, mobile and real-time decisioning campaigns."
+      },
+      {
+        "t": "Agentforce for Marketing Specialist",
+        "d": "Run campaign, segment and content agents under brand guardrails."
+      },
+      {
+        "t": "Marketing Operations Manager",
+        "d": "Own the martech stack, processes and reporting."
+      },
+      {
+        "t": "Marketing Analytics Specialist (Intelligence)",
+        "d": "Cross-channel dashboards, attribution and ROI."
+      },
+      {
+        "t": "Marketing Cloud Solution Architect (career path)",
+        "d": "Grow toward architecting multi-cloud marketing solutions."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take a campaign program from data to revenue — unify the audience in Data 360, build and personalise content with AMPscript and Agentforce, orchestrate cross-channel journeys, run B2B nurture in Account Engagement, and prove ROI through Intelligence and Slackforce Surfaces."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior CRM/Sales experience?",
+        "a": "No on both counts. About 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero Salesforce or CRM exposure is assumed. The opening modules cover the platform data model, Setup, and declarative tooling from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real Salesforce dev org to build on?",
+        "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
+        "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
+        "a": "You actually build. The Agentforce track is hands-on — you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a real dev org. Nothing in the agent track is theory-only."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Marketing teams are moving to AI-driven journeys.",
+    "h2b": "Consultants who build them are in demand.",
+    "stats": [
+      {
+        "n": "50",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Marketing Cloud Consultants earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹5–9 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹10–22 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹22–38 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$80K–105K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$105K–140K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$140K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Marketing Cloud Specialist / Developer",
+      "Marketing Cloud Administrator",
+      "Marketing Cloud Consultant",
+      "Marketing Automation Specialist (Account Engagement)",
+      "Marketing Data 360 / CDP Specialist",
+      "Personalization Specialist"
+    ]
+  }
+}

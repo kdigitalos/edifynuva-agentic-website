@@ -1,0 +1,1204 @@
+{
+  "slug": "full-stack-java",
+  "name": "Full Stack Java",
+  "brochureProgram": "Full Stack Java",
+  "hero": {
+    "eyebrow": "Java 21 · Spring Boot 3 · React · Spring AI",
+    "titlePre": "Become a",
+    "titleA": "Full Stack Java",
+    "titleB": "Developer.",
+    "summaryText": "A code-first program: Java 21, Spring Boot 3, SQL and React, then microservices and AI features with Spring AI and MCP, deployed to Kubernetes.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Core & Advanced Java",
+        "m": "Java 21 · OOP · collections · streams · virtual threads · JUnit",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Spring Boot & REST APIs",
+        "m": "Spring Boot 3 · Spring Data JPA · Spring Security · testing",
+        "hot": ""
+      },
+      {
+        "t": "Microservices, Kafka & Observability",
+        "m": "Spring Cloud · Resilience4j · Kafka · OpenTelemetry",
+        "hot": ""
+      },
+      {
+        "t": "SQL, React & Next.js",
+        "m": "PostgreSQL · TypeScript · React · Next.js · AI chat UIs",
+        "hot": ""
+      },
+      {
+        "t": "Spring AI, Agents & MCP",
+        "m": "Spring AI · LangChain4j · RAG · MCP Java SDK · evals",
+        "hot": "New '26"
+      },
+      {
+        "t": "Cloud, DevOps & Career",
+        "m": "Docker · Kubernetes · CI/CD · Claude Code · capstone · career support",
+        "hot": "Career support"
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our Full Stack Java alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Full Stack Java program?",
+    "lead": "A full-stack Java engineer builds the enterprise systems most large organisations run on — Spring Boot services, relational data, React front ends — and now the AI features and agents inside them.",
+    "body": "Most Java courses end at a CRUD app on Spring Boot. This program ends only when you have shipped secured microservices with Kafka and observability, a Next.js front end with streaming AI chat, a Spring AI RAG feature exposed through MCP, and a CI/CD pipeline to Kubernetes.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "CORE",
+        "items": [
+          "Modern Java 21 — records, streams, virtual threads",
+          "SQL, data modelling & PostgreSQL",
+          "Design patterns & clean architecture",
+          "JUnit, Mockito & TDD"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD",
+        "items": [
+          "Spring Boot 3, Spring Data & Spring Security",
+          "Microservices, Spring Cloud & Kafka",
+          "React, Next.js & streaming AI UIs",
+          "Spring AI, RAG & MCP tools"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SHIP",
+        "items": [
+          "Docker, Kubernetes & CI/CD",
+          "OpenTelemetry, Prometheus & Grafana",
+          "Evals & guardrails for AI features",
+          "Coding-agent workflows with Claude Code & Cursor"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Full Stack Java Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Fundamentals of IT & AI",
+        "d": "How software, the web and AI systems fit together — and where a Java full-stack engineer works in the 2026 stack.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "How Software & the Web Work",
+            "tag": "THEORY",
+            "topics": [
+              "Client-server, HTTP, REST and JSON",
+              "Operating systems, terminals and Git",
+              "Databases and cloud basics",
+              "How enterprise Java systems are structured"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The AI Landscape in 2026",
+            "tag": "NEW '26",
+            "topics": [
+              "Frontier models — Claude, GPT, Gemini — and open weights",
+              "From chatbots to agents: tool use and reasoning",
+              "MCP and agent interoperability",
+              "AI in the Java ecosystem — Spring AI and LangChain4j"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Developer Environment & Coding Agents",
+            "tag": "HANDS-ON",
+            "topics": [
+              "JDK 21+, IntelliJ IDEA and Maven / Gradle",
+              "Git and GitHub workflows",
+              "Claude Code, Cursor and Copilot for Java",
+              "Reviewing AI-generated code"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Responsible AI & Security Basics",
+            "tag": "THEORY",
+            "topics": [
+              "Privacy and PII in enterprise apps",
+              "Prompt injection and AI-specific risks",
+              "EU AI Act and NIST AI RMF overview",
+              "Secure-by-default habits"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Core Java",
+        "d": "Modern Java from first principles — the way it is written in 2026.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Java Language Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Types, variables, operators and control flow",
+              "Methods, arrays and strings",
+              "Records, var and text blocks",
+              "Compilation and the JVM"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Object-Oriented Programming",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Classes, objects and encapsulation",
+              "Inheritance, interfaces and polymorphism",
+              "Sealed classes and pattern matching",
+              "SOLID principles"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Collections & Generics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "List, Set, Map and Queue",
+              "Generics and wildcards",
+              "Iteration and comparators",
+              "Immutable collections"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Exceptions, I/O & Utilities",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Checked vs unchecked exceptions",
+              "try-with-resources",
+              "Files, NIO and date-time API",
+              "Logging"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "Functional Java & Streams",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Lambdas and functional interfaces",
+              "Streams API and collectors",
+              "Optional",
+              "Functional patterns"
+            ]
+          },
+          {
+            "n": "2.6",
+            "t": "Unit Testing with JUnit 5",
+            "tag": "HANDS-ON",
+            "topics": [
+              "JUnit 5 and assertions",
+              "Mockito",
+              "Test-driven development",
+              "Testing with coding agents"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Advanced Java & Concurrency",
+        "d": "Performance, concurrency and the JVM internals interviewers ask about.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Concurrency & Virtual Threads",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Threads, executors and CompletableFuture",
+              "Virtual threads and structured concurrency",
+              "Synchronisation and concurrent collections",
+              "Common concurrency bugs"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "JVM Internals & Performance",
+            "tag": "THEORY",
+            "topics": [
+              "Memory model and garbage collection",
+              "JIT and profiling",
+              "Tuning flags and diagnostics",
+              "Performance testing"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Design Patterns & Clean Architecture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Creational, structural and behavioural patterns",
+              "Dependency injection",
+              "Hexagonal and layered architecture",
+              "Refactoring with AI assistance"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Build Tools, Modules & Packaging",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Maven and Gradle in depth",
+              "Java modules",
+              "Dependency management and BOMs",
+              "Reproducible builds"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Databases & SQL",
+        "d": "Relational data done properly — the foundation of every Spring application.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "SQL Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SELECT, JOIN, GROUP BY and set operations",
+              "Subqueries and CTEs",
+              "Data types and constraints",
+              "PostgreSQL and MySQL"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Advanced SQL & Performance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Window functions",
+              "Indexes and query plans",
+              "Transactions and isolation levels",
+              "Query tuning"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Data Modelling",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Normalisation and relationships",
+              "Schema design for applications",
+              "Migrations with Flyway and Liquibase",
+              "pgvector for AI features"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "NoSQL & Caching",
+            "tag": "THEORY",
+            "topics": [
+              "MongoDB and Redis basics",
+              "When to use NoSQL",
+              "Caching strategies",
+              "Polyglot persistence"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Foundations of Web & TypeScript",
+        "d": "Front-end fundamentals for Java engineers.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "HTML & CSS",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Semantic HTML and forms",
+              "Flexbox, Grid and responsive design",
+              "Tailwind CSS",
+              "Accessibility basics"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Modern JavaScript",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ES modules and syntax",
+              "Arrays, objects and destructuring",
+              "Promises, async / await and fetch",
+              "DOM and events"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "TypeScript",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Types, interfaces and generics",
+              "Typing API responses",
+              "Tooling and configuration",
+              "TypeScript for Java developers"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Tooling — npm, Vite & Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "npm / pnpm",
+              "Vite",
+              "Vitest and Playwright basics",
+              "Linting and formatting"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "React & Next.js",
+        "d": "Modern React front ends — including AI chat and streaming UIs.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "React Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Components, props and JSX",
+              "State, events and lists",
+              "Hooks",
+              "Component design"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "State, Data Fetching & Forms",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Context and reducers",
+              "TanStack Query",
+              "React Hook Form and Zod",
+              "Optimistic updates"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Next.js App Router",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Routing and layouts",
+              "Server components and actions",
+              "Calling Spring Boot APIs",
+              "Deployment on Vercel"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Building AI Chat & Streaming UIs",
+            "tag": "AI",
+            "topics": [
+              "Vercel AI SDK and useChat",
+              "Streaming from Spring Boot back ends",
+              "Generative UI patterns",
+              "Handling errors and cancellation"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Frontend Testing & Design Systems",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Testing Library and Playwright",
+              "shadcn/ui and component libraries",
+              "Accessibility",
+              "Performance"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Spring Boot & REST APIs",
+        "d": "The enterprise back end — Spring Boot 3, Spring Data and Spring Security.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Spring Boot Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spring Boot 3 and dependency injection",
+              "Configuration and profiles",
+              "Auto-configuration and starters",
+              "Actuator"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "REST APIs with Spring Web",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Controllers, DTOs and validation",
+              "Exception handling",
+              "OpenAPI with springdoc",
+              "Versioning"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Spring Data JPA & Hibernate",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Entities, repositories and relationships",
+              "Queries and projections",
+              "Transactions",
+              "N+1 and performance"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Spring Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Authentication and authorisation",
+              "JWT and OAuth2 / OIDC",
+              "Method security",
+              "Securing AI endpoints"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "Testing Spring Applications",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spring Boot Test and MockMvc",
+              "Testcontainers",
+              "Integration tests",
+              "Contract testing basics"
+            ]
+          },
+          {
+            "n": "7.6",
+            "t": "Caching, Scheduling & Messaging",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spring Cache and Redis",
+              "Scheduling and async",
+              "Spring for Apache Kafka",
+              "Event-driven patterns"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Microservices & Spring Cloud",
+        "d": "Distributed systems with Spring — resilient, observable and deployable.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Microservices Architecture",
+            "tag": "THEORY",
+            "topics": [
+              "Monolith vs microservices",
+              "Service boundaries and domain-driven design",
+              "API gateways and service discovery",
+              "Data ownership"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Spring Cloud & Resilience",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spring Cloud Gateway and Config",
+              "Resilience4j — circuit breakers and retries",
+              "Service-to-service communication",
+              "Distributed tracing"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Event-Driven Microservices",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Kafka and messaging patterns",
+              "Sagas and outbox pattern",
+              "Idempotency",
+              "Schema evolution"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Observability",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Micrometer and OpenTelemetry",
+              "Prometheus and Grafana",
+              "Structured logging",
+              "Alerting"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Spring AI & LLM Engineering in Java",
+        "d": "Build AI features natively in the Spring ecosystem.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "LLM Fundamentals for Java Developers",
+            "tag": "THEORY",
+            "topics": [
+              "How LLMs work — tokens, context, cost",
+              "Structured outputs and tool calling",
+              "Hallucination and grounding",
+              "Model selection"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Spring AI Fundamentals",
+            "tag": "NEW '26",
+            "topics": [
+              "ChatClient and model providers — Anthropic, OpenAI, Azure, Ollama",
+              "Prompts, templates and structured outputs",
+              "Function / tool calling",
+              "Streaming responses"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "RAG with Spring AI",
+            "tag": "AI",
+            "topics": [
+              "Embeddings and vector stores — pgvector, Redis, Pinecone",
+              "Document readers and ETL pipeline",
+              "Advisors and retrieval",
+              "Evaluating retrieval"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "LangChain4j & Alternatives",
+            "tag": "AI",
+            "topics": [
+              "LangChain4j overview",
+              "AI services and tools",
+              "Comparing Spring AI and LangChain4j",
+              "Calling Python agent services from Java"
+            ]
+          },
+          {
+            "n": "9.5",
+            "t": "Cost, Latency & Caching for AI Features",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Token accounting and budgets",
+              "Caching and batching",
+              "Streaming and timeouts",
+              "Observability for AI calls"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "AI Agents & MCP in Java",
+        "d": "Agents that act — built in Java and connected through MCP.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Agent Architectures",
+            "tag": "THEORY",
+            "topics": [
+              "The agent loop",
+              "Planning, reflection and multi-agent patterns",
+              "Human-in-the-loop",
+              "When not to build an agent"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Building Agents with Spring AI",
+            "tag": "NEW '26",
+            "topics": [
+              "Tool-calling agents with ChatClient",
+              "Memory and advisors",
+              "Multi-step workflows",
+              "Testing agent behaviour"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Model Context Protocol & the MCP Java SDK",
+            "tag": "NEW '26",
+            "topics": [
+              "MCP fundamentals — tools, resources, prompts",
+              "Spring AI MCP client and server",
+              "Exposing Spring services as MCP tools",
+              "Security and permissions"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Integrating Python Agent Frameworks",
+            "tag": "AI",
+            "topics": [
+              "Claude Agent SDK and Spring AI services",
+              "Java to Python interop over HTTP and MCP",
+              "Polyglot agent architectures",
+              "Deployment considerations"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "Evals, Guardrails & Observability for Agents",
+            "tag": "AI",
+            "topics": [
+              "Eval datasets and LLM-as-judge",
+              "Guardrails and prompt-injection defence",
+              "Tracing with OpenTelemetry",
+              "Regression testing"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Cloud, DevOps & AI-Native Development",
+        "d": "Ship Java to the cloud — with coding agents on the team.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Docker & Kubernetes for Java",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Dockerising Spring Boot",
+              "Kubernetes deployments and services",
+              "Helm basics",
+              "Configuration and secrets"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "CI/CD & Cloud Deployment",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub Actions and Jenkins",
+              "Deploying to AWS, Azure or GCP",
+              "Blue-green and canary releases",
+              "Infrastructure as code basics"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Cloud Services for Java Apps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Managed databases and queues",
+              "Object storage",
+              "Serverless Java (overview)",
+              "Cost management"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "Claude Code, Cursor & Spec-Driven Java Development",
+            "tag": "NEW '26",
+            "topics": [
+              "Claude Code workflows for Java projects",
+              "Cursor and Copilot agent mode",
+              "Spec-first and test-first with agents",
+              "Code review of AI-generated code"
+            ]
+          },
+          {
+            "n": "11.5",
+            "t": "Legacy Modernisation with AI",
+            "tag": "AI",
+            "topics": [
+              "Understanding legacy codebases with AI",
+              "Migration strategies — Java 8 to 21, Spring Boot upgrades",
+              "Refactoring safely with tests",
+              "Documentation generation"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Portfolio & Career",
+        "d": "An enterprise-grade Spring Boot and React product with AI features — verifiable by employers.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Enterprise Full-Stack Java Application",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spring Boot microservices with Spring Security and PostgreSQL",
+              "Next.js front end with streaming AI chat",
+              "Spring AI RAG feature and an MCP tool",
+              "CI/CD to Kubernetes with observability and a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "AI Feature Project",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Add an agent to an existing Java application",
+              "Evals and guardrails",
+              "Cost and latency budget",
+              "Demo and write-up"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Oracle Java SE certification",
+              "Spring Certified Professional",
+              "AWS or Azure developer associate",
+              "Study plan"
+            ]
+          },
+          {
+            "n": "12.4",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub portfolio with READMEs and demos",
+              "Resume rewrite around shipped systems",
+              "Java interview practice — DSA, Spring, system design",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ Full Stack Java tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Java 21",
+      "Spring Boot 3",
+      "Spring Data JPA",
+      "Spring Security",
+      "Spring Cloud",
+      "Hibernate",
+      "Maven",
+      "Gradle",
+      "IntelliJ IDEA",
+      "JUnit 5",
+      "Mockito",
+      "Testcontainers",
+      "PostgreSQL",
+      "MySQL",
+      "Redis",
+      "Kafka",
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind",
+      "Spring AI",
+      "LangChain4j",
+      "MCP Java SDK",
+      "Anthropic",
+      "OpenAI",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "OpenTelemetry",
+      "Grafana",
+      "AWS",
+      "Claude Code"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Enterprise platform — Spring Boot microservices + React + Spring AI",
+        "d": "Build an end-to-end enterprise platform — Spring Boot 3 microservices with Spring Security and PostgreSQL, a Next.js front end with streaming AI chat, a Spring AI RAG feature exposed as an MCP tool — shipped to Kubernetes with CI/CD, observability and cost guardrails.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live React + Next.js app",
+            "d": " on Kubernetes with shadcn/ui, real-time streaming chat UI, optimistic state, and full a11y/keyboard nav."
+          },
+          {
+            "n": "02",
+            "t": "Spring Boot backend",
+            "d": " wired to a Spring AI supervisor topology, Postgres+Pinecone storage, OpenTelemetry, and replay-capable state."
+          },
+          {
+            "n": "03",
+            "t": "MCP server",
+            "d": " that exposes your agents as tools to Claude/ChatGPT desktop, with auth, scopes, rate-limit, and audit logging."
+          },
+          {
+            "n": "04",
+            "t": "Eval + safety harness",
+            "d": "golden dataset, regression suite on every PR, hallucination + cost guardrails on a public dashboard."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "5,000+ users on staging"
+          },
+          {
+            "k": "p95 chat latency",
+            "v": "<1.2s"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Senior staff engineer panel"
+          }
+        ],
+        "chips": [
+          "Spring Boot",
+          "React",
+          "Spring AI",
+          "MCP",
+          "Kubernetes"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Event-driven order system with Kafka",
+        "d": "Ship an event-driven order-to-fulfilment system — Spring Boot services communicating over Kafka with the outbox pattern, sagas and idempotent consumers, Resilience4j circuit breakers, and OpenTelemetry tracing across every hop.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Kafka",
+          "Resilience4j",
+          "Spring Cloud",
+          "OpenTelemetry"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Spring AI assistant with RAG and MCP",
+        "d": "Build an internal assistant on Spring AI — RAG over company documents with pgvector, tool calling into existing Spring services, an MCP server so Claude and Cursor can use it, and an eval harness with guardrails.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Spring AI",
+          "pgvector",
+          "MCP",
+          "Evals"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your enterprise Java product in a controlled project environment.",
+        "d": "Pick a real partner workflow. Ship a production Java platform — Spring Boot microservices, React front end, Spring AI feature, MCP server, evals — to a partner team that's running it for real users.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Enterprise‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Enterprise‑Ready Full Stack Java Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an enterprise Java platform — Spring Boot microservices, React/Next.js front end, Spring AI feature with MCP, and CI/CD to Kubernetes — graded against the 2026 Enterprise‑Ready rubric.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with our partner ecosystem and mapped to LangChain Academy badges, AWS Solutions Architect, and Spring Certified Professional credentials — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed React app + Spring Boot backend + Spring AI/MCP server + eval harness — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Enterprise‑Ready rubric: Spring Boot architecture, React/Next.js design, Spring AI orchestration, MCP integration, evals, and cost guardrails. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Full Stack Java Developer",
+        "d": "Spring Boot back ends and React front ends for enterprise products."
+      },
+      {
+        "t": "Java Backend Engineer",
+        "d": "Spring Boot, Spring Data and Spring Security services."
+      },
+      {
+        "t": "Microservices Engineer",
+        "d": "Spring Cloud, Kafka and cloud-native distributed systems."
+      },
+      {
+        "t": "Java AI Application Engineer",
+        "d": "AI features with Spring AI, LangChain4j and MCP."
+      },
+      {
+        "t": "Software Engineer (Banking & Insurance)",
+        "d": "Enterprise Java in regulated industries."
+      },
+      {
+        "t": "React / Frontend Engineer (Java shops)",
+        "d": "Front ends for Spring-based platforms."
+      },
+      {
+        "t": "DevOps-minded Java Engineer",
+        "d": "Docker, Kubernetes and CI/CD for Java services."
+      },
+      {
+        "t": "Application Modernisation Engineer",
+        "d": "Java and Spring upgrades with AI-assisted refactoring."
+      },
+      {
+        "t": "Solutions Engineer (Java / Spring)",
+        "d": "Prototype and integrate for enterprise customers."
+      },
+      {
+        "t": "Java Tech Lead / Architect (career path)",
+        "d": "Grow toward leading enterprise Java teams."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take a requirement to a deployed enterprise system — Spring Boot microservices with Spring Security, Kafka and PostgreSQL, a Next.js front end with streaming AI chat, a Spring AI RAG feature exposed through MCP, evals and observability, shipped through CI/CD to Kubernetes."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the stack, evals, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior Java experience?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero React or Python exposure is assumed. The opening modules cover JavaScript/TypeScript, Python, and the web platform from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Will I actually ship a production app, or only build toy demos?",
+        "a": "You ship a real one. Every learner deploys a project enterprise Java platform — a React/Next.js app, a Spring Boot + Spring AI backend, an MCP server with auth, and an eval harness — to a live URL on Kubernetes. Every lab, project, and the project are live artifacts you can demo to recruiters, not slide decks."
+      },
+      {
+        "q": "Which framework + AI stack will I use?",
+        "a": "Frontend: React 19, Next.js App Router, TypeScript, Tailwind, server components, streaming UI. Backend: Java 21, Spring Boot 3, Spring Data JPA, Spring Security, Kafka, PostgreSQL, Redis. AI layer: Spring AI for agent orchestration, MCP servers for tools, evals + observability, plus cost & safety guardrails."
+      },
+      {
+        "q": "Will I learn evals, observability, and cost guardrails?",
+        "a": "Yes — they're a first-class section, not a footnote. You build an eval harness for your agent flows, wire tracing + observability dashboards, and ship cost & safety guardrails (token budgets, rate limits, prompt-injection defenses) before you're allowed to call the project done."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire Full Stack Java engineers?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same enterprise Java project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Enterprise systems still run on Java.",
+    "h2b": "Now they need AI features too.",
+    "stats": [
+      {
+        "n": "56",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Java Developers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹4–9 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹10–22 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹22–40 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$90K–120K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$120K–160K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$160K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Full Stack Java Developer",
+      "Java Backend Engineer",
+      "Microservices Engineer",
+      "Java AI Application Engineer",
+      "Software Engineer (Banking & Insurance)",
+      "React / Frontend Engineer (Java shops)"
+    ]
+  }
+}

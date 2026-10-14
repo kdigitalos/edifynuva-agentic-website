@@ -1,0 +1,1240 @@
+{
+  "slug": "servicenow-platform-owner",
+  "name": "ServiceNow Platform Owner & Business Analyst",
+  "brochureProgram": "ServiceNow Platform Owner & Business Analyst",
+  "hero": {
+    "eyebrow": "Strategy · Requirements · Governance · AI value",
+    "titlePre": "Become a",
+    "titleA": "ServiceNow Platform",
+    "titleB": "Owner & Business Analyst.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Own the ServiceNow platform: set strategy, write requirements, run governance and decide where AI agents deliver value safely.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Business analysis & process consulting",
+        "m": "Requirements · workshops · BPMN · Now Create",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "ITSM process design",
+        "m": "Incident · Problem · Change · Catalog · SLAs · CMDB",
+        "hot": ""
+      },
+      {
+        "t": "Platform ownership (CPOA/CPOP)",
+        "m": "Roadmap · governance · demand · CoEI · value",
+        "hot": ""
+      },
+      {
+        "t": "AI on the Now Platform",
+        "m": "Now Assist use cases · agent design · governance",
+        "hot": ""
+      },
+      {
+        "t": "CSA · CIS · CPOA-aligned · career support",
+        "m": "Portfolio, resume and placement access",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our ServiceNow alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What does a ServiceNow Platform Owner & Sr Business Analyst do?",
+    "lead": "They turn business problems into governed platform outcomes: the BA elicits and models the requirement, the consultant designs the process against ServiceNow best practice, and the platform owner governs the roadmap, demand and value of the platform itself.",
+    "body": "Most BA courses stop at requirements documents. This program ends only when you can run a Now Create implementation and shape AI rollouts employers can trust.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DISCOVER",
+        "items": [
+          "Stakeholder & process discovery",
+          "Requirements elicitation workshops",
+          "As-is / to-be process maps",
+          "AI use-case identification"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "DESIGN",
+        "items": [
+          "Best-practice-first process design",
+          "User stories & acceptance criteria",
+          "OOB vs configuration decisions",
+          "Agent & Now Assist specs with guardrails"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DELIVER",
+        "items": [
+          "Backlog, sprints & UAT",
+          "Now Create phased delivery",
+          "OCM, training & go-live",
+          "Value realization & KPIs"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best ServiceNow Platform Owner & Business Analyst Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "ServiceNow AI Platform & Enterprise Workflow Foundations",
+        "d": "Understand what the ServiceNow AI Platform is in 2026–2027, how it differs from a ticketing tool, and where each role contributes.",
+        "modules": [
+          {
+            "n": "01.1",
+            "t": "Topics",
+            "tag": "CORE PLATFORM & ITSM",
+            "topics": [
+              "SaaS, PaaS and enterprise workflow platforms",
+              "Platform architecture and the current capability map",
+              "People, workflows, data, applications, integrations, AI and governance",
+              "Deterministic automation, generative assistance and agentic execution",
+              "Now Assist, Otto, EmployeeWorks and Autonomous Workforce concepts",
+              "Platform roles and separation of duties",
+              "PDI, customer instance and production-shaped lab distinctions",
+              "Release cadence, Store applications and entitlement awareness"
+            ]
+          },
+          {
+            "n": "01.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Provision the approved learner instance, inspect installed applications, identify unavailable capabilities and create a platform capability inventory."
+            ]
+          },
+          {
+            "n": "01.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "A sponsor describes ServiceNow as \"the IT ticket tool\" while asking the team to automate onboarding across HR, IT, facilities and identity systems."
+            ]
+          },
+          {
+            "n": "01.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Instance & entitlement inventoryPlatform capability mapRole & responsibility mapLearning-path decisionLimitations statement"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Instance, Navigation, Tables & Platform Data",
+        "d": "Build the data and configuration foundation required for secure workflow applications.",
+        "modules": [
+          {
+            "n": "02.1",
+            "t": "Topics",
+            "tag": "CORE PLATFORM & ITSM",
+            "topics": [
+              "Next Experience navigation, lists, forms, filters and search",
+              "Tables, records, fields and sys_id; base, extended and custom tables",
+              "Extension versus reference decisions",
+              "Dictionary, schema map, field types and reference qualifiers",
+              "Data policies, import sets, transform maps and validation",
+              "Configuration versus customisation; scoped-application boundaries",
+              "Update sets, application repository and deployment context",
+              "Data quality, ownership and retention"
+            ]
+          },
+          {
+            "n": "02.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Create the data foundation for an Employee Service Request application with request, task, service, approval and evidence relationships."
+            ]
+          },
+          {
+            "n": "02.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "Two teams independently create employee and department tables even though governed platform sources already exist."
+            ]
+          },
+          {
+            "n": "02.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Logical data modelConfigured tables & fieldsSchema mapImport/validation evidenceOwnership registerTechnical-debt note"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Users, Groups, Roles, ACLs & Platform Security",
+        "d": "Apply identity and least-privilege controls to users, fulfiller teams, application services and future AI actors.",
+        "modules": [
+          {
+            "n": "03.1",
+            "t": "Topics",
+            "tag": "CORE PLATFORM & ITSM",
+            "topics": [
+              "Users, groups, roles and role inheritance",
+              "ACL operations and evaluation; table, record and field access",
+              "Scripted and condition-based ACLs; user criteria",
+              "Impersonation and access debugging",
+              "Privileged roles and separation of duties",
+              "Service and integration identities; secrets management",
+              "AI-agent identities, dynamic users and role masking",
+              "Audit events and secure-by-default design"
+            ]
+          },
+          {
+            "n": "03.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Implement requester, fulfiller, manager approver, auditor and integration access for the core application; test positive and negative cases."
+            ]
+          },
+          {
+            "n": "03.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An AI-assisted workflow inherits the invoking administrator’s broad permissions and can read HR fields outside the task’s scope."
+            ]
+          },
+          {
+            "n": "03.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Role catalogueAccess-control matrixImplemented ACLsImpersonation test evidenceAI identity boundary design"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "ITIL, Workflow Discovery, Incident & Major Incident Operations",
+        "d": "Use ITIL and discovery evidence to design and operate an incident service that restores value and creates trustworthy operational learning.",
+        "modules": [
+          {
+            "n": "04.1",
+            "t": "Topics",
+            "tag": "CORE PLATFORM & ITSM",
+            "topics": [
+              "Services, value streams and ITIL 4 foundations",
+              "Interviews, workshops, observation and current-state blueprints",
+              "Impact, urgency, priority and assignment models",
+              "Major-incident declaration, communications and review",
+              "Service-level and operational-level commitments",
+              "Agent workspace, swarming and cross-team collaboration",
+              "Now Assist and AI-agent triage, summarisation and guided resolution",
+              "Requirements, acceptance examples and traceability"
+            ]
+          },
+          {
+            "n": "04.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Run discovery for a degraded employee-access service and configure a controlled incident-to-resolution flow with priority, assignment, major-incident escalation and bounded AI-assisted triage."
+            ]
+          },
+          {
+            "n": "04.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "A monitoring signal and multiple employee reports describe the same outage — duplicate records, weak service context and an unverified AI summary could misdirect responders."
+            ]
+          },
+          {
+            "n": "04.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Stakeholder map & discovery notesCurrent & future workflowsConfigured incident workflowAI-triage authority boundarySLA dashboard & runbook"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "ITSM: Problem, Change, Request, Catalog, Knowledge & Continual Improvement",
+        "d": "Reduce repeat failure, govern service change and convert employee demand into reusable, measurable fulfilment services.",
+        "modules": [
+          {
+            "n": "05.1",
+            "t": "Topics",
+            "tag": "CORE PLATFORM & ITSM",
+            "topics": [
+              "Problem investigation, root cause, known errors and workarounds",
+              "Change models: standard, normal and emergency; risk and conflict",
+              "CAB responsibilities, implementation, validation and backout",
+              "Catalog items, variables, record producers and order guides",
+              "Fulfilment models, approvals, entitlements and sensitive-data controls",
+              "SLAs, calendars, pauses and breaches",
+              "Knowledge lifecycle and Employee Center self-service",
+              "AI assistance for clustering, risk signals and fulfilment"
+            ]
+          },
+          {
+            "n": "05.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Investigate recurring access incidents, create a problem and known error, design a governed change, then build an employee-access catalog request end to end."
+            ]
+          },
+          {
+            "n": "05.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An AI recommendation labels a risky change \"low risk,\" while the related catalog item grants broad access, exposes confidential variables and lacks tested backout."
+            ]
+          },
+          {
+            "n": "05.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Problem & root-cause dossierChange model & backoutCatalog item & fulfilment workflowKnowledge articlePost-implementation review"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "ServiceNow CSDM & CMDB",
+        "d": "Create trustworthy service and configuration context for ITSM, ITOM, ITAM, integrations, analytics and AI-assisted decisions.",
+        "modules": [
+          {
+            "n": "06.1",
+            "t": "Topics",
+            "tag": "PLATFORM DATA & AI GOVERNANCE",
+            "topics": [
+              "CMDB purpose, CIs, classes, attributes and relationships",
+              "Identification and reconciliation rules",
+              "Duplicate, stale, orphan and incomplete CI controls",
+              "CMDB Health, certification, ownership and remediation",
+              "CSDM domains, maturity, services and offerings",
+              "Service Graph connectors, Discovery and Service Mapping relationships",
+              "Authoritative sources, provenance, freshness and withdrawal",
+              "Context Engine concepts and role-appropriate context"
+            ]
+          },
+          {
+            "n": "06.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Model the employee-access service, its business application, application service, technical dependencies and service offering; configure health and context-quality gates."
+            ]
+          },
+          {
+            "n": "06.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An operations workflow and AI recommendation use a stale CI owner, duplicate application records and an incomplete service relationship to estimate impact."
+            ]
+          },
+          {
+            "n": "06.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "CSDM-aligned service modelIdentification/reconciliation rulesSource-authority matrixCMDB Health baselineContext-quality policy"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "ServiceNow Enterprise Integrations",
+        "d": "Connect ServiceNow to enterprise applications, data sources and action systems through secure, resilient and governed integration patterns.",
+        "modules": [
+          {
+            "n": "07.1",
+            "t": "Topics",
+            "tag": "PLATFORM DATA & AI GOVERNANCE",
+            "topics": [
+              "Inbound, outbound, synchronous, asynchronous and event-driven patterns",
+              "Table, Import Set and Scripted REST APIs",
+              "OAuth, credentials, connection aliases and secrets",
+              "Integration Hub spokes and custom actions; MID Server",
+              "Workflow Data Fabric, Zero Copy concepts and governed data products",
+              "Retries, timeouts, rate limits, idempotency and duplicate prevention",
+              "Partial failure, compensation and reconciliation",
+              "API lifecycle, versioning and consumer contracts"
+            ]
+          },
+          {
+            "n": "07.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Integrate the employee-service solution with simulated identity and policy systems, package authoritative attributes as a governed data product and implement retry, idempotency, reconciliation and alerting."
+            ]
+          },
+          {
+            "n": "07.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "The identity API accepts requests asynchronously, returns an uncertain status and processes a duplicate retry that creates a conflicting entitlement."
+            ]
+          },
+          {
+            "n": "07.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Integration landscapeInterface & data contractsReusable integration actionReconciliation & recovery evidenceOperations runbook"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "ServiceNow Testing & DevOps",
+        "d": "Build independent release evidence and operate a controlled delivery lifecycle across configuration, workflows, integrations and upgrades.",
+        "modules": [
+          {
+            "n": "08.1",
+            "t": "Topics",
+            "tag": "PLATFORM DATA & AI GOVERNANCE",
+            "topics": [
+              "Risk-based quality strategy",
+              "ATF architecture, reusable tests, suites, test data and cleanup",
+              "Form, server, API, flow and workspace testing",
+              "Positive, negative, permission and failure-path cases",
+              "Review of Build Agent / Test Agent-generated tests",
+              "Source control, CI/CD pipelines and environment promotion",
+              "Clones, family upgrades, skipped changes and regression",
+              "DevSecOps controls, segregation of duties and audit evidence"
+            ]
+          },
+          {
+            "n": "08.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Create a release dossier for the employee-service solution with an ATF suite, integration and accessibility tests, pipeline gates, upgrade regression and a rollback exercise."
+            ]
+          },
+          {
+            "n": "08.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "AI-generated tests pass because they repeat the builder’s incorrect assumption, a negative ACL case is absent and an upgrade introduces a skipped change."
+            ]
+          },
+          {
+            "n": "08.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Quality & test strategyATF suite & evidenceUAT traceabilityCI/CD & release designRollback & recovery evidence"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "ServiceNow AI: Now Assist, AI Agents & AI Control Tower",
+        "d": "Design, evaluate, release and govern AI-assisted and agentic workflows as accountable platform assets.",
+        "modules": [
+          {
+            "n": "09.1",
+            "t": "Topics",
+            "tag": "PLATFORM DATA & AI GOVERNANCE",
+            "topics": [
+              "Predictive, generative and agentic AI boundaries",
+              "Now Assist experiences, grounding and human verification",
+              "AI Agent Studio, Orchestrator, goals, tools, memory and stop conditions",
+              "Action Fabric and MCP governance; AI Gateway and provider policy",
+              "AI identities, dynamic users, role masking and least privilege",
+              "Agentic evaluation datasets, versions, metrics and traces",
+              "Prompt-injection, excessive-action, privacy and security testing",
+              "AI Control Tower: Discover → Observe → Govern → Secure → Measure"
+            ]
+          },
+          {
+            "n": "09.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Specify and evaluate a bounded service-operations agent that retrieves governed context, summarises evidence, recommends a next step and executes only one approved low-risk action."
+            ]
+          },
+          {
+            "n": "09.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "Average evaluation results are high, but one permission test shows the agent can act on a restricted record and no tested kill switch exists."
+            ]
+          },
+          {
+            "n": "09.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "AI use-case & autonomy decisionTool & identity matrixVersioned evaluation datasetKill-switch designControl Tower registration packValue scorecard"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Customer Service Management (CSM)",
+        "d": "Connect customer service to enterprise fulfilment so issues are resolved through governed workflows, not merely recorded as cases.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Topics",
+            "tag": "ENTERPRISE PRODUCT DOMAIN",
+            "topics": [
+              "CSM operating model; accounts, contacts, consumers and installed base",
+              "Interactions, cases, case types and lifecycle",
+              "Entitlements, service contracts and service-level commitments",
+              "Assignment, queues, skills and agent workspace",
+              "Self-service, portals, knowledge and conversational channels",
+              "Major issue, complaints, escalations and proactive communication",
+              "Customer-service AI agents with consent and privacy boundaries",
+              "Integration with ITSM, ITOM, Sales CRM and external systems"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Configure an AI-assisted customer case for a degraded subscription service — entitlement check, knowledge, service-team handoff, major-issue communication and closure validation."
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "A customer-facing agent promises an action outside the customer’s entitlement while the underlying outage belongs to an IT operations team."
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Customer-service blueprintConfigured case journeyEntitlement & escalation rulesAI-agent boundaryValue/adoption scorecard"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "ServiceNow Sales CRM",
+        "d": "Create a connected, AI-guided revenue workflow from lead qualification through opportunity progression while preserving commercial controls.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Topics",
+            "tag": "ENTERPRISE PRODUCT DOMAIN",
+            "topics": [
+              "ServiceNow CRM and Sales Automation positioning",
+              "Leads, accounts, contacts, opportunities and activities",
+              "Qualification criteria and lead conversion",
+              "Opportunity stages, next steps, probability and evidence",
+              "Seller workspace, forecasting and pipeline hygiene",
+              "AI agents for research, qualification, preparation and follow-up",
+              "Hallucination, consent, outreach and record-provenance controls",
+              "Handoffs to CPQ, order management, fulfilment and CSM"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Build a lead-to-opportunity journey with qualification rules, a seller workspace, AI-assisted meeting preparation and a governed handoff to customer onboarding."
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An AI sales agent enriches an account with unverified data, advances the stage without evidence and drafts an outreach action outside approved policy."
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Sales-process blueprintLead & opportunity workflowSeller workspaceAI-sales authority policyPipeline dashboard"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "HR Service Delivery (HRSD)",
+        "d": "Deliver secure, human-centred employee services across HR, IT and workplace systems while protecting sensitive workforce data and decisions.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Topics",
+            "tag": "ENTERPRISE PRODUCT DOMAIN",
+            "topics": [
+              "HRSD operating model, HR profiles and Centres of Excellence",
+              "HR services, cases, tasks and case confidentiality",
+              "Employee Center and conversational self-service",
+              "Employee journeys and lifecycle events, hire to retire",
+              "HR agent workspace, assignment and escalation",
+              "Now Assist and HR AI-agent opportunities",
+              "Policy grounding, human review and workforce-decision boundaries",
+              "Privacy, legal hold, role separation and audit"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Configure a new-hire journey with secure HR case handling, employee self-service, IT access and asset tasks, policy evidence and a bounded AI assistant."
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An AI agent can infer sensitive employee information and attempts an eligibility decision that policy reserves for an authorised HR professional."
+            ]
+          },
+          {
+            "n": "12.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Employee-service blueprintHR data/security matrixConfigured case & journeyAI & human-decision boundaryPrivacy test evidence"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "13",
+        "t": "IT Asset Management (ITAM)",
+        "d": "Manage hardware, software and cloud-asset lifecycles as connected cost, compliance, risk and service workflows.",
+        "modules": [
+          {
+            "n": "13.1",
+            "t": "Topics",
+            "tag": "ENTERPRISE PRODUCT DOMAIN",
+            "topics": [
+              "Asset versus configuration-item distinction",
+              "Request, procure, receive, stock, assign, maintain, reclaim and retire",
+              "Software entitlements, normalisation and compliance concepts",
+              "Contracts, vendors, warranties and renewals",
+              "Stockrooms, audits and chain of custody",
+              "Onboarding/offboarding and asset recovery",
+              "AI-agent opportunities for lifecycle tasks and audit response",
+              "Approval, disposal, data-erasure and evidence controls"
+            ]
+          },
+          {
+            "n": "13.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Configure a laptop lifecycle from approved request through receipt, assignment, repair, return, secure disposal and CMDB reconciliation."
+            ]
+          },
+          {
+            "n": "13.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An offboarded employee retains a device, discovery reports conflicting ownership and an AI agent proposes retirement before required data-erasure evidence exists."
+            ]
+          },
+          {
+            "n": "13.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Asset-lifecycle blueprintAsset/CI reconciliation modelCustody controlsAI authority boundaryCost/risk dashboard"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "14",
+        "t": "IT Operations Management (ITOM)",
+        "d": "Turn infrastructure and application signals into service-aware detection, prioritisation and resilient operational action.",
+        "modules": [
+          {
+            "n": "14.1",
+            "t": "Topics",
+            "tag": "ENTERPRISE PRODUCT DOMAIN",
+            "topics": [
+              "Visibility-to-action lifecycle; MID Server architecture",
+              "Discovery patterns, credentials and schedules",
+              "Service Mapping and dynamic service context",
+              "Event Management, alert correlation and noise reduction",
+              "AIOps, anomaly detection and probable-cause concepts",
+              "Remediation, runbooks and bounded automation",
+              "ITOM–ITSM incident and change integration",
+              "False-positive, excessive-action and rollback controls"
+            ]
+          },
+          {
+            "n": "14.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Model a service-aware operations flow that correlates simulated alerts, identifies business impact, creates or updates an incident and proposes a governed remediation."
+            ]
+          },
+          {
+            "n": "14.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An AIOps correlation suppresses a signal that affects a critical business service, while autonomous remediation would restart the wrong component."
+            ]
+          },
+          {
+            "n": "14.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "ITOM architectureService mapEvent-to-incident workflowAI-operation authority matrixService-health dashboard"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "15",
+        "t": "Strategic Portfolio Management (SPM)",
+        "d": "Connect strategy, demand, investment, capacity and delivery so the Platform Owner can make evidence-based portfolio decisions.",
+        "modules": [
+          {
+            "n": "15.1",
+            "t": "Topics",
+            "tag": "ENTERPRISE PRODUCT DOMAIN",
+            "topics": [
+              "Strategy-to-outcome operating model; goals and targets",
+              "Ideas, demands, initiatives and prioritisation",
+              "Roadmaps, dependencies and scenario planning",
+              "Investment, funding and capacity concepts",
+              "Business case, value hypothesis, cost, risk and confidence",
+              "AI-initiative inventory and AI Control Tower connection",
+              "Benefit attribution, stop decisions and value reviews",
+              "Platform Board cadence and decision rights"
+            ]
+          },
+          {
+            "n": "15.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Build and prioritise a portfolio containing ITSM, CSM, HRSD and agentic-AI initiatives under fixed capacity, risk and value constraints."
+            ]
+          },
+          {
+            "n": "15.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "Every sponsor marks the initiative critical, estimated benefits use incompatible assumptions and the AI proposal lacks data-readiness evidence."
+            ]
+          },
+          {
+            "n": "15.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Strategy/outcome mapDemand intake & scoring modelPortfolio & roadmapScenario decisionExecutive portfolio briefing"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "16",
+        "t": "Governance, Risk & Compliance / Integrated Risk Management",
+        "d": "Embed governance, risk, compliance and continuous assurance into daily enterprise workflows, including the lifecycle of AI assets.",
+        "modules": [
+          {
+            "n": "16.1",
+            "t": "Topics",
+            "tag": "ENTERPRISE PRODUCT DOMAIN",
+            "topics": [
+              "GRC and IRM operating model, entities and ownership",
+              "Risk statements, assessments, appetite and treatment",
+              "Policies, standards, controls and authority documents",
+              "Indicators, monitoring and continuous assurance",
+              "Issues, remediation, exceptions and audit evidence",
+              "Third-party risk and operational-resilience concepts",
+              "AI risk classification and AI asset inventory",
+              "Executive risk reporting and accountable acceptance"
+            ]
+          },
+          {
+            "n": "16.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Create a control and assurance pack for the programme’s AI-assisted access workflow, linking risks, controls, tests, issues, evidence, owners and remediation."
+            ]
+          },
+          {
+            "n": "16.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "An AI asset is delivering value but uses an unapproved provider, lacks current evaluation evidence and has no named risk-acceptance authority."
+            ]
+          },
+          {
+            "n": "16.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Risk/control libraryContinuous-assurance indicatorsAI-risk registerExecutive risk decisionCross-programme evidence index"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "17",
+        "t": "Business Analysis & Platform Ownership in Practice",
+        "d": "Bring the whole role together: elicit the real requirement, design the process against best practice, prioritise the backlog, govern the roadmap and prove the value of what the platform ships.",
+        "modules": [
+          {
+            "n": "17.1",
+            "t": "Topics",
+            "tag": "BUSINESS & OWNERSHIP",
+            "topics": [
+              "Requirements elicitation — workshops, interviews and observation",
+              "User stories, acceptance criteria and end-to-end traceability",
+              "Process mapping and to-be design against ServiceNow best practice",
+              "Now Create methodology and vision-lock with sponsors",
+              "Backlog ownership — prioritisation, WSJF and scope control",
+              "Demand intake, governance boards and decision rights",
+              "Platform roadmap, release planning and CoEI operating model",
+              "UAT planning and acceptance evidence",
+              "Value measurement — adoption, deflection and outcome metrics",
+              "Communicating trade-offs to business and technical audiences"
+            ]
+          },
+          {
+            "n": "17.2",
+            "t": "Hands-on lab",
+            "tag": "",
+            "topics": [
+              "Run a vision-lock workshop for the programme’s engagement: elicit requirements, write the story backlog with acceptance criteria, prioritise with WSJF, and present the roadmap, UAT and value plan to a sponsor panel."
+            ]
+          },
+          {
+            "n": "17.3",
+            "t": "Failure scenario you solve",
+            "tag": "",
+            "topics": [
+              "The sponsor asked for \"an AI agent\" — but discovery reveals the real problem is a broken approval process no agent can fix. You must renegotiate scope without losing the engagement."
+            ]
+          },
+          {
+            "n": "17.4",
+            "t": "You ship",
+            "tag": "",
+            "topics": [
+              "Requirements & story backlogProcess design (as-is / to-be)Prioritised WSJF backlogPlatform roadmapUAT & acceptance planValue dashboard"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "The analyst & consultant toolkit,",
+    "h2b": "one real engagement.",
+    "items": [
+      "ServiceNow",
+      "Now Create",
+      "Agile 2.0",
+      "Visual Task Boards",
+      "Flow Designer",
+      "Service Catalog",
+      "Knowledge Management",
+      "CMDB / CSDM",
+      "Performance Analytics",
+      "Report Designer",
+      "Now Assist",
+      "AI Agent Studio",
+      "AI Control Tower",
+      "Virtual Agent",
+      "ATF (UAT evidence)",
+      "BPMN / Lucidchart",
+      "Visio / Miro",
+      "Jira",
+      "Azure DevOps",
+      "Confluence",
+      "Excel / Sheets",
+      "PowerPoint / Decks",
+      "Otto AI",
+      "Personal Dev Instance"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "run engagements.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "ITSM implementation blueprint",
+        "d": "Run a full Now Create engagement on a live scenario — discovery workshops, as-is/to-be BPMN maps, OOB-first design decisions, prioritized story backlog and a findings deck you present and defend.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Now Create",
+          "BPMN",
+          "Process Workshop",
+          "ITSM"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "AI use-case portfolio & Now Assist rollout",
+        "d": "Assess AI readiness, score and prioritize candidate use cases with Assist-unit economics, and specify a Now Assist rollout — guardrails, acceptance tests and value metrics — as a governed product decision.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Now Assist",
+          "AI Readiness",
+          "Business Case",
+          "Guardrails"
+        ]
+      },
+      {
+        "tag": "Platform ownership",
+        "t": "Backlog to go-live as Platform Owner",
+        "d": "Own a release end to end — prioritized backlog with WSJF, sprint and UAT plan, acceptance evidence against criteria, go-live communications and a value dashboard for the 90-day review.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Backlog",
+          "UAT",
+          "Release",
+          "Value Dashboard"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your implementation engagement in a controlled project environment.",
+        "d": "Pick a real partner workflow. Run the engagement end to end — workshops, to-be design, backlog, UAT and a governed Now Assist rollout plan — and defend it before a review panel.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready ServiceNow Engineer",
+      "to": "Spandana Bala",
+      "body": "For successfully running an end-to-end implementation engagement — discovery, process design, backlog, UAT and a governed AI rollout plan — on the ServiceNow Now Assist + AI Agent Studio platform, evaluated against the 2026 Agent‑Ready rubric and CSA, CIS-ITSM, BPC and CPOA competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the ServiceNow Elite Partner ecosystem and mapped to CSA, CIS-ITSM, BPC and the CPOA/CPOP Platform Owner path — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Now Assist + AI Agent Studio artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: ITSM design, Flow Designer build, Now Assist deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "ServiceNow Business Analyst",
+        "d": "Elicit, model and manage requirements across platform programs."
+      },
+      {
+        "t": "Sr ServiceNow Business Analyst",
+        "d": "Lead discovery, own traceability and mentor analysts on major engagements."
+      },
+      {
+        "t": "Business Process Consultant (BPC)",
+        "d": "Run Now Create process workshops and best-practice-first design."
+      },
+      {
+        "t": "ServiceNow Functional Consultant",
+        "d": "Translate requirements into governed configuration decisions."
+      },
+      {
+        "t": "ITSM Process Owner / Manager",
+        "d": "Own incident, problem, change and request processes and their KPIs."
+      },
+      {
+        "t": "ServiceNow Platform Owner (CPOA / CPOP)",
+        "d": "Own platform strategy, governance, demand and value realization."
+      },
+      {
+        "t": "AI Platform Owner (ServiceNow)",
+        "d": "Prioritize, specify and govern Now Assist and agent rollouts."
+      },
+      {
+        "t": "Engagement / Delivery Manager (path)",
+        "d": "Grow toward running implementations and client relationships."
+      },
+      {
+        "t": "Platform Adoption & OCM Specialist",
+        "d": "Drive training, communications and adoption of platform launches."
+      },
+      {
+        "t": "Pre-Sales / Solution Consultant (path)",
+        "d": "Demo, scope and shape ServiceNow deals with functional depth."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an engagement from discovery to value — map the process, write requirements developers build without rework, run the workshop, accept against criteria, and govern AI use cases with guardrails and metrics."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior ServiceNow experience?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero ServiceNow exposure is assumed. The opening modules cover the platform model, tables, and GlideScript from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real ServiceNow developer instance to work on?",
+        "a": "Yes. Every learner provisions a free Personal Developer Instance (PDI) from the start and keeps it for the full program. Every lab, project, and the project are built on your own live tenant — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Which ServiceNow modules and AI tools will I actually build with?",
+        "a": "Core: ITSM, Service Portal, IntegrationHub, Flow Designer. AI track: Now Assist (case summaries, work-note generation, code assist), AI Agent Studio for agentic flows, Predictive Intelligence for classification, and Virtual Agent for conversational intake."
+      },
+      {
+        "q": "Will I be ready for CSA, CIS, BPC and CPOA certifications?",
+        "a": "Yes. The curriculum is mapped to CSA, the Business Process Consulting (BPC) path, CIS-ITSM, and the Certified Platform Owner Associate (CPOA) — with the platform-ownership section built on the CPOP domains (strategy, governance, CoEI, value). Note ServiceNow now requires CIS-Data Foundations before CIS-ITSM; we cover that material in the platform and CMDB sections."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "ServiceNow platforms keep growing.",
+    "h2b": "Someone has to own the roadmap and the risk.",
+    "stats": [
+      {
+        "n": "17",
+        "d": "Curriculum modules, from platform foundations to a production-ready portfolio."
+      },
+      {
+        "n": "24+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What ServiceNow Platform Owners & BAs earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹8–15 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹15–30 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹30–50 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$100K–130K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$130K–165K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$165K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "ServiceNow Business Analyst",
+      "Sr ServiceNow Business Analyst",
+      "Business Process Consultant (BPC)",
+      "ServiceNow Functional Consultant",
+      "ITSM Process Owner / Manager",
+      "ServiceNow Platform Owner (CPOA / CPOP)"
+    ]
+  }
+}

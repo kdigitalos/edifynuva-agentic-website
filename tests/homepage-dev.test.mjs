@@ -56,3 +56,10 @@ test('homepage review form and build refuse the Production environment',async()=
   assert.notEqual(result.status,0);assert.match(result.stderr.toString(),/restricted to edifynuva-admissions-website-dev/);
  }finally{dom.window.close();}
 });
+test('shared course brochure intake retains the selected approved program without adding consent',async()=>{
+ const {dom,component,event}=boot();try{
+  component.state.c={brochureProgram:'ServiceNow AI Platform Admin (ITSM)'};
+  dom.window.fetch=async(_url,request)=>{const payload=JSON.parse(request.body);assert.equal(payload.programName,component.state.c.brochureProgram);assert.equal('consent' in payload,false);return {ok:true,json:async()=>({ok:true,number:'LEAD-99903'})};};
+  await dom.window.deHomepageSubmitBrochure(event,component);assert.equal(component.state.reference,'LEAD-99903');
+ }finally{dom.window.close();}
+});

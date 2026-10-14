@@ -1,0 +1,1193 @@
+{
+  "slug": "power-bi",
+  "name": "Power BI & AI Agents",
+  "brochureProgram": "Power BI & AI Agents",
+  "hero": {
+    "eyebrow": "DAX · Microsoft Fabric · Copilot · PL-300",
+    "titlePre": "Become a",
+    "titleA": "Power BI & AI",
+    "titleB": "Engineer.",
+    "summaryText": "A hands-on program: Power Query, modelling, DAX and report design, then Microsoft Fabric, Copilot and Copilot Studio agents for conversational analytics.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Power BI Foundations",
+        "m": "Desktop · Service · Power Query · data types · refresh",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Data Modelling & DAX",
+        "m": "Star schema · relationships · CALCULATE · time intelligence · performance",
+        "hot": ""
+      },
+      {
+        "t": "Report Design & Deployment",
+        "m": "Visuals · UX · RLS · workspaces · deployment pipelines",
+        "hot": ""
+      },
+      {
+        "t": "Microsoft Fabric & OneLake",
+        "m": "Lakehouse · Warehouse · Dataflows Gen2 · Direct Lake · capacities",
+        "hot": ""
+      },
+      {
+        "t": "Copilot & AI Agents",
+        "m": "Power BI Copilot · Fabric data agents · Copilot Studio · MCP",
+        "hot": "New '26"
+      },
+      {
+        "t": "SQL, Governance, PL-300 & Career",
+        "m": "SQL for BI · Purview · certification · capstone · career support",
+        "hot": "Career support"
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our Power BI alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Power BI & AI Agents program?",
+    "lead": "A Power BI specialist turns enterprise data into governed semantic models and reports people trust — and now into Copilot-ready models and AI agents that answer business questions in natural language.",
+    "body": "Most Power BI courses end at a dashboard. This program ends only when you have shipped a certified semantic model on Fabric, a report suite with row-level security and deployment pipelines, Copilot tuned to answer correctly, and a Copilot Studio or Fabric data agent stakeholders can use in Teams.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "CONNECT & MODEL",
+        "items": [
+          "Power Query & Dataflows Gen2",
+          "Star schema, relationships & grain",
+          "DAX measures & time intelligence",
+          "Fabric Lakehouse, Warehouse & Direct Lake"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "DESIGN & DELIVER",
+        "items": [
+          "Report design, UX & accessibility",
+          "Row-level security & workspaces",
+          "Deployment pipelines & apps",
+          "Performance tuning & capacities"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "AI & GOVERN",
+        "items": [
+          "Copilot-ready semantic models & linguistic schema",
+          "Fabric data agents & Copilot Studio agents",
+          "Purview, certification & endorsement",
+          "Adoption, monitoring & PL-300"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Power BI & AI Agents Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Fundamentals of BI, Power BI & Fabric",
+        "d": "Business intelligence, the Power BI ecosystem and where it sits inside Microsoft Fabric in 2026.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "Business Intelligence & the Analytics Landscape",
+            "tag": "THEORY",
+            "topics": [
+              "BI, analytics and the data-to-decision cycle",
+              "Power BI, Tableau and Qlik compared",
+              "Roles — BI developer, analyst, analytics engineer",
+              "Career pathways and Microsoft certifications"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The Power BI Ecosystem",
+            "tag": "THEORY",
+            "topics": [
+              "Desktop, Service, Mobile, Report Builder and Report Server",
+              "Licensing — Free, Pro, Premium Per User, Fabric capacities",
+              "Workspaces, apps and tenants",
+              "Release cadence and feature summaries"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Microsoft Fabric Overview",
+            "tag": "NEW '26",
+            "topics": [
+              "OneLake and the unified lakehouse",
+              "Fabric workloads — Data Factory, Engineering, Warehouse, Real-Time Intelligence, Power BI",
+              "Capacities and SKUs",
+              "Where Power BI fits in Fabric"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Environment Setup & AI Assistants",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Installing Power BI Desktop and enabling preview features",
+              "Fabric trial and workspace setup",
+              "Copilot, ChatGPT and Claude as learning and DAX assistants",
+              "Verifying AI-generated DAX"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Data Sources & Power Query",
+        "d": "Connect to anything and shape it into analysis-ready tables.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Connecting to Data Sources",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Excel, CSV, SharePoint and folders",
+              "SQL Server, PostgreSQL and cloud databases",
+              "Web, APIs and OData",
+              "Fabric Lakehouse and Warehouse connectors"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Power Query Transformations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Column operations, types and data cleaning",
+              "Merge, append and pivot / unpivot",
+              "Grouping and conditional columns",
+              "Applied steps and the Advanced Editor"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "M Language & Advanced Power Query",
+            "tag": "HANDS-ON",
+            "topics": [
+              "M syntax, functions and parameters",
+              "Custom functions and error handling",
+              "Query folding and performance",
+              "Reusable query templates"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Dataflows Gen2 & Data Reuse",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Dataflows Gen2 in Fabric",
+              "Staging and destinations",
+              "Shared transformations across reports",
+              "Refresh and incremental refresh"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "Storage Modes — Import, DirectQuery & Direct Lake",
+            "tag": "NEW '26",
+            "topics": [
+              "Import vs DirectQuery vs composite models",
+              "Direct Lake mode on OneLake",
+              "Choosing a storage mode",
+              "Performance implications"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Data Modelling",
+        "d": "The star schema — the foundation of fast reports and correct Copilot answers.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Dimensional Modelling Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "Facts, dimensions and grain",
+              "Star vs normalised schemas",
+              "Surrogate keys and date tables",
+              "Common modelling mistakes"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Relationships & Model Design",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Cardinality, direction and active relationships",
+              "Role-playing dimensions",
+              "Many-to-many and bridge tables",
+              "Model view and layouts"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Calculated Columns, Tables & Hierarchies",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Calculated columns vs measures",
+              "Calculated tables and date tables",
+              "Hierarchies and drill paths",
+              "Field parameters"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Model Optimisation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "VertiPaq and columnar storage",
+              "Reducing model size",
+              "Aggregations and incremental refresh",
+              "DAX Studio and Tabular Editor"
+            ]
+          },
+          {
+            "n": "3.5",
+            "t": "Copilot-Ready Semantic Models",
+            "tag": "NEW '26",
+            "topics": [
+              "Descriptions, synonyms and the linguistic schema",
+              "Prep data for AI and verified answers",
+              "Hiding, folders and naming for AI",
+              "Testing Copilot against the model"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "DAX",
+        "d": "From first measure to advanced calculations that run fast.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "DAX Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Measures, syntax and data types",
+              "Aggregation functions",
+              "Implicit vs explicit measures",
+              "Formatting and measure tables"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Filter Context & CALCULATE",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Row context vs filter context",
+              "CALCULATE and CALCULATETABLE",
+              "FILTER, ALL, ALLSELECTED and REMOVEFILTERS",
+              "Context transition"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Time Intelligence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Date tables and marking",
+              "YTD, MTD, QTD and prior period",
+              "Rolling averages and moving windows",
+              "Fiscal calendars"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Iterators, Variables & Advanced Patterns",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SUMX, AVERAGEX and RANKX",
+              "Variables and readability",
+              "Semi-additive measures",
+              "Dynamic segmentation and what-if"
+            ]
+          },
+          {
+            "n": "4.5",
+            "t": "DAX Performance & Debugging",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Performance Analyzer and DAX Studio",
+              "Storage engine vs formula engine",
+              "Common anti-patterns",
+              "Optimising slow measures"
+            ]
+          },
+          {
+            "n": "4.6",
+            "t": "DAX with Copilot & AI Assistants",
+            "tag": "AI",
+            "topics": [
+              "Generating measures with Copilot",
+              "Explaining and documenting DAX with AI",
+              "Validating generated logic",
+              "Prompt patterns for DAX"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Report Design & Visualisation",
+        "d": "Reports that communicate — fast, accessible and on brand.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Visuals & Chart Selection",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Core visuals and when to use them",
+              "Custom visuals and AppSource",
+              "Conditional formatting",
+              "Small multiples and decomposition tree"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Interactions, Navigation & UX",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Slicers, filters and sync",
+              "Bookmarks, buttons and page navigation",
+              "Drill-through and tooltips",
+              "Report themes and layouts"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Design Principles & Accessibility",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Visual hierarchy and layout grids",
+              "Colour, contrast and accessibility",
+              "Mobile layouts",
+              "Design reviews"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "AI Visuals & Narratives",
+            "tag": "AI",
+            "topics": [
+              "Q&A visual and synonyms",
+              "Key influencers and anomaly detection",
+              "Smart narrative and Copilot summaries",
+              "Forecasting in line charts"
+            ]
+          },
+          {
+            "n": "5.5",
+            "t": "Paginated Reports & Report Builder",
+            "tag": "HANDS-ON",
+            "topics": [
+              "When paginated reports fit",
+              "Report Builder basics",
+              "Parameters and exports",
+              "Publishing to the Service"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Power BI Service, Security & Deployment",
+        "d": "Publish, secure and run reports at enterprise scale.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Workspaces, Apps & Sharing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Workspace roles and design",
+              "Apps and audiences",
+              "Sharing, subscriptions and alerts",
+              "Usage metrics"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Row-Level & Object-Level Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Static and dynamic RLS",
+              "Testing roles",
+              "Object-level security",
+              "Security with Direct Lake and composite models"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Refresh, Gateways & Scheduling",
+            "tag": "HANDS-ON",
+            "topics": [
+              "On-premises data gateway",
+              "Scheduled and incremental refresh",
+              "Refresh failures and monitoring",
+              "Large semantic model format"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Deployment Pipelines, Git & ALM",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Deployment pipelines — dev, test, prod",
+              "Power BI Projects and TMDL",
+              "Git integration in Fabric",
+              "Version control and code review for BI"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Performance & Capacity Management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Capacity metrics app",
+              "Optimising reports for capacities",
+              "Query caching and scale-out",
+              "Cost management"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "SQL for BI Developers",
+        "d": "Enough SQL to shape data before it reaches the model.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "SQL Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SELECT, WHERE, JOIN and GROUP BY",
+              "Subqueries and CTEs",
+              "Data types and NULLs",
+              "Views for BI"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Analytical SQL",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Window functions",
+              "Date logic and period comparisons",
+              "Fabric Warehouse T-SQL",
+              "SQL analytics endpoint on Lakehouse"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Preparing Data Upstream",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Views and staging for star schemas",
+              "Pushing transformations to the source",
+              "Query folding to SQL",
+              "Text-to-SQL with Copilot and validation"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Microsoft Fabric for Power BI Professionals",
+        "d": "Work across the Fabric workloads a Power BI developer now touches.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "OneLake & Lakehouse",
+            "tag": "HANDS-ON",
+            "topics": [
+              "OneLake architecture and shortcuts",
+              "Creating a Lakehouse and loading data",
+              "Delta tables and the SQL endpoint",
+              "Direct Lake semantic models"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Fabric Warehouse & Data Factory",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Warehouse creation and T-SQL",
+              "Data pipelines and Dataflows Gen2",
+              "Copy activities and scheduling",
+              "Medallion patterns for BI"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Notebooks & Real-Time Intelligence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spark notebooks for BI developers",
+              "Eventstreams and KQL basics",
+              "Real-time dashboards",
+              "Activator alerts"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Fabric Administration & Capacities",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Tenant settings and admin portal",
+              "Capacities, SKUs and monitoring",
+              "Domains and workspace governance",
+              "Cost optimisation"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Fabric Copilot Across Workloads",
+            "tag": "NEW '26",
+            "topics": [
+              "Copilot in Data Factory, notebooks and Warehouse",
+              "Copilot in Power BI in Fabric",
+              "Enabling and governing Copilot",
+              "Verifying generated artefacts"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Power BI Copilot & Conversational Analytics",
+        "d": "Make Copilot answer correctly — and measure it.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Power BI Copilot Fundamentals",
+            "tag": "AI",
+            "topics": [
+              "Copilot in Desktop and Service",
+              "Standalone Copilot experience",
+              "Report creation and summaries",
+              "Licensing and tenant prerequisites"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Preparing Models for Copilot",
+            "tag": "NEW '26",
+            "topics": [
+              "Prep data for AI settings",
+              "Linguistic schema and synonyms",
+              "Verified answers",
+              "Model quality checklist"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Evaluating & Governing Copilot Answers",
+            "tag": "AI",
+            "topics": [
+              "Testing Copilot with golden questions",
+              "Handling wrong answers",
+              "Usage monitoring and adoption",
+              "Governance and tenant controls"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Copilot for Report Authors",
+            "tag": "AI",
+            "topics": [
+              "Generating report pages and DAX",
+              "Narratives and measure descriptions",
+              "Copilot for Power Query",
+              "Productivity patterns"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "AI Agents — Fabric Data Agents, Copilot Studio & MCP",
+        "d": "Build the agents that let stakeholders ask the data directly.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "AI Agent Fundamentals for BI",
+            "tag": "THEORY",
+            "topics": [
+              "Copilots vs agents",
+              "How agents use semantic models and SQL",
+              "Grounding, guardrails and evaluation",
+              "Where BI developers build vs configure"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Fabric Data Agents",
+            "tag": "NEW '26",
+            "topics": [
+              "Creating a data agent over Lakehouse, Warehouse and semantic models",
+              "Instructions, example queries and scope",
+              "Testing and publishing",
+              "Consuming from Copilot Studio"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Copilot Studio Agents",
+            "tag": "NEW '26",
+            "topics": [
+              "Building agents in Copilot Studio",
+              "Knowledge sources, topics and actions",
+              "Connecting to Fabric data agents and Power BI",
+              "Publishing to Teams and Microsoft 365 Copilot"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Power Automate & Agent Actions",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Flows triggered from Power BI and agents",
+              "Data alerts and actions",
+              "Approvals and notifications",
+              "Automation governance"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "MCP & Connecting External Agents to Fabric",
+            "tag": "NEW '26",
+            "topics": [
+              "Model Context Protocol basics",
+              "Fabric and Power BI MCP servers",
+              "Claude and ChatGPT querying semantic models",
+              "Security and permissions"
+            ]
+          },
+          {
+            "n": "10.6",
+            "t": "Agent Governance & Responsible AI",
+            "tag": "AI",
+            "topics": [
+              "Purview, sensitivity labels and agent access",
+              "Evaluating agent accuracy with golden questions",
+              "Responsible AI and the EU AI Act",
+              "Adoption and change management"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Governance, Data Culture & Analytics Storytelling",
+        "d": "Run Power BI as a governed platform — and get it used.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Data Governance with Purview & Endorsement",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Certified and promoted models",
+              "Sensitivity labels and DLP",
+              "Purview lineage and catalog",
+              "Data loss prevention"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Centre of Excellence & Adoption",
+            "tag": "THEORY",
+            "topics": [
+              "Power BI adoption roadmap",
+              "Centre of Excellence and champions",
+              "Self-service vs managed BI",
+              "Training and support models"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Data Storytelling & Executive Communication",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Insight narratives and executive summaries",
+              "Presenting dashboards to leadership",
+              "Metric definitions and KPI ownership",
+              "Handling questions and pushback"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, PL-300 & Career",
+        "d": "A certified Fabric-based BI platform with Copilot and an agent — and Microsoft certification.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Enterprise Analytics on Fabric",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Lakehouse and Direct Lake semantic model",
+              "DAX measures, RLS and deployment pipelines",
+              "Copilot-ready model with verified answers",
+              "Public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Capstone — Conversational Analytics Agent",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Fabric data agent over the semantic model",
+              "Copilot Studio agent published to Teams",
+              "Golden-question evaluation and guardrails",
+              "Demo and write-up"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Certification Preparation — PL-300 & DP-600",
+            "tag": "THEORY",
+            "topics": [
+              "PL-300 Power BI Data Analyst objectives",
+              "DP-600 Fabric Analytics Engineer objectives",
+              "Practice exams",
+              "Study plan"
+            ]
+          },
+          {
+            "n": "12.4",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Portfolio of reports, models and agents",
+              "Resume rewrite around business impact",
+              "Power BI interview practice — DAX, modelling, scenarios",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ Power BI & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Power BI",
+      "DAX",
+      "Power Query",
+      "Power BI Service",
+      "Microsoft Fabric",
+      "OneLake",
+      "Azure Synapse",
+      "Azure Data Factory",
+      "Dataflows Gen2",
+      "T-SQL",
+      "KQL",
+      "Python",
+      "R",
+      "Excel",
+      "Azure OpenAI",
+      "Copilot",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Tableau",
+      "Looker Studio",
+      "Snowflake",
+      "Databricks",
+      "Delta Lake",
+      "Azure Data Bricks",
+      "Power Automate",
+      "Power Apps",
+      "Git",
+      "GitHub",
+      "AWS",
+      "Azure",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Sales & Finance executive dashboard on Fabric",
+        "d": "Build an end-to-end executive analytics platform — Fabric lakehouse ingestion, a Direct Lake semantic model, and a Copilot for Power BI experience that drafts variance narratives and answers natural-language questions live on the dashboard.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live Fabric workspace",
+            "d": " with bronze/silver/gold lakehouse, Dataflows Gen2 ingestion, and Direct Lake semantic model."
+          },
+          {
+            "n": "02",
+            "t": "Composite DAX model",
+            "d": " with row-level security, calculation groups, and field parameters wired to a Power BI Service workspace."
+          },
+          {
+            "n": "03",
+            "t": "Copilot for Power BI",
+            "d": " drafting variance narratives, suggesting visuals, and generating natural-language Q&A on the fly."
+          },
+          {
+            "n": "04",
+            "t": "Refresh + alert pipeline",
+            "d": " that flags revenue/forecast gaps and writes to Teams + email with a Fabric Activator trigger."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~60% faster monthly close"
+          },
+          {
+            "k": "Report build time",
+            "v": "−45%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Microsoft MVP panel"
+          }
+        ],
+        "chips": [
+          "Power BI",
+          "Fabric",
+          "DAX",
+          "Copilot",
+          "Direct Lake"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Finance forecasting + RLS workspace",
+        "d": "Multi-perspective DAX model with row-level security, scenario calculation groups, what-if parameters, and a Copilot agent that drafts FP&A commentary on every refresh.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "DAX",
+          "RLS",
+          "Calc Groups",
+          "Copilot"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Real-time ops streaming dashboard",
+        "d": "Stream KQL events into a Power BI real-time dashboard, classify anomalies with Fabric ML, and auto-create alerts with AI-drafted root-cause summaries.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "KQL",
+          "Real-Time Intelligence",
+          "Fabric ML",
+          "Activator"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI Power BI agent in a controlled project environment.",
+        "d": "Pick a real partner workflow. Deploy a production Power BI + Fabric solution — Direct Lake semantic model, Copilot agent, Activator alerts — that handles board-level reporting and accelerates decisions.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Power BI Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of a Direct Lake semantic model and Copilot for Power BI agent on Microsoft Fabric, evaluated against the 2026 Agent‑Ready rubric and PL‑300 / DP‑600 competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the Microsoft Fabric partner ecosystem and mapped to PL‑300 and DP‑600 — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Power BI + Fabric Copilot artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: DAX modelling, Fabric pipeline build, Copilot deployment, governance and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Power BI Developer",
+        "d": "Build semantic models, DAX and report suites for the business."
+      },
+      {
+        "t": "Business Intelligence Analyst",
+        "d": "Answer business questions with Power BI and SQL."
+      },
+      {
+        "t": "Fabric Analytics Engineer",
+        "d": "Lakehouse, Warehouse and Direct Lake models on Microsoft Fabric."
+      },
+      {
+        "t": "Power BI Administrator",
+        "d": "Tenant settings, capacities, governance and Copilot enablement."
+      },
+      {
+        "t": "Data Modeller / Semantic Layer Developer",
+        "d": "Own certified, Copilot-ready semantic models."
+      },
+      {
+        "t": "Conversational Analytics / AI Agent Developer",
+        "d": "Fabric data agents and Copilot Studio agents over BI data."
+      },
+      {
+        "t": "Reporting & MIS Analyst (upgraded)",
+        "d": "Move from Excel to governed Power BI and automation."
+      },
+      {
+        "t": "Analytics Consultant (Microsoft partner)",
+        "d": "Deliver Power BI and Fabric implementations for clients."
+      },
+      {
+        "t": "Data Visualisation Specialist",
+        "d": "Report design, UX and storytelling."
+      },
+      {
+        "t": "BI Architect (career path)",
+        "d": "Grow toward designing enterprise analytics platforms."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take enterprise data to a governed, AI-ready analytics platform — shape it in Power Query and Fabric, model it as a certified star schema with fast DAX, design reports people use, secure and deploy them, make Copilot answer correctly, and ship a data agent stakeholders can ask in Teams."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need an analytics or SQL background?",
+        "a": "No. Roughly 40% of every class comes from non-analytics streams — mechanical, electrical, BCom, BBA — and zero Power BI exposure is assumed. The opening modules cover Excel modelling, basic SQL, and the Power Query / DAX foundations from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real Power BI / Fabric tenant to build on?",
+        "a": "Yes. Every learner provisions a free Microsoft 365 developer tenant with a Fabric trial workspace from the start and keeps it for the full program. Every lab, project, and the project are built on your own live workspace — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Which tools and AI capabilities will I actually build with?",
+        "a": "Core: Power BI Desktop, DAX, Power Query, Power BI Service, Microsoft Fabric, OneLake, Dataflows Gen2, Direct Lake. AI track: Copilot for Power BI (narratives, Q&A, visual generation), Azure OpenAI for custom agents, Fabric Real-Time Intelligence for streaming, and Activator for AI-driven alerting."
+      },
+      {
+        "q": "Will I be ready for PL-300 and DP-600 certifications?",
+        "a": "Yes. The curriculum is mapped to PL-300 (Power BI Data Analyst Associate) and DP-600 (Fabric Analytics Engineer Associate); enterprise-track learners also prep for DP-500. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Microsoft-stack teams are adding Copilot to every report.",
+    "h2b": "Someone has to build it right.",
+    "stats": [
+      {
+        "n": "55",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Power BI Engineers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹5–10 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹10–20 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹20–35 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$80K–110K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$110K–140K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$140K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Power BI Developer",
+      "Business Intelligence Analyst",
+      "Fabric Analytics Engineer",
+      "Power BI Administrator",
+      "Data Modeller / Semantic Layer Developer",
+      "Conversational Analytics / AI Agent Developer"
+    ]
+  }
+}

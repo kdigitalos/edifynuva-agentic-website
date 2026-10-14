@@ -1,0 +1,1149 @@
+{
+  "slug": "salesforce-platform-owner",
+  "name": "Salesforce Platform Owner",
+  "brochureProgram": "Salesforce Platform Owner",
+  "hero": {
+    "eyebrow": "Governance · Roadmap · Release · AI governance",
+    "titlePre": "Become a",
+    "titleA": "Salesforce Platform",
+    "titleB": "Owner.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Own the Salesforce platform: set the roadmap, run governance and releases, and decide where Agentforce is safe to deploy.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Platform Ownership & Governance",
+        "m": "Operating model · CoE · design authority · policies",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Product Management for Salesforce",
+        "m": "Vision · roadmap · backlog · stakeholder value",
+        "hot": ""
+      },
+      {
+        "t": "Licensing, Consumption & Vendor Management",
+        "m": "Editions · Flex Credits · Digital Wallet · renewals",
+        "hot": ""
+      },
+      {
+        "t": "Release, Risk & Technical Debt",
+        "m": "DevOps Center · release calendar · Optimizer · security",
+        "hot": ""
+      },
+      {
+        "t": "AI Governance — Agentforce & AIforce",
+        "m": "Guardian · Agent Fabric · Claudeforce · Slackforce policies",
+        "hot": "New '26"
+      },
+      {
+        "t": "Value Realisation & Leadership",
+        "m": "KPIs · adoption · business cases · board reporting",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our Salesforce & Agentforce alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Salesforce Platform Owner program?",
+    "lead": "A Salesforce Platform Owner is accountable for the whole platform — its roadmap, governance, cost, risk and the value it returns — and now for the digital workforce and AIforce interfaces running on it.",
+    "body": "Most Salesforce courses train people to build. This program trains the person who decides what gets built, who pays for it, how it is released and governed, and how its value is reported to the board — across Customer 360, Data 360, Agentforce 360 and AIforce.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DIRECT",
+        "items": [
+          "Platform vision, strategy & roadmap",
+          "Operating model & Center of Excellence",
+          "Stakeholder alignment & prioritisation",
+          "Business cases & funding"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "GOVERN",
+        "items": [
+          "Design authority, standards & architecture review",
+          "Licensing, Flex Credits & consumption control",
+          "Release management & technical debt",
+          "AI governance — Guardian, Agent Fabric, AIforce policies"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "REALISE",
+        "items": [
+          "Adoption & change management",
+          "KPIs, dashboards & value reporting",
+          "Vendor, partner & renewal management",
+          "Continuous improvement & innovation pipeline"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Salesforce Platform Owner Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Salesforce Platform & the 2026 Stack for Owners",
+        "d": "What you own: the four-layer stack, how it is licensed and where the risks and the value sit.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "CRM Fundamentals & the Customer 360 Apps",
+            "tag": "THEORY",
+            "topics": [
+              "Leads, accounts, opportunities, cases — the business processes the platform runs",
+              "Customer 360 apps: Sales, Service, Field, Marketing, Commerce, Revenue, Industries",
+              "Editions, add-ons, AppExchange and AgentExchange",
+              "Salesforce release cycle and roadmap signals"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
+            "tag": "NEW '26",
+            "topics": [
+              "Data 360 — integration, federation and harmonization",
+              "Customer 360 — apps, semantics and workflow intelligence",
+              "Agentforce — the digital workforce and Flex Credit economics",
+              "AIforce — Claudeforce, Slackforce, Coworker and the Headless Toolkit"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Platform Fundamentals Every Owner Must Know",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Security model — profiles, permission sets, sharing",
+              "Data model, Flow and Lightning at a decision-making level",
+              "Sandboxes, environments and deployment basics",
+              "Reading Setup, Optimizer and Lightning Usage"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Salesforce Guardian, Zero Data Retention & the Trust Layer — Owner View",
+            "tag": "NEW '26",
+            "topics": [
+              "What Guardian and Zero Data Retention commit to",
+              "Einstein Trust Layer controls and audit evidence",
+              "Model partners — Anthropic, AWS, Google, NVIDIA, OpenAI, Koa",
+              "Questions from legal, security and the board — and the answers"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "The Platform Owner Role & Operating Model",
+        "d": "Define the role, the mandate and the operating model the whole organisation works to.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Platform Owner vs Product Owner vs Admin vs Architect",
+            "tag": "THEORY",
+            "topics": [
+              "Accountabilities and decision rights across roles",
+              "RACI for build, run, change and govern",
+              "Working with partners, MSPs and internal teams",
+              "Career path to Head of Salesforce and CoE Director"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Operating Models — Centralised, Federated & Hybrid",
+            "tag": "THEORY",
+            "topics": [
+              "Choosing an operating model for org size and structure",
+              "Single-org vs multi-org strategy",
+              "Business-led vs IT-led ownership",
+              "Transitioning between models"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Building a Center of Excellence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "CoE charter, roles and funding",
+              "Design authority and architecture review board",
+              "Standards, guidelines and reusable assets",
+              "Measuring CoE effectiveness"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Intake, Demand Management & Governance Forums",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Request intake and triage",
+              "Steering committee, change advisory and design forums",
+              "Decision logs and escalation paths",
+              "Communicating decisions"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "Policies, Standards & Documentation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Platform policies — security, data, automation, AI",
+              "Naming, documentation and metadata standards",
+              "Living documentation and knowledge management",
+              "Onboarding admins, developers and partners"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Product Management for Salesforce",
+        "d": "Treat the platform as a product — vision, roadmap, backlog and measurable outcomes.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Platform Vision & Strategy",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Linking platform strategy to business strategy",
+              "Vision statements and north-star metrics",
+              "Capability maps across Customer 360",
+              "Strategy reviews and refresh cadence"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Roadmapping & Prioritisation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Quarterly and annual roadmaps",
+              "MoSCoW, WSJF, RICE and cost-of-delay",
+              "Balancing run, grow and transform",
+              "Roadmap communication to stakeholders"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Backlog Ownership & Agile Delivery",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Epics, features and user stories at owner level",
+              "Sprint reviews, release planning and acceptance",
+              "Working with scrum teams and partners",
+              "Jira, Azure DevOps and DevOps Center work items"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Stakeholder Management & Executive Communication",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Stakeholder maps and engagement plans",
+              "Executive summaries and decision papers",
+              "Handling conflicting priorities",
+              "Presenting to the C-suite"
+            ]
+          },
+          {
+            "n": "3.5",
+            "t": "Business Cases & Funding Models",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Building a business case — costs, benefits, risks",
+              "Capex vs opex and chargeback models",
+              "Funding CoE, run and change",
+              "Securing budget for agents and AI"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Licensing, Consumption & Vendor Management",
+        "d": "Understand what you pay for, forecast what you will consume and negotiate well.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Salesforce Licensing Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "Editions, user licences, permission set licences and add-ons",
+              "Platform licences, Experience Cloud and Industries",
+              "Sandbox, storage and API allocations",
+              "Reading an order form"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Agentforce, Data 360 & Flex Credits",
+            "tag": "NEW '26",
+            "topics": [
+              "Flex Credits, conversations and actions pricing",
+              "Data 360 consumption credits and Digital Wallet",
+              "Forecasting agent and data consumption",
+              "Guardrails to stop runaway spend"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Licence Optimisation & Compliance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Licence utilisation reporting and reclamation",
+              "Right-sizing profiles and permission set licences",
+              "True-ups, audits and compliance",
+              "Storage and API optimisation"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Renewals, Negotiation & Contract Management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Renewal timelines and preparation",
+              "Negotiation levers and benchmarks",
+              "MSAs, SLAs and success plans",
+              "Managing partners, ISVs and MSPs"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Architecture & Design Authority",
+        "d": "Make and defend the big decisions without writing code.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Architecture for Owners — Reading Designs",
+            "tag": "THEORY",
+            "topics": [
+              "Solution, data and integration architecture basics",
+              "Reading an architecture diagram and design document",
+              "Declarative vs code vs AppExchange decisions",
+              "Well-Architected framework — trusted, easy, adaptable"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Org Strategy, Environments & Data Architecture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Single vs multi-org decisions",
+              "Environment strategy and sandbox management",
+              "Data ownership, master data and Data 360 placement",
+              "Integration landscape and MuleSoft"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Design Authority & Architecture Review",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Running an architecture review board",
+              "Design principles and decision records",
+              "Reviewing partner and vendor designs",
+              "Exceptions and waivers"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Technical Debt & Platform Health",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Identifying and quantifying technical debt",
+              "Salesforce Optimizer, Health Check and Security Center",
+              "Debt paydown roadmaps",
+              "Deprecations and end-of-life planning"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Release Management & DevOps Governance",
+        "d": "Ship change safely and predictably across teams and partners.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Release Strategy & Calendar",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Release cadence and calendar design",
+              "Aligning with Salesforce seasonal releases",
+              "Freeze periods and business calendars",
+              "Release communication"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "DevOps Center, Pipelines & Environments",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DevOps Center — projects, work items, pipelines",
+              "Git-based delivery and third-party tools overview",
+              "Environment promotion and validation",
+              "Deploying agents, prompts and Flows"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Change Control, Quality & Testing Governance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Change advisory and approval workflows",
+              "Test strategy and UAT ownership",
+              "Agentforce Testing Center in the release gate",
+              "Rollback and hotfix policy"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Seasonal Releases & Feature Adoption",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Reading release notes and preview sandboxes",
+              "Release readiness assessments",
+              "Feature adoption planning",
+              "Retiring legacy features"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Security, Risk & Compliance",
+        "d": "Own the risk register and the evidence, not just the settings.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Security Governance & Risk Register",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Security ownership and shared responsibility",
+              "Risk identification, scoring and treatment",
+              "Health Check, Security Center and Shield decisions",
+              "Incident response and escalation"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Identity, Access & Privileged Users",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SSO, MFA and identity governance",
+              "Privileged access and admin sprawl",
+              "Access reviews and certification",
+              "Agent users and AIforce access"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Data Protection, Privacy & Consent",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GDPR, DPDP, CCPA and sector regulations",
+              "Consent management and Data Use Purposes",
+              "Retention, deletion and data residency",
+              "Privacy impact assessments for agents"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Audit, Compliance & Evidence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Setup Audit Trail, Event Monitoring and logs",
+              "SOC 2, ISO 27001 and industry frameworks",
+              "Building an audit evidence pack",
+              "Working with internal audit and regulators"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "AI Governance — Agentforce 360",
+        "d": "Decide what agents may do, prove they do it, and control what they cost. Aligns with the Agentforce Specialist certification at owner level.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Agentforce Architecture for Decision Makers",
+            "tag": "NEW '26",
+            "topics": [
+              "Atlas Reasoning Engine, Koa and model choice",
+              "Job-ready agents — Piper, Hunter, Casey, Paige, Fin, Carter, Marshall",
+              "Employee vs customer-facing agents and their risk profiles",
+              "Build vs buy vs AgentExchange decisions"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Agent Use-Case Portfolio & Prioritisation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Identifying and scoring agent use cases",
+              "Value, risk and consumption modelling",
+              "Pilot design and success criteria",
+              "Scaling from pilot to production"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Responsible AI Policy & Guardrails",
+            "tag": "AI",
+            "topics": [
+              "Trusted AI principles into policy",
+              "Scope, topics, actions and escalation policy",
+              "Human-in-the-loop and approval controls",
+              "Incident and rollback procedures for agents"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Trust Layer, Guardian & Evidence",
+            "tag": "AI",
+            "topics": [
+              "Einstein Trust Layer controls and audit trail",
+              "Salesforce Guardian and Zero Data Retention commitments",
+              "Testing Center results as go-live evidence",
+              "Reporting AI governance to the board"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Agent Fabric, Command Center & Consumption Control",
+            "tag": "NEW '26",
+            "topics": [
+              "Agent Fabric — inventory, policy and interoperability",
+              "Agentforce Command Center — sessions, cost and quality",
+              "Enterprise AI Harness roadmap",
+              "Budgets, alerts and Flex Credit governance"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "AIforce Strategy & Adoption",
+        "d": "Decide where Salesforce shows up — Claude, Slack, Coworker — and govern it.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "AIforce Overview & Decision Framework",
+            "tag": "NEW '26",
+            "topics": [
+              "AIforce as the live interface layer above the stack",
+              "Claudeforce, Slackforce, Agentforce Coworker and Headless Toolkit",
+              "Permissions inheritance and Zero Data Retention",
+              "Beta status, pricing unknowns and when to commit"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Claudeforce Governance & Pilot",
+            "tag": "NEW '26",
+            "topics": [
+              "Salesforce in Claude — plugin from AgentExchange into Claude Enterprise",
+              "The 37 sales skills and target teams",
+              "Policy for actions from Claude and approval controls",
+              "Pilot metrics and scale decisions"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Slackforce Governance & Adoption",
+            "tag": "NEW '26",
+            "topics": [
+              "Slack CRM, Slackbot and Slackforce Surfaces",
+              "Channel design, data exposure and governance",
+              "Adoption plans for Slack-first teams",
+              "Measuring usage and value"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Change Management & Adoption",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ADKAR and Prosci applied to Salesforce and AI",
+              "Champions networks and training strategy",
+              "Adoption dashboards and Lightning Usage app",
+              "Handling resistance and feedback loops"
+            ]
+          },
+          {
+            "n": "9.5",
+            "t": "Workforce Impact & Digital Labour Planning",
+            "tag": "NEW '26",
+            "topics": [
+              "Human plus agent workforce design",
+              "Role redesign and reskilling",
+              "Ethics, communication and employee trust",
+              "Reporting digital labour outcomes"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Data 360 Ownership & Analytics",
+        "d": "Own the data the platform and its agents depend on.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Data 360 for Owners",
+            "tag": "THEORY",
+            "topics": [
+              "Data 360 concepts — streams, harmonization, unified profiles",
+              "Zero Copy to Snowflake, BigQuery and AWS — governance implications",
+              "Consumption credits and Digital Wallet",
+              "Where Data 360 fits in the roadmap"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Data Governance Board & Stewardship",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data ownership, stewardship and quality KPIs",
+              "Master data and system-of-record decisions",
+              "Consent, lineage and Agent Fabric policies",
+              "Working with data engineering and architecture"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Analytics, Tableau Next & Slackforce Surfaces",
+            "tag": "NEW '26",
+            "topics": [
+              "Executive dashboards and KPI frameworks",
+              "Tableau Next and Tableau Knowledge overview",
+              "Slackforce Surfaces for leadership rituals",
+              "Agent performance reporting"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Data Quality as an AI Risk",
+            "tag": "AI",
+            "topics": [
+              "Why grounding fails on dirty data",
+              "Data quality metrics and remediation programs",
+              "Funding data quality work",
+              "Evidence for AI governance"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Value Realisation & Leadership",
+        "d": "Prove the platform pays for itself — and lead the team that runs it.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "KPI Frameworks & Value Trees",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Linking platform metrics to business outcomes",
+              "Value trees and leading vs lagging indicators",
+              "Baselines and benefit tracking",
+              "Agent containment, pipeline and CSAT as value metrics"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "ROI Models & Board Reporting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Total cost of ownership and ROI models",
+              "Value realisation reviews",
+              "Board and steering committee reporting",
+              "Storytelling with data"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Leading the Salesforce Team",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Team design — admins, developers, BAs, architects, partners",
+              "Hiring, career paths and certification plans",
+              "Performance and capability development",
+              "Building an AI-ready team"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "Innovation Pipeline & Continuous Improvement",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Innovation intake and experimentation budget",
+              "Evaluating new Salesforce releases and AgentExchange",
+              "Retrospectives and platform health reviews",
+              "Refreshing strategy annually"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Certifications & Career",
+        "d": "One platform charter, one AI governance framework, one board deck — and a portfolio to prove it.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Platform Charter, AI Governance Framework & Board Deck",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Platform operating model, CoE charter and 12-month roadmap",
+              "Licence and consumption forecast including Flex Credits",
+              "AI governance framework for Agentforce and AIforce with policy, evidence and pilot plan",
+              "Board-ready value report with a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Salesforce Certified Administrator",
+              "Salesforce Certified Business Analyst and AI Associate",
+              "Agentforce Specialist",
+              "Strategy Designer and Application Architect (stretch)"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Portfolio of charters, roadmaps, governance frameworks and value reports",
+              "Resume rewrite around ownership outcomes",
+              "Platform owner and CoE lead interview case studies",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "25+ Salesforce & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Salesforce",
+      "Sales Cloud",
+      "Service Cloud",
+      "Marketing Cloud",
+      "Data Cloud",
+      "Experience Cloud",
+      "Agentforce",
+      "Atlas Reasoning",
+      "Einstein",
+      "Flow Builder",
+      "Apex",
+      "LWC",
+      "SOQL / SOSL",
+      "OmniStudio",
+      "Salesforce CPQ",
+      "Visualforce",
+      "MuleSoft",
+      "Tableau",
+      "Heroku",
+      "Salesforce CLI",
+      "Workbench",
+      "Trailhead",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Git",
+      "GitHub",
+      "AWS",
+      "Slack",
+      "DevOps Center",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Service Cloud agent on Agentforce",
+        "d": "Build an end-to-end Service Cloud workspace — Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarises cases, drafts replies, and closes tier-1 tickets without a human in the loop.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live Service Cloud org",
+            "d": " with Case, Account, and Contact workflows wired through Flow Builder and entitlements."
+          },
+          {
+            "n": "02",
+            "t": "Omni-Channel intake",
+            "d": " from web, email, WhatsApp, and Slack — routed to the right queue with skills-based assignment."
+          },
+          {
+            "n": "03",
+            "t": "Agentforce agent",
+            "d": " grounded on Data Cloud knowledge that summarises cases, drafts customer replies, and auto-fills work notes."
+          },
+          {
+            "n": "04",
+            "t": "Atlas Reasoning agent",
+            "d": " that closes recurring tier-1 cases — password resets, return RMAs, status questions — with zero human touch."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~58% case deflection"
+          },
+          {
+            "k": "Avg. resolution",
+            "v": "−45%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Summit Partner panel"
+          }
+        ],
+        "chips": [
+          "Service Cloud",
+          "Agentforce",
+          "Data Cloud",
+          "Atlas Reasoning",
+          "Flow Builder"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Sales Cloud + Einstein revenue copilot",
+        "d": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Sales Cloud",
+          "Einstein",
+          "Agentforce",
+          "CPQ"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Data Cloud unification stream",
+        "d": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data Cloud",
+          "MuleSoft",
+          "Marketing Cloud",
+          "Atlas Reasoning"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI Salesforce agent in a controlled project environment.",
+        "d": "Pick a real partner workflow. Deploy a production agent into a Salesforce org — Agentforce + Atlas Reasoning + Data Cloud — that handles cases, drafts updates, and accelerates service & sales resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Salesforce Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent‑Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the Salesforce Summit / Crest Partner ecosystem and mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Salesforce Platform Owner",
+        "d": "Accountable for roadmap, governance, cost, risk and value of the platform."
+      },
+      {
+        "t": "Salesforce Product Owner",
+        "d": "Own the backlog and translate business value into platform outcomes."
+      },
+      {
+        "t": "Salesforce CoE Lead / Manager",
+        "d": "Run the Center of Excellence, design authority and standards."
+      },
+      {
+        "t": "Head of Salesforce / CRM Platform Lead",
+        "d": "Lead the team, partners and strategy for the whole CRM estate."
+      },
+      {
+        "t": "AI Governance Lead (Agentforce & AIforce)",
+        "d": "Own agent policy, Guardian evidence and AIforce rollout decisions."
+      },
+      {
+        "t": "Salesforce Program / Delivery Manager",
+        "d": "Run releases, partners and multi-team delivery."
+      },
+      {
+        "t": "Business Applications Manager",
+        "d": "Own Salesforce alongside the wider enterprise application portfolio."
+      },
+      {
+        "t": "Salesforce Licensing & Vendor Manager",
+        "d": "Control licences, Flex Credits, renewals and negotiations."
+      },
+      {
+        "t": "Revenue / Service Operations Leader",
+        "d": "Own the platform from the business side with governance discipline."
+      },
+      {
+        "t": "Salesforce Strategy Designer / Director (career path)",
+        "d": "Grow toward enterprise platform strategy and leadership roles."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can own a platform end to end — set the roadmap, run the CoE, control licences and Flex Credits, govern releases and risk, put Agentforce and AIforce under policy with evidence, and report value the board accepts."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior CRM/Sales experience?",
+        "a": "No on both counts. About 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero Salesforce or CRM exposure is assumed. The opening modules cover the platform data model, Setup, and declarative tooling from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real Salesforce dev org to build on?",
+        "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
+        "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
+        "a": "You actually build. The Agentforce track is hands-on — you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a real dev org. Nothing in the agent track is theory-only."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Salesforce orgs keep growing.",
+    "h2b": "Someone has to own the roadmap and the risk.",
+    "stats": [
+      {
+        "n": "51",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Salesforce Platform Owners earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹10–18 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹18–35 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹35–55 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$110K–140K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$140K–175K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$175K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Salesforce Platform Owner",
+      "Salesforce Product Owner",
+      "Salesforce CoE Lead / Manager",
+      "Head of Salesforce / CRM Platform Lead",
+      "AI Governance Lead (Agentforce & AIforce)",
+      "Salesforce Program / Delivery Manager"
+    ]
+  }
+}

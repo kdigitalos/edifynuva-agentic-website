@@ -276,7 +276,7 @@
   }
   function breadcrumbItems(){
     var current=routeKey(location.pathname);
-    if(!current||current==='index'||/(^|\/)index$/.test(current))return [];
+    if(!current||current==='index'||activePage==='index'||/(^|\/)index$/.test(current))return [];
     var home=['Home',url('index.html')];
     var program=programRecord();
     if(program)return [home,['Programs',url('programs.html')],[program.category,url('programs.html#'+program.categoryKey)], [program.title,currentCanonical()]];
@@ -322,6 +322,7 @@
     if(!found){var script=document.createElement('script');script.type='application/ld+json';script.dataset.deBreadcrumb='true';script.textContent=JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:schemaItems});document.head.appendChild(script);}
   }
   function installBreadcrumbs(){
+    if(body.hasAttribute('data-no-breadcrumbs'))return;
     var items=breadcrumbItems();
     var main=document.querySelector('main');
     if(items.length<2)return;

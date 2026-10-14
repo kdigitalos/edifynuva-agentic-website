@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "ai-agentic-engineer",
+    "route": "/programs/ai-agentic-engineer-course",
+    "programName": "AI Engineer \u00b7 GenAI & Agentic"
+  },
+  {
+    "slug": "ai-data-engineering",
+    "route": "/programs/ai-data-engineering-course",
+    "programName": "Data Engineering & AI"
+  },
+  {
+    "slug": "ai-product-manager",
+    "route": "/programs/ai-product-manager-course",
+    "programName": "AI Product Manager"
+  },
+  {
+    "slug": "ai-product-owner",
+    "route": "/programs/ai-product-owner-course",
+    "programName": "AI Product Owner"
+  },
+  {
+    "slug": "business-analyst",
+    "route": "/programs/business-analyst-course",
+    "programName": "Modern Business Analyst with GenAI"
+  },
+  {
+    "slug": "cybersecurity-ai",
+    "route": "/programs/ai-cybersecurity-course",
+    "programName": "Cyber Security & AI Agents"
+  },
+  {
+    "slug": "data-analyst",
+    "route": "/programs/data-analyst-course",
+    "programName": "Data Analyst & AI"
+  },
+  {
+    "slug": "datascience-ai",
+    "route": "/programs/datascience-ai-course",
+    "programName": "AI & Data Science"
+  },
+  {
+    "slug": "forward-deployed-ai-engineer",
+    "route": "/programs/forward-deployed-ai-engineer-course",
+    "programName": "Forward Deployed AI Engineer"
+  },
+  {
+    "slug": "full-stack-java",
+    "route": "/programs/full-stack-java-course",
+    "programName": "Full Stack Java"
+  },
+  {
+    "slug": "fullstack-ai-agents",
+    "route": "/programs/fullstack-ai-agents-course",
+    "programName": "FullStack & AI Agents"
+  },
+  {
+    "slug": "multicloud-devops-ai",
+    "route": "/programs/multicloud-devops-ai-agents-course",
+    "programName": "Multi Cloud DevOps & AI"
+  },
+  {
+    "slug": "power-bi",
+    "route": "/programs/power-bi-course",
+    "programName": "Power BI & AI Agents"
+  },
+  {
+    "slug": "python-ai-agents",
+    "route": "/programs/python-ai-agents-course",
+    "programName": "Python & AI Agents"
+  },
+  {
+    "slug": "quality-engineering",
+    "route": "/programs/quality-engineering-course",
+    "programName": "Quality Engineering & AI Evaluation"
+  },
+  {
+    "slug": "salesforce-agentforce",
+    "route": "/programs/salesforce-agentforce-course",
+    "programName": "Salesforce Admin & Agentforce"
+  },
+  {
+    "slug": "salesforce-architect",
+    "route": "/programs/salesforce-solution-architect-course",
+    "programName": "Salesforce Solution / Technical Architect"
+  },
+  {
+    "slug": "salesforce-ba",
+    "route": "/programs/salesforce-masters-course",
+    "programName": "Salesforce BA / Consultant"
+  },
+  {
+    "slug": "salesforce-data-360",
+    "route": "/programs/salesforce-data-cloud-course",
+    "programName": "Salesforce Data 360"
+  },
+  {
+    "slug": "salesforce-developer",
+    "route": "/programs/salesforce-development-course",
+    "programName": "Salesforce Dev (Apex & LWC)"
+  },
+  {
+    "slug": "salesforce-fde",
+    "route": "/programs/salesforce-forward-deployed-ai-engineer-course",
+    "programName": "Salesforce Forward Deployed AI Engineer"
+  },
+  {
+    "slug": "salesforce-marketing-cloud",
+    "route": "/programs/salesforce-marketing-cloud-course",
+    "programName": "Salesforce Marketing Cloud"
+  },
+  {
+    "slug": "salesforce-masters",
+    "route": "/programs/salesforce-all-clouds-masters-course",
+    "programName": "Salesforce Masters"
+  },
+  {
+    "slug": "salesforce-platform-owner",
+    "route": "/programs/salesforce-platform-owner-course",
+    "programName": "Salesforce Platform Owner"
+  },
+  {
+    "slug": "salesforce-revenue-cloud",
+    "route": "/programs/salesforce-revenue-cloud-course",
+    "programName": "Salesforce Revenue Cloud"
+  },
+  {
+    "slug": "servicenow-admin",
+    "route": "/programs/servicenow-admin-course",
+    "programName": "ServiceNow AI Platform Admin (ITSM)"
+  },
+  {
+    "slug": "servicenow-architect",
+    "route": "/programs/servicenow-solution-architect-course",
+    "programName": "ServiceNow Solution Architect"
+  },
+  {
+    "slug": "servicenow-crm",
+    "route": "/programs/servicenow-csm-course",
+    "programName": "ServiceNow CRM Masters (Sales CRM / Service CRM / CSM)"
+  },
+  {
+    "slug": "servicenow-developer",
+    "route": "/programs/servicenow-development-course",
+    "programName": "ServiceNow AI Platform Developer (ITSM)"
+  },
+  {
+    "slug": "servicenow-fde",
+    "route": "/programs/servicenow-forward-deployed-ai-engineer-course",
+    "programName": "ServiceNow Forward Deployed AI Engineer"
+  },
+  {
+    "slug": "servicenow-grc",
+    "route": "/programs/servicenow-grc-course",
+    "programName": "ServiceNow GRC"
+  },
+  {
+    "slug": "servicenow-hrsd",
+    "route": "/programs/servicenow-hrsd-course",
+    "programName": "ServiceNow HRSD"
+  },
+  {
+    "slug": "servicenow-it",
+    "route": "/programs/servicenow-itsm-course",
+    "programName": "ServiceNow IT Masters (ITSM, ITOM, ITAM)"
+  },
+  {
+    "slug": "servicenow-masters",
+    "route": "/programs/servicenow-masters-course",
+    "programName": "ServiceNow Masters (All Applications)"
+  },
+  {
+    "slug": "servicenow-platform-owner",
+    "route": "/programs/servicenow-platform-owner-course",
+    "programName": "ServiceNow Platform Owner & Business Analyst"
+  },
+  {
+    "slug": "servicenow-spm",
+    "route": "/programs/servicenow-spm-course",
+    "programName": "ServiceNow Strategic Portfolio Management (SPM)"
+  }
+]

@@ -1,0 +1,1215 @@
+{
+  "slug": "ai-agentic-engineer",
+  "name": "AI Engineer · GenAI & Agentic AI",
+  "brochureProgram": "AI Engineer · GenAI & Agentic",
+  "hero": {
+    "eyebrow": "GenAI · Agentic AI · Coding agents",
+    "titlePre": "Become an",
+    "titleA": "GenAI & Agentic AI",
+    "titleB": "Engineer.",
+    "summaryText": "A career-focused, code-first program: Python, FastAPI and LLM foundations, then production agents with RAG, MCP and evals.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Python, SQL & FastAPI Foundations",
+        "m": "Modern Python · async · Pydantic · APIs · Docker",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "LLM Engineering",
+        "m": "Prompting · structured outputs · tool calling · fine-tuning · cost",
+        "hot": ""
+      },
+      {
+        "t": "RAG & Context Engineering",
+        "m": "Embeddings · vector DBs · hybrid search · reranking · memory",
+        "hot": ""
+      },
+      {
+        "t": "Agent Frameworks & MCP",
+        "m": "Claude Agent SDK · OpenAI Agents SDK · LangGraph · MCP servers · A2A",
+        "hot": ""
+      },
+      {
+        "t": "Evals, Guardrails & Observability",
+        "m": "Eval harnesses · red-teaming · tracing · cost · reliability",
+        "hot": "New '26"
+      },
+      {
+        "t": "Coding Agents & Capstone",
+        "m": "Claude Code · Codex · agent skills · production capstone · career support",
+        "hot": "Career support"
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our AI Engineer alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the AI Engineer (GenAI & Agentic AI) program?",
+    "lead": "An AI engineer builds software on top of frontier models — agents that reason, call tools, retrieve knowledge and act — and makes it reliable, safe and affordable in production.",
+    "body": "Most AI courses end at a chatbot demo. This program ends only when you have shipped a multi-agent system with MCP tools, RAG grounding, an eval harness with regression tests, guardrails, tracing and a cost budget — deployed behind an API and used by real people.",
+    "chainTitle": "The complete build chain",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "FOUNDATIONS",
+        "items": [
+          "Python, typing, async & testing",
+          "SQL, data handling & Pydantic",
+          "FastAPI services, Docker & deployment",
+          "How LLMs work — tokens, context, cost"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD",
+        "items": [
+          "Prompting, structured outputs & tool calling",
+          "RAG, embeddings & context engineering",
+          "Agents with Claude Agent SDK, OpenAI Agents SDK & LangGraph",
+          "MCP servers, clients & agent skills"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SHIP",
+        "items": [
+          "Eval harnesses, datasets & LLM-as-judge",
+          "Guardrails, red-teaming & safety",
+          "Tracing, observability & cost control",
+          "CI/CD, deployment & coding-agent workflows"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best AI Engineer · GenAI & Agentic AI Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Fundamentals of IT & AI",
+        "d": "How software, the web and AI systems fit together — the vocabulary and mental models everything else builds on.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "How Software & the Web Work",
+            "tag": "THEORY",
+            "topics": [
+              "Operating systems, terminals and the command line",
+              "Client-server, HTTP, REST and JSON",
+              "Git and GitHub fundamentals",
+              "Cloud basics — compute, storage, networking"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The AI Landscape in 2026",
+            "tag": "NEW '26",
+            "topics": [
+              "Frontier models — Claude, GPT, Gemini, Grok — and open weights",
+              "From chatbots to agents: tool use, reasoning, computer use",
+              "MCP, A2A and agent interoperability",
+              "AI engineering as a discipline — build, evaluate, ship"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "How LLMs Work",
+            "tag": "THEORY",
+            "topics": [
+              "Tokens, embeddings and transformers (intuition level)",
+              "Context windows, attention and long context",
+              "Pre-training, post-training and reasoning modes",
+              "Hallucination, non-determinism and their engineering consequences"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Developer Environment Setup",
+            "tag": "HANDS-ON",
+            "topics": [
+              "VS Code, Python, uv and virtual environments",
+              "API keys, secrets and .env hygiene",
+              "Claude Code and Codex CLI setup",
+              "Your first LLM API call"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Responsible AI & Governance Basics",
+            "tag": "THEORY",
+            "topics": [
+              "Safety, bias and privacy risks",
+              "EU AI Act, NIST AI RMF and ISO 42001 overview",
+              "Data handling and zero-retention options",
+              "What enterprises audit before deploying agents"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Python for AI & Data",
+        "d": "Modern Python written the way AI teams write it.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Python Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Variables, types, control flow and functions",
+              "Lists, dicts, sets and comprehensions",
+              "Modules, packages and the standard library",
+              "Error handling"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Object-Oriented & Functional Python",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Classes, dataclasses and inheritance",
+              "Protocols and typing",
+              "Decorators, generators and iterators",
+              "Functional patterns"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Typing, Pydantic & Data Validation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Type hints and mypy / pyright",
+              "Pydantic models and validation",
+              "Settings management",
+              "Schemas for LLM structured outputs"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Async Python & Concurrency",
+            "tag": "HANDS-ON",
+            "topics": [
+              "asyncio, tasks and gather",
+              "Async HTTP with httpx",
+              "Rate limiting and retries",
+              "Concurrency patterns for LLM calls"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "Testing & Code Quality",
+            "tag": "HANDS-ON",
+            "topics": [
+              "pytest, fixtures and mocking",
+              "Ruff, formatting and pre-commit",
+              "Test-driven development with coding agents",
+              "Project structure"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SQL & Data for AI",
+        "d": "Data foundations — because every agent is only as good as the data it reads.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "SQL Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SELECT, WHERE, JOIN, GROUP BY",
+              "Subqueries and CTEs",
+              "Indexes and query performance",
+              "PostgreSQL and SQLite"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Data Handling with pandas & Polars",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DataFrames, cleaning and transformation",
+              "Working with CSV, JSON and Parquet",
+              "Exploratory analysis",
+              "Preparing datasets for RAG and evals"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Databases for AI Applications",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Relational vs document vs vector stores",
+              "SQLAlchemy and migrations",
+              "pgvector and hybrid storage",
+              "Data privacy and PII handling"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Text-to-SQL & Data Agents",
+            "tag": "AI",
+            "topics": [
+              "Schema-aware prompting",
+              "Text-to-SQL with validation and guardrails",
+              "Semantic layers for agents",
+              "Evaluating data agents"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "FastAPI & Production Services",
+        "d": "Wrap models and agents in services people can actually call.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "FastAPI Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Routes, request and response models",
+              "Dependency injection",
+              "Validation and error handling",
+              "OpenAPI docs"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Streaming, Background Jobs & WebSockets",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Server-sent events for token streaming",
+              "Background tasks and queues",
+              "WebSockets for agent UIs",
+              "Long-running agent runs"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Auth, Security & Rate Limiting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "API keys, OAuth and JWT",
+              "CORS and input validation",
+              "Rate limiting and abuse protection",
+              "Secrets management"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Docker & Deployment",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Dockerfiles and compose",
+              "Deploying to Railway, Fly.io, AWS or GCP",
+              "Environment configuration",
+              "Health checks and logging"
+            ]
+          },
+          {
+            "n": "4.5",
+            "t": "Frontends for AI Apps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Streamlit and Gradio for prototypes",
+              "Next.js chat UIs (overview)",
+              "Generative UI patterns",
+              "Human-in-the-loop interfaces"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "LLM Engineering",
+        "d": "Working with models as an engineer — reliably, cheaply and at scale.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Model APIs — Anthropic, OpenAI, Google & Open Weights",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Messages API and Responses API",
+              "System prompts, roles and multi-turn",
+              "Model selection — quality, cost, latency",
+              "Running open-weight models with Ollama and vLLM"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Prompt Engineering & Context Engineering",
+            "tag": "AI",
+            "topics": [
+              "Instruction design, examples and reasoning prompts",
+              "Context engineering — what goes in the window and why",
+              "Prompt caching and extended thinking",
+              "Prompt versioning and management"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Structured Outputs & Tool Calling",
+            "tag": "AI",
+            "topics": [
+              "JSON schema and Pydantic structured outputs",
+              "Function / tool calling patterns",
+              "Parallel tools and error handling",
+              "Computer use and browser tools (overview)"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Multimodal — Vision, Audio & Documents",
+            "tag": "AI",
+            "topics": [
+              "Image and PDF understanding",
+              "Speech-to-text and text-to-speech",
+              "Document extraction pipelines",
+              "Multimodal evaluation"
+            ]
+          },
+          {
+            "n": "5.5",
+            "t": "Fine-Tuning & Distillation",
+            "tag": "AI",
+            "topics": [
+              "When to fine-tune vs prompt vs RAG",
+              "Supervised fine-tuning with open weights and provider APIs",
+              "Distillation and small models",
+              "Evaluating fine-tuned models"
+            ]
+          },
+          {
+            "n": "5.6",
+            "t": "Cost, Latency & Caching",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Token accounting and budgets",
+              "Caching, batching and routing",
+              "Latency optimisation and streaming",
+              "Cost dashboards"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "RAG & Knowledge Systems",
+        "d": "Ground models in your data — and prove the retrieval works.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Embeddings & Vector Search",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Embedding models and dimensions",
+              "Vector databases — pgvector, Qdrant, Pinecone, Chroma",
+              "Similarity search and filtering",
+              "Indexing at scale"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Document Processing & Chunking",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Parsing PDFs, HTML and office docs",
+              "Chunking strategies and metadata",
+              "Document intelligence and OCR",
+              "Incremental ingestion pipelines"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Advanced RAG",
+            "tag": "AI",
+            "topics": [
+              "Hybrid search and reranking",
+              "Query rewriting and HyDE",
+              "Agentic and graph RAG",
+              "Citations and grounding verification"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Memory & Long-Term Context",
+            "tag": "AI",
+            "topics": [
+              "Short-term vs long-term memory",
+              "Memory stores and summarisation",
+              "User and session memory patterns",
+              "Privacy in memory systems"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Evaluating Retrieval",
+            "tag": "AI",
+            "topics": [
+              "Retrieval metrics — recall, precision, MRR",
+              "RAG eval frameworks — RAGAS and custom",
+              "Building golden datasets",
+              "Iterating on retrieval quality"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Agentic AI Foundations",
+        "d": "What an agent is, how it loops, and how to design one that finishes the job.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Agent Architectures",
+            "tag": "THEORY",
+            "topics": [
+              "The agent loop — perceive, reason, act",
+              "ReAct, plan-and-execute and reflection",
+              "Single vs multi-agent designs",
+              "When not to build an agent"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Claude Agent SDK",
+            "tag": "NEW '26",
+            "topics": [
+              "Agent SDK fundamentals and the agent loop",
+              "Built-in tools, subagents and hooks",
+              "Agent skills and memory",
+              "Building a research and coding agent"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "OpenAI Agents SDK & Responses API",
+            "tag": "NEW '26",
+            "topics": [
+              "Agents, tools, handoffs and guardrails",
+              "Responses API and built-in tools",
+              "Sessions and tracing",
+              "Building a customer support agent"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "LangGraph & Stateful Workflows",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Graphs, nodes, edges and state",
+              "Persistence, checkpoints and time travel",
+              "Human-in-the-loop interrupts",
+              "LangGraph Platform deployment"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "Other Frameworks — Google ADK, Pydantic AI, CrewAI",
+            "tag": "THEORY",
+            "topics": [
+              "Google Agent Development Kit",
+              "Pydantic AI and type-safe agents",
+              "CrewAI and role-based teams",
+              "Choosing a framework"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "MCP & Tool Engineering",
+        "d": "Connect agents to the world — safely and reusably.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Model Context Protocol Fundamentals",
+            "tag": "NEW '26",
+            "topics": [
+              "MCP architecture — hosts, clients, servers",
+              "Tools, resources and prompts",
+              "Transports — stdio and streamable HTTP",
+              "The MCP ecosystem and registries"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Building MCP Servers",
+            "tag": "NEW '26",
+            "topics": [
+              "Python and TypeScript MCP SDKs",
+              "Designing tool contracts agents understand",
+              "Auth, scopes and permissions",
+              "Testing and publishing servers"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Tool Design & Reliability",
+            "tag": "AI",
+            "topics": [
+              "Idempotent, bulk-safe tool design",
+              "Error contracts and retries",
+              "Confirmation and approval patterns",
+              "Tool evaluation"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Enterprise MCP — Salesforce, ServiceNow, GitHub & Slack",
+            "tag": "NEW '26",
+            "topics": [
+              "Connecting agents to enterprise systems through MCP",
+              "Salesforce Headless Toolkit and ServiceNow MCP server",
+              "GitHub and Slack integrations",
+              "Governance across MCP boundaries"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Agent-to-Agent & Interoperability",
+            "tag": "NEW '26",
+            "topics": [
+              "A2A protocol and agent cards",
+              "Agent skills and shared standards",
+              "Multi-vendor agent orchestration",
+              "Trust boundaries between agents"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Multi-Agent Systems & Orchestration",
+        "d": "Coordinate agents that plan, delegate and recover.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Multi-Agent Patterns",
+            "tag": "AI",
+            "topics": [
+              "Supervisor, swarm and hierarchical patterns",
+              "Handoffs and shared state",
+              "Parallelism and map-reduce agents",
+              "Failure handling and fallbacks"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Planning, Reflection & Self-Correction",
+            "tag": "AI",
+            "topics": [
+              "Planning strategies and task decomposition",
+              "Reflection and critique loops",
+              "Verification agents",
+              "Stopping criteria"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Human-in-the-Loop & Approvals",
+            "tag": "AI",
+            "topics": [
+              "Interrupts and approval gates",
+              "Escalation to humans",
+              "Feedback capture",
+              "UX for supervised agents"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Long-Running & Background Agents",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Durable execution and checkpoints",
+              "Queues, schedulers and workers",
+              "Resumability and idempotency",
+              "Monitoring background agents"
+            ]
+          },
+          {
+            "n": "9.5",
+            "t": "Agent Design Patterns for Business",
+            "tag": "AI",
+            "topics": [
+              "Support, research, sales and operations agents",
+              "Data and analytics agents",
+              "Workflow automation agents",
+              "Measuring business value"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Evals, Guardrails & Observability",
+        "d": "The discipline that separates demos from production.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Evaluation Fundamentals",
+            "tag": "AI",
+            "topics": [
+              "Why evals matter and what to measure",
+              "Golden datasets and rubric design",
+              "Offline vs online evaluation",
+              "Evals in CI"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "LLM-as-Judge & Agent Evals",
+            "tag": "AI",
+            "topics": [
+              "LLM-as-judge design and calibration",
+              "Trajectory and tool-use evaluation",
+              "Task-completion evals for agents",
+              "Braintrust, LangSmith, Langfuse and promptfoo"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Guardrails & Safety Engineering",
+            "tag": "AI",
+            "topics": [
+              "Input and output guardrails",
+              "Prompt injection and jailbreak defence",
+              "PII detection and content filtering",
+              "Permission boundaries for tools"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Red-Teaming & Adversarial Testing",
+            "tag": "AI",
+            "topics": [
+              "Attack taxonomies",
+              "Automated red-teaming",
+              "Data exfiltration and tool abuse tests",
+              "Documenting findings and fixes"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "Observability, Tracing & Cost Monitoring",
+            "tag": "HANDS-ON",
+            "topics": [
+              "OpenTelemetry for LLM apps",
+              "Traces, spans and token accounting",
+              "Dashboards and alerts",
+              "Debugging agent failures"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Coding Agents & AI-Native Development",
+        "d": "Work with the agents that write software — and build the ones your team will use.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Claude Code Deep Dive",
+            "tag": "NEW '26",
+            "topics": [
+              "Claude Code fundamentals and workflows",
+              "CLAUDE.md, skills and subagents",
+              "MCP servers in Claude Code",
+              "Spec-driven development"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Codex, Cursor & GitHub Copilot Agents",
+            "tag": "NEW '26",
+            "topics": [
+              "Codex CLI and cloud agents",
+              "Cursor agent mode",
+              "GitHub Copilot coding agent and PR workflows",
+              "Choosing tools per task"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Building Your Own Coding Agent",
+            "tag": "AI",
+            "topics": [
+              "Repository understanding and file tools",
+              "Plan, edit, run, test loop",
+              "Sandboxing and safety",
+              "Evaluating coding agents with SWE-bench-style tasks"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "AI-Native Engineering Practices",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spec and test-first workflows with agents",
+              "Code review of AI-generated code",
+              "Team conventions and guardrails",
+              "Productivity measurement"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Portfolio & Career",
+        "d": "One production agent system, evaluated and deployed, plus a portfolio employers can verify.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Production Multi-Agent System",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Multi-agent system with Claude Agent SDK or LangGraph and MCP tools",
+              "RAG grounding, memory and FastAPI deployment",
+              "Eval harness with regression tests, guardrails and tracing",
+              "Cost budget, documentation and a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Coding Agent Project",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Build and evaluate a coding agent on a real repository",
+              "Skills, MCP servers and CI integration",
+              "Safety and sandboxing",
+              "Demo and write-up"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Portfolio, GitHub & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub portfolio with READMEs and demos",
+              "Resume rewrite around shipped AI systems",
+              "AI engineer interview practice — system design and live coding",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ GenAI & agentic tools,",
+    "h2b": "one production project.",
+    "items": [
+      "OpenAI",
+      "Anthropic",
+      "Gemini",
+      "Hugging Face",
+      "vLLM",
+      "Ollama",
+      "LangChain",
+      "LangGraph",
+      "LangSmith",
+      "LlamaIndex",
+      "MCP",
+      "A2A",
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "Pinecone",
+      "Chroma",
+      "Weaviate",
+      "Qdrant",
+      "Milvus",
+      "DSPy",
+      "Guardrails",
+      "Nemo Guardrails",
+      "Arize",
+      "Weights & Biases",
+      "MLflow",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "Azure",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Production agentic system on LangGraph + MCP + A2A",
+        "d": "Build an end-to-end multi-agent platform — supervisor + specialist nodes coordinating over A2A, an MCP server fleet exposing your agents as tools, a hybrid RAG layer, and a full eval + safety harness.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Multi-agent topology",
+            "d": "supervisor + specialist nodes communicating over A2A, with retries, fallback models, replay-capable state, and human-in-the-loop checkpoints."
+          },
+          {
+            "n": "02",
+            "t": "MCP server fleet",
+            "d": " that exposes your agents as tools to Claude/ChatGPT desktop, plus OpenAPI tools for arbitrary REST APIs — auth, scopes, rate-limit, audit logging."
+          },
+          {
+            "n": "03",
+            "t": "Production RAG layer",
+            "d": " with hybrid search across Postgres + Pinecone, contextual chunking, semantic caching, and a LangSmith golden-dataset eval suite."
+          },
+          {
+            "n": "04",
+            "t": "Eval + safety harness",
+            "d": "DSPy optimization, Guardrails AI / NeMo Guardrails for safety, Arize for drift monitoring, hallucination + cost guardrails on a public dashboard."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~80% task automation"
+          },
+          {
+            "k": "p95 latency",
+            "v": "<1s"
+          },
+          {
+            "k": "Reviewer",
+            "v": "AI Engineering panel"
+          }
+        ],
+        "chips": [
+          "LangGraph",
+          "A2A",
+          "MCP",
+          "DSPy",
+          "Pinecone"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Multi-agent A2A workshop",
+        "d": "Build a 5-agent system that negotiates work via the A2A protocol — a supervisor, a researcher, a coder, a reviewer, and a deployer. Each agent runs as its own service with auth, telemetry, and replay.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "A2A",
+          "Multi-agent",
+          "LangGraph",
+          "Telemetry"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "DSPy-optimized RAG service",
+        "d": "Build a self-tuning RAG service that uses DSPy to automatically optimize prompts and retrieval strategy against a golden dataset, with Arize-tracked drift monitoring.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "DSPy",
+          "RAG",
+          "Arize",
+          "LangSmith"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI agent system in a controlled project environment.",
+        "d": "Pick a real partner workflow. Deploy a production GenAI + agentic system — multi-agent topology, MCP-served tools, A2A coordination, production evals — into a partner team that's running it for real users.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready AI Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of a multi-agent system — LangGraph topology, MCP server fleet, A2A coordination, and an eval harness — evaluated against the LangChain Academy badges, AWS ML Specialty, and Pragmatic AI Engineer credential rubrics.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the AI engineering community and mapped to LangChain Academy and Pragmatic AI Engineer credentials — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your shipped project — multi-agent system, MCP fleet, A2A coordination, eval harness — with a link to the live partner-org deployment. Proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: LangGraph topologies, MCP servers, A2A coordination, eval harnesses, drift monitoring & cost guardrails. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "AI Engineer",
+        "d": "Build LLM applications and agents from prototype to production."
+      },
+      {
+        "t": "Agentic AI Engineer",
+        "d": "Design and ship multi-agent systems with MCP tools and evals."
+      },
+      {
+        "t": "GenAI Application Developer",
+        "d": "Build RAG, chat and copilot features into products."
+      },
+      {
+        "t": "LLM / RAG Engineer",
+        "d": "Own retrieval pipelines, embeddings and grounding quality."
+      },
+      {
+        "t": "AI Platform Engineer",
+        "d": "Build the eval, observability and deployment platform for AI teams."
+      },
+      {
+        "t": "Forward Deployed AI Engineer",
+        "d": "Embed with customers to ship agents into their systems."
+      },
+      {
+        "t": "AI Solutions Engineer",
+        "d": "Design, demo and integrate AI solutions for enterprise customers."
+      },
+      {
+        "t": "MCP / Integration Engineer",
+        "d": "Build MCP servers and tools connecting agents to enterprise data."
+      },
+      {
+        "t": "AI Quality & Evaluation Engineer",
+        "d": "Own eval harnesses, red-teaming and guardrails."
+      },
+      {
+        "t": "AI Architect (career path)",
+        "d": "Grow toward designing enterprise agent platforms."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an idea to a production agent — Python and FastAPI service, RAG grounding, agents built on the Claude Agent SDK or LangGraph with MCP tools, an eval harness with regression tests, guardrails and tracing, deployed with a cost budget and used by real people."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the GenAI / agentic stack, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior ML experience?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA, and self-taught coders. The opening modules cover the GenAI fundamentals, LangGraph patterns, and agent design from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Will I actually ship production agents, or only build toy demos?",
+        "a": "You actually ship. Every learner deploys a working multi-agent system on LangGraph with MCP-served tools, A2A coordination between agents, and a real eval harness with golden datasets, drift monitoring, and cost guardrails. The project runs in a partner org — not a notebook."
+      },
+      {
+        "q": "Which models, frameworks, and protocols will I use?",
+        "a": "Models: OpenAI, Anthropic, Gemini, Hugging Face, vLLM, Ollama. Frameworks: LangChain, LangGraph, LangSmith, LlamaIndex, DSPy. Protocols: MCP, A2A. Vector DBs: Pinecone, Chroma, Weaviate, Qdrant, Milvus. Safety & obs: Guardrails, NeMo Guardrails, Arize, MLflow, Weights & Biases."
+      },
+      {
+        "q": "Will I prep for AIPMM AI Engineer and Pragmatic Principal Engineer (Multi-Agent Systems) certs?",
+        "a": "Yes. The curriculum is mapped to the AIPMM AI Engineer track and the Pragmatic Principal Engineer (Multi-Agent Systems) credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire AI engineers?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project — multi-agent system, MCP fleet, A2A coordination, eval harness — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Every software team is becoming an AI team.",
+    "h2b": "Engineers who ship agents get hired.",
+    "stats": [
+      {
+        "n": "57",
+        "d": "Modules across twelve sections, from Python and FastAPI to RAG, agents, MCP and evals."
+      },
+      {
+        "n": "32+",
+        "d": "GenAI and agentic tools you use hands-on, including LangGraph, MCP, vLLM and LangSmith."
+      },
+      {
+        "n": "3",
+        "d": "Full production projects threaded through the curriculum, plus your own agent system as the capstone."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What AI Engineers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹8–16 LPA",
+        "note": "GenAI application and AI engineer roles at product companies, GCCs and AI startups."
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹18–35 LPA",
+        "note": "LLM, RAG and agentic engineers owning production systems."
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹35–60 LPA+",
+        "note": "AI platform, architect and lead roles."
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry to mid",
+        "range": "$120K–180K",
+        "note": "Base pay range commonly posted for AI / LLM engineer roles."
+      },
+      {
+        "label": "US · senior",
+        "range": "$180K–250K",
+        "note": "Senior AI engineers and AI platform roles, before equity."
+      },
+      {
+        "label": "Frontier labs",
+        "range": "$300K+",
+        "note": "Total compensation at AI labs and top AI-first product companies."
+      }
+    ],
+    "titles": [
+      "AI Engineer",
+      "GenAI Engineer",
+      "Agentic AI Engineer",
+      "LLM Engineer",
+      "RAG Engineer",
+      "AI Platform Engineer"
+    ]
+  }
+}

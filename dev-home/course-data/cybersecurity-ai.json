@@ -1,0 +1,1942 @@
+{
+  "slug": "cybersecurity-ai",
+  "name": "Cyber Security & AI Agents",
+  "brochureProgram": "Cyber Security & AI Agents",
+  "hero": {
+    "eyebrow": "Red team · Blue team · AI security",
+    "titlePre": "Become a",
+    "titleA": "Cyber Security & AI",
+    "titleB": "Engineer.",
+    "summaryText": "From networking and OS foundations to SOC operations, pentesting, cloud security and AI red-teaming, finished with an enterprise capstone.",
+    "primaryCta": "Download brochure →",
+    "secondaryCta": "Talk to a Cyber Security Advisor",
+    "proof": [
+      {
+        "n": "4.8/5",
+        "l": "class rating"
+      },
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Fundamentals of IT & AI",
+        "m": "Application Lifecycle Management · Agile & Scrum Framework · Computing & Data",
+        "hot": ""
+      },
+      {
+        "t": "Python for Security",
+        "m": "Python Fundamentals · Data Structures & Functional Programming · File I/O & Working with Data",
+        "hot": ""
+      },
+      {
+        "t": "Networking, OS & Security Fundamentals",
+        "m": "The 2026 Threat Landscape · TCP/IP & OSI Model · Critical Network Protocols",
+        "hot": ""
+      },
+      {
+        "t": "Cryptography, PKI & Identity",
+        "m": "Cryptography Fundamentals · TLS/SSL Deep Dive · Public Key Infrastructure (PKI)",
+        "hot": ""
+      },
+      {
+        "t": "Network Defence, Firewalls & Endpoint Security",
+        "m": "Firewalls · IDS/IPS · VPNs & Network Segmentation",
+        "hot": ""
+      },
+      {
+        "t": "Ethical Hacking & Penetration Testing",
+        "m": "Pre-Engagement & PTES Framework · Reconnaissance (Passive + Active) · Scanning & Enumeration",
+        "hot": ""
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our Cyber Security alumni work",
+  "direct": {
+    "draft": true,
+    "kicker": "Direct answer",
+    "q": "What does a Cyber Security & AI engineer do?",
+    "lead": "A cyber security engineer protects an organisation’s systems, data and AI by detecting, investigating and stopping attacks, and by building controls that prevent the next one.",
+    "body": "In 2026 that includes securing AI itself: red-teaming LLMs, locking down MCP tools and agents, and using agentic automation to triage alerts at SOC scale.",
+    "chainTitle": "Four phases, two capstones",
+    "chainSub": "From “opens a SOC ticket” to ships agentic AI defence.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "Foundations",
+        "items": [
+          "Python for Security — scapy, paramiko, python-nmap automation",
+          "2026 threat landscape — ransomware, APTs, deepfakes, AI phishing",
+          "TCP/IP, OSI model, and Wireshark packet analysis",
+          "Linux/Windows hardening, CIA triad, and defence in depth"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Defensive Security Core",
+        "items": [
+          "Cryptography — AES, RSA, TLS 1.3, PKI with OpenSSL",
+          "IAM, Zero Trust, FIDO2/WebAuthn, OAuth 2.0, and secrets management",
+          "Network defence — NGFW, Snort, Suricata, EDR/XDR, and VPNs",
+          "Cloud security across AWS, Azure, GCP, plus DevSecOps and AppSec"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Offensive + SOC Operations",
+        "items": [
+          "PTES framework, OSINT, Nmap, Nessus, and Metasploit",
+          "OWASP Web Top 10 attacker view with Burp Suite and OWASP ZAP",
+          "SOC operations with Splunk, Microsoft Sentinel, and MITRE ATT&CK",
+          "Threat hunting, SOAR, threat intelligence, and digital forensics"
+        ]
+      },
+      {
+        "n": "04",
+        "t": "GRC + AI Security + Projects",
+        "items": [
+          "GRC: ISO 27001, NIST CSF 2.0, DPDP Act 2023, RBI and CERT-In",
+          "AI security: OWASP LLM Top 10 and OWASP ASI Top 10 for agents",
+          "DeepTeam AI red-teaming and MCP security",
+          "Two capstones: PayKart Fintech + AI Security Coding Agent"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Cyber Security & AI Agents Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Fundamentals of IT & AI",
+        "d": "Foundational track building the conceptual bedrock every cybersecurity professional needs — application lifecycle, Agile/Scrum, computing infrastructure, AI/ML/Generative/Agentic AI fundamentals, and real-world digital systems. The context for everything that follows in the security stack.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "Application Lifecycle Management",
+            "tag": "THEORY",
+            "topics": [
+              "Application fundamentals — what applications are, their types, web architecture",
+              "Web Technologies — Frontend (HTML, CSS, JavaScript, React) and Backend (Python, Java, Node.js)",
+              "Database Systems — SQL (PostgreSQL, MySQL) and NoSQL (MongoDB)",
+              "The seven SDLC phases — Planning, Analysis, Design, Implementation, Testing, Deployment, Maintenance",
+              "Cybersecurity professionals must understand how applications are built before they can defend or attack them"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "Agile & Scrum Framework",
+            "tag": "THEORY",
+            "topics": [
+              "Methodology Evolution — Waterfall vs Agile, the Agile mindset",
+              "Popular frameworks — Scrum, Kanban, Extreme Programming (XP)",
+              "Scrum Roles, Events, Artifacts, User Stories",
+              "Estimating with story points",
+              "Backlog management with Azure Boards, JIRA",
+              "Security tasks must integrate into Agile sprints — shift-left security depends on it"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Computing & Data",
+            "tag": "THEORY",
+            "topics": [
+              "CPU vs GPU — when each matters",
+              "Memory, storage, network basics",
+              "Why these matter for security tool deployment",
+              "IaaS, PaaS, SaaS — the three deployment models",
+              "Shared responsibility model — what the cloud provider covers vs what you must secure",
+              "Public, private, hybrid cloud"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Introduction to AI, Generative AI & Agentic AI",
+            "tag": "AI",
+            "topics": [
+              "AI is reshaping cybersecurity in 2026 — from AI-powered phishing to AI-augmented SOC operations to deepfake detection",
+              "Machine Learning — algorithms that improve through experience",
+              "Deep Learning — neural networks for complex pattern recognition",
+              "Generative AI — systems that generate code, phishing emails, deepfakes",
+              "Large Language Models — LLMs that draft attack scripts AND defensive detections",
+              "Agentic AI — autonomous systems that plan, reason, act, learn — and the new attack surface they create"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Real-World Applications & Threat Landscape",
+            "tag": "THEORY",
+            "topics": [
+              "CRM systems — Salesforce, Dynamics — high-value targets for data theft",
+              "HRMS — enterprise HCM, SAP — sensitive data with strict compliance requirements",
+              "Retail & E-Commerce — high-volume payment systems",
+              "Healthcare Applications — HIPAA/DPDP-regulated workloads",
+              "Domain depth multiplies your security salary — BFSI, healthcare, fintech security command premium rates"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Python for Security",
+        "d": "Python is the dominant language for cybersecurity automation, exploit development, and security tooling. Five modules covering the Python depth a security professional actually needs — lighter than the Python for AI track, focused on security-specific patterns.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Python Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Python interpreter installation",
+              "Visual Studio Code + Jupyter for security workflows",
+              "Variables, identifiers, data types, operators",
+              "Control flow — if/elif/else, while, for, match-case",
+              "String manipulation — slicing, methods, f-strings",
+              "Use case — parsing log files, building wordlists"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Data Structures & Functional Programming",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Lists, Tuples, Dictionaries, Sets — when each is right",
+              "List/dict comprehensions for elegant data transformation",
+              "Collections module — Counter, defaultdict, deque",
+              "Function definition, *args, **kwargs",
+              "Lambda functions, map(), filter(), reduce()",
+              "Variable scope (LEGB rule)",
+              "Use case — building scanning tools, automated reconnaissance"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "File I/O & Working with Data",
+            "tag": "HANDS-ON",
+            "topics": [
+              "File operations with open() and pathlib",
+              "CSV files — csv module for log analysis",
+              "JSON files — json module for API responses",
+              "Use case — parsing nmap output, scraping data, building OSINT tools"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Advanced Python for Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Exception Handling — robust error handling for security tools",
+              "Decorators — logging, timing, authentication wrappers",
+              "Generators — memory-efficient processing of large packet captures",
+              "Context Managers — proper resource management",
+              "OOP for security — building reusable scanner classes, attack frameworks",
+              "Essential libraries — requests for HTTP, scapy for packet manipulation, paramiko for SSH automation"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "Python for Security Automation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Building scanners — Nmap automation with python-nmap",
+              "Web scraping for OSINT — BeautifulSoup, requests",
+              "Packet analysis — Scapy for crafting packets",
+              "Exploit development basics — buffer overflow demos (educational, controlled lab)",
+              "SIEM automation — Splunk SDK, Sentinel REST APIs",
+              "AI-augmented Python — using LLMs to draft, debug, and review security scripts",
+              "Project — build a Python-based security automation toolkit with at least 3 utilities (port scanner, log analyser, IoC extractor)"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Networking, OS & Security Fundamentals",
+        "d": "The bedrock of every cybersecurity career. Before you can defend or attack a system, you must understand how it communicates, how it is structured, and what principles govern its security. Seven lessons taking you from the 2026 threat landscape through TCP/IP, Linux/Windows for security, and the CIA Triad.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "The 2026 Threat Landscape",
+            "tag": "THEORY",
+            "topics": [
+              "Ransomware — the dominant attack class of 2026",
+              "APTs (Advanced Persistent Threats) — nation-state actors and their playbooks",
+              "Deepfakes — synthetic media attacks against business processes",
+              "AI-powered phishing — LLM-generated spear-phishing at scale",
+              "CERT-In incident data — 2026 trends",
+              "$8 trillion global cybercrime cost",
+              "Career roadmap — from SOC L1 to CISO"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "TCP/IP & OSI Model",
+            "tag": "THEORY",
+            "topics": [
+              "The 7-layer OSI model",
+              "TCP/IP stack — application, transport, internet, link layers",
+              "IPv4 vs IPv6 addressing",
+              "Subnetting and CIDR — the building blocks of network design",
+              "Routing fundamentals",
+              "VLANs, trunking, and spanning tree for L2 network design"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Critical Network Protocols",
+            "tag": "THEORY",
+            "topics": [
+              "TCP 3-way handshake — SYN, SYN-ACK, ACK",
+              "UDP — connectionless protocol patterns",
+              "DNS — query types, DNS exfiltration techniques",
+              "DHCP — IP assignment and rogue DHCP attacks",
+              "HTTP/HTTPS — the web's protocols",
+              "FTP, SSH, Telnet (and why Telnet is forbidden)",
+              "SMTP/IMAP/POP3 — email infrastructure",
+              "SNMP — network management (and the v1/v2c security risks)"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Packet Analysis with Wireshark",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Wireshark — the universal packet analyser",
+              "Capture filters vs display filters",
+              "Reading TCP, UDP, HTTP traffic",
+              "Identifying anomalies and IoCs (Indicators of Compromise)",
+              "Hands-on lab — analyse real attack pcaps"
+            ]
+          },
+          {
+            "n": "3.5",
+            "t": "Linux for Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Security-focused distributions — Kali, Parrot, Ubuntu",
+              "File system, permissions, users/groups",
+              "Essential commands — grep, awk, sed, find, netstat, ss, ps, top",
+              "Bash scripting for security automation",
+              "Log files and journalctl",
+              "Hands-on — build a Linux hardening checklist"
+            ]
+          },
+          {
+            "n": "3.6",
+            "t": "Windows for Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Windows architecture, the registry",
+              "Active Directory basics — domains, forests, trusts",
+              "PowerShell fundamentals for both attack and defence",
+              "Event Viewer — Windows event logs for incident response",
+              "Group Policy for centralised security configuration",
+              "Sysinternals essentials — Process Explorer, Autoruns, TCPView"
+            ]
+          },
+          {
+            "n": "3.7",
+            "t": "The CIA Triad & Security Models",
+            "tag": "THEORY",
+            "topics": [
+              "CIA Triad — Confidentiality, Integrity, Availability",
+              "AAA — Authentication, Authorisation, Accounting",
+              "Defence in depth — layered security",
+              "Least privilege and need-to-know principles",
+              "Threat actors — from script kiddies to nation-states",
+              "Building a personal threat model"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Cryptography, PKI & Identity",
+        "d": "Cryptography is the mathematical backbone of all digital security. Six lessons taking you from symmetric ciphers to Zero Trust architecture — the modern security paradigm replacing the traditional perimeter.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Cryptography Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "Symmetric ciphers — AES, ChaCha20",
+              "Asymmetric ciphers — RSA, ECC (Elliptic Curve Cryptography)",
+              "Hashing algorithms — SHA-256, SHA-3",
+              "HMAC — Hash-based Message Authentication Code",
+              "Digital signatures and non-repudiation",
+              "Why MD5 and SHA-1 are forbidden — collision attacks"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "TLS/SSL Deep Dive",
+            "tag": "THEORY",
+            "topics": [
+              "TLS 1.2 vs 1.3 handshake mechanics",
+              "Cipher suites — naming conventions, secure choices",
+              "Forward secrecy with ephemeral key exchange",
+              "Certificate validation — chain of trust",
+              "HSTS — HTTP Strict Transport Security",
+              "Certificate pinning — preventing MITM",
+              "Historical attacks — Heartbleed, BEAST, POODLE"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Public Key Infrastructure (PKI)",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Certificate Authorities (CAs) — root and intermediate",
+              "Root of trust and certificate chains",
+              "X.509 certificate structure",
+              "CSR generation — Certificate Signing Requests",
+              "Certificate lifecycle — issuance, renewal, revocation",
+              "CRL, OCSP, OCSP stapling — revocation mechanisms",
+              "Hands-on — set up an internal CA with OpenSSL"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Identity & Access Management (IAM)",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Authentication factors — something you know/have/are",
+              "MFA — TOTP, FIDO2/WebAuthn",
+              "SSO protocols — SAML 2.0, OAuth 2.0, OIDC",
+              "Identity federation patterns",
+              "Identity providers — Okta, Azure AD/Entra ID, Auth0",
+              "PAM — Privileged Access Management"
+            ]
+          },
+          {
+            "n": "4.5",
+            "t": "Zero Trust Architecture",
+            "tag": "THEORY",
+            "topics": [
+              "The \"never trust, always verify\" principle",
+              "Identity-centric vs perimeter-centric security",
+              "BeyondCorp and the Google Zero Trust model",
+              "ZTNA — Zero Trust Network Access",
+              "Micro-segmentation in modern architectures",
+              "Real-world Zero Trust deployments"
+            ]
+          },
+          {
+            "n": "4.6",
+            "t": "Password & Secrets Management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Password storage — bcrypt, scrypt, Argon2 (modern best practice)",
+              "Password attacks — brute force, dictionary, rainbow tables, credential stuffing",
+              "Secrets management — HashiCorp Vault, AWS Secrets Manager, Azure Key Vault",
+              "Detecting hardcoded secrets — TruffleHog, GitGuardian",
+              "Hardcoded API keys are the #1 source of cloud breaches — invest here"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Network Defence, Firewalls & Endpoint Security",
+        "d": "The defensive stack. Knowing how to build and operate the defensive layer is the core skill of every Blue Team professional. Six lessons covering the full defensive perimeter — from packet filtering to behavioural endpoint detection.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Firewalls",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Stateful vs stateless firewalls",
+              "Next-Gen Firewalls (NGFW) — Palo Alto, Fortinet, Check Point",
+              "Rule design and best practices",
+              "Web Application Firewalls (WAF) — AWS WAF, Cloudflare, Imperva",
+              "Hands-on — pfSense or iptables configuration"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "IDS/IPS",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Signature-based vs anomaly-based detection",
+              "Snort — open-source IDS, rule writing",
+              "Suricata — modern IDS/IPS engine",
+              "Network IDS (NIDS) vs Host IDS (HIDS)",
+              "Tuning and false positive reduction"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "VPNs & Network Segmentation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "IPSec, OpenVPN, WireGuard — VPN protocols",
+              "Site-to-site vs remote access VPNs",
+              "Network segmentation strategies",
+              "DMZ design",
+              "Micro-segmentation in modern architectures"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "EDR/XDR",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Evolution from antivirus → EDR → XDR",
+              "CrowdStrike Falcon, SentinelOne, Microsoft Defender for Endpoint",
+              "Behavioural analysis and ML detection",
+              "Threat hunting from telemetry",
+              "Endpoint hardening patterns"
+            ]
+          },
+          {
+            "n": "5.5",
+            "t": "Wireless Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "WPA2, WPA3, the 802.11i family",
+              "WEP/WPA cracking (historical context, defensive understanding)",
+              "Evil twin attacks, KARMA, deauth",
+              "Wireless IDS patterns"
+            ]
+          },
+          {
+            "n": "5.6",
+            "t": "Mobile & IoT Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Mobile threat landscape — iOS, Android",
+              "MDM solutions — managing fleet devices",
+              "IoT attack surface and defence patterns",
+              "BYOD policies and enforcement"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Ethical Hacking & Penetration Testing",
+        "d": "The most hands-on section in the programme — the Red Team track. Nine lessons teaching you to think like an attacker — methodically, legally, and ethically — across every layer of the modern attack surface.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Pre-Engagement & PTES Framework",
+            "tag": "THEORY",
+            "topics": [
+              "The PTES (Penetration Testing Execution Standard) — industry framework",
+              "Pre-Engagement — define scope, rules, and goals",
+              "Engagement lifecycle — Recon → Scanning → Exploitation → Post-Exploitation",
+              "Rules of engagement, scope documents, legal considerations"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Reconnaissance (Passive + Active)",
+            "tag": "HANDS-ON",
+            "topics": [
+              "OSINT — Open-Source Intelligence",
+              "Shodan, Censys — search engines for connected devices",
+              "Google dorking — advanced search operators",
+              "Maltego — graph-based OSINT",
+              "WHOIS, archive.org",
+              "Breach databases — Have I Been Pwned",
+              "DNS enumeration",
+              "Sub-domain discovery — Sublist3r, Amass"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Scanning & Enumeration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Nmap — full scan types and NSE scripting engine",
+              "Nessus / OpenVAS — vulnerability scanning",
+              "Service enumeration — SMB, SNMP, LDAP, NFS",
+              "Banner grabbing and version detection"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Exploitation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Metasploit Framework — end-to-end usage",
+              "Manual exploitation techniques",
+              "Buffer overflows — conceptual understanding",
+              "Authentication bypass, RCE (Remote Code Execution)",
+              "Payload generation with msfvenom",
+              "Pivoting through compromised hosts"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "OWASP Web Top 10 (2021) — Attacker's View",
+            "tag": "THEORY",
+            "topics": [
+              "The 10 vulnerability classes every web security professional must master from the attacker's perspective",
+              "A01 Broken Access Control — users access unauthorized resources",
+              "A02 Cryptographic Failures — insecure data encryption and protection",
+              "A03 Injection — SQLi, NoSQLi, OS command, LDAP — malicious commands executed by the application",
+              "A04 Insecure Design — fundamental application security flaws",
+              "A05 Security Misconfiguration — default, unhardened settings",
+              "A06 Vulnerable and Outdated Components — known-exploitable libraries and versions",
+              "A07 Identification and Authentication Failures — user identity not reliably verified",
+              "A08 Software and Data Integrity Failures — code/data tampering without detection",
+              "A09 Security Logging and Monitoring Failures — security events not recorded",
+              "A10 Server-Side Request Forgery (SSRF) — application manipulated to attack other services"
+            ]
+          },
+          {
+            "n": "6.6",
+            "t": "Web Application Pentesting Tools",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Burp Suite — proxy, repeater, intruder, scanner",
+              "OWASP ZAP — the open-source alternative",
+              "Testing methodology for each OWASP Top 10 vulnerability",
+              "Reporting findings with proper severity classification"
+            ]
+          },
+          {
+            "n": "6.7",
+            "t": "Post-Exploitation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Linux and Windows privilege escalation techniques",
+              "Persistence techniques — services, scheduled tasks, registry",
+              "Credential dumping — Mimikatz concepts",
+              "Living-off-the-land (LotL) techniques — using built-in OS tools"
+            ]
+          },
+          {
+            "n": "6.8",
+            "t": "Pentest Report Writing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Professional report structure — Executive Summary, Methodology, Findings",
+              "Risk scoring — CVSS v3.1 framework",
+              "Remediation recommendations",
+              "Stakeholder communication",
+              "The report is what clients pay for — invest in writing skills"
+            ]
+          },
+          {
+            "n": "6.9",
+            "t": "CTF Labs & Continuous Practice",
+            "tag": "HANDS-ON",
+            "topics": [
+              "TryHackMe — guided learning paths",
+              "HackTheBox — challenge labs",
+              "PortSwigger Academy — web security labs",
+              "OSCP-style preparation patterns",
+              "Section Project — complete a full pentest engagement on a vulnerable lab environment with PTES-compliant deliverables"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "SIEM, SOC Operations & Threat Hunting",
+        "d": "The Blue Team's operational layer. The modern SOC is undergoing a fundamental transformation. In 2026, AI handles approximately 40% of L1 alert triage — freeing human analysts to focus on advanced threat hunting, detection engineering, and incident response. Nine lessons covering the complete SOC stack.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "SOC Tier Structure & Modern Operations",
+            "tag": "THEORY",
+            "topics": [
+              "L1 — Alert Triage — initial investigation, ticket creation, escalation",
+              "L2 — Investigation — deep-dive analysis, correlation, containment",
+              "L3 — Threat Hunting — proactive hunting, detection engineering, advanced IR",
+              "SIEM — Security Information and Event Management",
+              "SOAR — Security Orchestration, Automation and Response",
+              "EDR — Endpoint Detection and Response",
+              "TIP — Threat Intelligence Platform",
+              "Ticketing systems — ServiceNow, JIRA"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "SIEM Platforms Covered",
+            "tag": "THEORY",
+            "topics": [
+              "Splunk — architecture, SPL (Search Processing Language), dashboards, correlation rules, Splunk ES",
+              "Microsoft Sentinel — KQL (Kusto Query Language), workbooks, hunting queries, Defender XDR integration",
+              "IBM QRadar — overview and enterprise use cases",
+              "Elastic Security — open-source SIEM",
+              "Chronicle (Google SecOps) — cloud-native scale"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Splunk Deep Dive",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Splunk architecture — indexers, search heads, forwarders",
+              "SPL fundamentals — search, stats, eval, where, lookup",
+              "Common Information Model (CIM)",
+              "Correlation rules in Splunk Enterprise Security",
+              "Building dashboards for SOC operations"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Microsoft Sentinel Deep Dive",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Azure architecture for Sentinel",
+              "KQL fundamentals — queries, joins, aggregations",
+              "Analytics rules — scheduled, NRT (near real-time), Fusion",
+              "Hunting queries library",
+              "Workbooks for executive reporting",
+              "Logic Apps for SOAR playbooks"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "MITRE ATT&CK Framework",
+            "tag": "THEORY",
+            "topics": [
+              "Full ATT&CK matrix — tactics, techniques, sub-techniques",
+              "ATT&CK for Enterprise, Cloud, Mobile, ICS",
+              "Threat group profiling — APT29, APT41, etc.",
+              "ATT&CK Navigator for visualisation",
+              "Mapping detections to techniques — coverage analysis"
+            ]
+          },
+          {
+            "n": "7.6",
+            "t": "Threat Hunting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Hypothesis-driven hunting vs alert-driven response",
+              "The PEAK framework — Prepare, Execute, Act, Knowledge",
+              "IoCs vs IoAs — Indicators of Compromise vs Attack",
+              "Behavioural hunting techniques",
+              "Hands-on — hunt for lateral movement in a real dataset"
+            ]
+          },
+          {
+            "n": "7.7",
+            "t": "SOAR & Automation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Playbook design for incident response automation",
+              "Splunk SOAR (formerly Phantom)",
+              "Microsoft Sentinel Logic Apps",
+              "Cortex XSOAR",
+              "AI-augmented SOAR — the 2026 frontier"
+            ]
+          },
+          {
+            "n": "7.8",
+            "t": "Threat Intelligence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "TI types — strategic, tactical, operational, technical",
+              "MISP, OpenCTI — open-source TI platforms",
+              "Recorded Future, Mandiant — commercial TI",
+              "IOC feeds, STIX/TAXII standards",
+              "Integrating TI into SIEM and SOC operations"
+            ]
+          },
+          {
+            "n": "7.9",
+            "t": "Incident Response Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "NIST IR lifecycle — Prep, Detection, Containment, Eradication, Recovery, Lessons Learned",
+              "SANS PICERL model",
+              "Incident classification and severity",
+              "War room operations and stakeholder communication"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Cloud Security (AWS, Azure, GCP)",
+        "d": "The primary battleground of 2026. Over 70% of Indian enterprises are now on hybrid or full cloud. Cloud security is no longer optional. Seven lessons covering all three major platforms plus containers, Kubernetes, and DevSecOps.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "AWS Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "IAM — users, roles, policies, permission boundaries",
+              "GuardDuty — threat detection",
+              "Security Hub — security posture management",
+              "Macie — data classification and DLP",
+              "KMS — key management",
+              "CloudTrail — API audit logging",
+              "Config — configuration compliance",
+              "VPC Flow Logs — network traffic analysis",
+              "AWS WAF, Shield — application and DDoS protection",
+              "Hands-on — secure a 3-tier AWS application"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Azure Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Azure AD / Entra ID — identity management",
+              "Defender for Cloud — security posture and threat protection",
+              "Microsoft Sentinel — cloud-native SIEM",
+              "Conditional Access policies",
+              "Key Vault — secrets, keys, certificates",
+              "Defender XDR family — Defender for Endpoint, Identity, Office 365",
+              "Hands-on — implement Azure security baseline"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "GCP Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Cloud IAM — fine-grained permissions",
+              "Security Command Centre (SCC)",
+              "Cloud Armor — WAF and DDoS protection",
+              "VPC Service Controls — data exfiltration prevention",
+              "Chronicle Security Operations"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Cloud Security Best Practices",
+            "tag": "THEORY",
+            "topics": [
+              "Shared responsibility model — what each cloud secures vs what you must",
+              "Cloud-native security patterns",
+              "Multi-cloud security considerations",
+              "Cost-aware security — security tools have meaningful cloud bills"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Container & Kubernetes Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Container threat model",
+              "Image scanning — Trivy, Snyk Container, Anchore",
+              "Runtime security — Falco and eBPF-based detection",
+              "Kubernetes RBAC and Pod Security Standards",
+              "Service mesh security — Istio, Linkerd",
+              "Container registry security",
+              "Hands-on — secure a Kubernetes deployment end-to-end"
+            ]
+          },
+          {
+            "n": "8.6",
+            "t": "DevSecOps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Shift-left security — finding bugs in development, not production",
+              "SAST (Static Application Security Testing) — Snyk Code, Checkmarx, SonarQube, Semgrep",
+              "DAST (Dynamic Application Security Testing) — OWASP ZAP, Burp Suite Enterprise",
+              "SCA (Software Composition Analysis) — Snyk Open Source, Dependabot",
+              "IaC scanning — Checkov, tfsec, Terrascan",
+              "Secrets scanning — TruffleHog, Gitleaks",
+              "Hands-on — build a secure CI/CD pipeline with security gates"
+            ]
+          },
+          {
+            "n": "8.7",
+            "t": "Cloud Pentesting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "AWS pentesting — PACU framework",
+              "Azure pentesting — MicroBurst",
+              "GCP pentesting — GCPBucketBrute",
+              "Common cloud misconfigurations",
+              "IAM privilege escalation paths",
+              "Hands-on — a full cloud pentesting lab on AWS"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Application Security & Secure Coding",
+        "d": "Where most breaches originate. Application security is the most consequential discipline in cybersecurity. Eight lessons equipping you with both the attacker's and defender's perspective — covering the full AppSec toolchain from threat modelling through to mobile app reverse engineering.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Secure SDLC & Threat Modelling",
+            "tag": "THEORY",
+            "topics": [
+              "The Secure SDLC — security in every phase",
+              "Threat modelling frameworks — STRIDE, PASTA, DREAD",
+              "Microsoft Threat Modelling Tool",
+              "OWASP Threat Dragon",
+              "Architecture review and design-time security"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "OWASP Web Top 10 — Defender's View",
+            "tag": "THEORY",
+            "topics": [
+              "The same Top 10 from Section 6, but from the defender's perspective — secure coding patterns to prevent each vulnerability",
+              "Defensive patterns for A01 Broken Access Control",
+              "Cryptographic best practices for A02",
+              "Parameterised queries and input validation for A03 Injection",
+              "Secure design patterns for A04",
+              "Hardening checklists for A05 Misconfiguration",
+              "Dependency management for A06",
+              "Authentication best practices for A07",
+              "Code signing and integrity verification for A08",
+              "Comprehensive logging for A09",
+              "Network egress controls for A10 SSRF"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "SAST & DAST in Practice",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SAST tools — SonarQube, Snyk Code, Checkmarx, Semgrep — deep dive",
+              "DAST tools — OWASP ZAP and Burp Suite Pro — automated scanning",
+              "Interactive Application Security Testing (IAST) — combining SAST and DAST"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Software Composition Analysis (SCA)",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Open-source vulnerability management",
+              "Snyk Open Source, Dependabot, OWASP Dependency-Check",
+              "License compliance for OSS components",
+              "Vulnerable dependency remediation strategies"
+            ]
+          },
+          {
+            "n": "9.5",
+            "t": "Container & Infrastructure Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Container image hardening",
+              "IaC security — Terraform, CloudFormation, Pulumi",
+              "Checkov, tfsec, Terrascan for IaC scanning",
+              "Security gates in CI/CD pipelines"
+            ]
+          },
+          {
+            "n": "9.6",
+            "t": "OWASP API Top 10",
+            "tag": "THEORY",
+            "topics": [
+              "API1 Broken Object Level Authorisation",
+              "API2 Broken Authentication",
+              "API3 Broken Object Property Level Authorisation",
+              "API4 Unrestricted Resource Consumption",
+              "API5 Broken Function Level Authorisation",
+              "API6-API10 — additional API-specific vulnerabilities",
+              "GraphQL-specific attacks",
+              "Testing with Postman, Burp Suite, OWASP ZAP, MockSpider"
+            ]
+          },
+          {
+            "n": "9.7",
+            "t": "Secure Coding Patterns",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Input validation strategies — allowlists vs denylists",
+              "Output encoding for context (HTML, JS, SQL, LDAP)",
+              "Parameterised queries — preventing SQL injection",
+              "Secure session management patterns",
+              "CSRF tokens and SameSite cookies",
+              "Content Security Policy (CSP)",
+              "Subresource Integrity (SRI)",
+              "Secure coding patterns in Python, JavaScript/Node.js, Java"
+            ]
+          },
+          {
+            "n": "9.8",
+            "t": "Mobile Application Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "iOS and Android security models",
+              "OWASP Mobile Top 10",
+              "MASVS — Mobile Application Security Verification Standard",
+              "Mobile pentesting tools — MobSF, Frida, Objection",
+              "Reverse engineering mobile apps",
+              "Section Project — complete AppSec review of a target application with SAST + DAST + SCA results, threat model, and remediation recommendations"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Governance, Risk & Compliance + Indian Regulations",
+        "d": "The strategic layer of cybersecurity — where technology meets law, policy, and business risk. Eight lessons with a strong India-specific focus, covering the DPDP Act 2023 now in active 2026 enforcement, plus RBI, SEBI, and CERT-In frameworks governing Indian enterprises.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "ISO 27001 & 27002",
+            "tag": "THEORY",
+            "topics": [
+              "The ISO 27001 ISMS — Information Security Management System",
+              "The 93 controls in Annex A (ISO 27002:2022)",
+              "Risk treatment and Statement of Applicability (SoA)",
+              "Internal audits, management reviews",
+              "The ISO 27001 certification process"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "NIST CSF 2.0",
+            "tag": "THEORY",
+            "topics": [
+              "The 6 functions — Govern, Identify, Protect, Detect, Respond, Recover",
+              "Implementation tiers — Partial → Risk-Informed → Repeatable → Adaptive",
+              "Profiles and maturity assessment",
+              "NIST SP 800-53 — security controls catalog",
+              "NIST SP 800-171 — Controlled Unclassified Information"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Global Compliance Frameworks",
+            "tag": "THEORY",
+            "topics": [
+              "GDPR — data subject rights, lawful basis, DPIAs",
+              "PCI-DSS v4.0 — 12 requirements, scoping, assessment",
+              "HIPAA — privacy rule, security rule, breach notification",
+              "SOX — IT general controls, change management"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "India's DPDP Act 2023 — Now in 2026 Enforcement",
+            "tag": "THEORY",
+            "topics": [
+              "Rules notified November 2025 — staggered enforcement now active",
+              "Key roles — Data Fiduciary, Data Principal, Data Processor",
+              "Lawful processing — consent and legitimate uses",
+              "Cross-border data transfer rules",
+              "The Data Protection Board of India",
+              "Significant Data Fiduciary designation",
+              "Penalties up to ₹250 crore",
+              "The Data Protection Officer role in 2026"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "Implementing DPDP Compliance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data mapping and inventory",
+              "Consent management technology",
+              "Data subject request workflows",
+              "Breach notification procedures",
+              "Building a DPDP-compliant privacy programme"
+            ]
+          },
+          {
+            "n": "10.6",
+            "t": "RBI, SEBI & CERT-In Frameworks",
+            "tag": "THEORY",
+            "topics": [
+              "RBI Cybersecurity Framework for Banks (2016+)",
+              "RBI Master Direction on IT Governance",
+              "SEBI Cyber Resilience and Cyber Security Framework",
+              "CERT-In 6-hour incident reporting mandate",
+              "Sectoral CERT-In directions",
+              "Cyber Crisis Management Plans (CCMP)"
+            ]
+          },
+          {
+            "n": "10.7",
+            "t": "Risk Management",
+            "tag": "THEORY",
+            "topics": [
+              "Qualitative and quantitative risk assessment",
+              "Risk registers and risk treatment plans",
+              "Third-party / supply chain risk management",
+              "Vendor risk assessment programmes"
+            ]
+          },
+          {
+            "n": "10.8",
+            "t": "Business Continuity & Disaster Recovery",
+            "tag": "THEORY",
+            "topics": [
+              "Business Impact Analysis (BIA)",
+              "RPO and RTO objectives",
+              "Immutable backups and ransomware-resilient design",
+              "Tabletop exercises for BCP testing"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "AI Security & Agentic AI Defence",
+        "d": "The highest-leverage specialisation in cybersecurity in 2026 — with structural undersupply of skilled professionals. AI is now embedded in production workflows at every Fortune 500 enterprise — and traditional application security practices are no longer sufficient. This is the section that distinguishes Edify Nuva's programme — no other Indian cybersecurity curriculum covers AI security at this depth. Twelve lessons covering the complete AI security stack.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "OWASP LLM Top 10 (2025) — Overview",
+            "tag": "THEORY",
+            "topics": [
+              "The complete framework for securing applications that use LLMs",
+              "LLM01 Prompt Injection — manipulating LLM output via malicious input",
+              "LLM02 Sensitive Information Disclosure — LLMs leaking training data or context",
+              "LLM03 Supply Chain Vulnerabilities — compromised models, datasets, plugins",
+              "LLM04 Data and Model Poisoning — adversarial training data",
+              "LLM05 Improper Output Handling — XSS, SSRF via LLM responses",
+              "LLM06 Excessive Agency — LLMs given too much autonomy",
+              "LLM07 System Prompt Leakage — extracting system instructions",
+              "LLM08 Vector and Embedding Weaknesses — RAG-specific attacks",
+              "LLM09 Misinformation — hallucinations and accuracy failures",
+              "LLM10 Unbounded Consumption — denial-of-wallet attacks"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "LLM Top 10 Deep Dive (Part 1)",
+            "tag": "AI",
+            "topics": [
+              "LLM01-LLM05 — detailed attack patterns and defences",
+              "Hands-on prompt injection labs",
+              "Sensitive information disclosure scenarios",
+              "Supply chain attack examples",
+              "Data poisoning detection",
+              "Output handling vulnerabilities"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "LLM Top 10 Deep Dive (Part 2)",
+            "tag": "AI",
+            "topics": [
+              "LLM06-LLM10 — detailed attack patterns and defences",
+              "Excessive agency case studies",
+              "System prompt extraction techniques",
+              "Vector database attacks",
+              "Misinformation propagation",
+              "Cost-exhaustion attacks"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "OWASP ASI Top 10 (2026) — Overview",
+            "tag": "THEORY",
+            "topics": [
+              "The brand-new framework for securing autonomous AI agents (released December 2025) — this is the cutting edge of cybersecurity in 2026",
+              "ASI01 Agent Goal Hijack — redirecting agent objectives",
+              "ASI02 Tool Misuse — agents using tools maliciously",
+              "ASI03 Improper Agent Output Handling",
+              "ASI04 Runtime Composition Attacks",
+              "ASI05 Memory Poisoning — corrupting agent memory",
+              "ASI06 Identity Spoofing",
+              "ASI07 Cascading Failures",
+              "ASI08 Inter-Agent Communication Attacks",
+              "ASI09 Privilege Escalation",
+              "ASI10 Emergent Behavior Risks"
+            ]
+          },
+          {
+            "n": "11.5",
+            "t": "ASI Top 10 Deep Dive",
+            "tag": "AI",
+            "topics": [
+              "Detailed attack patterns for each ASI vulnerability",
+              "Defence-in-depth strategies for autonomous agents",
+              "Real-world case studies",
+              "The CAISP (Certified AI Security Professional) credential covers exactly this content"
+            ]
+          },
+          {
+            "n": "11.6",
+            "t": "Prompt Injection — Attack & Defence",
+            "tag": "AI",
+            "topics": [
+              "Direct injection — instruction override, role-playing escapes",
+              "Indirect injection — hidden instructions in documents, RAG content, web pages, multimodal images",
+              "Real-world prompt injection examples",
+              "Input validation strategies",
+              "Output filtering",
+              "Sandboxing LLM-generated content",
+              "Instruction hierarchies",
+              "Dual-LLM patterns — separating untrusted and trusted contexts",
+              "Intent Capsules — emerging defence pattern"
+            ]
+          },
+          {
+            "n": "11.7",
+            "t": "AI Red Teaming with DeepTeam",
+            "tag": "AI",
+            "topics": [
+              "The DeepTeam framework for AI red teaming",
+              "Running OWASP_LLM_Top_10 assessments",
+              "Running OWASP_ASI_2026 assessments",
+              "Adversarial attack generation",
+              "Building a custom AI red team toolkit",
+              "Hands-on — red-team an LLM application end-to-end"
+            ]
+          },
+          {
+            "n": "11.8",
+            "t": "MCP Security",
+            "tag": "AI",
+            "topics": [
+              "The MCP attack surface — server poisoning, tool poisoning, supply chain",
+              "Authentication and authorisation in MCP",
+              "Scope limitation and least-privilege tool access",
+              "Logging and observability for MCP servers",
+              "Active CVEs in 2026 and lessons learned"
+            ]
+          },
+          {
+            "n": "11.9",
+            "t": "Real-World 2026 AI Security Incidents",
+            "tag": "THEORY",
+            "topics": [
+              "Case studies from the past year of AI security failures",
+              "Flowise CVE-2025-59528 (Critical) — JavaScript injection via CustomMCP, RCE in agent deployments",
+              "Claude Code CVE-2025-59536 (8.7) — repository-controlled config files executing shell commands at project open",
+              "Claude Code CVE-2026-21852 (5.3) — secondary config file execution vulnerability in Claude Code",
+              "ClawJacked CVE-2026-28363 (9.9) — malicious websites brute-forcing localhost WebSocket connections to hijack local agent instances",
+              "Grafana AI Companion (High) — indirect prompt injection via Markdown image rendering, enterprise data exfiltration",
+              "Mercor Data Breach (Critical) — AI industry secrets breach, supply chain and model provenance failure"
+            ]
+          },
+          {
+            "n": "11.10",
+            "t": "LLM Defence Patterns in Practice",
+            "tag": "AI",
+            "topics": [
+              "Guardrails — input/output filtering",
+              "Rate limiting for cost protection",
+              "Content moderation APIs",
+              "Allowlisting tool calls",
+              "Audit logging for AI interactions",
+              "Building a defensible LLM application"
+            ]
+          },
+          {
+            "n": "11.11",
+            "t": "AI Governance & Compliance",
+            "tag": "THEORY",
+            "topics": [
+              "EU AI Act — risk categories, obligations, penalties",
+              "NIST AI Risk Management Framework (AI RMF)",
+              "India's emerging AI regulatory framework — Digital India Act, IndiaAI Mission",
+              "AI usage policies for enterprises",
+              "The CAISP (Certified AI Security Professional) credential"
+            ]
+          },
+          {
+            "n": "11.12",
+            "t": "Building an AI Security Programme",
+            "tag": "AI",
+            "topics": [
+              "Where AI security fits in the broader security programme",
+              "The AI-SOC concept — monitoring for prompt injection, anomalous tool use, agent behaviour drift",
+              "Continuous AI red-teaming",
+              "The 2026 production checklist for AI systems",
+              "Section Project — conduct a complete AI security assessment on a target LLM/agent system, with LLM Top 10 + ASI Top 10 coverage, written report, and remediation plan"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Digital Forensics, Incident Response & Final Project",
+        "d": "Where everything comes together. The final cybersecurity section brings together forensics, incident response, purple team operations, and the comprehensive PayKart Fintech enterprise project that demonstrates production cybersecurity competency across every layer of the programme.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Digital Forensics Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "The DFIR 4-step process — Acquire, Authenticate, Analyse, Report",
+              "Chain of custody — legal admissibility",
+              "Order of volatility — what to capture first",
+              "Forensic readiness as an organisational capability"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Disk Forensics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "dd — bit-for-bit disk imaging",
+              "FTK Imager — Windows forensic acquisition",
+              "EnCase — enterprise forensics platform",
+              "NTFS, EXT4, APFS filesystem analysis",
+              "Deleted file recovery patterns",
+              "Autopsy — open-source forensic platform"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Memory Forensics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "LiME (Linux Memory Extractor)",
+              "WinPmem — Windows memory acquisition",
+              "Volatility 3 — the gold standard for memory analysis",
+              "pslist — process listing",
+              "netscan — network connections",
+              "malfind — malware detection",
+              "Reading memory dumps for IoCs"
+            ]
+          },
+          {
+            "n": "12.4",
+            "t": "Network Forensics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "pcap analysis at scale",
+              "Zeek (formerly Bro) — network monitoring framework",
+              "Suricata — IDS/IPS for forensics",
+              "C2 traffic identification patterns",
+              "Reconstructing attack timelines from network data"
+            ]
+          },
+          {
+            "n": "12.5",
+            "t": "Malware Analysis",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Static analysis vs dynamic analysis",
+              "Cuckoo Sandbox — automated malware analysis",
+              "Any.Run — interactive malware analysis",
+              "Joe Sandbox — enterprise sandbox",
+              "YARA rules — pattern-based malware detection",
+              "Building custom YARA rules"
+            ]
+          },
+          {
+            "n": "12.6",
+            "t": "Incident Response in Practice",
+            "tag": "THEORY",
+            "topics": [
+              "NIST IR Preparation — runbooks, tooling, training",
+              "Detection & Analysis — alert triage, scoping",
+              "Containment — short-term isolation, long-term remediation",
+              "Eradication — removing the threat",
+              "Recovery — restoring operations",
+              "Post-Incident — lessons learned",
+              "SANS PICERL model — Preparation, Identification, Containment, Eradication, Recovery, Lessons",
+              "Incident severity classification",
+              "Containment strategies — isolation, blocking, credential reset",
+              "Communication during incidents — internal, customer, regulatory",
+              "CERT-In 6-hour reporting workflow"
+            ]
+          },
+          {
+            "n": "12.7",
+            "t": "Threat Intelligence in IR",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Using TI to enrich incident context",
+              "Mapping IoCs to known threat actor TTPs",
+              "STIX/TAXII for sharing intelligence",
+              "Sharing within ISACs (Information Sharing and Analysis Centers)"
+            ]
+          },
+          {
+            "n": "12.8",
+            "t": "Purple Team Exercises",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Where Red and Blue collaborate — the most effective security maturity model",
+              "Coordinated red + blue team operations",
+              "Atomic Red Team — granular ATT&CK technique testing",
+              "Caldera — automated adversary emulation",
+              "Detection engineering loops — find → detect → tune → repeat"
+            ]
+          },
+          {
+            "n": "12.9",
+            "t": "Career Roadmap & Certification Path 2026",
+            "tag": "THEORY",
+            "topics": [
+              "The full cybersecurity certification ladder mapped to Indian salary bands",
+              "Foundation — CompTIA Security+ (₹3.5–7 LPA)",
+              "Pentesting — CEH / eJPT / PNPT (₹6–12 LPA)",
+              "Elite Pentesting — OSCP, the ethical hacking gold standard (₹15–30 LPA)",
+              "Cloud Security — CCSP / AWS Security / AZ-500 (₹12–28 LPA)",
+              "Management & AI — CISSP / CISM / CISA + CAISP (₹20–40 LPA)"
+            ]
+          },
+          {
+            "n": "12.10",
+            "t": "Final Integration Project — PayKart Fintech",
+            "tag": "HANDS-ON",
+            "topics": [
+              "The project that closes interviews — a fictional Indian fintech \"PayKart\" needs a complete enterprise security programme",
+              "Eight deliverables spanning every module — the portfolio piece that demonstrates production cybersecurity competency",
+              "D1 — Network & endpoint security architecture",
+              "D2 — Pentest report (web application)",
+              "D3 — SIEM detection rules & SOC playbooks",
+              "D4 — Cloud security baseline + DevSecOps pipeline",
+              "D5 — AppSec review with SAST/DAST/SCA results",
+              "D6 — Complete DPDP Act compliance programme",
+              "D7 — AI security red-team report with LLM Top 10 + ASI Top 10",
+              "D8 — IR playbook & tabletop exercise",
+              "This project spans every layer of modern cybersecurity and includes the AI security depth no other graduate in the Indian market is shipping"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "13",
+        "t": "Generative AI & Agentic AI",
+        "d": "Master the frontier — from Large Language Models to autonomous AI agents. Ten modules covering the foundations of GenAI and Agentic AI, the 2026 frontier model landscape, prompt engineering and context engineering, generative content across every modality, no-code AI workflows, the SDLC walk-through with AI agents, enterprise AI agent platforms (ServiceNow, Salesforce Agentforce, enterprise HCM AI), LLM APIs / RAG / vector databases, agentic AI frameworks (LangGraph, Claude Agent SDK, CrewAI), and the Model Context Protocol — culminating in the AI Security Coding Agent project, distinct from the broader PayKart Fintech enterprise project in Section 12.",
+        "modules": [
+          {
+            "n": "13.1",
+            "t": "Foundations of GenAI & Agentic AI",
+            "tag": "AI",
+            "topics": [
+              "From the 70-year arc of AI history to setting up your first workstation — the conceptual bedrock every AI-fluent security professional needs",
+              "Narrow AI — pre-2022 era of task-specific intelligence",
+              "Generative AI — post-2022 era unleashed by ChatGPT",
+              "Agentic AI — Plan/Reason/Act/Learn loops, the post-2024 era",
+              "Two inflection points — 2022 (ChatGPT) and 2024 (Agentic emergence)",
+              "LLM internals, frontier model landscape, agent architecture, AI safety, workstation setup across six lessons"
+            ]
+          },
+          {
+            "n": "13.2",
+            "t": "Mastering the Frontier Models",
+            "tag": "AI",
+            "topics": [
+              "GPT-5.5 — Terminal-Bench 2.0 leader at 82.7%",
+              "Claude Opus 4.7 — SWE-bench Pro leader, lowest hallucination rate",
+              "Gemini 3.1 Pro — 2M+ token context window",
+              "Offensive AI — drafting attack scripts, recon automation",
+              "Defensive AI — alert triage, detection writing, IR playbook generation",
+              "Microsoft Copilot integration — Security Copilot, Defender Copilot"
+            ]
+          },
+          {
+            "n": "13.3",
+            "t": "Prompt Engineering & Context Engineering",
+            "tag": "AI",
+            "topics": [
+              "Eight lessons from zero-shot to context engineering",
+              "Context Engineering — the 2026 frontier discipline",
+              "Domain prompts for security analysts, pentesters, IR responders, AppSec engineers",
+              "30+ security-focused prompt library on GitHub"
+            ]
+          },
+          {
+            "n": "13.4",
+            "t": "Generative Content Across Every Modality",
+            "tag": "AI",
+            "topics": [
+              "AI Image Generation — DALL-E 3, Midjourney v7, Stable Diffusion XL, Flux as the 2026 frontier of open image generation",
+              "Prompt structure for images — subject + style + composition + lighting + medium",
+              "AI Voice & Audio — ElevenLabs voice cloning, Whisper / Deepgram speech-to-text, Suno / Udio music generation",
+              "Ethical considerations — voice cloning consent, watermarking, disclosure obligations (and the deepfake risk to security teams)",
+              "AI Video Generation — Sora 2, Runway Gen-4 for text-to-video, Pika and Kling as alternatives",
+              "AI for security awareness content — copywriting for training, SOC playbook narratives, internal phishing simulations",
+              "Module Capstone — produce a coordinated multi-asset security-awareness package entirely with AI: hero image + headline + body copy + voiceover + short-form video, with prompts and process documented"
+            ]
+          },
+          {
+            "n": "13.5",
+            "t": "No-Code AI Workflows & Building Your First Agents",
+            "tag": "AI",
+            "topics": [
+              "ChatGPT Custom GPTs — name, description, instructions, knowledge files; Actions via OpenAPI for light agentic capabilities",
+              "Claude Projects — long-context document workflows leveraging Opus 4.7's massive context window; persistent project memory",
+              "Microsoft Copilot Studio — enterprise no-code agent platform; topics, triggers, conversation flows; publish to Teams, websites, SharePoint",
+              "Workflow Automation — Make.com (visual scenario builder), n8n (open-source self-hostable), Zapier (broadest integration ecosystem)",
+              "Connect ChatGPT / Claude / Gemini to security tools — SIEM, ticketing, SOAR, messaging — for triage and reporting pipelines",
+              "Other enterprise no-code platforms — IBM watsonx Orchestrate, UiPath AI Agents, Google Vertex AI Agent Builder",
+              "Module Capstone — ship a working Make.com or n8n AI workflow (e.g. auto-triage Sentinel alerts, enrich with TI, post to Slack)"
+            ]
+          },
+          {
+            "n": "13.6",
+            "t": "Real-World SDLC Walk-Through with AI Agents",
+            "tag": "AI",
+            "topics": [
+              "Ten stages of the software development lifecycle, each augmented by purpose-built AI agents — with documented time savings at every stage",
+              "Key productivity statistics — 41% of code AI-generated globally in 2026, 77% of QA teams using AI, 57% of orgs running AI in production",
+              "Developer productivity gains — 26% more weekly tasks, 13% more commits, 38% more successful first compiles",
+              "The AppSec lens on AI-augmented SDLC — where AI agents create new attack surface and where they tighten the defensive posture",
+              "The synthesis — every role becomes more productive, more strategic, more high-leverage; \"where would we plug an AI agent, what would it do, what would it save us\"",
+              "Portfolio Capstone — pick a domain you know, walk through all 10 SDLC stages with AI agents, document the time savings, and ship the analysis as a portfolio piece"
+            ]
+          },
+          {
+            "n": "13.7",
+            "t": "Enterprise AI Agent Platforms Showcase",
+            "tag": "AI",
+            "topics": [
+              "ServiceNow AI Agent Studio — the workflow operating system; Now Assist, AI Agent Orchestrator, Workflow Data Fabric, 450+ integrations; the dominant platform for internal enterprise workflow automation including security operations",
+              "Salesforce Agentforce — the customer operating system; Atlas Reasoning Engine; pre-built templates including Service Agent, Sales Development Rep, Personal Shopper; documented ROI of 213%",
+              "enterprise HCM AI — the people & finance operating system; Microsoft Entra Agent ID for enterprise identity; the AI layer across the full HR and finance stack",
+              "Microsoft Copilot Studio — enterprise no-code agent building across Microsoft 365",
+              "IBM watsonx Orchestrate — enterprise governance, explainability, regulated-industry compliance",
+              "Google Vertex AI Agent Builder — no-code agent construction on GCP with Gemini at the core",
+              "Why this matters for security — fluency across this enterprise platform landscape is what separates a candidate who uses AI from one who can architect AI-powered enterprise systems and assess their security posture"
+            ]
+          },
+          {
+            "n": "13.8",
+            "t": "LLM APIs, RAG & Vector Databases",
+            "tag": "AI",
+            "topics": [
+              "OpenAI, Anthropic, Google GenAI, DeepSeek Python SDKs",
+              "Function calling and structured outputs",
+              "Embeddings & Vector Databases — ChromaDB, Pinecone, Qdrant, pgvector",
+              "HNSW, IVF indexing strategies",
+              "RAG pipeline for security — the canonical flow over CVE databases, threat intelligence feeds, runbooks, MITRE ATT&CK",
+              "Hybrid search for security technical documentation",
+              "Re-ranking with cross-encoders",
+              "Agentic RAG — self-improving retrieval over security knowledge",
+              "Project — Internal Security Docs RAG App: RAG over CVE databases, MITRE ATT&CK, your IR playbooks, and prior incident reports"
+            ]
+          },
+          {
+            "n": "13.9",
+            "t": "Agentic AI Frameworks",
+            "tag": "AI",
+            "topics": [
+              "LangGraph 1.0 — the production default",
+              "Claude Agent SDK — deepest MCP integration",
+              "CrewAI — role-based multi-agent crews",
+              "Pydantic AI — type-safe Python",
+              "ReAct — investigate a security alert, then propose containment",
+              "Plan-and-Execute — generate a multi-step IR plan",
+              "Reflection loops — agent reviews its own detection rules before deploying",
+              "Multi-agent collaboration — Triage agent, Hunting agent, IR agent, Reporting agent",
+              "Human-in-the-loop checkpoints — humans approve every production-impacting action"
+            ]
+          },
+          {
+            "n": "13.10",
+            "t": "Model Context Protocol (MCP) & A2A",
+            "tag": "AI",
+            "topics": [
+              "MCP — open standard for connecting agents to tools, data, systems",
+              "200+ servers, 97M+ monthly SDK downloads",
+              "MCP attack surface (cross-reference Section 11) — server poisoning, tool poisoning, supply chain",
+              "Authentication and authorisation in MCP",
+              "Least-privilege tool access",
+              "Build an MCP server exposing SIEM platforms (Splunk, Sentinel) for agent-driven alert triage",
+              "Build an MCP server exposing threat intelligence feeds",
+              "Build an MCP server exposing vulnerability databases (NVD, MITRE)",
+              "Connect LangGraph agents to multiple MCP servers",
+              "AI SECURITY CODING AGENT CAPSTONE — multi-agent AI Security Coding Agent using LangGraph + Claude Agent SDK with MCP servers exposing SIEM platforms, threat intelligence feeds, vulnerability databases, and your IR playbook library",
+              "The agent performs autonomous alert triage, generates detection rules from threat intelligence, drafts IR runbooks for novel attack patterns, and assists analysts with vulnerability research — with human approval gates for every production-touching action",
+              "Frontend with Streamlit, backend with FastAPI, observability via LangSmith — built with the OWASP LLM Top 10 + ASI Top 10 defences from Section 11 applied throughout — the named project for the entire Cyber Security & AI Agents programme, distinct from the PayKart Fintech enterprise project in Section 12"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ security & AI tools,",
+    "h2b": "one production project",
+    "items": [
+      "Splunk",
+      "Sentinel",
+      "Elastic",
+      "CrowdStrike",
+      "SentinelOne",
+      "Suricata",
+      "Zeek",
+      "Snort",
+      "Wireshark",
+      "Nmap",
+      "Burp Suite",
+      "Metasploit",
+      "OWASP ZAP",
+      "Kali",
+      "Nessus",
+      "MITRE ATT&CK",
+      "MITRE ATLAS",
+      "AWS Security Hub",
+      "GuardDuty",
+      "Azure Defender",
+      "Wiz",
+      "CrowdSec",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Cursor AI",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "GitHub"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Agentic SOC + MCP security + MITRE ATLAS threat model",
+        "d": "Stand up a production-grade Security Operations Centre — SIEM correlation, agentic triage on LangGraph, MCP-served tools for analysts, and an adversarial-ML threat model mapped to MITRE ATLAS.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live SIEM stack",
+            "d": "Splunk or Microsoft Sentinel ingesting endpoint, network, and cloud telemetry; tuned correlation rules mapped to MITRE ATT&CK techniques."
+          },
+          {
+            "n": "02",
+            "t": "Agentic SOC playbooks",
+            "d": "LangGraph agents for triage, enrichment, and containment; SOAR runbooks; MCP-served tools for analysts in Claude / Cursor."
+          },
+          {
+            "n": "03",
+            "t": "MCP security & LLM red-team",
+            "d": "auth + scope policies on every MCP tool, prompt-injection / jailbreak tests with Garak, output guardrails on the LLM layer."
+          },
+          {
+            "n": "04",
+            "t": "MITRE ATLAS threat model",
+            "d": "adversarial ML risk assessment against your AI Agent Studio deployment, with a public verification dashboard recruiters can read in 60 seconds."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~85% triage automation"
+          },
+          {
+            "k": "MTTR",
+            "v": "<15 min"
+          },
+          {
+            "k": "Reviewer",
+            "v": "SOC leadership panel"
+          }
+        ],
+        "chips": [
+          "SIEM",
+          "LangGraph",
+          "MCP",
+          "MITRE ATT&CK",
+          "MITRE ATLAS"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Cloud security + IaC scanning",
+        "d": "Stand up multi-cloud detection with AWS Security Hub + GuardDuty + Wiz, scan Terraform with Checkov + tfsec, and auto-create incidents with AI-drafted impact summaries.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "AWS",
+          "Wiz",
+          "Terraform",
+          "GuardDuty"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Adversarial LLM red-team lab",
+        "d": "Build a Garak/Pyrit-driven test harness against a live LLM agent — prompt injection, jailbreaks, data exfiltration, supply-chain attacks — feeding findings back into the SOC's correlation rules.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Garak",
+          "Pyrit",
+          "MITRE ATLAS",
+          "LLM Red-team"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI security workspace in a controlled project environment.",
+        "d": "Pick a real partner SOC. Deploy an agentic detection-and-response stack — SIEM correlation, LangGraph triage, MCP-served tools, MITRE ATLAS threat model — into a partner team that's running it for real production traffic.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Cyber Security Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an agentic SOC stack — SIEM correlation, LangGraph triage, MCP-served tools, and a MITRE ATLAS threat model — evaluated against the CompTIA Security+, AWS Security Specialty, and OSCP credential rubrics.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the security engineering community and mapped to CompTIA Security+ and AWS Security Specialty credentials — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your shipped project — agentic SOC stack with SIEM, LangGraph triage, MCP tools, MITRE ATLAS model — with a link to the live partner-org deployment. Proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: SIEM correlation, LangGraph triage playbooks, MCP security, MITRE ATLAS threat models, LLM red-team & cloud detection. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "draft": true,
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "SOC Analyst (L1/L2)",
+        "d": "Monitor, triage and escalate alerts in Splunk and Sentinel."
+      },
+      {
+        "t": "Penetration Tester",
+        "d": "Run PTES-based tests and write remediation reports."
+      },
+      {
+        "t": "Cloud Security Engineer",
+        "d": "Secure AWS, Azure and GCP baselines and pipelines."
+      },
+      {
+        "t": "Application Security Engineer",
+        "d": "Find and fix OWASP issues across the SDLC."
+      },
+      {
+        "t": "DevSecOps Engineer",
+        "d": "Build SAST, DAST, SCA and IaC gates into CI/CD."
+      },
+      {
+        "t": "Threat Hunter",
+        "d": "Hunt across endpoint, network and cloud telemetry."
+      },
+      {
+        "t": "Incident Responder",
+        "d": "Contain, investigate and recover from security incidents."
+      },
+      {
+        "t": "GRC Analyst",
+        "d": "Map controls to ISO 27001, SOC 2 and DPDP."
+      },
+      {
+        "t": "AI Security Engineer",
+        "d": "Red-team LLMs and secure MCP tools and agents."
+      },
+      {
+        "t": "Digital Forensics Analyst",
+        "d": "Collect and analyse evidence from compromised systems."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "a Red + Blue team portfolio with PTES reports, SIEM detections mapped to MITRE ATT&CK, cloud and DevSecOps baselines, and an AI security red-team report."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly",
+    "sub": "Straight answers on prerequisites, the security stack, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS or networking background?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — engineering, BCom, BBA, ITSM staff, and self-taught defenders. The opening modules cover the TCP/IP fundamentals, OS internals, and SIEM operations from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Will I actually run a real SOC, or only do tutorials?",
+        "a": "You actually run it. Every learner stands up a live SIEM stack (Splunk or Microsoft Sentinel) ingesting endpoint, network, and cloud telemetry, builds LangGraph triage playbooks, deploys an MCP-served toolset for analysts, and runs LLM red-team tests with Garak/Pyrit. The project runs on a partner SOC — not a tutorial."
+      },
+      {
+        "q": "Which tools, frameworks, and AI models will I use?",
+        "a": "SIEM & EDR: Splunk, Microsoft Sentinel, Elastic, CrowdStrike, SentinelOne. Network & offense: Wireshark, Nmap, Burp Suite, Metasploit, OWASP ZAP, Kali, Nessus, Suricata, Zeek, Snort. Cloud security: AWS Security Hub, GuardDuty, Azure Defender, Wiz, CrowdSec. AI & agentic: OpenAI, LangChain, LangGraph, MCP. Frameworks: MITRE ATT&CK, MITRE ATLAS."
+      },
+      {
+        "q": "Will I prep for AIPMM SOC Analyst and Pragmatic Principal Security Engineer certs?",
+        "a": "Yes. The curriculum is mapped to the AIPMM SOC Analyst track and the Pragmatic Principal Security Engineer credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire security engineers?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project — agentic SOC stack, LangGraph triage, MITRE ATLAS threat model — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Attackers now use AI too.",
+    "h2b": "Defenders who understand it get hired.",
+    "stats": [
+      {
+        "n": "102",
+        "d": "Modules across 13 sections, from networking to AI red-teaming."
+      },
+      {
+        "n": "32+",
+        "d": "Security and AI tools you use hands-on."
+      },
+      {
+        "n": "4",
+        "d": "Production projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Cyber Security Engineers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹5–10 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹12–25 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹25–45 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$85K–115K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$115K–160K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$160K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "SOC Analyst (L1/L2)",
+      "Penetration Tester",
+      "Cloud Security Engineer",
+      "Application Security Engineer",
+      "DevSecOps Engineer",
+      "Threat Hunter"
+    ]
+  }
+}

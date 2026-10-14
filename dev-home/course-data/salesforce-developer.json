@@ -1,0 +1,1102 @@
+{
+  "slug": "salesforce-developer",
+  "name": "Salesforce Dev (Apex & LWC)",
+  "brochureProgram": "Salesforce Dev (Apex & LWC)",
+  "hero": {
+    "eyebrow": "Apex · LWC · Integrations · Agentforce actions",
+    "titlePre": "Become a",
+    "titleA": "Salesforce Apex & LWC",
+    "titleB": "Developer.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "A code-first program: Apex, SOQL, Lightning Web Components and integrations, then custom Agentforce actions shipped with tests and CI/CD.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Platform Foundations",
+        "m": "Data model · security · Flow · admin essentials for developers",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Apex Development",
+        "m": "Triggers · classes · SOQL · async · testing",
+        "hot": ""
+      },
+      {
+        "t": "Lightning Web Components",
+        "m": "JavaScript · LWC · LDS · Jest · Lightning Design System",
+        "hot": ""
+      },
+      {
+        "t": "Integrations & APIs",
+        "m": "REST · GraphQL · Platform Events · MuleSoft · Named Credentials",
+        "hot": ""
+      },
+      {
+        "t": "Agentforce & Headless 360",
+        "m": "Custom actions · Agent Script · MCP tools · Data 360 grounding",
+        "hot": "New '26"
+      },
+      {
+        "t": "AI-Assisted Dev & DevOps",
+        "m": "Claude Code plugin · Agentforce Vibes · Slack Code · DevOps Center",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our Salesforce & Agentforce alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Salesforce Dev (Apex & LWC) program?",
+    "lead": "A Salesforce developer designs, builds and ships applications, integrations and AI-powered actions on the Salesforce platform.",
+    "body": "Most development courses end at triggers and components. This program ends only when your code powers Agentforce agents — custom actions, prompt-grounded services and MCP tools exposed through Headless 360 — delivered through Git with tests, code review and guardrails.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DESIGN",
+        "items": [
+          "Data model & sharing design",
+          "Trigger & service-layer architecture",
+          "API contracts & integration patterns",
+          "Agent action & MCP tool specs"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD",
+        "items": [
+          "Apex classes, triggers & async jobs",
+          "Lightning Web Components & LDS",
+          "REST, GraphQL, Platform Events & callouts",
+          "Invocable actions, Agent Script & MCP tools"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SHIP",
+        "items": [
+          "Apex & Jest tests, code review",
+          "Salesforce DX, Git & DevOps Center CI/CD",
+          "Agentforce Testing Center & guardrails",
+          "Monitoring, adoption & value"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Salesforce Dev (Apex & LWC) Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Platform Foundations for Developers",
+        "d": "Enough admin to build well — the data model, security model and declarative tools every developer must respect, plus the 2026 stack.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "The 2026 Salesforce Stack — Data 360, Customer 360, Agentforce, AIforce",
+            "tag": "NEW '26",
+            "topics": [
+              "The four layers and where code runs in each",
+              "Headless 360 — APIs, MCP tools and CLI as a first-class surface",
+              "AIforce: Claudeforce, Slackforce, Coworker and what developers build underneath",
+              "Developer career pathways and certifications"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "Developer Environment Setup",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Developer Edition org, scratch orgs and sandboxes",
+              "Salesforce CLI, VS Code and Salesforce Extensions",
+              "Code Builder and the Salesforce Development plugin for Claude Code (overview)",
+              "Git basics and repository structure"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Data Model, Objects & Relationships",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Standard and custom objects, fields and record types",
+              "Lookup, master-detail, junction and external objects",
+              "Schema Builder and data model documentation",
+              "Designing for SOQL and sharing performance"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Security Model for Developers",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Profiles, permission sets and permission set groups",
+              "OWD, role hierarchy, sharing rules and Apex managed sharing",
+              "Field-level security, with sharing / without sharing / inherited sharing",
+              "Security review basics and CRUD/FLS enforcement"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Declarative Tools — Flow, Validation & Formulas",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Record-triggered and screen flows",
+              "Approval processes and Flow Orchestration",
+              "Validation rules and formula fields",
+              "Choosing declarative vs code"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Apex Fundamentals",
+        "d": "The language, runtime and limits — written the way the platform expects.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Apex Language & Runtime",
+            "tag": "THEORY",
+            "topics": [
+              "Apex syntax, data types, variables and operators",
+              "Classes, interfaces, enums and access modifiers",
+              "Multi-tenant execution and governor limits",
+              "Order of execution"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Collections & Control Flow",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Lists, Sets and Maps and their idioms",
+              "Loops, conditionals and exception handling",
+              "Custom exceptions and error handling patterns",
+              "Bulk-safe collection processing"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "SOQL & SOSL",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SELECT, WHERE, ORDER BY, LIMIT, aggregate functions",
+              "Relationship queries — parent-to-child and child-to-parent",
+              "Dynamic SOQL and binding variables",
+              "SOSL and search patterns"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "DML & Database Operations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "insert, update, upsert, delete, undelete, merge",
+              "Database methods and partial success",
+              "Transaction control, savepoints and rollback",
+              "Bulk DML and limits"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "Object-Oriented Apex & Design Patterns",
+            "tag": "THEORY",
+            "topics": [
+              "Inheritance, interfaces, abstract and virtual classes",
+              "Service, selector and domain layers",
+              "Singleton, factory and strategy patterns in Apex",
+              "Writing reusable, testable code"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Advanced Apex",
+        "d": "Triggers, asynchronous processing and the patterns that keep enterprise orgs healthy.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Apex Triggers & Trigger Frameworks",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Trigger events, context variables and recursion control",
+              "One trigger per object and handler classes",
+              "Trigger frameworks — fflib and lightweight alternatives",
+              "Bypass and feature switches"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Asynchronous Apex",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Future methods and their limits",
+              "Queueable Apex and chaining",
+              "Batch Apex and stateful processing",
+              "Schedulable Apex and monitoring jobs"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Platform Events & Change Data Capture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Publishing and subscribing to platform events",
+              "Change Data Capture and event-driven design",
+              "Event replay and error handling",
+              "Pub/Sub API overview"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Custom Metadata, Custom Settings & Configuration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Custom metadata types vs custom settings",
+              "Configuration-driven Apex",
+              "Feature flags and environment differences",
+              "Packaging configuration"
+            ]
+          },
+          {
+            "n": "3.5",
+            "t": "Performance, Limits & Debugging",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Debug logs, checkpoints and Apex Replay Debugger",
+              "Query plans and selective SOQL",
+              "Heap, CPU and SOQL limit management",
+              "Large data volume patterns"
+            ]
+          },
+          {
+            "n": "3.6",
+            "t": "Invocable Apex & Agent Actions",
+            "tag": "AI",
+            "topics": [
+              "@InvocableMethod and @InvocableVariable design",
+              "Exposing Apex to Flow and Agentforce agents",
+              "Input/output contracts an agent can reason over",
+              "Guardrails: confirmation, idempotency and logging"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "JavaScript & Lightning Web Components",
+        "d": "Modern front-end development on the platform, from ES6+ to enterprise-grade components.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Modern JavaScript for LWC",
+            "tag": "THEORY",
+            "topics": [
+              "ES6+ — let/const, arrow functions, destructuring, modules",
+              "Promises, async/await and the event loop",
+              "Classes, getters and decorators",
+              "Debugging in browser DevTools"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "LWC Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Component structure — HTML, JS, CSS, meta XML",
+              "Lifecycle hooks and reactivity",
+              "@api, @track and getters",
+              "Composition, slots and conditional rendering"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Lightning Design System & Base Components",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SLDS utilities and styling hooks",
+              "Base components — lightning-datatable, record forms, inputs",
+              "Accessibility and responsive layouts",
+              "Custom styling and CSS boundaries"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Working with Data — LDS & Apex Wiring",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Lightning Data Service and record forms",
+              "@wire with adapters and Apex methods",
+              "Imperative Apex calls and error handling",
+              "Caching, refreshApex and getRecordNotifyChange"
+            ]
+          },
+          {
+            "n": "4.5",
+            "t": "Component Communication & Navigation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Custom events and parent-child communication",
+              "Lightning Message Service",
+              "NavigationMixin and page references",
+              "Quick actions, utility bar and Experience Cloud usage"
+            ]
+          },
+          {
+            "n": "4.6",
+            "t": "Advanced LWC & Jest Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Dynamic components and third-party libraries",
+              "LWC in Flow screens and Agentforce surfaces",
+              "Jest unit tests, mocks and wire adapters",
+              "Performance and lazy loading"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Integrations & APIs",
+        "d": "Connect Salesforce to everything, and expose it safely to agents and external systems.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Integration Patterns & Salesforce APIs",
+            "tag": "THEORY",
+            "topics": [
+              "Request-reply, fire-and-forget, batch, remote call-in",
+              "REST, SOAP, Bulk 2.0, Streaming, Pub/Sub, GraphQL and Composite APIs",
+              "API limits and choosing the right API",
+              "Authentication with OAuth 2.0 flows"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Apex Callouts & Named Credentials",
+            "tag": "HANDS-ON",
+            "topics": [
+              "HTTP callouts, JSON parsing and wrapper classes",
+              "Named and external credentials",
+              "Callout limits, timeouts and retries",
+              "Mocking callouts in tests"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Building Apex REST & GraphQL Services",
+            "tag": "HANDS-ON",
+            "topics": [
+              "@RestResource and custom Apex REST endpoints",
+              "Connected apps and API security",
+              "GraphQL API for LWC and external clients",
+              "Versioning and documentation"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "MuleSoft, External Services & Data 360",
+            "tag": "NEW '26",
+            "topics": [
+              "MuleSoft Anypoint and Composer overview",
+              "External Services from OpenAPI specs",
+              "Data 360 Zero Copy and ingestion APIs",
+              "Informatica and Agent Fabric — where developers hand off"
+            ]
+          },
+          {
+            "n": "5.5",
+            "t": "Headless 360 — Exposing Salesforce as MCP Tools",
+            "tag": "NEW '26",
+            "topics": [
+              "Headless Toolkit — APIs, MCP servers and CLI",
+              "Designing governed MCP tools for external agents (Claude, Gemini, Copilot)",
+              "Permissions inheritance and Zero Data Retention",
+              "Testing tools from Claude and Slack"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Agentforce Development",
+        "d": "Extend the digital workforce with code: actions, prompts, grounding and the Trust Layer.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Agentforce Architecture for Developers",
+            "tag": "NEW '26",
+            "topics": [
+              "Atlas Reasoning Engine, Koa and model choice",
+              "Agent Builder — topics, instructions, actions",
+              "Job-ready agents: Piper, Hunter, Casey, Paige, Fin",
+              "Employee vs customer-facing agents and licensing"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Custom Agent Actions — Flow, Apex & API",
+            "tag": "AI",
+            "topics": [
+              "Flow actions vs invocable Apex vs external API actions",
+              "Action instructions, inputs and outputs",
+              "Multi-step actions and orchestration",
+              "Error handling and human handoff"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Agent Script & Advanced Agent Logic",
+            "tag": "NEW '26",
+            "topics": [
+              "Agent Script for deterministic agent behaviour",
+              "Combining scripted and reasoning steps",
+              "Versioning and testing scripted agents",
+              "When to script vs when to instruct"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Prompt Builder & Prompt-Grounded Services",
+            "tag": "AI",
+            "topics": [
+              "Prompt templates and merge fields",
+              "Grounding with Apex, Flow and Data 360 retrievers",
+              "Invoking prompt templates from Apex and LWC",
+              "Prompt evaluation and versioning"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Data 360 Grounding & Retrievers",
+            "tag": "AI",
+            "topics": [
+              "Search indexes, retrievers and the Agentforce Data Library",
+              "Grounding agents in unified profiles",
+              "Vector search and knowledge grounding",
+              "Measuring answer quality"
+            ]
+          },
+          {
+            "n": "6.6",
+            "t": "Trust Layer, Guardrails & Testing Center",
+            "tag": "AI",
+            "topics": [
+              "Einstein Trust Layer — masking, toxicity, audit",
+              "Salesforce Guardian and Zero Data Retention in code paths",
+              "Agentforce Testing Center and batch evaluations",
+              "Agent Fabric and governance evidence"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "AI-Assisted Development",
+        "d": "Use the new AI tooling without giving up engineering discipline.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Salesforce Development Plugin for Claude Code",
+            "tag": "NEW '26",
+            "topics": [
+              "Installing the plugin and its 40+ skills",
+              "Generating Apex, LWC and tests with review",
+              "Repository conventions and prompt hygiene",
+              "What to always review by hand"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Agentforce Vibes & Slack Code",
+            "tag": "NEW '26",
+            "topics": [
+              "Agentforce Vibes for natural-language building",
+              "Slack Code — multiplayer coding sessions with an agent",
+              "From prototype to hardened code",
+              "Team workflows and code ownership"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "AI-Assisted Testing & Documentation",
+            "tag": "AI",
+            "topics": [
+              "Generating Apex and Jest tests",
+              "Reviewing AI-written tests for real coverage",
+              "Documentation and release notes with AI",
+              "Security review of generated code"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Engineering Standards in the AI Era",
+            "tag": "THEORY",
+            "topics": [
+              "Code review checklists for generated code",
+              "Secure coding — CRUD/FLS, injection, secrets",
+              "Licensing and IP considerations",
+              "Measuring productivity and quality"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Testing & Quality",
+        "d": "Tests that prove behaviour — for Apex, components, integrations and agents.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Apex Testing Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Test classes, @isTest and test data factories",
+              "Assertions, Test.startTest and limits",
+              "Coverage vs meaningful tests",
+              "Test data and @TestSetup"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Advanced Apex Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Mocking callouts and interfaces",
+              "Testing async Apex and platform events",
+              "Testing sharing and permissions",
+              "Negative and bulk tests"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "LWC & UI Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Jest for LWC — mocks, wire adapters, DOM assertions",
+              "UTAM and end-to-end testing basics",
+              "Accessibility testing",
+              "Playwright / Provar overview"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Agent & Integration Testing",
+            "tag": "AI",
+            "topics": [
+              "Agentforce Testing Center scenarios",
+              "Contract testing for APIs and MCP tools",
+              "Load and performance testing considerations",
+              "Regression suites in CI"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "DevOps & Release Management",
+        "d": "Deliver through Git with pipelines, quality gates and safe promotion.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Salesforce DX & Source-Driven Development",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Project structure, metadata and source format",
+              "Scratch orgs and org shapes",
+              "Retrieve, deploy and conflict resolution",
+              "Unlocked and managed packages overview"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Git & Branching Strategies",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Git fundamentals, branching and pull requests",
+              "Trunk-based vs Gitflow for Salesforce",
+              "Code review workflows",
+              "Handling metadata merge conflicts"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "DevOps Center & CI/CD Pipelines",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DevOps Center — projects, work items, pipelines",
+              "GitHub Actions for validation and deployment",
+              "Quality gates — tests, PMD, security scans",
+              "Deploying agents, prompts and Flows across environments"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Release, Monitoring & Operations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Release readiness and rollback plans",
+              "Event Monitoring, logs and error alerting",
+              "Agentforce Command Center for agent operations",
+              "Hypercare and continuous improvement"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Capstone, Certifications & Career",
+        "d": "Ship one production-grade project and prepare for certification and interviews.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Capstone — Agent-Ready Salesforce Application",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Custom app with Apex service layer and LWC workspace",
+              "REST integration and platform events",
+              "Agentforce agent with custom actions grounded in Data 360",
+              "MCP tool exposed via Headless 360 and tested from Claude; delivered via Git and DevOps Center"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Platform Developer I and II",
+              "JavaScript Developer I",
+              "Agentforce Specialist and AI Associate",
+              "Exam strategy and practice"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub portfolio with unlocked packages and a working org link",
+              "Resume rewrite around shipped outcomes",
+              "Developer interview coding exercises and system design",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "25+ Salesforce & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Salesforce",
+      "Sales Cloud",
+      "Service Cloud",
+      "Marketing Cloud",
+      "Data Cloud",
+      "Experience Cloud",
+      "Agentforce",
+      "Atlas Reasoning",
+      "Einstein",
+      "Flow Builder",
+      "Apex",
+      "LWC",
+      "SOQL / SOSL",
+      "OmniStudio",
+      "Salesforce CPQ",
+      "Visualforce",
+      "MuleSoft",
+      "Tableau",
+      "Heroku",
+      "Salesforce CLI",
+      "Workbench",
+      "Trailhead",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Git",
+      "GitHub",
+      "AWS",
+      "Slack",
+      "DevOps Center",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Service Cloud agent on Agentforce",
+        "d": "Build an end-to-end Service Cloud workspace — Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarises cases, drafts replies, and closes tier-1 tickets without a human in the loop.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live Service Cloud org",
+            "d": " with Case, Account, and Contact workflows wired through Flow Builder and entitlements."
+          },
+          {
+            "n": "02",
+            "t": "Omni-Channel intake",
+            "d": " from web, email, WhatsApp, and Slack — routed to the right queue with skills-based assignment."
+          },
+          {
+            "n": "03",
+            "t": "Agentforce agent",
+            "d": " grounded on Data Cloud knowledge that summarises cases, drafts customer replies, and auto-fills work notes."
+          },
+          {
+            "n": "04",
+            "t": "Atlas Reasoning agent",
+            "d": " that closes recurring tier-1 cases — password resets, return RMAs, status questions — with zero human touch."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~58% case deflection"
+          },
+          {
+            "k": "Avg. resolution",
+            "v": "−45%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Summit Partner panel"
+          }
+        ],
+        "chips": [
+          "Service Cloud",
+          "Agentforce",
+          "Data Cloud",
+          "Atlas Reasoning",
+          "Flow Builder"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Sales Cloud + Einstein revenue copilot",
+        "d": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Sales Cloud",
+          "Einstein",
+          "Agentforce",
+          "CPQ"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Data Cloud unification stream",
+        "d": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data Cloud",
+          "MuleSoft",
+          "Marketing Cloud",
+          "Atlas Reasoning"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI Salesforce agent in a controlled project environment.",
+        "d": "Pick a real partner workflow. Deploy a production agent into a Salesforce org — Agentforce + Atlas Reasoning + Data Cloud — that handles cases, drafts updates, and accelerates service & sales resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Salesforce Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent‑Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the Salesforce Summit / Crest Partner ecosystem and mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Salesforce Developer",
+        "d": "Build Apex, LWC and automation on the platform."
+      },
+      {
+        "t": "Agentforce Developer",
+        "d": "Ship custom agent actions, Agent Script and prompt-grounded services."
+      },
+      {
+        "t": "Salesforce Integration Developer",
+        "d": "Design REST, GraphQL, Platform Event and MuleSoft integrations that fail safely."
+      },
+      {
+        "t": "Lightning / Front-End Developer",
+        "d": "Build LWC workspaces and Experience Cloud components."
+      },
+      {
+        "t": "Headless 360 / MCP Tool Developer",
+        "d": "Expose governed Salesforce actions to external AI agents."
+      },
+      {
+        "t": "Salesforce Senior / Lead Developer",
+        "d": "Own delivery standards, code review and architecture."
+      },
+      {
+        "t": "Salesforce DevOps Engineer",
+        "d": "Run Git-driven CI/CD, DevOps Center and quality gates."
+      },
+      {
+        "t": "AI-Assisted Delivery Engineer",
+        "d": "Work with Claude Code, Agentforce Vibes and Slack Code inside engineering standards."
+      },
+      {
+        "t": "Platform Developer I / II Certified Developer",
+        "d": "Deliver certified custom applications across the enterprise."
+      },
+      {
+        "t": "Salesforce Technical Architect (career path)",
+        "d": "Grow toward technical and solution architecture roles."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take a requirement from design to shipped outcome — model the data, secure it, build and integrate, expose it to agents, test normal and unsafe paths, deliver through Git, and keep AI behaviour inside guardrails."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior CRM/Sales experience?",
+        "a": "No on both counts. About 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero Salesforce or CRM exposure is assumed. The opening modules cover the platform data model, Setup, and declarative tooling from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real Salesforce dev org to build on?",
+        "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
+        "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
+        "a": "You actually build. The Agentforce track is hands-on — you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a real dev org. Nothing in the agent track is theory-only."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Agentforce runs on Apex and APIs.",
+    "h2b": "Developers who extend it get hired.",
+    "stats": [
+      {
+        "n": "48",
+        "d": "Modules across 10 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Salesforce Developers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹5–10 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹12–25 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹25–42 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$95K–125K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$125K–160K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$160K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Salesforce Developer",
+      "Agentforce Developer",
+      "Salesforce Integration Developer",
+      "Lightning / Front-End Developer",
+      "Headless 360 / MCP Tool Developer",
+      "Salesforce Senior / Lead Developer"
+    ]
+  }
+}

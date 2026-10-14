@@ -1,0 +1,1203 @@
+{
+  "slug": "ai-data-engineering",
+  "name": "Data Engineering & AI",
+  "brochureProgram": "Data Engineering & AI",
+  "hero": {
+    "eyebrow": "Spark · Kafka · Lakehouse · dbt · Fabric",
+    "titlePre": "Become a",
+    "titleA": "Data & AI",
+    "titleB": "Engineer.",
+    "summaryText": "A code-first program: SQL, Python, Spark and cloud foundations, then streaming, lakehouses, dbt, Airflow and Fabric for AI-ready data platforms.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "SQL, Python & Cloud Foundations",
+        "m": "PostgreSQL · Python · Linux · Git · AWS & Azure",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Batch Processing & Lakehouse",
+        "m": "Spark · Databricks · Delta Lake · Apache Iceberg · Trino",
+        "hot": ""
+      },
+      {
+        "t": "Streaming & Real-Time",
+        "m": "Kafka · Flink · Spark Structured Streaming · CDC",
+        "hot": ""
+      },
+      {
+        "t": "Modelling, dbt, Orchestration & Fabric",
+        "m": "Dimensional modelling · dbt · Airflow · Dagster · Microsoft Fabric",
+        "hot": ""
+      },
+      {
+        "t": "Data for AI & AI-Assisted Engineering",
+        "m": "Vector & feature stores · RAG pipelines · MCP · Claude Code · Cursor",
+        "hot": "New '26"
+      },
+      {
+        "t": "Quality, Governance, DataOps & Career",
+        "m": "Data contracts · lineage · CI/CD · FinOps · capstone · career support",
+        "hot": "Career support"
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our Data Engineering alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Data Engineering & AI program?",
+    "lead": "A data engineer builds the platforms that move, store, model and govern data — and now the vector stores, feature pipelines and MCP-connected data services that agents and ML run on.",
+    "body": "Most data engineering courses end at a batch job. This program ends only when you have shipped a lakehouse with batch and streaming pipelines, dbt models under tests and contracts, orchestration and CI/CD, observability and cost controls, and an AI-ready serving layer that a RAG or agent workload actually uses.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "INGEST & STORE",
+        "items": [
+          "Sources, CDC & APIs into the lakehouse",
+          "Kafka, Flink & Spark Structured Streaming",
+          "Iceberg, Delta Lake & object storage",
+          "Schema evolution & partitioning"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "TRANSFORM & MODEL",
+        "items": [
+          "Spark & Databricks batch processing",
+          "dbt models, tests & semantic layers",
+          "Dimensional & data vault modelling",
+          "Airflow / Dagster orchestration"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SERVE & GOVERN",
+        "items": [
+          "Vector, feature & serving layers for AI",
+          "MCP data services for agents",
+          "Data contracts, lineage & quality monitoring",
+          "CI/CD, observability & FinOps"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Data Engineering & AI Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Fundamentals of Data Engineering & AI",
+        "d": "How data platforms work, the 2026 landscape and where the data engineer sits in an AI organisation.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "The Data Engineering Landscape in 2026",
+            "tag": "THEORY",
+            "topics": [
+              "Data engineer, analytics engineer, platform and ML engineer roles",
+              "Lakehouse, warehouse and streaming architectures",
+              "Open table formats and multi-engine platforms",
+              "Career pathways and certifications"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "Data Architecture Patterns",
+            "tag": "THEORY",
+            "topics": [
+              "Batch, streaming and lambda / kappa architectures",
+              "Medallion architecture — bronze, silver, gold",
+              "Data mesh and data products",
+              "Choosing patterns for a use case"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Cloud Fundamentals for Data",
+            "tag": "HANDS-ON",
+            "topics": [
+              "IaaS, PaaS and SaaS for data workloads",
+              "AWS and Azure core services — storage, compute, identity",
+              "Object storage and networking basics",
+              "Cost models"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Environment Setup & AI Coding Assistants",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Linux, shell, Git and Docker basics",
+              "Python, uv and VS Code",
+              "Claude Code and Cursor for data engineering",
+              "Reviewing generated pipelines"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Data for AI — Why Platforms Matter",
+            "tag": "THEORY",
+            "topics": [
+              "How RAG, agents and ML consume data",
+              "Vector, feature and serving layers",
+              "Data quality as an AI risk",
+              "Governance and the EU AI Act"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "SQL & Relational Databases",
+        "d": "From first query to production-grade PostgreSQL.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "SQL Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SELECT, JOIN, GROUP BY and set operations",
+              "Subqueries and CTEs",
+              "Data types and constraints",
+              "NULL handling"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Advanced SQL",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Window functions and analytical patterns",
+              "Recursive CTEs and JSON",
+              "Query plans and indexing",
+              "Performance tuning"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "PostgreSQL Administration & Programming",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DDL, DML and transactions",
+              "PL/pgSQL functions and triggers",
+              "Partitioning and extensions",
+              "Backups and replication basics"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Data Modelling Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Normalisation and 3NF",
+              "Star schema — facts and dimensions",
+              "Slowly changing dimensions",
+              "Data vault overview"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "NoSQL & Other Stores",
+            "tag": "THEORY",
+            "topics": [
+              "Document, key-value, wide-column and graph stores",
+              "MongoDB, Redis and Cassandra overview",
+              "Choosing a store",
+              "Polyglot persistence"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Python for Data Engineering",
+        "d": "Production Python for pipelines — typed, tested and packaged.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Python Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Types, control flow, functions and comprehensions",
+              "Modules, packages and environments",
+              "Files, JSON and APIs",
+              "Error handling and logging"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Object-Oriented & Functional Python",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Classes, dataclasses and typing",
+              "Decorators, generators and iterators",
+              "Functional patterns for pipelines",
+              "Concurrency and async basics"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "pandas, Polars & DuckDB",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DataFrames, joins and reshaping",
+              "Polars for performance",
+              "DuckDB for local analytics",
+              "Parquet and Arrow"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Testing, Packaging & Code Quality",
+            "tag": "HANDS-ON",
+            "topics": [
+              "pytest and fixtures for data code",
+              "Ruff, typing and pre-commit",
+              "Packaging and CLIs",
+              "Project structure"
+            ]
+          },
+          {
+            "n": "3.5",
+            "t": "Working with APIs & Ingestion Scripts",
+            "tag": "HANDS-ON",
+            "topics": [
+              "REST APIs, pagination and auth",
+              "Rate limits and retries",
+              "Incremental extraction",
+              "Scheduling scripts"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Batch Processing with Spark & Databricks",
+        "d": "Distributed processing on the platform most enterprises run.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Spark Architecture & Fundamentals",
+            "tag": "THEORY",
+            "topics": [
+              "Drivers, executors and the DAG",
+              "RDDs, DataFrames and Datasets",
+              "Lazy evaluation and actions",
+              "Spark UI"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "PySpark DataFrames & Spark SQL",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Transformations, joins and aggregations",
+              "Spark SQL and UDFs",
+              "Reading and writing Parquet, JSON and CSV",
+              "Handling skew and partitions"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Spark Performance Tuning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Caching, partitioning and shuffles",
+              "Adaptive query execution",
+              "Broadcast joins",
+              "Cluster sizing"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Databricks Platform",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Workspaces, clusters and notebooks",
+              "Jobs and workflows",
+              "Unity Catalog basics",
+              "Databricks Assistant"
+            ]
+          },
+          {
+            "n": "4.5",
+            "t": "Delta Lake",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ACID transactions and time travel",
+              "MERGE, schema evolution and optimisation",
+              "Delta Live Tables",
+              "Medallion pipelines"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Lakehouse & Open Table Formats",
+        "d": "Design open, multi-engine storage that lasts.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Object Storage & File Formats",
+            "tag": "HANDS-ON",
+            "topics": [
+              "S3 and ADLS design",
+              "Parquet, ORC and Avro",
+              "Compression and partitioning",
+              "Cost and performance"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Apache Iceberg",
+            "tag": "NEW '26",
+            "topics": [
+              "Iceberg architecture — metadata, snapshots, manifests",
+              "Schema and partition evolution",
+              "Catalogs — REST, Glue, Unity",
+              "Maintenance — compaction and expiry"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Query Engines — Trino, Athena & DuckDB",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Federated queries with Trino",
+              "Athena on Iceberg",
+              "DuckDB for local and embedded analytics",
+              "Engine selection"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Cloud Warehouses & Lakehouse Platforms",
+            "tag": "HANDS-ON",
+            "topics": [
+              "BigQuery, Redshift and Fabric Warehouse compared",
+              "Lakehouse vs warehouse trade-offs",
+              "Zero-copy sharing patterns",
+              "Migration considerations"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Streaming & Real-Time Data",
+        "d": "Move from batch to continuous pipelines.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Kafka Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Topics, partitions, producers and consumers",
+              "Consumer groups and offsets",
+              "Kafka Connect and Schema Registry",
+              "Confluent Cloud"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Change Data Capture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "CDC concepts and Debezium",
+              "Database to Kafka to lakehouse",
+              "Handling deletes and schema changes",
+              "Exactly-once considerations"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Apache Flink",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Flink architecture and state",
+              "DataStream and Table API",
+              "Windows, watermarks and event time",
+              "Flink SQL"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Spark Structured Streaming",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Micro-batch and continuous modes",
+              "Stateful operations and watermarks",
+              "Streaming into Delta and Iceberg",
+              "Monitoring streaming jobs"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Real-Time Architectures & Use Cases",
+            "tag": "THEORY",
+            "topics": [
+              "Real-time features for ML and agents",
+              "Event-driven microservices",
+              "Kinesis and Pub/Sub alternatives",
+              "Cost and complexity trade-offs"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Data Modelling, dbt & Semantic Layers",
+        "d": "Transform raw data into governed, tested models everyone can reuse.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Dimensional Modelling in Practice",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Kimball methodology",
+              "Fact and dimension design",
+              "SCD types and surrogate keys",
+              "Conformed dimensions"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "dbt Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Models, sources, refs and materialisations",
+              "Tests and documentation",
+              "Jinja and macros",
+              "dbt Core and dbt Cloud"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Advanced dbt",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Incremental models and snapshots",
+              "Packages and CI",
+              "Exposures and metrics",
+              "dbt Copilot"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Semantic Layers & Data for Copilots",
+            "tag": "NEW '26",
+            "topics": [
+              "dbt Semantic Layer and MetricFlow",
+              "Power BI semantic models and Tableau Knowledge",
+              "Metrics for AI copilots and agents",
+              "Governance of definitions"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "Data Vault & Modern Modelling",
+            "tag": "THEORY",
+            "topics": [
+              "Data vault 2.0 concepts",
+              "One Big Table and activity schema",
+              "Choosing a modelling approach",
+              "Modelling for AI consumption"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Orchestration, DataOps & Microsoft Fabric",
+        "d": "Run pipelines reliably — and on the unified platforms enterprises are adopting.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Apache Airflow",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DAGs, operators and sensors",
+              "Scheduling, backfills and dependencies",
+              "Astronomer and managed Airflow",
+              "Best practices"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Dagster & Modern Orchestrators",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Software-defined assets",
+              "Dagster vs Airflow vs Prefect",
+              "Asset lineage and observability",
+              "Choosing an orchestrator"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "CI/CD & Infrastructure as Code",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub Actions for data pipelines",
+              "Terraform for data infrastructure",
+              "Environments and promotion",
+              "Testing pipelines"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Microsoft Fabric",
+            "tag": "NEW '26",
+            "topics": [
+              "OneLake, Lakehouse and Warehouse",
+              "Data Factory, notebooks and pipelines",
+              "Real-Time Intelligence",
+              "Capacities, licensing and Copilot"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Observability, Monitoring & FinOps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Pipeline monitoring and alerting",
+              "Data observability tools",
+              "Cost tracking and optimisation",
+              "Incident response"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Data Quality, Governance & Security",
+        "d": "Make the platform trustworthy — and auditable.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Data Quality & Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Great Expectations and Soda",
+              "dbt tests and anomaly detection",
+              "Quality dashboards",
+              "Handling bad data"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Data Contracts & Lineage",
+            "tag": "NEW '26",
+            "topics": [
+              "Data contracts and schema enforcement",
+              "Lineage with OpenLineage and catalogs",
+              "Impact analysis",
+              "Producer-consumer agreements"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Catalogs & Governance — Unity Catalog & Purview",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Unity Catalog and Microsoft Purview",
+              "Classification and tagging",
+              "Access policies and row / column security",
+              "Audit"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Security, Privacy & Compliance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Encryption, IAM and network security",
+              "PII handling and masking",
+              "GDPR, DPDP and the EU AI Act for data",
+              "Compliance evidence"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Data for AI — Vector, Feature & Agent Data Services",
+        "d": "The new deliverables data engineers own in AI organisations.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "LLM Fundamentals for Data Engineers",
+            "tag": "THEORY",
+            "topics": [
+              "How LLMs consume data — context, embeddings, tools",
+              "Structured outputs and tool calling",
+              "Hallucination and grounding",
+              "Cost and model choice"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Embedding & RAG Pipelines",
+            "tag": "AI",
+            "topics": [
+              "Document ingestion, chunking and metadata",
+              "Embedding models and batch pipelines",
+              "Vector stores — pgvector, Qdrant, Pinecone, Databricks Vector Search",
+              "Refresh, versioning and evaluation"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Feature Stores & ML Data Pipelines",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Feature store concepts — Feast, Databricks Feature Store",
+              "Training-serving consistency",
+              "Point-in-time correctness",
+              "Serving features to models"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "MCP & Data Services for Agents",
+            "tag": "NEW '26",
+            "topics": [
+              "Model Context Protocol basics",
+              "Exposing lakehouse, dbt and APIs as MCP tools",
+              "Permissions, row-level security and audit for agents",
+              "Text-to-SQL agents on semantic layers"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "Unstructured Data & Document Intelligence",
+            "tag": "AI",
+            "topics": [
+              "PDF, image and audio pipelines",
+              "LLM-based extraction and classification at scale",
+              "Quality checks on extracted data",
+              "Storing unstructured outputs"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "AI-Assisted Data Engineering",
+        "d": "Use the tools that write pipelines — and keep them honest.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Claude Code, Cursor & Copilot for Data Engineering",
+            "tag": "AI",
+            "topics": [
+              "Generating pipelines, tests and SQL",
+              "Spec-driven development for data",
+              "Reviewing and hardening generated code",
+              "Team conventions"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Platform Assistants — Databricks, dbt & Fabric Copilot",
+            "tag": "AI",
+            "topics": [
+              "Databricks Assistant and Genie",
+              "dbt Copilot",
+              "Fabric Copilot for pipelines",
+              "Verifying assistant output"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Agentic Data Operations",
+            "tag": "NEW '26",
+            "topics": [
+              "Agents for pipeline triage and incident response",
+              "Connecting Claude and ChatGPT to Airflow, Databricks and Slack via MCP",
+              "Workflow automation with n8n and Make",
+              "Guardrails for automated operations"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "Evaluating AI-Generated Data Code",
+            "tag": "AI",
+            "topics": [
+              "Test-first workflows",
+              "Data diff and regression testing",
+              "Security review of generated code",
+              "Measuring productivity"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Portfolio & Career",
+        "d": "A production lakehouse with streaming, dbt and an AI serving layer — verifiable by employers.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — AI-Ready Lakehouse Platform",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Iceberg or Delta lakehouse on cloud object storage",
+              "Batch with Spark and streaming with Kafka and Flink",
+              "dbt models with tests, contracts and lineage",
+              "Airflow orchestration, CI/CD, observability and FinOps"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Capstone — Data Services for Agents",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Embedding and RAG pipeline on lakehouse documents",
+              "Feature pipeline for a model",
+              "MCP data service with permissions and evals",
+              "Public verification URL"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Databricks Data Engineer Associate / Professional",
+              "AWS Data Engineer Associate",
+              "Microsoft Fabric Data Engineer (DP-700)",
+              "dbt Analytics Engineering and Confluent Kafka"
+            ]
+          },
+          {
+            "n": "12.4",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub portfolio with architecture diagrams and READMEs",
+              "Resume rewrite around platforms shipped",
+              "Data engineering interviews — SQL, Spark, system design",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ data engineering & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Spark",
+      "Kafka",
+      "Flink",
+      "Airflow",
+      "Prefect",
+      "Dagster",
+      "dbt",
+      "Databricks",
+      "BigQuery",
+      "Redshift",
+      "Trino",
+      "Iceberg",
+      "Hudi",
+      "Delta Lake",
+      "S3",
+      "PostgreSQL",
+      "MongoDB",
+      "Kinesis",
+      "Pub/Sub",
+      "Data Contracts",
+      "Great Expectations",
+      "Monte Carlo",
+      "Lakehouse",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Production lakehouse + streaming pipeline + AI agent",
+        "d": "Ship a full lakehouse on Iceberg/Delta, wire a Kafka + Flink streaming layer into it, orchestrate the whole stack on Airflow with data contracts, and bolt on a LangGraph augmentation agent.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Lakehouse on Iceberg/Delta",
+            "d": "bronze/silver/gold layers, dbt models with tests + docs, partitioned + sorted for query performance."
+          },
+          {
+            "n": "02",
+            "t": "Streaming layer",
+            "d": "Kafka topics, Flink stateful processing, exactly-once writes to the lakehouse, late-data handling."
+          },
+          {
+            "n": "03",
+            "t": "Orchestration on Airflow/Dagster",
+            "d": " with data contracts, Great Expectations data-quality gates, lineage in the catalog."
+          },
+          {
+            "n": "04",
+            "t": "AI augmentation agent",
+            "d": "a LangGraph agent that profiles tables, drafts test cases, explains lineage, and answers analyst questions over the warehouse."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "4× faster pipeline build"
+          },
+          {
+            "k": "Data SLA",
+            "v": "99.9%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Data Platform panel"
+          }
+        ],
+        "chips": [
+          "Spark",
+          "Kafka",
+          "Iceberg",
+          "dbt",
+          "LangGraph"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Streaming CDC pipeline",
+        "d": "Build a Postgres → Debezium → Kafka → Flink → Iceberg CDC pipeline with exactly-once semantics, schema-registry contracts, and Monte Carlo monitoring.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Debezium",
+          "Kafka",
+          "Flink",
+          "Iceberg"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Self-tuning lakehouse agent",
+        "d": "Stand up a LangGraph agent that watches table-level metrics — latency, freshness, cost — auto-files dbt issues, drafts fixes, and benchmarks query plans on Trino.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "LangGraph",
+          "Trino",
+          "dbt",
+          "Monte Carlo"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI data platform in a controlled project environment.",
+        "d": "Pick a real partner data problem. Deploy a production lakehouse + streaming pipeline + AI agent — Iceberg storage, Flink processing, dbt models, LangGraph augmentation — into a partner team that's running it for real users.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Data Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of a data platform — Iceberg lakehouse, Kafka/Flink streaming, dbt models, and an AI augmentation agent — evaluated against the Databricks Data Engineer Pro, dbt Analytics Engineer, and AWS Data Engineer Associate credential rubrics.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the data engineering community and mapped to Databricks Data Engineer Pro and dbt Analytics Engineer credentials — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your shipped project — Iceberg lakehouse, Flink streaming pipeline, dbt models, AI augmentation agent — with a link to the live partner-org deployment. Proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: lakehouse design, streaming pipelines, dbt models, data contracts, quality gates & lineage. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Data Engineer",
+        "d": "Build and run batch and streaming pipelines on the lakehouse."
+      },
+      {
+        "t": "Analytics Engineer",
+        "d": "Own dbt models, tests, contracts and semantic layers."
+      },
+      {
+        "t": "Data Platform Engineer",
+        "d": "Design and operate lakehouse, orchestration and governance platforms."
+      },
+      {
+        "t": "Streaming / Real-Time Data Engineer",
+        "d": "Kafka, Flink and CDC pipelines with exactly-once guarantees."
+      },
+      {
+        "t": "Databricks / Spark Engineer",
+        "d": "Spark, Delta Lake and Unity Catalog at scale."
+      },
+      {
+        "t": "Microsoft Fabric Data Engineer",
+        "d": "OneLake, pipelines and Real-Time Intelligence on Fabric."
+      },
+      {
+        "t": "AI Data Engineer",
+        "d": "Vector, feature and RAG pipelines and MCP data services for agents."
+      },
+      {
+        "t": "ML Platform / MLOps Engineer",
+        "d": "Feature stores, training data and serving infrastructure."
+      },
+      {
+        "t": "Data Governance & Quality Engineer",
+        "d": "Contracts, lineage, catalogs and compliance."
+      },
+      {
+        "t": "Data Architect (career path)",
+        "d": "Grow toward designing enterprise data and AI platforms."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take raw sources to an AI-ready platform — ingest with CDC and Kafka, store in Iceberg or Delta, process with Spark and Flink, model with dbt under tests and contracts, orchestrate with Airflow and CI/CD, and serve vector, feature and MCP data services that agents actually use."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the data platform stack, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior SQL/Spark experience?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA, and self-taught coders. The opening modules cover the SQL fundamentals, distributed compute, and pipeline design from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Will I actually ship production pipelines, or only do tutorials?",
+        "a": "You actually ship. Every learner builds a lakehouse on Iceberg/Delta with bronze/silver/gold layers, a Kafka → Flink streaming layer with exactly-once semantics, dbt models with Great Expectations gates, and a LangGraph agent that augments the platform. The project runs in a partner org — not a notebook."
+      },
+      {
+        "q": "Which tools, frameworks, and AI models will I use?",
+        "a": "Compute: Spark, Flink, Trino, Databricks. Streaming: Kafka, Kinesis, Pub/Sub. Storage: Iceberg, Hudi, Delta Lake, S3, BigQuery, Redshift. Orchestration: Airflow, Prefect, Dagster, dbt. Quality: Great Expectations, Monte Carlo, Data Contracts. AI: OpenAI, LangChain, LangGraph."
+      },
+      {
+        "q": "Will I prep for AIPMM Data Engineer and Pragmatic Principal Data Engineer certs?",
+        "a": "Yes. The curriculum is mapped to the AIPMM Data Engineer track and the Pragmatic Principal Data Engineer credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire data engineers?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project — Iceberg lakehouse, Flink streaming, dbt models, AI augmentation — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "AI runs on data pipelines.",
+    "h2b": "Data engineers build them.",
+    "stats": [
+      {
+        "n": "56",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "31+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Data Engineers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹7–14 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹16–32 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹32–55 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$110K–150K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$150K–190K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$190K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Data Engineer",
+      "Analytics Engineer",
+      "Data Platform Engineer",
+      "Streaming / Real-Time Data Engineer",
+      "Databricks / Spark Engineer",
+      "Microsoft Fabric Data Engineer"
+    ]
+  }
+}

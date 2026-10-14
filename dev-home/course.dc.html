@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+<body data-page="programs" data-no-breadcrumbs>
+<de-resource-header></de-resource-header>
+<x-dc>
+<helmet>
+<title>Forward Deployed AI Engineer · Edify Nuva</title>
+<link rel="stylesheet" href="css/resources.css">
+<link rel="stylesheet" href="css/site-header.css">
+<link rel="stylesheet" href="dev-home/review.css">
+<link rel="stylesheet" href="dev-home/fonts.css">
+
+
+
+<style>
+html,body{margin:0;background:#F7F2EC;color:#0E0A14;font-family:'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html,body{overflow-x:clip}
+*{box-sizing:border-box}
+a{color:#6B1FB8;text-decoration:none}
+a:hover{color:#C7197A}
+main section[id]{scroll-margin-top:150px}
+@keyframes en-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes en-marquee-r{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes en-pulse{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#F7F2EC">
+<main id="main-content"><sc-if value="{{ hasLoadError }}"><p role="alert" style="padding:24px;color:#9b123b">{{ loadError }}</p></sc-if>
+
+<section data-screen-label="Hero" style="max-width:1240px;margin:0 auto;padding:64px 32px 56px">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:#6B5E74;margin-bottom:26px">
+    <a href="index.html" style="color:#6B5E74" style-hover="color:#0E0A14">Home</a><span>/</span><a href="programs.html" style="color:#6B5E74" style-hover="color:#0E0A14">Programs</a><span>/</span><span style="color:#0E0A14;font-weight:600">{{ c.name }}</span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
+    <div style="min-width:0;container-type:inline-size">
+      <div style="display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid #E7E1DA;border-radius:999px;background:#fff;font-size:13px;font-weight:600;color:#3B2E4A;max-width:100%;line-height:1.4">
+        <span style="width:8px;height:8px;border-radius:50%;background:#C7197A;animation:en-pulse 1.6s infinite;flex-shrink:0"></span>
+        <span>{{ c.hero.eyebrow }}</span>
+      </div>
+      <h1 style="margin:22px 0 0;font-size:min(clamp(44px,6vw,84px),11.4cqi);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance"><span style="display:inline-block">{{ c.hero.titlePre }}</span> <sc-if value="{{ c.hero.titleBreak }}" hint-placeholder-val="{{ false }}"><br></sc-if><sc-if value="{{ titleWraps }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">{{ c.hero.titleA }}</span></sc-if><sc-if value="{{ c.hero.titleSingleLine }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;white-space:nowrap;line-height:1.08;padding:0 .08em"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">{{ c.hero.titleA }}</span></span></sc-if><sc-if value="{{ hasTitleB }}" hint-placeholder-val="{{ true }}"><sc-if value="{{ c.hero.titleBreak }}" hint-placeholder-val="{{ false }}"><br></sc-if> <span style="display:inline-block">{{ c.hero.titleB }}</span></sc-if></h1>
+      <p style="margin:24px 0 0;max-width:580px;font-size:18px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">{{ c.hero.summaryText }}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+        <a href="#apply" data-home-enquiry="true" data-home-program="{{ c.brochureProgram }}" style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;font-weight:600;font-size:16px" style-hover="color:#fff;filter:brightness(1.08)">{{ c.hero.primaryCta }}</a>
+        <a href="#brochure" style="display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;border:1.5px solid #0E0A14;color:#0E0A14;font-weight:600;font-size:16px" style-hover="background:#0E0A14;color:#fff">{{ c.hero.secondaryCta }}</a>
+      </div>
+    </div>
+
+    <aside style="min-width:0;max-width:520px;width:100%;justify-self:end;background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:16px;box-shadow:0 30px 60px -40px rgba(42,16,84,.35)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:2px 4px 10px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Program snapshot</div>
+        <a href="#curriculum" style="font-size:14px;font-weight:600;white-space:nowrap">Full curriculum →</a>
+      </div>
+      <div style="display:grid;gap:6px">
+        <sc-for list="{{ snapshot }}" as="s" hint-placeholder-count="6">
+          <a href="#curriculum" style="display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:16px;border:1.5px solid #EFE9E1;background:#fff;color:#0E0A14" style-hover="border-color:#6B1FB8;background:#F3EBFC;color:#0E0A14">
+            <span style="width:34px;height:34px;border-radius:10px;background:#F3EBFC;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#6B1FB8">{{ s.n }}</span>
+            <span style="display:block;min-width:0;overflow:hidden">
+              <span style="display:block;font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.25">{{ s.t }}</span>
+              <span style="display:block;font-size:12.5px;color:#6B5E74;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ s.m }}</span>
+            </span>
+            <sc-if value="{{ s.hasHot }}" hint-placeholder-val="{{ false }}"><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#FDE8F1;color:#A3115F;font-size:12px;font-weight:700;white-space:nowrap">{{ s.hot }}</span></sc-if>
+          </a>
+        </sc-for>
+      </div>
+      <a href="#apply" data-home-enquiry="true" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding:11px 14px;border-radius:12px;background:#F7F2EC;color:#0E0A14" style-hover="color:#0E0A14;background:#F0EEE9">
+        <span style="font-size:14px"><b>Not sure it fits?</b> <span style="color:#6B5E74">Free 20-min counselling call</span></span>
+        <span style="font-weight:700;color:#6B1FB8">→</span>
+      </a>
+    </aside>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:64px;border-top:1px solid #E7E1DA">
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">100K+</div><div style="font-size:14px;color:#6B5E74;margin-top:4px">alumni community</div></div>
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">1,000+</div><div style="font-size:14px;color:#6B5E74;margin-top:4px">hiring partners</div></div>
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">4.8<span style="font-size:20px;color:#6B5E74">/5</span></div><div style="font-size:14px;color:#6B5E74;margin-top:4px">avg class rating</div></div>
+    <div style="padding:22px 20px 0 0"><div style="font-size:38px;font-weight:700;letter-spacing:-.03em">2016</div><div style="font-size:14px;color:#6B5E74;margin-top:4px">established</div></div>
+  </div>
+</section>
+
+
+<section data-screen-label="Logos" style="border-bottom:1px solid #E7E1DA;background:#F0EEE9;padding:36px 0;overflow:hidden">
+  <div style="max-width:1240px;margin:0 auto 22px;padding:0 32px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><div style="font-size:20px;font-weight:700;letter-spacing:-.01em">{{ c.partnersLabel }}</div><a href="#alumni" style="font-size:14.5px;font-weight:600">See alumni stories →</a></div>
+  <div style="-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)">{{ marquee }}</div>
+</section>
+
+<section id="overview" data-screen-label="What an FDE does" style="position:relative;overflow:hidden;margin-top:0">
+  <div style="position:absolute;right:-180px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.28),rgba(167,139,250,0) 68%);pointer-events:none"></div>
+  <div style="position:absolute;left:-220px;bottom:-200px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,133,178,.18),rgba(255,133,178,0) 68%);pointer-events:none"></div>
+  <div style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,5vw,72px);align-items:center">
+    <div style="min-width:0;display:flex;flex-direction:column">
+      <div style="display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#6B1FB8;font-weight:600"><span style="width:40px;height:1.5px;background:#6B1FB8"></span><span>{{ c.direct.kicker }}</span><sc-if value="{{ c.direct.draft }}" hint-placeholder-val="{{ false }}"><span style="padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700;letter-spacing:0;text-transform:none;font-family:'Inter Tight',sans-serif">Draft · review copy</span></sc-if></div>
+      <h2 style="margin:22px 0 0;font-size:clamp(40px,4.8vw,68px);line-height:1;letter-spacing:-.035em;font-weight:800;text-wrap:balance">{{ c.direct.q }}</h2>
+      <p style="margin:28px 0 0;font-size:clamp(18px,1.5vw,20px);line-height:1.6;color:#0E0A14;text-wrap:pretty">{{ c.direct.lead }}</p>
+      <p style="margin:20px 0 0;font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:#3B2E4A;text-wrap:pretty">{{ c.direct.body }}</p>
+    </div>
+    <div style="background:#fff;border:1px solid #EAE4F2;border-radius:28px;padding:clamp(24px,3vw,34px);min-width:0;box-shadow:0 40px 80px -48px rgba(74,32,140,.35),0 2px 6px rgba(42,16,84,.04)">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid #EFE9E1">
+        <div style="font-size:20px;font-weight:700;letter-spacing:-.015em">{{ c.direct.chainTitle }}</div>
+        <div style="font-size:14px;color:#6B5E74">{{ c.direct.chainSub }}</div>
+      </div>
+      <div style="display:grid">
+        <sc-for list="{{ chain }}" as="ph" hint-placeholder-count="3">
+          <div style="display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:{{ ph.rule }}">
+            <span style="width:52px;height:52px;border-radius:14px;background:{{ ph.grad }};color:#fff;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:17px;font-weight:700;box-shadow:0 10px 20px -10px {{ ph.color }}">{{ ph.n }}</span>
+            <div style="min-width:0">
+              <div style="font-size:19px;font-weight:700;letter-spacing:-.015em;padding-top:2px">{{ ph.title }}</div>
+              <div style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:12px">
+                <sc-for list="{{ ph.items }}" as="it" hint-placeholder-count="4">
+                  <span style="display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:8px 14px 8px 12px;border-radius:10px;background:#F6F3F8;font-size:14px;color:#3B2E4A;line-height:1.4"><i style="width:8px;height:8px;border-radius:50%;background:{{ ph.dot }};flex-shrink:0"></i><span style="min-width:0">{{ it }}</span></span>
+                </sc-for>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+</section>
+
+<sc-if value="{{ hasWhyNow }}" hint-placeholder-val="{{ true }}">
+<section data-screen-label="Why now" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="max-width:760px">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.whyNow.kicker }}</span><sc-if value="{{ c.whyNow.draft }}" hint-placeholder-val="{{ false }}"><span style="padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700">Draft · review copy &amp; sources</span></sc-if></div>
+    <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.whyNow.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.whyNow.h2b }}</span></h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:44px">
+    <sc-for list="{{ whyStats }}" as="w" hint-placeholder-count="3">
+      <div style="padding:30px;border-radius:22px;background:{{ w.bg }};border:1px solid {{ w.bd }}">
+        <div style="font-size:clamp(48px,5vw,68px);font-weight:800;letter-spacing:-.04em;line-height:1;background:{{ w.grad }};-webkit-background-clip:text;background-clip:text;color:transparent">{{ w.n }}</div>
+        <p style="margin:14px 0 0;font-size:15.5px;line-height:1.55;color:{{ w.pc }}">{{ w.d }}</p>
+      </div>
+    </sc-for>
+  </div>
+  <p style="margin:16px 0 0;font-size:12.5px;color:#6B5E74;line-height:1.55">{{ c.whyNow.sources }}</p>
+</section>
+</sc-if>
+
+<sc-if value="{{ hasHowItRuns }}" hint-placeholder-val="{{ true }}">
+<section data-screen-label="How it runs" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6B1FB8">How the program runs</div>
+  <h2 style="margin:18px 0 0;font-size:clamp(44px,5.4vw,80px);line-height:1;letter-spacing:-.045em;font-weight:800">Two tracks, run in parallel.<br><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.02em">One deployment at the end.</span></h2>
+  <p style="margin:22px 0 0;max-width:900px;font-size:clamp(17px,1.5vw,21px);line-height:1.55;color:#3B2E4A;text-wrap:pretty">You learn the customer side and the engineering side together — then bring both into one deployment practicum.</p>
+  <div style="display:flex;align-items:center;margin-top:40px">
+    <div style="flex:1 1 auto;min-width:0;display:grid;gap:12px">
+      <div style="min-height:34px;border-radius:999px 0 0 999px;background:#C7197A;color:#fff;display:flex;align-items:center;padding:6px 22px;font-size:clamp(13px,1.2vw,17px);font-weight:600;line-height:1.25;white-space:normal;overflow:hidden">Customer track</div>
+      <div style="min-height:34px;border-radius:999px 0 0 999px;background:#1F3FCF;color:#fff;display:flex;align-items:center;padding:6px 22px;font-size:clamp(13px,1.2vw,17px);font-weight:600;line-height:1.25;white-space:normal;overflow:hidden">Engineering track</div>
+    </div>
+    <svg width="72" height="80" viewBox="0 0 72 80" preserveAspectRatio="none" aria-hidden="true" style="flex-shrink:0;display:block">
+      <path d="M0 0 C36 0 40 34 72 34 V40 C40 40 36 34 0 34 Z" fill="#C7197A"></path>
+      <path d="M0 80 C36 80 40 46 72 46 V40 C40 40 36 46 0 46 Z" fill="#1F3FCF"></path>
+    </svg>
+    <div style="flex:0 1 180px;min-width:12px;height:12px;background:#D9CFDC"></div>
+    <div style="flex-shrink:0;display:flex;align-items:center;gap:14px;padding:18px clamp(20px,2.4vw,38px);border-radius:999px;background:#D9CFDC;color:#0E0A14;font-size:clamp(15px,1.3vw,19px);font-weight:700;margin-left:-2px">Deployment <span style="font-weight:600">→</span></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-top:36px">
+      <div style="min-width:0;background:#fff;border:1px solid #E7E1DA;border-radius:24px;padding:clamp(24px,2.6vw,40px)">
+        <div style="display:flex;align-items:center;gap:22px;padding-bottom:20px">
+          <span style="width:58px;height:58px;border-radius:12px;background:#1F3FCF;color:#fff;display:grid;place-items:center;font-size:20px;font-weight:600;flex-shrink:0">A</span>
+          <div style="min-width:0"><div style="font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#6B5E74;font-weight:600">Track A</div><div style="font-size:clamp(24px,2.1vw,30px);font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-top:2px">Customer track</div></div>
+        </div>
+        <div style="display:grid">
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Customer discovery</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 8h6"></path><path d="M9 12h6"></path><path d="M9 16h4"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Solution design</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"></path><path d="M18 14.3a6.5 6.5 0 0 1 3.5 5.7"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Business process</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20v-6"></path><path d="M12 20V9"></path><path d="M18 20V4"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Deliver outcome</span>
+          </div>
+        </div>
+      </div>
+      <div style="min-width:0;background:#fff;border:1px solid #E7E1DA;border-radius:24px;padding:clamp(24px,2.6vw,40px)">
+        <div style="display:flex;align-items:center;gap:22px;padding-bottom:20px">
+          <span style="width:58px;height:58px;border-radius:12px;background:#C7197A;color:#fff;display:grid;place-items:center;font-size:20px;font-weight:600;flex-shrink:0">B</span>
+          <div style="min-width:0"><div style="font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#6B5E74;font-weight:600">Track B</div><div style="font-size:clamp(24px,2.1vw,30px);font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-top:2px">Engineering track</div></div>
+        </div>
+        <div style="display:grid">
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"></path><path d="m3 8 9 5 9-5"></path><path d="M12 13v8"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Architect</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4"></path><path d="m16 8 4 4-4 4"></path><path d="m14 5-4 14"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Build</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5"></path><path d="M15 3v5"></path><path d="M6 8h12v3a6 6 0 0 1-12 0z"></path><path d="M12 17v4"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Integrate</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:22px;padding:14px 0;border-top:1px solid #EFE9E1">
+            <span style="width:52px;height:52px;border-radius:50%;background:#F4F1F5;color:#0E0A14;display:grid;place-items:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 1 1 1.6-9.7A6 6 0 0 1 20 11a4 4 0 0 1-1 7.9"></path><path d="M12 12v8"></path><path d="m8.5 15.5 3.5-3.5 3.5 3.5"></path></svg></span>
+            <span style="font-size:clamp(17px,1.4vw,19px);color:#0E0A14;line-height:1.35">Deploy</span>
+          </div>
+        </div>
+      </div>
+  </div>
+  <div style="margin-top:24px;border-radius:24px;background:#0E0A14;color:#fff;padding:clamp(24px,2.6vw,34px) clamp(24px,3vw,44px);display:flex;flex-wrap:wrap;align-items:center;gap:20px 0">
+    <div style="flex:1 1 320px;min-width:0;padding-right:40px"><div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#D1A8FF">Where they meet</div><div style="margin-top:8px;font-size:clamp(28px,2.6vw,38px);font-weight:700;letter-spacing:-.03em">Deployment practicum</div></div>
+    <p style="flex:1 1 360px;min-width:0;margin:0;padding-left:clamp(0px,4vw,64px);border-left:1px solid #3B2E4A;font-size:clamp(16px,1.3vw,19px);line-height:1.55;color:#E7E1DA;text-wrap:pretty">A live mission where discovery and engineering come together in one production-style deployment.</p>
+  </div>
+</section>
+</sc-if>
+
+
+
+<section id="curriculum" data-screen-label="Curriculum" style="background:#fff;border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;margin-top:96px">
+  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+      <div style="max-width:760px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.curriculum.kicker }}</div>
+        <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.curriculum.h2 }}</h2>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button onClick="{{ toggleAllSecs }}" style="padding:11px 18px;border-radius:999px;border:1.5px solid #0E0A14;background:transparent;color:#0E0A14;font:inherit;font-weight:600;font-size:14px;cursor:pointer" style-hover="background:#0E0A14;color:#fff">{{ allSecsLabel }}</button>
+        <a href="#brochure" style="padding:12px 18px;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:14px" style-hover="background:#6B1FB8;color:#fff">Full syllabus PDF</a>
+      </div>
+    </div>
+    <div style="display:grid;border-top:1px solid #E7E1DA;margin-top:44px">
+      <sc-for list="{{ sections }}" as="s" hint-placeholder-count="12">
+        <div style="border-bottom:1px solid #E7E1DA;background:{{ s.bg }}">
+          <button onClick="{{ s.toggle }}" aria-expanded="{{ s.open }}" style="width:100%;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:16px;align-items:center;padding:22px 12px;background:none;border:0;cursor:pointer;font:inherit;color:#0E0A14;text-align:left">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:15px;color:#C7197A">{{ s.n }}</span>
+            <span style="min-width:0">
+              <span style="display:block;font-size:clamp(18px,1.8vw,22px);font-weight:700;letter-spacing:-.015em;line-height:1.25">{{ s.t }}</span>
+              <span style="display:block;font-size:14.5px;color:#6B5E74;margin-top:4px;line-height:1.5">{{ s.d }}</span>
+            </span>
+            <span style="display:flex;align-items:center;gap:14px">
+              <span style="font-size:13px;font-weight:600;color:#6B5E74;white-space:nowrap">{{ s.count }}</span>
+              <span style="width:30px;height:30px;border-radius:50%;background:{{ s.chevBg }};color:{{ s.chevFg }};display:grid;place-items:center;font-size:16px;font-weight:700">{{ s.chev }}</span>
+            </span>
+          </button>
+          <sc-if value="{{ s.open }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 12px 24px 84px;display:grid;gap:8px">
+              <sc-for list="{{ s.modules }}" as="m" hint-placeholder-count="4">
+                <div style="border-radius:14px;background:#fff;border:1px solid #E7E1DA;overflow:hidden">
+                  <button onClick="{{ m.toggle }}" style="width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:14px 16px;background:none;border:0;cursor:pointer;font:inherit;color:#0E0A14;text-align:left">
+                    <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B5E74">{{ m.n }}</span>
+                    <span style="font-size:16px;font-weight:600;line-height:1.35">{{ m.t }}</span>
+                    <span style="padding:4px 9px;border-radius:999px;background:{{ m.tagBg }};color:{{ m.tagFg }};font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;white-space:nowrap">{{ m.tag }}</span>
+                    <span style="font-size:18px;color:#6B1FB8;width:18px;text-align:center">{{ m.chev }}</span>
+                  </button>
+                  <sc-if value="{{ m.open }}" hint-placeholder-val="{{ false }}">
+                    <div style="padding:0 16px 16px 72px;display:grid;gap:8px">
+                      <sc-for list="{{ m.topics }}" as="tp" hint-placeholder-count="4">
+                        <div style="display:grid;grid-template-columns:10px 1fr;gap:12px;font-size:14.5px;line-height:1.5;color:#3B2E4A"><i style="width:6px;height:6px;border-radius:2px;background:#C7197A;margin-top:8px"></i><span>{{ tp }}</span></div>
+                      </sc-for>
+                    </div>
+                  </sc-if>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+        </div>
+      </sc-for>
+    <div style="margin-top:32px;border-radius:24px;padding:clamp(24px,3.5vw,40px);background:#0E0A14;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px">
+      <div style="flex:1 1 420px;min-width:0">
+        <div style="font-size:clamp(22px,2.2vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.15">Download the full curriculum</div>
+        <p style="margin:10px 0 0;font-size:16px;line-height:1.55;color:#E7E1DA;text-wrap:pretty">All {{ counts.label }}, topic by topic, with projects and tools for the {{ c.name }} program.</p>
+      </div>
+      <a href="#brochure" data-home-enquiry="true" data-home-program="{{ c.brochureProgram }}" style="flex-shrink:0;display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;font-weight:600;font-size:16px" style-hover="color:#fff;filter:brightness(1.08)">Download curriculum <span>↓</span></a>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" data-screen-label="Projects" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+    <div style="max-width:720px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.projects.kicker }}</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.projects.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.projects.h2b }}</span></h2>
+    </div>
+  </div>
+
+  <article style="margin-top:44px;border-radius:24px;background:#0E0A14;color:#fff;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:{{ heroProj.cols }};gap:40px">
+    <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
+      <span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#D7F25B;color:#0E0A14;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase">{{ heroProj.tag }}</span>
+      <h3 style="margin:0;font-size:clamp(26px,2.6vw,36px);line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wrap:balance">{{ heroProj.t }}</h3>
+      <p style="margin:0;font-size:16px;line-height:1.6;color:#E7E1DA;text-wrap:pretty">{{ heroProj.d }}</p>
+      <div style="display:grid;border-top:1px solid #2C2236;margin-top:auto">
+        <sc-for list="{{ heroProj.facts }}" as="f" hint-placeholder-count="3">
+          <div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #2C2236;font-size:14.5px"><span style="color:#B8ADB8">{{ f.k }}</span><span style="font-weight:600;text-align:right">{{ f.v }}</span></div>
+        </sc-for>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">
+        <sc-for list="{{ heroProj.chips }}" as="ch" hint-placeholder-count="5">
+          <span style="padding:5px 10px;border-radius:8px;border:1px solid #3B2E4A;font-size:12.5px;font-weight:600;color:#D1A8FF">{{ ch }}</span>
+        </sc-for>
+      </div>
+    </div>
+    <sc-if value="{{ heroProj.hasSteps }}" hint-placeholder-val="{{ true }}">
+    <div style="display:grid;gap:10px;align-content:start;min-width:0">
+      <sc-for list="{{ heroProj.steps }}" as="st" hint-placeholder-count="4">
+        <div style="padding:20px 22px;border-radius:16px;background:#1A1422;border:1px solid #2C2236;display:grid;grid-template-columns:40px 1fr;gap:14px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#FF85B2;padding-top:3px">{{ st.n }}</span>
+          <div><div style="font-size:17px;font-weight:700">{{ st.t }}</div><div style="font-size:14.5px;color:#E7E1DA;margin-top:6px;line-height:1.55">{{ st.d }}</div></div>
+        </div>
+      </sc-for>
+    </div>
+    </sc-if>
+  </article>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:16px">
+    <sc-for list="{{ otherProj }}" as="p" hint-placeholder-count="3">
+      <article style="border-radius:22px;background:#fff;border:1px solid #E7E1DA;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:{{ p.color }};font-weight:700">{{ p.tag }}</div>
+        <div style="font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.2">{{ p.t }}</div>
+        <p style="margin:0;font-size:15px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">{{ p.d }}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px">
+          <sc-for list="{{ p.chips }}" as="ch" hint-placeholder-count="4">
+            <span style="padding:5px 10px;border-radius:8px;background:#F7F2EC;border:1px solid #EFE9E1;font-size:12.5px;font-weight:600;color:#3B2E4A">{{ ch }}</span>
+          </sc-for>
+        </div>
+        <sc-if value="{{ p.hasDownload }}" hint-placeholder-val="{{ false }}">
+          <a href="#brochure" data-home-enquiry="true" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:6px;padding:14px 16px;border-radius:14px;background:#0E0A14;color:#fff" style-hover="background:#6B1FB8;color:#fff">
+            <span><span style="display:block;font-size:14.5px;font-weight:700">{{ p.download.t }}</span><span style="display:block;font-size:12.5px;color:#B8ADB8;margin-top:2px">PDF · 14 pages</span></span>
+            <span style="font-weight:700">↓</span>
+          </a>
+        </sc-if>
+      </article>
+    </sc-for>
+  </div>
+</section>
+
+<section data-screen-label="Tools" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+    <div style="max-width:720px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.tools.kicker }}</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.tools.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.tools.h2b }}</span></h2>
+    </div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:36px">
+    <sc-for list="{{ c.tools.items }}" as="t" hint-placeholder-count="20">
+      <span style="padding:10px 16px;border-radius:12px;background:#fff;border:1px solid #E7E1DA;font-size:15px;font-weight:600;color:#0E0A14">{{ t }}</span>
+    </sc-for>
+  </div>
+</section>
+
+<sc-if value="{{ hasSpecs }}" hint-placeholder-val="{{ true }}">
+<section data-screen-label="Platform tracks" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+    <div style="max-width:720px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.specs.kicker }}</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.specs.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.specs.h2b }}</span></h2>
+    </div>
+    <p style="margin:0;max-width:420px;font-size:16px;line-height:1.6;color:#3B2E4A">{{ c.specs.sub }}</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px;margin-top:44px">
+    <sc-for list="{{ specs }}" as="sp" hint-placeholder-count="2">
+      <article style="background:#fff;border:1px solid #E7E1DA;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;min-width:0">
+        <div style="height:6px;background:{{ sp.bar }}"></div>
+        <div style="padding:32px;display:flex;flex-direction:column;gap:18px;flex:1">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:{{ sp.color }}">{{ sp.plat }}</span>
+            <span style="font-size:13px;color:#6B5E74;font-weight:600">{{ sp.meta }}</span>
+          </div>
+          <h3 style="margin:0;font-size:clamp(26px,2.6vw,34px);line-height:1.08;letter-spacing:-.025em;font-weight:700">{{ sp.t }}</h3>
+          <p style="margin:0;font-size:16px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">{{ sp.d }}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:6px">
+            <sc-for list="{{ sp.chips }}" as="ch" hint-placeholder-count="5">
+              <span style="padding:6px 11px;border-radius:8px;background:#F7F2EC;border:1px solid #EFE9E1;font-size:13px;font-weight:600;color:#3B2E4A">{{ ch }}</span>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px">
+            <a href="{{ sp.href }}" style="display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;background:{{ sp.color }};color:#fff;font-weight:600;font-size:15px" style-hover="color:#fff;filter:brightness(1.1)">{{ sp.cta }}</a>
+          </div>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</section>
+</sc-if>
+
+<section id="instructors" data-screen-label="Instructors" style="position:relative;overflow:hidden">
+  <div style="position:absolute;right:-260px;top:-300px;width:760px;height:760px;border-radius:50%;border:1.5px solid rgba(167,139,250,.22);pointer-events:none"></div>
+  <div style="position:absolute;right:-200px;top:-200px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.2),rgba(167,139,250,0) 68%);pointer-events:none"></div>
+  <div style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px 24px">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px">
+      <div style="min-width:0;max-width:640px">
+        <div style="display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#6B1FB8;font-weight:600"><span style="width:40px;height:1.5px;background:#6B1FB8"></span><span>{{ c.instructors.kicker }}</span></div>
+        <h2 style="margin:24px 0 0;font-size:clamp(44px,5.4vw,80px);line-height:.98;letter-spacing:-.04em;font-weight:800;text-wrap:balance">{{ c.instructors.h2a }} <span style="color:#6B1FB8">{{ c.instructors.h2b }}</span></h2>
+      </div>
+      <div style="min-width:0;padding-bottom:8px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#0E0A14;font-weight:600">Your AI learning journey</div>
+        <div style="display:grid;gap:4px;margin-top:16px">
+          <sc-for list="{{ c.instructors.journey }}" as="jl" hint-placeholder-count="3">
+            <div style="font-size:clamp(17px,1.5vw,20px);line-height:1.45;color:#6B5E74">{{ jl }}</div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:24px;margin-top:48px">
+      <sc-for list="{{ instructors }}" as="in" hint-placeholder-count="2">
+        <article style="min-width:0;background:linear-gradient(160deg,#fff 55%,{{ in.wash }});border:1px solid #EAE4F2;border-radius:28px;padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;box-shadow:0 40px 80px -56px rgba(74,32,140,.35)">
+          <div style="display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start">
+            <div role="img" aria-label="{{ in.name }}" style="flex:0 0 auto;width:clamp(150px,16vw,172px);aspect-ratio:336/416;border-radius:18px;background-color:#EFE9E1;background-image:url({{ in.photo }});background-size:cover;background-position:center"></div>
+            <div style="flex:1 1 220px;min-width:0;padding-top:clamp(0px,2vw,24px)">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#6B1FB8;font-weight:600">{{ in.eyebrow }}</div>
+              <div style="margin-top:14px;font-size:clamp(26px,2.4vw,32px);font-weight:800;letter-spacing:-.03em;line-height:1.1">{{ in.name }}</div>
+              <div style="margin-top:10px;font-size:17px;color:#6B1FB8;font-weight:500">{{ in.title }}</div>
+              <div style="width:28px;height:1.5px;background:#D9CFEA;margin:20px 0"></div>
+              <p style="margin:0;font-size:16.5px;line-height:1.6;color:#6B5E74;text-wrap:pretty">{{ in.blurb }}</p>
+            </div>
+          </div>
+          <div style="margin-top:28px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#6B5E74;font-weight:600">Program focus</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
+            <sc-for list="{{ in.focus }}" as="fc" hint-placeholder-count="3">
+              <span style="padding:9px 14px;border-radius:10px;background:{{ in.chipBg }};border:1px solid {{ in.chipBd }};font-size:14.5px;font-weight:500;color:{{ in.chipFg }}">{{ fc }}</span>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:auto;padding-top:22px">
+            <div style="width:100%;height:1px;background:#EFE9E1;margin-top:6px"></div>
+            <span style="font-size:14.5px;color:#6B5E74">Explore the professional journey</span>
+            <a href="{{ in.linkedin }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;padding:13px 22px;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:15px" style-hover="background:#6B1FB8;color:#fff"><span style="width:18px;height:18px;border-radius:3px;background:#fff;color:#0E0A14;display:grid;place-items:center;font-size:11px;font-weight:800;font-family:Arial,sans-serif">in</span>View LinkedIn<span>↗</span></a>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 22px;margin-top:44px">
+      <span style="width:100px;height:1px;background:#E0D8E6"></span>
+      <sc-for list="{{ insSteps }}" as="sx" hint-placeholder-count="5">
+        <span style="display:flex;align-items:center;gap:22px;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#6B5E74"><span>{{ sx.t }}</span><sc-if value="{{ sx.arrow }}" hint-placeholder-val="{{ true }}"><span style="color:#B8ADB8;letter-spacing:0">→</span></sc-if></span>
+      </sc-for>
+      <span style="width:100px;height:1px;background:#E0D8E6"></span>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Certificate" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;align-items:center">
+    <div style="min-width:0">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.cert.kicker }}</div>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.cert.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.cert.h2b }}</span> {{ c.cert.h2c }}</h2>
+      <div style="display:grid;gap:0;border-top:1px solid #E7E1DA;margin-top:32px">
+        <sc-for list="{{ c.cert.points }}" as="p" hint-placeholder-count="4">
+          <div style="display:grid;grid-template-columns:48px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid #E7E1DA"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#C7197A;padding-top:3px">{{ p.n }}</span><div><div style="font-size:18px;font-weight:700">{{ p.t }}</div><div style="font-size:15px;color:#3B2E4A;margin-top:4px;line-height:1.5">{{ p.d }}</div></div></div>
+        </sc-for>
+      </div>
+    </div>
+    <div style="border-radius:24px;padding:10px;background:linear-gradient(135deg,#1F3FCF,#6B1FB8 55%,#C7197A);min-width:0">
+      <div style="border-radius:18px;background:#fff;padding:clamp(26px,3.5vw,44px);display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div style="display:flex;align-items:center;gap:10px"><img src="dev-home/images/logo-80.webp" alt="" style="width:34px;height:auto;aspect-ratio:140/128;object-fit:contain"><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">{{ c.cert.card.org }}</span></div>
+        </div>
+        <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(34px,3.6vw,48px);line-height:1.05;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">{{ c.cert.card.title }}</div>
+        <div><div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74;font-weight:600">Presented to</div><div style="font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:4px">{{ c.cert.card.to }}</div></div>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">{{ c.cert.card.body }}</p>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding-top:18px;border-top:1px solid #E7E1DA">
+          <div><div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:24px">{{ c.cert.card.signer }}</div><div style="font-size:12.5px;color:#6B5E74">{{ c.cert.card.signerRole }}</div></div>
+          <span style="padding:6px 10px;border-radius:8px;background:#F7F2EC;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:#3B2E4A">{{ c.cert.card.code }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<sc-if value="{{ hasSalary }}" hint-placeholder-val="{{ true }}">
+<section id="salary" data-screen-label="Market pay" style="background:#fff;border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;margin-top:96px">
+  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+      <div style="max-width:680px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.salary.kicker }}</div><sc-if value="{{ c.salary.draft }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700">Draft · figures need a source</span></sc-if>
+        <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.salary.h2 }}</h2>
+      </div>
+      <div style="display:flex;gap:6px;padding:4px;border-radius:999px;background:#F0EEE9">
+        <button onClick="{{ setIN }}" style="{{ tabIN }}">India</button>
+        <button onClick="{{ setGL }}" style="{{ tabGL }}">Global</button>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:44px">
+      <sc-for list="{{ bands }}" as="b" hint-placeholder-count="3">
+        <div style="border:1px solid #E7E1DA;border-radius:20px;padding:28px;background:#F7F2EC;display:flex;flex-direction:column;gap:10px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">{{ b.label }}</div>
+          <div style="font-size:clamp(30px,3vw,40px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.05">{{ b.range }}</div>
+          <sc-if value="{{ b.note }}" hint-placeholder-val="{{ true }}"><div style="font-size:14.5px;line-height:1.5;color:#3B2E4A">{{ b.note }}</div></sc-if>
+        </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:10px">
+      <span style="font-size:14px;font-weight:600;color:#3B2E4A;margin-right:6px">Titles you will see on job posts</span>
+      <sc-for list="{{ c.salary.titles }}" as="tt" hint-placeholder-count="5"><span style="padding:8px 14px;border-radius:999px;border:1px solid #E7E1DA;font-size:14px">{{ tt }}</span></sc-for>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+<section id="careers" data-screen-label="Roles" style="">
+  <div style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+    <div style="max-width:720px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.careers.kicker }}</div><sc-if value="{{ c.careers.draft }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700">Draft · review roles</span></sc-if>
+      <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.careers.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.careers.h2b }}</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:44px">
+      <sc-for list="{{ c.careers.items }}" as="r" hint-placeholder-count="10">
+        <div style="border:1px solid #E7E1DA;border-radius:18px;padding:22px 24px;background:#fff">
+          <div style="font-size:17px;font-weight:700;letter-spacing:-.01em;line-height:1.3">{{ r.t }}</div>
+          <div style="font-size:14.5px;line-height:1.5;color:#3B2E4A;margin-top:6px">{{ r.d }}</div>
+        </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:20px;border-radius:22px;padding:28px 32px;background:#0E0A14;color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px 32px;align-items:center">
+      <div style="font-size:20px;font-weight:700;letter-spacing:-.01em">{{ c.careers.noteLead }}</div>
+      <p style="margin:0;font-size:15.5px;line-height:1.6;color:#E7E1DA;text-wrap:pretty;grid-column:span 2">{{ c.careers.note }}</p>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Placement" style="position:relative;overflow:hidden">
+  <div style="position:absolute;right:-160px;top:-180px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.24),rgba(167,139,250,0) 68%);pointer-events:none"></div>
+  <div style="position:absolute;left:-220px;bottom:-240px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,133,178,.16),rgba(255,133,178,0) 68%);pointer-events:none"></div>
+  <div style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,5vw,72px);align-items:center">
+    <div style="min-width:0">
+      <div style="display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#6B1FB8;font-weight:600"><span style="width:40px;height:1.5px;background:#6B1FB8"></span><span>Job placement support</span></div>
+      <h2 style="margin:24px 0 0;font-size:clamp(44px,5.4vw,80px);line-height:.98;letter-spacing:-.04em;font-weight:800;text-wrap:balance">Your first AI Engineer offer isn't luck. It's <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em">built.</span></h2>
+      <p style="margin:26px 0 0;max-width:540px;font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:#6B5E74;text-wrap:pretty">Get portfolio, resume, LinkedIn, and warm-intro support to land your first AI engineering role.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;margin-top:36px">
+        <a href="contact.html" data-home-enquiry="true" data-home-program="{{ c.brochureProgram }}" style="display:inline-flex;align-items:center;padding:18px 32px;border-radius:999px;background:#0E0A14;color:#fff;font-weight:600;font-size:17px;box-shadow:0 16px 30px -16px rgba(14,10,20,.6)" style-hover="background:#6B1FB8;color:#fff">Talk to an advisor</a>
+        <a href="placement.html" style="font-weight:600;font-size:17px;color:#6B1FB8" style-hover="color:#C7197A">See placement outcomes →</a>
+      </div>
+    </div>
+    <div style="min-width:0;display:grid;gap:18px">
+      <div style="display:grid;grid-template-columns:64px minmax(0,1fr) 72px;gap:20px;align-items:start;padding:28px 28px;border-radius:20px;background:#fff;border:1px solid #EAE4F2;box-shadow:0 24px 48px -40px rgba(74,32,140,.3)">
+        <span style="width:64px;height:64px;border-radius:14px;background:#F1EAFD;color:#5B1FB0;display:grid;place-items:center;font-size:24px;font-weight:700;letter-spacing:-.01em">01</span>
+        <div style="min-width:0;padding-top:4px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6B1FB8">/ Portfolio</div>
+          <div style="margin-top:10px;font-size:clamp(20px,1.9vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.2">Build proof, not just projects.</div>
+          <div style="margin-top:8px;font-size:16.5px;line-height:1.5;color:#6B5E74">Showcase agents, MCP work, and outcomes.</div>
+        </div>
+        <span style="width:72px;height:72px;border-radius:50%;background:#F4EFFB;color:#6B1FB8;display:grid;place-items:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg></span>
+      </div>
+      <div style="display:grid;grid-template-columns:64px minmax(0,1fr) 72px;gap:20px;align-items:start;padding:28px 28px;border-radius:20px;background:#fff;border:1px solid #EAE4F2;box-shadow:0 24px 48px -40px rgba(74,32,140,.3)">
+        <span style="width:64px;height:64px;border-radius:14px;background:#F1EAFD;color:#5B1FB0;display:grid;place-items:center;font-size:24px;font-weight:700;letter-spacing:-.01em">02</span>
+        <div style="min-width:0;padding-top:4px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6B1FB8">/ Resume</div>
+          <div style="margin-top:10px;font-size:clamp(20px,1.9vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.2">Rewrite for AI roles.</div>
+          <div style="margin-top:8px;font-size:16.5px;line-height:1.5;color:#6B5E74">Position your shipped systems and impact clearly.</div>
+        </div>
+        <span style="width:72px;height:72px;border-radius:50%;background:#F4EFFB;color:#6B1FB8;display:grid;place-items:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5"></path><path d="M9 13h6"></path><path d="M9 17h6"></path></svg></span>
+      </div>
+      <div style="display:grid;grid-template-columns:64px minmax(0,1fr) 72px;gap:20px;align-items:start;padding:28px 28px;border-radius:20px;background:#fff;border:1px solid #EAE4F2;box-shadow:0 24px 48px -40px rgba(74,32,140,.3)">
+        <span style="width:64px;height:64px;border-radius:14px;background:#F1EAFD;color:#5B1FB0;display:grid;place-items:center;font-size:24px;font-weight:700;letter-spacing:-.01em">03</span>
+        <div style="min-width:0;padding-top:4px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6B1FB8">/ LinkedIn + intros</div>
+          <div style="margin-top:10px;font-size:clamp(20px,1.9vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.2">Get seen where hiring happens.</div>
+          <div style="margin-top:8px;font-size:16.5px;line-height:1.5;color:#6B5E74">Profile polish plus warm introductions to AI-first teams.</div>
+        </div>
+        <span style="width:72px;height:72px;border-radius:50%;background:#F4EFFB;color:#6B1FB8;display:grid;place-items:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"></path><path d="M18 14.3a6.5 6.5 0 0 1 3.5 5.7"></path></svg></span>
+      </div>
+      <p style="margin:14px 0 0;padding-top:22px;border-top:1px solid #E7E1DA;font-size:14px;color:#6B5E74">Outcomes vary by learner, experience, location, and market conditions.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<dc-import name="Site Lower" show-brochure="{{ false }}" faq-kicker="{{ c.faq.kicker }}" faq-title="{{ faqTitle }}" faq-items="{{ c.faq.items }}" hint-size="100%,4200px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;course&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;forward-deployed-ai-engineer&quot;,&quot;ai-agentic-engineer&quot;,&quot;datascience-ai&quot;,&quot;data-analyst&quot;,&quot;ai-data-engineering&quot;,&quot;power-bi&quot;,&quot;ai-product-manager&quot;,&quot;ai-product-owner&quot;,&quot;business-analyst&quot;,&quot;python-ai-agents&quot;,&quot;fullstack-ai-agents&quot;,&quot;full-stack-java&quot;,&quot;multicloud-devops-ai&quot;,&quot;cybersecurity-ai&quot;,&quot;quality-engineering&quot;,&quot;salesforce-masters&quot;,&quot;salesforce-agentforce&quot;,&quot;salesforce-developer&quot;,&quot;salesforce-ba&quot;,&quot;salesforce-data-360&quot;,&quot;salesforce-platform-owner&quot;,&quot;salesforce-architect&quot;,&quot;salesforce-marketing-cloud&quot;,&quot;salesforce-revenue-cloud&quot;,&quot;salesforce-fde&quot;,&quot;servicenow-admin&quot;,&quot;servicenow-developer&quot;,&quot;servicenow-platform-owner&quot;,&quot;servicenow-crm&quot;,&quot;servicenow-it&quot;,&quot;servicenow-masters&quot;,&quot;servicenow-hrsd&quot;,&quot;servicenow-grc&quot;,&quot;servicenow-spm&quot;,&quot;servicenow-architect&quot;,&quot;servicenow-fde&quot;],&quot;default&quot;:&quot;forward-deployed-ai-engineer&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Course&quot;},&quot;curriculumDefault&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;First section open&quot;,&quot;All collapsed&quot;,&quot;All expanded&quot;],&quot;default&quot;:&quot;First section open&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Curriculum&quot;},&quot;showStickyNav&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Layout&quot;}}">
+class Component extends DCLogic {
+  state = { region: 'IN', c: null, s: null, loadError: '', now: Date.now(), openSecs: null, openMods: {}, openBio: {}, faq: 0, q: 0, spot: null, alumTrack: 'All alumni', sent: false, busy: false, error: '', reference: '' };
+  componentDidMount() {
+    this.load(new URLSearchParams(location.search).get('course') || (this.props.course ?? 'forward-deployed-ai-engineer'));
+    fetch('/data/shared.json').then(r => { if (!r.ok) throw new Error('Stories unavailable'); return r.json(); }).then(s => this.setState({ s })).catch(() => this.setState({ loadError: 'Some learner stories could not load. Please refresh.' }));
+    this.t = setInterval(() => this.setState({ now: Date.now() }), 6000);
+  }
+  componentDidUpdate(prev) {
+    if (prev.course !== this.props.course) this.load(this.props.course ?? 'forward-deployed-ai-engineer');
+  }
+  componentWillUnmount() { clearInterval(this.t); }
+  load(slug) {
+    fetch('/data/courses/' + slug + '.json').then(r => { if (!r.ok) throw new Error('Course unavailable'); return r.json(); }).then(c => {
+      const mode = this.props.curriculumDefault ?? 'First section open';
+      const openSecs = mode === 'All expanded' ? c.curriculum.sections.map((_, i) => i) : mode === 'All collapsed' ? [] : [0];
+      this.setState({ c, openSecs, openMods: {} });
+      if (c.name) document.title = c.name + ' · Edify Nuva';
+    }).catch(() => this.setState({ loadError: 'This program could not load. Please refresh or contact an advisor.' }));
+  }
+  renderVals() {
+    const { c, s } = this.state;
+    const B = (n, f) => ({ n, f: f ? 'dev-home/images/brands/' + f : null });
+    const rowA = [B('Microsoft','microsoft.webp'), B('Amazon','amazon.webp'), B('Salesforce','salesforce.webp'), B('ServiceNow','servicenow.webp'), B('Deloitte','deloitte.webp'), B('Accenture','accenture.svg'), B('Adobe','adobe.webp'), B('IBM'), B('PepsiCo','pepsico.ico'), B('Cognizant','cognizant.ico')];
+    const rowB = [B('Infosys','infosys.svg'), B('TCS','tcs.svg'), B('Wipro','wipro.svg'), B('Capgemini','capgemini.ico'), B('HCLTech','hcl.webp'), B('Tech Mahindra','techmahindra.ico'), B('LTIMindtree','ltimindtree.webp'), B('Mphasis','mphasis.webp'), B('Cyient')];
+    const chip = (x, i) => React.createElement('div', { key: i, style: { display: 'flex', alignItems: 'center', gap: 12, padding: '12px 20px 12px 14px', borderRadius: 14, background: '#fff', border: '1px solid #E7E1DA', flexShrink: 0 } },
+      x.f ? React.createElement('img', { src: x.f, alt: '', style: { width: 28, height: 28, objectFit: 'contain' } }) : React.createElement('span', { style: { width: 28, height: 28, borderRadius: 8, background: '#F0EEE9', display: 'grid', placeItems: 'center', fontSize: 12, fontWeight: 700, color: '#3B2E4A' } }, x.n.slice(0, 2).toUpperCase()),
+      React.createElement('span', { style: { fontSize: 16, fontWeight: 600, color: '#0E0A14', whiteSpace: 'nowrap', letterSpacing: '-.005em' } }, x.n));
+    const track = (list, anim, dur) => React.createElement('div', { style: { display: 'flex', gap: 0, width: 'max-content', animation: anim + ' ' + (dur * 3) + 's linear infinite' } }, [].concat(list, list, list, list, list, list).map((x, i) => React.createElement('div', { key: i, style: { paddingRight: 12, flexShrink: 0 } }, chip(x, i))));
+    const marquee = React.createElement('div', { style: { display: 'grid', gap: 12 } }, track(rowA, 'en-marquee', 55), track(rowB, 'en-marquee-r', 60));
+    const IN = this.state.region === 'IN';
+    const tab = on => ({ padding: '9px 18px', borderRadius: 999, border: 0, cursor: 'pointer', font: 'inherit', fontSize: 14, fontWeight: 600, background: on ? '#0E0A14' : 'transparent', color: on ? '#fff' : '#3B2E4A' });
+    const bands = [];
+    const base = { loadError: this.state.loadError, hasLoadError: !!this.state.loadError, bands, tabIN: tab(IN), tabGL: tab(!IN), setIN: () => this.setState({ region: 'IN' }), setGL: () => this.setState({ region: 'GL' }), marquee, showStickyNav: this.props.showStickyNav ?? true };
+    if (!c) return base;
+
+    const pad = n => String(n).padStart(2, '0');
+    const secs = c.curriculum.sections;
+    const modCount = secs.reduce((a, x) => a + x.modules.length, 0);
+    const openSecs = this.state.openSecs || [];
+    const phaseColors = ['#1F3FCF', '#6B1FB8', '#C7197A'];
+    const tagStyle = tag => /NEW/i.test(tag) ? ['#FDE8F1', '#A3115F'] : /LAB|BUILD|HANDS/i.test(tag) ? ['#EBEFFD', '#1F3FCF'] : ['#F0EEE9', '#3B2E4A'];
+    const allOpen = openSecs.length === secs.length;
+
+    const vals = {
+      ...base, c,
+      titleWraps: !c.hero.titleSingleLine,
+      hasTitleB: !!c.hero.titleB,
+      bands: c.salary ? (IN ? c.salary.in : c.salary.gl) : [], hasSalary: !!c.salary, hasHowItRuns: !!c.howItRuns, hasWhyNow: !!c.whyNow,
+      whyStats: (c.whyNow?.stats || []).map((w, i, arr) => { const dark = i === arr.length - 1; return { ...w, bg: dark ? '#0E0A14' : '#fff', bd: dark ? '#0E0A14' : '#E7E1DA', pc: dark ? '#E7E1DA' : '#3B2E4A', grad: dark ? 'linear-gradient(90deg,#FF85B2,#FF85B2)' : i % 2 ? 'linear-gradient(90deg,#6B1FB8,#C7197A)' : 'linear-gradient(90deg,#1F3FCF,#6B1FB8)' }; }),
+      counts: { label: secs.length + ' sections · ' + modCount + ' modules' },
+      snapshot: c.hero.snapshot.map((x, i) => ({ ...x, n: pad(i + 1), hasHot: !!x.hot })),
+      heroStats: [...c.hero.proof, { n: String(secs.length), l: 'sections · ' + modCount + ' modules' }],
+      chain: c.direct.chain.map((ph, i, arr) => ({ ...ph, title: ph.t.toLowerCase().replace(/(^|\s|-|&\s)([a-z])/g, (m, a, b) => a + b.toUpperCase()), color: phaseColors[i % 3], grad: ['linear-gradient(135deg,#3B5BFF,#1F3FCF)','linear-gradient(135deg,#8B3FE0,#6B1FB8)','linear-gradient(135deg,#E0379A,#C7197A)'][i % 3], dot: ['#7C93F5','#B48AF0','#EC6BAE'][i % 3], rule: i === arr.length - 1 ? '0' : '1px solid #EFE9E1' })),
+      allSecsLabel: allOpen ? 'Collapse all' : 'Expand all',
+      toggleAllSecs: () => this.setState({ openSecs: allOpen ? [] : secs.map((_, i) => i) }),
+      sections: secs.map((sec, i) => {
+        const open = openSecs.includes(i);
+        return {
+          ...sec, open, count: sec.modules.length + ' modules',
+          bg: open ? '#F7F2EC' : 'transparent', chev: open ? '−' : '+', chevBg: open ? '#6B1FB8' : '#F0EEE9', chevFg: open ? '#fff' : '#3B2E4A',
+          toggle: () => this.setState(st => ({ openSecs: st.openSecs.includes(i) ? st.openSecs.filter(x => x !== i) : [...st.openSecs, i] })),
+          modules: sec.modules.map((m, j) => {
+            const k = i + '.' + j, mo = !!this.state.openMods[k];
+            const [tagBg, tagFg] = tagStyle(m.tag);
+            return { ...m, open: mo, chev: mo ? '−' : '+', tagBg, tagFg, toggle: () => this.setState(st => ({ openMods: { ...st.openMods, [k]: !st.openMods[k] } })) };
+          })
+        };
+      }),
+      heroProj: { ...c.projects.items[0], hasSteps: !!(c.projects.items[0].steps || []).length, cols: (c.projects.items[0].steps || []).length ? 'repeat(auto-fit,minmax(min(100%,380px),1fr))' : 'minmax(0,1fr)' },
+      otherProj: c.projects.items.slice(1).map((p, i) => ({ ...p, color: phaseColors[i % 3], hasDownload: !!p.download })),
+      hasSpecs: !!(c.specs && c.specs.items && c.specs.items.length),
+      specs: (c.specs?.items || []).map((sp, i) => ({ ...sp, color: i % 2 ? '#1F3FCF' : '#C7197A', bar: i % 2 ? 'linear-gradient(90deg,#1F3FCF,#6B1FB8)' : 'linear-gradient(90deg,#6B1FB8,#C7197A)' })),
+      instructors: c.instructors.items.map((x, i) => ({ ...x, wash: i % 2 ? '#F2F4FD' : '#F7F1FC', chipBg: i % 2 ? '#EEF1FC' : '#F5EEFC', chipBd: i % 2 ? '#DFE5F7' : '#ECE0F8', chipFg: i % 2 ? '#2B3A8C' : '#4A2580' })),
+      insSteps: (c.instructors.steps || []).map((t, i, arr) => ({ t, arrow: i < arr.length - 1 })),
+      faqs: c.faq.items.map((f, i) => ({ ...f, open: this.state.faq === i, icon: this.state.faq === i ? '−' : '+', toggle: () => this.setState(st => ({ faq: st.faq === i ? -1 : i })) })),
+      sent: this.state.sent, notSent: !this.state.sent, busy: this.state.busy, error: this.state.error, hasError: !!this.state.error, reference: this.state.reference,
+      submitLabel: this.state.busy ? 'Saving your request…' : 'Request brochure',
+      submit: e => window.deHomepageSubmitBrochure ? window.deHomepageSubmitBrochure(e, this) : e.preventDefault(),
+      sharedReady: !!s, faqTitle: c.faq.h2a + ' ' + c.faq.h2b
+    };
+    if (!s) return vals;
+
+    const QUOTES = s.QUOTES, ALUMNI = s.ALUMNI;
+    const qi = this.state.q % QUOTES.length;
+    const q = QUOTES[qi];
+    vals.feat = { ...q, ini: q.name.split(' ').map(w => w[0]).join(''), bgImg: q.photo ? 'url(' + q.photo + ')' : 'none' };
+    vals.prevQuote = () => this.setState(st => ({ q: (st.q + QUOTES.length - 1) % QUOTES.length }));
+    vals.nextQuote = () => this.setState(st => ({ q: (st.q + 1) % QUOTES.length }));
+    const tr = this.state.alumTrack;
+    const pool = tr === 'All alumni' ? ALUMNI : ALUMNI.filter(a => a.track === tr);
+    const limit = Math.min(pool.length, 8);
+    const si = this.state.spot != null ? ((this.state.spot % limit) + limit) % limit : Math.floor(this.state.now / 6000) % limit;
+    const deco = a => ({ ...a, roleLine: a.role || 'Edify Nuva alumnus', coLine: a.co || a.role || 'Edify Nuva alumnus', hasCo: !!a.co, hasLogo: !!a.logo, noLogo: !!a.co && !a.logo, hasProg: !!a.prog });
+    vals.alumTracks = s.ALUM_TRACKS.map(t => { const on = t === tr; return { label: t, count: t === 'All alumni' ? ALUMNI.length : ALUMNI.filter(a => a.track === t).length, bg: on ? '#fff' : 'transparent', fg: on ? '#0E0A14' : '#E7E1DA', border: on ? '#fff' : '#2C2236', select: () => this.setState({ alumTrack: t, spot: 0 }) }; }).filter(t => t.count > 0);
+    vals.spot = deco(pool[si]);
+    vals.spotPct = ((si + 1) / limit * 100) + '%';
+    vals.spotPrev = () => this.setState({ spot: si - 1 });
+    vals.spotNext = () => this.setState({ spot: si + 1 });
+    vals.alumni = pool.slice(0, limit).map((a, i) => ({ ...deco(a), ring: i === si ? '#FF85B2' : 'transparent', op: i === si ? 1 : .88, select: () => this.setState({ spot: i }) }));
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

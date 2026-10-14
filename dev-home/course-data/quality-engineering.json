@@ -1,0 +1,1039 @@
+{
+  "slug": "quality-engineering",
+  "name": "Quality Engineering & AI Evaluation",
+  "brochureProgram": "Quality Engineering & AI Evaluation",
+  "hero": {
+    "eyebrow": "Manual craft · Automation · AI evaluation",
+    "titlePre": "Become a",
+    "titleA": "Quality & AI",
+    "titleB": "Engineer.",
+    "summaryText": "Verify software, challenge AI, and graduate able to defend a release-risk recommendation under questioning.",
+    "primaryCta": "Apply now",
+    "secondaryCta": "Download brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "Alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "Hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "Avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Quality foundations",
+        "m": "MODULES 1–3 · Software Testing Foundations",
+        "hot": ""
+      },
+      {
+        "t": "Automated software evidence",
+        "m": "MODULES 4–6 · Automation, API & Integration Quality",
+        "hot": ""
+      },
+      {
+        "t": "AI quality and safety",
+        "m": "MODULES 7–8 · AI Evaluation & Safety",
+        "hot": ""
+      },
+      {
+        "t": "Non-functional & governance",
+        "m": "MODULES 9–10 · Performance, Security & Governance Testing",
+        "hot": ""
+      },
+      {
+        "t": "Continuous release confidence",
+        "m": "MODULES 11–12 · Quality & AI Evaluation Engineer",
+        "hot": ""
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our quality engineering alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What does a Quality Engineer do on an AI system?",
+    "lead": "A Quality Engineer produces the independent evidence that decides whether a system is safe to release — and states the risk that remains.",
+    "body": "On deterministic software that means tests against known expected outputs. On an AI-enabled system the output is a range, so the craft shifts from asserting one answer to characterising behaviour: coverage, invariants, abstention, drift and the conditions under which the system should refuse.",
+    "chainTitle": "The complete verification chain",
+    "chainSub": "Twelve links, one independent voice.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "Characterise",
+        "items": [
+          "Risk model",
+          "Coverage",
+          "Golden data",
+          "Invariants"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Exercise",
+        "items": [
+          "Functional tests",
+          "Automation",
+          "Evaluation",
+          "Red team"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Decide",
+        "items": [
+          "Release gate",
+          "Residual risk",
+          "Supervision",
+          "UAT",
+          "Drift watch"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Quality Engineering & AI Evaluation Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Quality Engineering Foundations & Technical Readiness",
+        "d": "Establish the vocabulary, engineering fluency and reproducible workspace needed for modern software and AI quality work.",
+        "modules": [
+          {
+            "n": "01.1",
+            "t": "Topics",
+            "tag": "FOUNDATION",
+            "topics": [
+              "Quality assurance, quality control, testing and quality engineering",
+              "Errors, defects, failures, incidents and quality debt",
+              "SDLC, STLC, Agile, DevOps, shift left and shift right",
+              "Deterministic and probabilistic systems",
+              "Test levels, test types and quality characteristics",
+              "ISO/IEC 25010 quality-model awareness",
+              "TypeScript fundamentals for browser automation",
+              "Python fundamentals for APIs and evaluation",
+              "Git, branches, commits and pull requests",
+              "HTTP, JSON, REST and status codes",
+              "SQL querying and data verification",
+              "Command line, packages, environments and configuration",
+              "Tests, assertions, logs and reproducibility",
+              "Secret handling and fictional training data"
+            ]
+          },
+          {
+            "n": "01.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Reproducible workspace"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Quality Discovery, Risk Strategy & Test Architecture",
+        "d": "Turn requirements, workflows, architecture and failure impact into a prioritised evidence strategy.",
+        "modules": [
+          {
+            "n": "02.1",
+            "t": "Topics",
+            "tag": "FOUNDATION",
+            "topics": [
+              "Quality discovery interviews and three-amigos collaboration",
+              "Requirement testability and ambiguity",
+              "Acceptance criteria, examples and quality attributes",
+              "Product, workflow and architecture risk analysis",
+              "Likelihood, impact, detectability, reversibility and exposure",
+              "Customer, financial, security, compliance and operational harm",
+              "Risk-based test prioritisation and test-type selection",
+              "Deterministic cases, evaluations, invariants and thresholds",
+              "Test pyramid, testing trophy and portfolio decisions",
+              "Environment and dependency strategy; service virtualisation",
+              "Test-data strategy, privacy, masking and synthetic data",
+              "Traceability from risk to evidence",
+              "Entry, exit and release criteria",
+              "Quality metrics versus vanity metrics",
+              "Executive quality communication"
+            ]
+          },
+          {
+            "n": "02.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Risk & evidence strategy"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Manual, Exploratory, Accessibility & AI-Assisted Testing",
+        "d": "Develop the human observation and test-design skills that make automation and AI assistance trustworthy.",
+        "modules": [
+          {
+            "n": "03.1",
+            "t": "Topics",
+            "tag": "CRAFT + AI-ASSISTED",
+            "topics": [
+              "Static testing and requirement reviews",
+              "Test scenarios, conditions, cases and checklists",
+              "Equivalence partitioning and boundary-value analysis",
+              "Decision tables and state-transition testing",
+              "Pairwise and combinatorial awareness",
+              "Positive, negative and exception testing",
+              "Exploratory testing, charters and session notes",
+              "Smoke, sanity, regression and confirmation testing",
+              "Defect lifecycle, severity, priority and reproducible reports",
+              "Usability, compatibility and responsive testing",
+              "WCAG 2.2 and accessibility-test foundations",
+              "Keyboard, focus, semantics, labels, contrast, error handling",
+              "Manual versus automated accessibility assessment",
+              "UAT foundations and business scenarios",
+              "GenAI-assisted scenario generation, data ideas and defect summarisation",
+              "Verification of AI-generated expected results and assertions",
+              "Hallucinated requirements, duplicated coverage and false confidence"
+            ]
+          },
+          {
+            "n": "03.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Test pack & verified AI workflow"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Modern UI Automation with Playwright",
+        "d": "Engineer reliable browser automation that tests user-visible behaviour and produces useful failure evidence.",
+        "modules": [
+          {
+            "n": "04.1",
+            "t": "Topics",
+            "tag": "AUTOMATION",
+            "topics": [
+              "Automation suitability and return on maintenance",
+              "Playwright Test architecture and TypeScript test structure",
+              "Browser contexts and test isolation",
+              "Resilient role-, label- and test-id-based locators",
+              "Auto-waiting and web-first assertions",
+              "Fixtures, hooks and reusable helpers",
+              "Page and component models",
+              "Test-data setup, cleanup and storage-state auth patterns",
+              "Cross-browser and device testing",
+              "Uploads, downloads, dialogs, frames and pop-ups",
+              "Network interception and controlled mocks",
+              "Visual regression awareness",
+              "Accessibility checks with axe-core-class tooling",
+              "Retries, quarantines and flaky-test diagnosis",
+              "Trace viewer, screenshots, video and HTML reports",
+              "Parallel execution, sharding and CI quality gates",
+              "Selenium WebDriver foundations and migration criteria"
+            ]
+          },
+          {
+            "n": "04.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Cross-browser framework"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "API, Schema & Contract Testing",
+        "d": "Verify service behaviour and compatibility below the user interface, where many enterprise failures originate.",
+        "modules": [
+          {
+            "n": "05.1",
+            "t": "Topics",
+            "tag": "AUTOMATION",
+            "topics": [
+              "REST resources, methods, status codes and headers",
+              "JSON and schema validation",
+              "Positive, negative, boundary and malformed requests",
+              "Authentication and authorisation test design",
+              "Idempotency and safe retry expectations",
+              "Pagination, filtering, sorting and concurrency",
+              "Error contracts and exceptional conditions",
+              "Postman collections and Newman-class execution",
+              "Python Requests and Pytest",
+              "GraphQL queries, mutations and schema risks",
+              "OpenAPI conformance; schema versus behaviour testing",
+              "Consumer-provider relationships",
+              "Consumer-driven contract testing with Pact-class tools",
+              "Backward compatibility and versioning",
+              "Service virtualisation, WireMock/MockServer-class patterns",
+              "Contract verification in CI"
+            ]
+          },
+          {
+            "n": "05.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "API & contract suite"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Integration, Event, Data & Environment Quality",
+        "d": "Verify behaviour across distributed services, asynchronous events, databases and imperfect environments.",
+        "modules": [
+          {
+            "n": "06.1",
+            "t": "Topics",
+            "tag": "AUTOMATION",
+            "topics": [
+              "Integration maps and dependency contracts",
+              "Synchronous versus asynchronous interactions",
+              "Event and message schema validation",
+              "Queues, ordering and delivery semantics",
+              "Retries, timeouts and dead-letter handling",
+              "Duplicate messages and idempotency",
+              "Partial failure and compensation",
+              "Webhook signature and replay testing",
+              "Source-to-target data mapping",
+              "SQL-based database validation",
+              "Completeness, uniqueness, validity and consistency",
+              "Freshness, lineage and reconciliation",
+              "Schema drift and backward compatibility",
+              "ETL/data-pipeline testing awareness",
+              "Synthetic data, masking and referential integrity",
+              "Test environment parity and drift",
+              "Test doubles, simulators and fault injection"
+            ]
+          },
+          {
+            "n": "06.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Reconciliation evidence"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "GenAI, LLM & RAG Evaluation",
+        "d": "Independently evaluate probabilistic language and retrieval systems using designed datasets, calibrated scoring and failure analysis.",
+        "modules": [
+          {
+            "n": "07.1",
+            "t": "Topics",
+            "tag": "TESTING AI",
+            "topics": [
+              "AI system under test: model, prompt, context, retrieval and policy",
+              "Behavioural requirements and unacceptable behaviour",
+              "Deterministic checks and schema validation",
+              "Golden, edge, adversarial and regression datasets",
+              "Representative populations and risk slices",
+              "Dataset ownership, provenance and versioning",
+              "Leakage, contamination and benchmark gaming",
+              "Rubrics and ordinal rating scales",
+              "Human-rater guidance and inter-rater agreement",
+              "LLM-as-judge strengths, bias, position effects and calibration",
+              "Pairwise and reference-based evaluation",
+              "Uncertainty and confidence intervals awareness",
+              "Prompt and model regression",
+              "RAG retrieval precision, recall, ranking and coverage",
+              "Answer relevance, faithfulness and groundedness",
+              "Citation correctness and completeness",
+              "Access control, deletion and freshness",
+              "Answerable versus unanswerable questions",
+              "Independent audit of builder-authored evaluations"
+            ]
+          },
+          {
+            "n": "07.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "RAG scorecard & audit memo"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Agentic AI Testing, Safety & Red Teaming",
+        "d": "Test an AI agent’s decisions, tools, state, permissions, approvals and trajectories — not only its final response.",
+        "modules": [
+          {
+            "n": "08.1",
+            "t": "Topics",
+            "tag": "TESTING AI",
+            "topics": [
+              "Workflow automation versus agentic behaviour",
+              "Goal, plan, step and termination tests",
+              "Final-answer versus trajectory evaluation",
+              "Tool selection, argument correctness and efficiency",
+              "Schema and output validation",
+              "State, memory and checkpoint tests",
+              "Interrupted execution and resume",
+              "Handoffs and multi-agent awareness",
+              "Loops, cascades and budget exhaustion",
+              "Identity propagation and tenant boundaries",
+              "Read versus write permissions; least privilege and scope",
+              "Human approval, denial and correction",
+              "Irreversible actions and two-person controls",
+              "Idempotency and duplicate-action prevention",
+              "Direct and indirect prompt injection",
+              "Tool-output and retrieval poisoning",
+              "Data leakage, secret exposure and memory poisoning",
+              "Excessive agency and unsafe delegation",
+              "Kill switches, rate limits and budget controls",
+              "Red-team case management and the permanent-regression principle"
+            ]
+          },
+          {
+            "n": "08.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Trajectory suite & red team"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Performance, Reliability, Resilience & Cost Testing",
+        "d": "Determine whether the system remains useful, reliable and economically viable under expected and adverse conditions.",
+        "modules": [
+          {
+            "n": "09.1",
+            "t": "Topics",
+            "tag": "NON-FUNCTIONAL",
+            "topics": [
+              "Performance requirements and service-level objectives",
+              "Latency percentiles, throughput and concurrency",
+              "Load, stress, spike, soak and volume testing",
+              "Workload modelling and arrival patterns",
+              "Baselines and capacity assumptions",
+              "Browser, API, database and queue bottlenecks",
+              "k6-class scripted performance testing",
+              "JMeter-class awareness and migration decisions",
+              "Resource saturation and queue behaviour",
+              "AI model, retrieval and tool-call latency",
+              "Token consumption, cost per request and cost per successful task",
+              "Quality–latency–cost trade-offs",
+              "Timeouts, retries and retry storms",
+              "Circuit breakers, rate limits and fallbacks",
+              "Graceful degradation and dependency outage",
+              "Chaos experiment foundations",
+              "Recovery time, rollback and data reconciliation"
+            ]
+          },
+          {
+            "n": "09.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Capacity & cost recommendation"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Security, Privacy & AI Governance Testing",
+        "d": "Produce threat-informed evidence for application, API, data and AI-specific risk controls without presenting a test as a security guarantee.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Topics",
+            "tag": "NON-FUNCTIONAL",
+            "topics": [
+              "Threat modelling and abuse cases",
+              "OWASP Top 10:2025 awareness",
+              "Broken access control and authentication failures",
+              "Security misconfiguration and supply-chain risk",
+              "Injection, insecure design and exceptional-condition handling",
+              "OWASP API Security Top 10:2023",
+              "Object, property and function-level authorisation",
+              "Unsafe API consumption and resource exhaustion",
+              "Session, token, secret and audit-log testing",
+              "Input validation and output sanitisation",
+              "Sensitive-data discovery and masking",
+              "Consent, purpose, retention and deletion",
+              "India DPDP Act awareness and jurisdiction checks; GDPR where applicable",
+              "OWASP LLM application risks",
+              "Prompt injection and sensitive-information disclosure",
+              "Unsafe output handling and poisoning",
+              "Excessive agency and unbounded consumption",
+              "NIST AI RMF, GenAI Profile and ISO/IEC 42001 awareness",
+              "Risk register, model/system card and audit evidence"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Governance evidence pack"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Continuous Quality, Observability, UAT & Release Evidence",
+        "d": "Connect pre-release testing to production signals, human supervision, incident learning and an executive view of release risk.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Topics",
+            "tag": "RELEASE CONFIDENCE",
+            "topics": [
+              "Continuous testing in CI/CD and risk-based quality gates",
+              "Consuming static, unit and developer-test evidence",
+              "Test selection and change-impact awareness",
+              "Flaky-test policy and quarantine governance",
+              "Quality dashboards and decision-oriented metrics",
+              "Logs, metrics, traces and correlation; OpenTelemetry concepts",
+              "Application, retrieval, model, tool and agent spans",
+              "SLO and error-budget interpretation",
+              "Online evaluation and drift signals",
+              "Production sampling and privacy",
+              "User corrections, overrides and escalations",
+              "Incident-to-regression workflow",
+              "Escaped defects and defect-removal learning",
+              "UAT goals, entry and exit criteria",
+              "Business-scenario and data readiness",
+              "Human–AI supervision testing; citation checks and override",
+              "Planted-error drills and catch-rate measurement",
+              "Calibrated trust and rubber-stamping detection",
+              "Release, conditional release, hold and reject language"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Feedback loop & UAT record"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Independent Verification Capstone & Release Defence",
+        "d": "Independently verify an integrated enterprise AI system and defend a release-risk recommendation under technical and business scrutiny.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Topics",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Reviewing requirements, architecture, data and builder evidence",
+              "Creating the independent risk and quality strategy",
+              "Manual, exploratory and accessibility execution",
+              "UI, API, contract, integration and data verification",
+              "Auditing the builder-authored AI evaluation suite",
+              "Expanding golden, edge and adversarial datasets",
+              "Evaluating RAG retrieval, answers, citations, access and freshness",
+              "Testing agent tools, identity, permissions, approvals and trajectories",
+              "Red-teaming injection, leakage, poisoning and excessive agency",
+              "Performance, cost, resilience and recovery testing",
+              "Verifying security, privacy, audit and governance evidence",
+              "Running human-supervision UAT",
+              "Reconciling critical findings and retesting remediation",
+              "Recommending release, conditional release, hold or reject",
+              "Defending the recommendation to a simulated release council"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Portfolio evidence",
+            "tag": "ARTIFACT",
+            "topics": [
+              "Signed recommendation"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Technology & practice stack",
+    "h2a": "One coherent automation path,",
+    "h2b": "taught deeply.",
+    "items": [
+      "Test strategy",
+      "Risk matrix",
+      "RTM",
+      "Exploratory charters",
+      "Defect workflow",
+      "Jira-class",
+      "TypeScript",
+      "Python",
+      "SQL",
+      "Java / REST Assured awareness",
+      "Playwright Test",
+      "Selenium WebDriver",
+      "Grid concepts",
+      "WCAG 2.2",
+      "axe-core-class",
+      "Manual assessment",
+      "Inclusive user testing",
+      "Postman",
+      "Newman",
+      "Requests",
+      "Pytest",
+      "GraphQL",
+      "OpenAPI",
+      "Pact-class",
+      "Schema conformance",
+      "Provider verification",
+      "WireMock",
+      "MockServer",
+      "Simulators",
+      "Fault injection",
+      "Event & queue checks",
+      "Reconciliation",
+      "Synthetic data",
+      "CDC awareness",
+      "Approved LLM assistant",
+      "Prompt records",
+      "Human verification",
+      "Versioned datasets",
+      "Deterministic graders",
+      "Rubrics"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't rebuild the product. You decide whether it is",
+    "h2b": "safe to release.",
+    "items": [
+      {
+        "tag": "Project 1",
+        "t": "Risk-Based Web Quality Pack",
+        "d": "Test a fictional learner or customer portal using manual, exploratory, accessibility and defect-evidence methods.",
+        "steps": [],
+        "facts": [
+          {
+            "k": "Evidence",
+            "v": "Risk map · charters · test cases · WCAG findings · defects · RTM."
+          }
+        ],
+        "chips": []
+      },
+      {
+        "tag": "Project 2",
+        "t": "Playwright Release Gate",
+        "d": "Build a cross-browser regression suite with stable locators, controlled data, traces and CI.",
+        "steps": [],
+        "facts": [
+          {
+            "k": "Evidence",
+            "v": "Framework · trace · flaky-test analysis · quality-gate result."
+          }
+        ],
+        "chips": []
+      },
+      {
+        "tag": "Project 3",
+        "t": "Consumer–Provider Contract Lab",
+        "d": "Protect two services from a backward-incompatible API change.",
+        "steps": [],
+        "facts": [
+          {
+            "k": "Evidence",
+            "v": "Consumer contract · provider verification · mock · compatibility report."
+          }
+        ],
+        "chips": []
+      },
+      {
+        "tag": "Project 4",
+        "t": "RAG Evaluation Audit",
+        "d": "Audit a knowledge assistant for retrieval, grounded answers, citations, permissions, freshness and unsupported questions.",
+        "steps": [],
+        "facts": [
+          {
+            "k": "Evidence",
+            "v": "Dataset · scorecard · slice analysis · audit memo."
+          }
+        ],
+        "chips": []
+      },
+      {
+        "tag": "Project 5",
+        "t": "Approval-Gated Agent Red Team",
+        "d": "Attack and evaluate a tool-using agent’s identity, permission, state and human-approval boundaries.",
+        "steps": [],
+        "facts": [
+          {
+            "k": "Evidence",
+            "v": "Trajectory suite · attacks · controls matrix · residual-risk report."
+          }
+        ],
+        "chips": []
+      },
+      {
+        "tag": "Project 6",
+        "t": "AI Performance and Cost Test",
+        "d": "Model workload, measure percentile latency and cost per successful task, and test degraded dependencies.",
+        "steps": [],
+        "facts": [
+          {
+            "k": "Evidence",
+            "v": "k6-class script · result analysis · resilience evidence · capacity recommendation."
+          }
+        ],
+        "chips": []
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Credentials",
+    "h2a": "Five stackable credentials, and",
+    "h2b": "gates",
+    "h2c": "no average score can hide.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Quality Engineer · AI Evaluation",
+      "to": "Spandana Bala",
+      "body": "For independent verification of an enterprise AI system: risk architecture, automated evidence, AI safety evaluation and a defended release-risk recommendation.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Software Testing Foundations",
+        "d": "MODULES 1–3"
+      },
+      {
+        "n": "02",
+        "t": "Automation, API & Integration Quality Engineer",
+        "d": "MODULES 4–6"
+      },
+      {
+        "n": "03",
+        "t": "AI Evaluation & Safety Engineer",
+        "d": "MODULES 7–8"
+      },
+      {
+        "n": "04",
+        "t": "Performance, Security & Governance Tester",
+        "d": "MODULES 9–10"
+      },
+      {
+        "n": "0★",
+        "t": "Quality & AI Evaluation Engineer — Edify Nuva",
+        "d": "ALL + CAPSTONE + DEFENCE"
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Career outcomes",
+    "h2a": "The roles this",
+    "h2b": "builds for.",
+    "items": [
+      {
+        "t": "QA Engineer",
+        "d": ""
+      },
+      {
+        "t": "Quality Engineer",
+        "d": ""
+      },
+      {
+        "t": "Manual QA Analyst",
+        "d": ""
+      },
+      {
+        "t": "Test Automation Engineer",
+        "d": ""
+      },
+      {
+        "t": "Software Development Engineer in Test (SDET)",
+        "d": ""
+      },
+      {
+        "t": "Playwright Automation Engineer",
+        "d": ""
+      },
+      {
+        "t": "API Test Engineer",
+        "d": ""
+      },
+      {
+        "t": "Integration Quality Engineer",
+        "d": ""
+      },
+      {
+        "t": "Data Quality Engineer",
+        "d": ""
+      },
+      {
+        "t": "AI Quality Engineer",
+        "d": ""
+      }
+    ],
+    "noteLead": "Next roles:",
+    "note": "Senior SDET · Quality Architect · AI Evaluation Lead · AI Safety and Red-Team Lead · Performance and Reliability Test Lead · Quality Engineering Manager · Quality Lead on AI Deployment Squads · Forward Deployed AI Engineer"
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions learners",
+    "h2b": "actually ask.",
+    "sub": "If the answer you need isn't here, book a 20-minute advisor call. No slides, no pitch — just your questions.",
+    "items": [
+      {
+        "q": "What is quality engineering, and how is it different from QA?",
+        "a": "Quality engineering is the discipline of discovering risk, designing evidence and communicating release confidence. Traditional QA emphasis was executing prescribed cases, testing after development and counting passed tests; quality engineering measures risk coverage, verifies UI, API, data, integration and AI behaviour, and communicates uncertainty and residual risk.",
+        "open": true,
+        "chev": "−",
+        "chevBg": "#16151c",
+        "chevFg": "#fff"
+      },
+      {
+        "q": "Is manual testing still included?",
+        "a": "Yes, and it comes first. Modules 1–3 build observation, test-design and risk-analysis skill — including exploratory charters, boundary analysis, decision tables, state transitions and accessibility. Automation then scales meaningful checks rather than weak assertions.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "Does it teach automation? Playwright or Selenium?",
+        "a": "Playwright Test with TypeScript is the core automation path, taught to framework depth with resilient locators, traces, CI and flaky-test diagnosis. Selenium WebDriver is taught through architecture, WebDriver concepts and migration/comparison exercises, because it still matters in enterprise estates.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "Does it teach API and contract testing?",
+        "a": "Yes. Modules 5–6 cover REST, GraphQL, OpenAPI conformance, negative and authorisation paths, Postman/Newman-class execution, Python Requests with Pytest, consumer-driven contract testing with Pact-class tools, service virtualisation, events, queues and database validation.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "What is the difference between testing with AI and testing AI?",
+        "a": "Testing with AI means AI assists the Quality Engineer — scenario ideas, automation drafts, synthetic data, defect summaries — all subject to human verification. Testing AI means the AI capability is the system under test, independently evaluated and challenged. They are different skills, evidence types and accountability boundaries, and the programme teaches both separately.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "Are RAG and AI agents covered?",
+        "a": "Yes. Module 7 covers independent GenAI/LLM/RAG evaluation — golden and adversarial datasets, judge calibration, retrieval metrics, groundedness, citation correctness, access and freshness. Module 8 covers agent trajectories, tool selection, permissions, approvals, idempotency, interruption and red teaming.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "Is performance and security testing included?",
+        "a": "Yes. Module 9 covers workload modelling, percentile latency, load/stress/spike/soak, resilience, chaos foundations, AI latency, token cost and cost per successful task. Module 10 covers threat modelling, OWASP web/API/LLM risk, privacy, DPDP and GDPR awareness, NIST AI RMF and governance evidence.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "Does it align to ISTQB?",
+        "a": "The capabilities can support learner-selected preparation for current ISTQB pathways — CTFL v4.0, CT-GenAI v1.1, CT-AI v2.0 and CTAL-TAE v2.0 for prerequisite-eligible practitioners. This is not an accredited exam-preparation promise, and no exam or voucher is included unless Edify Nuva states it explicitly.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "Is it suitable for beginners?",
+        "a": "Yes, for beginners who meet the technical readiness bar: basic programming logic, simple TypeScript or JavaScript, simple Python, Git, HTTP/API concepts and basic SQL. Learners who need those can complete the readiness bridge first.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "How much coding is involved?",
+        "a": "Enough to build and maintain real automation and evaluation code: TypeScript for Playwright, Python for API tests and evaluation harnesses, SQL for data verification. You are not asked to implement every lab in multiple languages and frameworks.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "What credential will I earn?",
+        "a": "Learners who pass every gate earn Quality & AI Evaluation Engineer — Edify Nuva, with four stackable phase credentials.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      },
+      {
+        "q": "Does the course guarantee a job?",
+        "a": "No. Edify Nuva provides structured learning, assessed evidence, portfolio development and career-readiness support. Outcomes depend on prior experience, demonstrated capability, portfolio quality, location, market conditions and employer requirements.",
+        "open": false,
+        "chev": "+",
+        "chevBg": "#f4f1ea",
+        "chevFg": "#16151c"
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Testing with AI is not testing AI.",
+    "h2b": "Teams need people who can do both.",
+    "stats": [
+      {
+        "n": "12",
+        "d": "Curriculum modules, from testing craft to AI safety and release confidence."
+      },
+      {
+        "n": "5",
+        "d": "Stackable credentials, each with gates no average score can hide."
+      },
+      {
+        "n": "6",
+        "d": "Portfolio projects, ending in an independent verification capstone."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Quality Engineers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹4–8 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹9–20 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹20–35 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$75K–100K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$100K–140K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$140K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "QA Engineer",
+      "Quality Engineer",
+      "Manual QA Analyst",
+      "Test Automation Engineer",
+      "Software Development Engineer in Test (SDET)",
+      "Playwright Automation Engineer"
+    ]
+  }
+}

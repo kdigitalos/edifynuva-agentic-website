@@ -1,0 +1,1171 @@
+{
+  "slug": "datascience-ai",
+  "name": "AI & Data Science",
+  "brochureProgram": "AI & Data Science",
+  "hero": {
+    "eyebrow": "ML · Deep learning · LLMs · Agentic analytics",
+    "titlePre": "Become an",
+    "titleA": "AI & Data",
+    "titleB": "Scientist.",
+    "summaryText": "A hands-on program: Python, SQL, statistics and ML foundations, then deep learning, LLMs and agentic analytics, shipped with MLOps and monitoring.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Python, SQL & Statistics",
+        "m": "pandas · Polars · PostgreSQL · probability · inference · experiments",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Machine Learning",
+        "m": "scikit-learn · XGBoost · feature engineering · validation · explainability",
+        "hot": ""
+      },
+      {
+        "t": "Deep Learning & NLP",
+        "m": "PyTorch · CNNs · transformers · fine-tuning · Hugging Face",
+        "hot": ""
+      },
+      {
+        "t": "LLMs & Agentic Analytics",
+        "m": "RAG · structured outputs · data agents · text-to-SQL · MCP",
+        "hot": ""
+      },
+      {
+        "t": "MLOps, Evaluation & AI-Assisted Work",
+        "m": "MLflow · serving · drift · evals · Claude Code & Cursor for data",
+        "hot": "New '26"
+      },
+      {
+        "t": "Analytics, BI & Career",
+        "m": "Power BI · storytelling · experimentation · capstone · career support",
+        "hot": "Career support"
+      }
+    ],
+    "titleSingleLine": true,
+    "titleBreak": true
+  },
+  "partnersLabel": "Where our Data Science alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the AI & Data Science program?",
+    "lead": "A data scientist turns data into decisions and models into products — framing the question, engineering the data, training and validating models, and now building the LLM and agent features that sit on top of them.",
+    "body": "Most data science courses end at a notebook. This program ends only when you have shipped a model to production with MLOps and monitoring, built an LLM-powered analytics feature with evals, and presented the business result to stakeholders.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "FRAME & PREPARE",
+        "items": [
+          "Business question, hypothesis & success metric",
+          "SQL, pandas & Polars data engineering",
+          "EDA, statistics & experiment design",
+          "Feature engineering & data quality"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "MODEL",
+        "items": [
+          "Supervised & unsupervised learning",
+          "Deep learning, NLP & computer vision",
+          "LLMs, RAG & agentic analytics",
+          "Validation, explainability & fairness"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SHIP & COMMUNICATE",
+        "items": [
+          "MLflow, serving & feature stores",
+          "Evals, drift & monitoring",
+          "Dashboards, storytelling & A/B tests",
+          "AI-assisted workflows with Claude Code & Cursor"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best AI & Data Science Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Fundamentals of Data & AI",
+        "d": "How data, analytics, machine learning and AI fit together — and where data scientists work in the 2026 stack.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "The Data & AI Landscape",
+            "tag": "THEORY",
+            "topics": [
+              "Analytics, data science, ML engineering and AI engineering roles",
+              "Descriptive, predictive, prescriptive and generative",
+              "The modern data stack — lakehouse, dbt, BI, ML platforms",
+              "Career pathways and certifications"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "How Models Learn — Intuition First",
+            "tag": "THEORY",
+            "topics": [
+              "From rules to statistics to neural networks to LLMs",
+              "Training, validation and generalisation",
+              "Bias, variance and overfitting",
+              "What LLMs can and cannot do for data work"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Developer Environment & AI-Assisted Notebooks",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Python, uv, Jupyter and VS Code setup",
+              "Git and GitHub for data projects",
+              "Claude Code, Cursor and Jupyter AI as pair programmers",
+              "Reviewing AI-generated analysis"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Responsible AI & Data Ethics Basics",
+            "tag": "THEORY",
+            "topics": [
+              "Privacy, consent and PII",
+              "Fairness and bias in data",
+              "EU AI Act, NIST AI RMF and ISO 42001 overview",
+              "Documentation and reproducibility"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Python for Data Science",
+        "d": "Write Python the way data teams write it — clean, tested and reproducible.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Python Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Types, control flow, functions and comprehensions",
+              "Modules, packages and environments",
+              "Files, JSON and APIs",
+              "Error handling"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Object-Oriented & Functional Python",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Classes, dataclasses and typing",
+              "Decorators, generators and iterators",
+              "Functional patterns for data pipelines",
+              "Code organisation"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "NumPy & Vectorised Computing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Arrays, broadcasting and vectorisation",
+              "Linear algebra operations",
+              "Random numbers and simulation",
+              "Performance basics"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "pandas & Polars",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DataFrames, indexing and joins",
+              "Group-by, reshaping and time series",
+              "Polars and DuckDB for larger data",
+              "Cleaning and validation patterns"
+            ]
+          },
+          {
+            "n": "2.5",
+            "t": "Testing, Reproducibility & Project Structure",
+            "tag": "HANDS-ON",
+            "topics": [
+              "pytest for data code",
+              "Data validation with Pandera and Great Expectations",
+              "Cookiecutter project structure",
+              "Documentation"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SQL & Data Engineering Essentials",
+        "d": "Get the data — correctly, at scale and repeatably.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "SQL Fundamentals with PostgreSQL",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SELECT, JOIN, GROUP BY and window functions",
+              "CTEs and subqueries",
+              "Indexes and query performance",
+              "Data modelling basics"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Advanced SQL for Analytics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Window functions and cohort analysis",
+              "Date and time logic",
+              "Analytical patterns — funnels, retention, sessionisation",
+              "Text-to-SQL and reviewing generated queries"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Lakehouse & Warehouse Platforms",
+            "tag": "NEW '26",
+            "topics": [
+              "Snowflake, BigQuery and Databricks",
+              "dbt for transformations and semantic models",
+              "Zero-copy sharing and Data 360 style CDPs",
+              "Cost awareness"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Data Pipelines & Orchestration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Batch pipelines with Python and SQL",
+              "Airflow and Dagster basics",
+              "Data quality checks in pipelines",
+              "Scheduling and monitoring"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Statistics & Experimentation",
+        "d": "The reasoning that separates data scientists from dashboard builders.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Probability & Distributions",
+            "tag": "THEORY",
+            "topics": [
+              "Probability rules and Bayes",
+              "Common distributions",
+              "Expectation, variance and the CLT",
+              "Simulation with NumPy"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Descriptive Statistics & EDA",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Summaries, outliers and missing data",
+              "Visualisation with Matplotlib, Seaborn and Plotly",
+              "EDA workflows with AI assistance",
+              "Communicating findings"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Inference & Hypothesis Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Confidence intervals and p-values",
+              "t-tests, chi-square and non-parametric tests",
+              "Multiple comparisons",
+              "Bayesian thinking"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Experiment Design & A/B Testing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Randomisation and power analysis",
+              "Metrics, guardrails and peeking",
+              "Sequential and Bayesian testing",
+              "Reporting experiment results"
+            ]
+          },
+          {
+            "n": "4.5",
+            "t": "Causal Inference Basics",
+            "tag": "THEORY",
+            "topics": [
+              "Correlation vs causation",
+              "Difference-in-differences and regression discontinuity",
+              "Uplift modelling",
+              "When observational data misleads"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Machine Learning",
+        "d": "Supervised and unsupervised learning done properly — validated, explained and fair.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "ML Workflow & scikit-learn",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Problem framing and metrics",
+              "Train / validation / test and cross-validation",
+              "Pipelines and preprocessing",
+              "Baselines first"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Regression & Classification",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Linear and logistic regression",
+              "Regularisation",
+              "Decision trees and k-NN",
+              "Evaluation metrics and thresholds"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Tree Ensembles — Random Forest, XGBoost, LightGBM",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Bagging vs boosting",
+              "XGBoost, LightGBM and CatBoost",
+              "Hyperparameter tuning with Optuna",
+              "Handling imbalance"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Feature Engineering",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Encoding, scaling and binning",
+              "Time-based and aggregate features",
+              "Feature selection",
+              "Leakage detection"
+            ]
+          },
+          {
+            "n": "5.5",
+            "t": "Unsupervised Learning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "k-means, hierarchical and DBSCAN",
+              "PCA, UMAP and t-SNE",
+              "Anomaly detection",
+              "Customer segmentation"
+            ]
+          },
+          {
+            "n": "5.6",
+            "t": "Time Series Forecasting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Decomposition and stationarity",
+              "ARIMA, Prophet and gradient boosting for series",
+              "Foundation models for forecasting",
+              "Backtesting"
+            ]
+          },
+          {
+            "n": "5.7",
+            "t": "Explainability, Fairness & Model Cards",
+            "tag": "AI",
+            "topics": [
+              "SHAP and permutation importance",
+              "Fairness metrics and mitigation",
+              "Model cards and documentation",
+              "Explaining models to stakeholders"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Deep Learning & Computer Vision",
+        "d": "Neural networks from first principles to PyTorch in production.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Neural Network Foundations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Perceptrons, activations and backpropagation",
+              "Loss functions and optimisers",
+              "Building a network from scratch",
+              "Regularisation and normalisation"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "PyTorch in Practice",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Tensors, autograd and modules",
+              "Datasets, DataLoaders and training loops",
+              "GPU training and mixed precision",
+              "Experiment tracking"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Convolutional Networks & Computer Vision",
+            "tag": "HANDS-ON",
+            "topics": [
+              "CNN architectures",
+              "Transfer learning and fine-tuning",
+              "Object detection and segmentation (overview)",
+              "Vision-language models"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Sequence Models & Transformers",
+            "tag": "HANDS-ON",
+            "topics": [
+              "RNNs, LSTMs and attention",
+              "Transformer architecture",
+              "Hugging Face Transformers",
+              "Embeddings"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "NLP & Large Language Models",
+        "d": "From classical NLP to frontier models — as a data scientist uses them.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Classical NLP & Text Processing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Tokenisation, TF-IDF and topic models",
+              "Text classification and NER",
+              "spaCy and scikit-learn text pipelines",
+              "Evaluation for text tasks"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Working with LLM APIs",
+            "tag": "AI",
+            "topics": [
+              "Anthropic, OpenAI, Google and open-weight models",
+              "Prompting, structured outputs and tool calling",
+              "Batch processing and cost control",
+              "Zero-shot and few-shot classification"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Embeddings, Vector Search & RAG",
+            "tag": "AI",
+            "topics": [
+              "Embedding models and vector databases",
+              "Semantic search and clustering",
+              "RAG pipelines on documents",
+              "Evaluating retrieval"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Fine-Tuning & Distillation",
+            "tag": "AI",
+            "topics": [
+              "When to fine-tune vs prompt vs RAG",
+              "LoRA and PEFT with Hugging Face",
+              "Distillation to small models",
+              "Evaluating fine-tuned models"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "LLM Evaluation",
+            "tag": "AI",
+            "topics": [
+              "Golden datasets and rubrics",
+              "LLM-as-judge",
+              "Regression suites",
+              "LangSmith, Braintrust and promptfoo"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Agentic Analytics & Data Agents",
+        "d": "Build the agents that let stakeholders ask the data directly — and govern them.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Agentic Analytics Landscape",
+            "tag": "NEW '26",
+            "topics": [
+              "Databricks Genie, Snowflake Cortex, Tableau Knowledge and Power BI Copilot",
+              "Semantic layers as the foundation",
+              "Where data scientists build vs configure",
+              "Governance and trust"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Text-to-SQL Agents",
+            "tag": "AI",
+            "topics": [
+              "Schema-aware prompting and semantic layers",
+              "Validation, guardrails and read-only execution",
+              "Evaluating text-to-SQL accuracy",
+              "Deploying to stakeholders"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Analysis & Reporting Agents",
+            "tag": "AI",
+            "topics": [
+              "Agents that run EDA, statistics and charts",
+              "Claude Agent SDK and LangGraph for analysis workflows",
+              "Human-in-the-loop review",
+              "Automated insight reports"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "MCP & Data Tool Integration",
+            "tag": "NEW '26",
+            "topics": [
+              "Model Context Protocol basics",
+              "Exposing warehouses, dbt and BI as MCP tools",
+              "Connecting Claude Code and Cursor to data",
+              "Security and permissions"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "MLOps & Model Deployment",
+        "d": "Get models out of notebooks and keep them healthy.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Experiment Tracking & Model Registry",
+            "tag": "HANDS-ON",
+            "topics": [
+              "MLflow tracking and registry",
+              "Reproducible training runs",
+              "Model versioning",
+              "Weights & Biases (overview)"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Model Serving & APIs",
+            "tag": "HANDS-ON",
+            "topics": [
+              "FastAPI model services",
+              "BentoML and cloud endpoints — SageMaker, Vertex, Azure ML",
+              "Batch vs real-time inference",
+              "Containers and deployment"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Feature Stores & Pipelines",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Feature store concepts — Feast",
+              "Training-serving skew",
+              "Scheduled retraining",
+              "Data contracts"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Monitoring, Drift & Retraining",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data and concept drift with Evidently",
+              "Performance monitoring and alerts",
+              "Retraining triggers",
+              "Incident handling"
+            ]
+          },
+          {
+            "n": "9.5",
+            "t": "Cloud Platforms for Data Science",
+            "tag": "HANDS-ON",
+            "topics": [
+              "AWS, Azure and GCP ML services",
+              "Databricks and Snowflake ML",
+              "Cost management",
+              "Choosing a platform"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Analytics, BI & Data Storytelling",
+        "d": "Turn results into decisions people act on.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Power BI for Data Scientists",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data modelling and Power Query",
+              "DAX and time intelligence",
+              "Row-level security and publishing",
+              "Power BI Copilot"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Visualisation & Dashboard Design",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Chart selection and design principles",
+              "Plotly, Streamlit and Tableau Next basics",
+              "Interactive dashboards",
+              "Accessibility"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Data Storytelling & Stakeholder Communication",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Structuring an insight narrative",
+              "Executive summaries and decision memos",
+              "Presenting uncertainty",
+              "Handling pushback"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Business Metrics & Decision Science",
+            "tag": "THEORY",
+            "topics": [
+              "KPI trees and north-star metrics",
+              "Unit economics and forecasting for business",
+              "Decision frameworks",
+              "Measuring impact of models"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Responsible AI, Governance & Privacy",
+        "d": "What enterprises audit before a model or agent goes live.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Fairness, Bias & Explainability in Practice",
+            "tag": "AI",
+            "topics": [
+              "Bias audits across the lifecycle",
+              "Mitigation techniques",
+              "Explainability for regulators",
+              "Documentation"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Privacy, Security & Data Governance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GDPR, DPDP and CCPA in data science",
+              "Anonymisation and differential privacy basics",
+              "Access control and data classification",
+              "Secure handling of PII in LLM workflows"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "AI Regulation & Model Risk",
+            "tag": "THEORY",
+            "topics": [
+              "EU AI Act obligations",
+              "NIST AI RMF and ISO 42001",
+              "Model risk management in finance and health",
+              "Evidence packs"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Portfolio & Career",
+        "d": "Two production deliverables, a verifiable portfolio and interview readiness.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Production ML System",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Business framing, data pipeline and EDA",
+              "Model with validation, explainability and fairness report",
+              "MLflow, serving and drift monitoring",
+              "Dashboard and stakeholder presentation with a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Capstone — LLM & Agentic Analytics Feature",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Text-to-SQL or analysis agent on a semantic layer",
+              "RAG or fine-tuned component with evals",
+              "Guardrails and governance notes",
+              "Demo and write-up"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub portfolio with READMEs and dashboards",
+              "Resume rewrite around shipped models and business impact",
+              "Data science interview practice — SQL, statistics, ML case studies",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ ML, DL & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "JAX",
+      "Hugging Face",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MLflow",
+      "Weights & Biases",
+      "DVC",
+      "SageMaker",
+      "Databricks",
+      "Spark",
+      "Polars",
+      "Apache Airflow",
+      "Prefect",
+      "Feast",
+      "Evidently",
+      "Optuna",
+      "ONNX",
+      "Triton",
+      "Modal",
+      "BentoML",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Production ML system: train → serve → monitor",
+        "d": "Build an end-to-end production ML pipeline — reproducible training, model serving, drift monitoring, and an LLM augmentation layer that explains predictions and answers analyst questions.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Reproducible training pipeline",
+            "d": "DVC-versioned data & features, MLflow experiments, Optuna hyperparameter search, Weights & Biases tracking."
+          },
+          {
+            "n": "02",
+            "t": "Model-serving stack",
+            "d": "Triton or BentoML server packaging your model + ONNX runtime, with FastAPI gateway, autoscaling on Kubernetes."
+          },
+          {
+            "n": "03",
+            "t": "Drift + quality monitoring",
+            "d": "Evidently dashboards for data & concept drift, alerting hooks into Slack, retraining triggers."
+          },
+          {
+            "n": "04",
+            "t": "LLM augmentation layer",
+            "d": "a small Hugging Face pipeline + a LangChain RAG layer that explains predictions and answers analyst questions."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "AUC +12 pts vs baseline"
+          },
+          {
+            "k": "p95 inference",
+            "v": "<120ms"
+          },
+          {
+            "k": "Reviewer",
+            "v": "ML Engineering panel"
+          }
+        ],
+        "chips": [
+          "PyTorch",
+          "MLflow",
+          "Triton",
+          "Evidently",
+          "LangChain"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "NLP & LLM fine-tuning",
+        "d": "Train a domain-tuned transformer end-to-end — Hugging Face PEFT/LoRA fine-tuning, evaluation on golden datasets, ONNX export, served via Triton with token-level latency dashboards.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Hugging Face",
+          "PEFT",
+          "ONNX",
+          "Triton"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Real-time recommendation system",
+        "d": "Build a candidate-generation + re-ranking recommender on Spark + Feast feature store, served on SageMaker / BentoML, with online evaluation and Evidently drift monitoring.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Spark",
+          "Feast",
+          "BentoML",
+          "SageMaker"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your ML system in a controlled project environment.",
+        "d": "Pick a real partner ML problem. Deploy a production system end-to-end — feature store, training pipeline, model serving, drift monitoring, LLM explanation layer — into a partner team that's running it for real users.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready AI & Data Scientist",
+      "to": "Spandana Bala",
+      "body": "For the successful training, deployment, and monitoring of a production ML system — reproducible training pipeline, model-serving stack, drift monitoring, and LLM augmentation — evaluated against the AWS ML Specialty, Azure AI Engineer, Databricks ML Associate, and Pragmatic AI Engineer credential rubrics.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the ML engineering community and mapped to AWS ML Specialty and Pragmatic AI Engineer credentials — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your shipped project — training pipeline, model serving, drift monitoring, LLM augmentation — with a link to the live partner-org deployment. Proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: training pipelines, model serving, drift monitoring, LLM augmentation, MLOps automation. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Data Scientist",
+        "d": "Frame problems, build and validate models, communicate results."
+      },
+      {
+        "t": "Machine Learning Engineer",
+        "d": "Train, deploy and monitor models in production."
+      },
+      {
+        "t": "Applied AI / LLM Data Scientist",
+        "d": "Build LLM, RAG and fine-tuned features on top of data."
+      },
+      {
+        "t": "Analytics Engineer",
+        "d": "Own dbt models, semantic layers and trusted metrics."
+      },
+      {
+        "t": "Data Analyst / BI Developer",
+        "d": "Dashboards, experiments and decision support."
+      },
+      {
+        "t": "Decision Scientist / Experimentation Analyst",
+        "d": "Design and analyse A/B tests and causal studies."
+      },
+      {
+        "t": "Agentic Analytics Developer",
+        "d": "Build and govern text-to-SQL and analysis agents."
+      },
+      {
+        "t": "MLOps Engineer",
+        "d": "Pipelines, registries, serving and monitoring."
+      },
+      {
+        "t": "AI Product Analyst",
+        "d": "Measure and improve AI features with evals and metrics."
+      },
+      {
+        "t": "Lead Data Scientist (career path)",
+        "d": "Grow toward leading data science teams and strategy."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take a business question to a shipped answer — engineer the data in SQL and Python, model it with validated ML or deep learning, add an evaluated LLM or agent feature, deploy with MLOps and monitoring, and present the measured business result."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the ML/DL stack, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS or stats background?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — engineering, math, physics, BCom, BBA, and self-taught modelers. The opening modules cover the NumPy/Pandas fundamentals, scikit-learn patterns, and the ML training loop from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Will I actually ship production ML, or only do notebooks?",
+        "a": "You actually ship to production. Every learner builds a reproducible training pipeline with DVC + MLflow + Optuna, packages the model with ONNX + Triton/BentoML, deploys it on Kubernetes with autoscaling, and sets up Evidently drift monitoring. The project runs in a partner org — not a notebook."
+      },
+      {
+        "q": "Which frameworks and tools will I use?",
+        "a": "Core ML: Python, NumPy, Pandas, Polars, scikit-learn. Deep learning: PyTorch, TensorFlow, JAX, Hugging Face. MLOps: MLflow, Weights & Biases, DVC, Airflow, Prefect, Feast. Serving: Triton, BentoML, ONNX, SageMaker, Modal. Monitoring: Evidently, Arize."
+      },
+      {
+        "q": "Will I prep for AIPMM AI/Data Scientist and Pragmatic Principal ML Engineer certs?",
+        "a": "Yes. The curriculum is mapped to the AIPMM AI/Data Scientist track and the Pragmatic Principal ML Engineer credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire data scientists / ML engineers?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project — training pipeline, model serving, drift monitoring, LLM augmentation — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Every product team now needs people who can",
+    "h2b": "turn data into models.",
+    "stats": [
+      {
+        "n": "53",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Data Scientists earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹6–12 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹14–28 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹30–50 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$100K–140K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$140K–190K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$200K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Data Scientist",
+      "Machine Learning Engineer",
+      "Applied AI / LLM Data Scientist",
+      "Analytics Engineer",
+      "Data Analyst / BI Developer",
+      "Decision Scientist / Experimentation Analyst"
+    ]
+  }
+}

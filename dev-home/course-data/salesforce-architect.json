@@ -1,0 +1,1171 @@
+{
+  "slug": "salesforce-architect",
+  "name": "Salesforce Solution / Technical Architect",
+  "brochureProgram": "Salesforce Solution / Technical Architect",
+  "hero": {
+    "eyebrow": "Data · Integration · Security · Agentforce design",
+    "titlePre": "Become a",
+    "titleA": "Salesforce Solution",
+    "titleB": "Architect.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Design multi-cloud Salesforce solutions: data models, integration patterns, security and Agentforce architecture, defended at review boards.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Architecture Foundations",
+        "m": "Well-Architected · domains · artefacts · trade-offs",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Data & Security Architecture",
+        "m": "Data modelling · LDV · sharing · Shield · identity & SSO",
+        "hot": ""
+      },
+      {
+        "t": "Integration & Development Architecture",
+        "m": "Patterns · APIs · events · MuleSoft · Apex & LWC design · DevOps",
+        "hot": ""
+      },
+      {
+        "t": "Agentforce 360 & Data 360 Architecture",
+        "m": "Agent design · grounding · Trust Layer · Zero Copy · Agent Fabric",
+        "hot": ""
+      },
+      {
+        "t": "AIforce, MCP & Multi-Model Strategy",
+        "m": "Headless Toolkit · MCP servers · Koa · Claude · Gemini · Bedrock",
+        "hot": "New '26"
+      },
+      {
+        "t": "Review Boards & Architect Career",
+        "m": "Solution presentations · decision records · CTA pathway",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our Salesforce & Agentforce alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Salesforce Solution / Technical Architect program?",
+    "lead": "A Salesforce architect designs the whole solution — data, security, integration, identity, development and now AI — so it scales, stays governed and can be built by the team in front of them.",
+    "body": "Most architecture courses end at diagrams and certification dumps. This program ends only when you have designed, documented and defended a multi-cloud solution with Agentforce agents grounded in Data 360, an AIforce and MCP interoperability plan, and a Well-Architected review that passes.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DISCOVER & FRAME",
+        "items": [
+          "Business capabilities, NFRs & constraints",
+          "Current-state landscape & system inventory",
+          "Architecture principles & decision records",
+          "Risk, assumptions & trade-off analysis"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "DESIGN",
+        "items": [
+          "Data, sharing & security architecture",
+          "Integration, identity & event architecture",
+          "Agentforce, Data 360 & AIforce design",
+          "Development standards, DevOps & environments"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "GOVERN & DELIVER",
+        "items": [
+          "Well-Architected review & design authority",
+          "Build oversight, code & config review",
+          "Performance, LDV & observability",
+          "Handover, roadmap & continuous architecture"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Salesforce Solution / Technical Architect Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Salesforce Platform & the 2026 Stack for Architects",
+        "d": "The four-layer stack as an architecture landscape, the Well-Architected framework and the artefacts an architect produces.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "Platform Architecture & Multi-Tenancy Deep Dive",
+            "tag": "THEORY",
+            "topics": [
+              "Multi-tenant architecture, metadata and governor limits as design constraints",
+              "Customer 360 apps and their architectural boundaries",
+              "Editions, licences and consumption as design inputs",
+              "Release cycle, API versioning and deprecation planning"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
+            "tag": "NEW '26",
+            "topics": [
+              "Data 360 — integration, federation and harmonization",
+              "Customer 360 — apps, semantics and workflow intelligence",
+              "Agentforce — digital workforce and action layer",
+              "AIforce — Claudeforce, Slackforce, Coworker and the Headless Toolkit"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Salesforce Well-Architected Framework",
+            "tag": "THEORY",
+            "topics": [
+              "Trusted, easy, adaptable — the pillars and their questions",
+              "Anti-patterns and their remediation",
+              "Using Well-Architected in design reviews",
+              "Mapping Well-Architected to enterprise frameworks — TOGAF, Zachman"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Architecture Domains & Artefacts",
+            "tag": "HANDS-ON",
+            "topics": [
+              "CTA domains — system, data, security, integration, identity, development lifecycle, communication",
+              "Context, container and component diagrams",
+              "Architecture decision records and trade-off tables",
+              "Documentation standards and templates"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Salesforce Guardian, Zero Data Retention & the Trust Layer — Architect View",
+            "tag": "NEW '26",
+            "topics": [
+              "Guardian and Zero Data Retention commitments per model provider",
+              "Trust Layer request path — grounding, masking, toxicity, audit",
+              "Designing for data residency and regulated industries",
+              "Threat modelling AI features"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Solution Architecture & Requirements Framing",
+        "d": "From business capability to solution options — the front end of every architecture.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Business Capability Mapping & Discovery",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Capability maps and value streams",
+              "Discovery workshops for architecture",
+              "Non-functional requirements — performance, scale, availability, compliance",
+              "Assumptions, constraints and risk registers"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Solution Options & Trade-Off Analysis",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Declarative vs code vs AppExchange vs external",
+              "Build vs buy vs Agentforce job-ready agents",
+              "Weighted option analysis",
+              "Presenting options to decision makers"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Org Strategy — Single, Multi & Hub-and-Spoke",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Org strategy decision framework",
+              "Multi-org data sharing and Salesforce-to-Salesforce alternatives",
+              "Mergers, divestitures and consolidation",
+              "Data 360 as the cross-org unifying layer"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Industry & Cross-Cloud Solution Design",
+            "tag": "THEORY",
+            "topics": [
+              "Industries clouds and OmniStudio architecture",
+              "Field Service, Marketing, Commerce and Revenue Cloud touchpoints",
+              "Experience Cloud architecture and licensing",
+              "Cross-cloud data and process consistency"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Data Architecture & Large Data Volumes",
+        "d": "Model for scale from day one — the domain most designs fail.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Enterprise Data Modelling on Salesforce",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Conceptual, logical and physical models",
+              "Standard vs custom object decisions",
+              "Relationship design and skinny tables awareness",
+              "Master data and system-of-record decisions"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Large Data Volumes & Performance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "LDV thresholds and symptoms",
+              "Indexes, selective queries and query plans",
+              "Data skew — ownership, lookup and account skew",
+              "Archiving, Big Objects and external objects"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Data Migration Architecture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Migration strategy and sequencing",
+              "Bulk API 2.0, Data Loader and ETL tools",
+              "Validation, reconciliation and rollback",
+              "Cutover planning"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Data Governance, Quality & Lifecycle",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data ownership and stewardship models",
+              "Duplicate management architecture",
+              "Retention, deletion and residency",
+              "Data quality as an AI grounding prerequisite"
+            ]
+          },
+          {
+            "n": "3.5",
+            "t": "Data 360 Architecture",
+            "tag": "NEW '26",
+            "topics": [
+              "DLOs, DMOs and the Customer 360 Data Model",
+              "Identity resolution design",
+              "Zero Copy — Snowflake, BigQuery, Databricks, AWS Glue, S3 Iceberg, Aurora, RDS, SageMaker",
+              "Informatica, MuleSoft and the Metadata Platform placement"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Security & Sharing Architecture",
+        "d": "Design access that scales to thousands of users and hundreds of agents.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Sharing Architecture at Scale",
+            "tag": "HANDS-ON",
+            "topics": [
+              "OWD, role hierarchy and sharing rule design",
+              "Territory Management architecture",
+              "Apex managed sharing and implicit sharing",
+              "Sharing recalculation and performance"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Permission Architecture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Permission-set-led access model",
+              "Permission set groups, muting and session-based permissions",
+              "Restriction and scoping rules",
+              "Access reviews and least privilege"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Platform Encryption, Shield & Compliance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Shield Platform Encryption design and trade-offs",
+              "Event Monitoring and Field Audit Trail",
+              "Security Center and Health Check baselines",
+              "Regulated industry patterns — HIPAA, PCI, GDPR, DPDP"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Agent & AIforce Security Design",
+            "tag": "NEW '26",
+            "topics": [
+              "Agent users, permission sets and action-level access",
+              "Permissions inheritance for Claudeforce, Slackforce and Coworker",
+              "Trust Layer, masking and Zero Data Retention in the design",
+              "Threat modelling prompt injection and data exfiltration"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Identity & Access Management Architecture",
+        "d": "SSO, OAuth and identity for employees, customers, partners and agents.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Identity Concepts & Protocols",
+            "tag": "THEORY",
+            "topics": [
+              "SAML, OpenID Connect and OAuth 2.0 flows",
+              "Identity providers and service providers",
+              "Salesforce as IdP vs SP",
+              "Session and token lifecycles"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Employee Identity — SSO, MFA & Provisioning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SSO with Okta, Entra ID and Ping",
+              "MFA and login flows",
+              "Just-in-time provisioning and SCIM",
+              "Delegated authentication"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Customer & Partner Identity",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Experience Cloud identity and social sign-on",
+              "Customer Identity licensing and scale",
+              "Registration, passwordless and consent",
+              "Identity for Agentforce customer-facing agents"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Connected Apps, OAuth & Agent Identity",
+            "tag": "NEW '26",
+            "topics": [
+              "Connected apps and OAuth scopes design",
+              "JWT bearer, client credentials and named credentials",
+              "Identity for MCP servers and AIforce surfaces",
+              "Auditing non-human access"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Integration Architecture",
+        "d": "Patterns, protocols and platforms — the second most common failure domain.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Integration Patterns & Decision Framework",
+            "tag": "THEORY",
+            "topics": [
+              "Request-reply, fire-and-forget, batch, remote call-in, UI update",
+              "Synchronous vs asynchronous trade-offs",
+              "Idempotency, retries and error handling",
+              "Choosing between native, MuleSoft and iPaaS"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Salesforce APIs & Callout Design",
+            "tag": "HANDS-ON",
+            "topics": [
+              "REST, SOAP, Bulk 2.0, Composite and GraphQL APIs",
+              "Apex callouts, named credentials and limits",
+              "API-led connectivity and versioning",
+              "Rate limits and API consumption planning"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Event-Driven Architecture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Platform Events, Change Data Capture and Pub/Sub API",
+              "Event bus design, replay and ordering",
+              "Streaming to Kafka, AWS and Azure",
+              "Event-driven agent triggers"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "MuleSoft & Enterprise Integration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Anypoint Platform architecture",
+              "API-led connectivity — system, process, experience APIs",
+              "MuleSoft agent actions and Agent Fabric",
+              "Informatica for data integration and quality"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Integration Security & Observability",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Mutual TLS, OAuth and secrets management",
+              "Logging, tracing and monitoring integrations",
+              "Error queues and reconciliation",
+              "Integration testing strategy"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Development Lifecycle & Technical Architecture",
+        "d": "Set the standards developers build to and the pipeline they ship through.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Apex & LWC Architecture Standards",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Separation of concerns — service, domain, selector layers",
+              "Trigger frameworks and async design",
+              "LWC composition, LMS and performance",
+              "Code review standards and Code Analyzer"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Environment & Release Strategy",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Sandbox topology and refresh cadence",
+              "Scratch orgs and source-driven development",
+              "Release trains and freeze periods",
+              "Deploying agents, prompts and Data 360 metadata"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "DevOps Center, CI/CD & Packaging",
+            "tag": "HANDS-ON",
+            "topics": [
+              "DevOps Center pipelines and Git strategy",
+              "GitHub Actions, Gearset and Copado overview",
+              "Unlocked and managed packages",
+              "Quality gates including Agentforce Testing Center"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Testing, Performance & Observability Architecture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Test strategy across unit, integration, UAT and performance",
+              "Performance testing on Salesforce",
+              "Event Monitoring, logging and APM",
+              "Operational runbooks"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "AI-Assisted Development Governance",
+            "tag": "NEW '26",
+            "topics": [
+              "Agentforce Vibes and the Salesforce Development plugin for Claude Code",
+              "Standards for AI-generated code review",
+              "Headless Toolkit and CLI in the pipeline",
+              "Guardrails for developer use of AI"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Agentforce 360 Architecture",
+        "d": "Design the digital workforce — topology, contracts, grounding, trust and cost. Aligns with the Agentforce Specialist certification at architect depth.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Agentforce Architecture Deep Dive",
+            "tag": "NEW '26",
+            "topics": [
+              "Atlas Reasoning Engine — planning, topic selection and action execution",
+              "Koa and multi-model choice — Anthropic, Google, AWS Bedrock, OpenAI",
+              "Job-ready agents — Piper, Hunter, Casey, Paige, Fin, Carter, Marshall",
+              "Employee vs customer-facing runtime and channels"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Agent Topology & Use-Case Architecture",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Single agent vs multi-agent designs",
+              "Topic decomposition and scope boundaries",
+              "Agent-to-agent and Agent Fabric interoperability",
+              "Escalation, handoff and human-in-the-loop design"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Action Contracts — Flow, Apex, Prompt & API",
+            "tag": "AI",
+            "topics": [
+              "Designing deterministic, idempotent action contracts",
+              "Agent Script for controlled behaviour",
+              "External Services and MuleSoft actions",
+              "Bulk safety and limits inside agent actions"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Grounding Architecture — Data 360, Retrievers & Knowledge",
+            "tag": "AI",
+            "topics": [
+              "Retrievers, search indexes and Data Library",
+              "Prompt Builder grounding patterns",
+              "Data quality and consent prerequisites",
+              "Measuring and improving answer accuracy"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Trust, Testing & Consumption Design",
+            "tag": "AI",
+            "topics": [
+              "Trust Layer controls in the design",
+              "Testing Center and evaluation strategy",
+              "Command Center observability",
+              "Flex Credit modelling and cost guardrails"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "AIforce, MCP & Multi-Model Architecture",
+        "d": "Design Salesforce for a world where it is called from Claude, Slack and other agents.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "AIforce Architecture — Headless 360 & the Headless Toolkit",
+            "tag": "NEW '26",
+            "topics": [
+              "AIforce as the live interface layer above the stack",
+              "Headless Toolkit — APIs, 60+ MCP tools and CLI",
+              "Permissions inheritance and Zero Data Retention",
+              "Beta status and architecture roadmap"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "MCP Server & Skill Design",
+            "tag": "NEW '26",
+            "topics": [
+              "MCP protocol fundamentals",
+              "Exposing Salesforce capabilities as MCP tools",
+              "Custom MCP servers and skills for Claude and Coworker",
+              "Publishing and governing tools on AgentExchange"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Claudeforce & Slackforce Architecture",
+            "tag": "NEW '26",
+            "topics": [
+              "Salesforce in Claude — plugin, MCP server and the 37 sales skills",
+              "Slack CRM, Slackbot and Slackforce Surfaces",
+              "Data exposure, channel and approval design",
+              "Pilot-to-scale architecture"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Multi-Model Strategy & Model Governance",
+            "tag": "NEW '26",
+            "topics": [
+              "Koa vs Claude vs Gemini vs Bedrock vs OpenAI — selection criteria",
+              "Cost, latency, quality and fallback design",
+              "Model governance and change control",
+              "Enterprise AI Harness readiness"
+            ]
+          },
+          {
+            "n": "9.5",
+            "t": "Interoperability with External Agents & Platforms",
+            "tag": "NEW '26",
+            "topics": [
+              "Agent Fabric and cross-vendor agent interoperability",
+              "Informatica MCP servers with Bedrock AgentCore and Amazon Quick",
+              "ServiceNow, Workday and Microsoft agent touchpoints",
+              "Designing agent-to-agent trust boundaries"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Architecture Governance & Design Authority",
+        "d": "Run the review board, keep the estate healthy and manage change.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Design Authority & Architecture Review Boards",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Charter, cadence and decision rights",
+              "Review checklists based on Well-Architected",
+              "Decision records and exceptions",
+              "Working with the platform owner and CoE"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Technical Debt & Platform Health",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Debt identification and quantification",
+              "Optimizer, Health Check and Security Center",
+              "Remediation roadmaps",
+              "Deprecations and end-of-life"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Partner, Vendor & AppExchange Governance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Reviewing partner designs",
+              "AppExchange and AgentExchange evaluation",
+              "Security review and ISV due diligence",
+              "Contracting for architecture quality"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Continuous Architecture & Roadmapping",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Architecture roadmaps and target states",
+              "Tracking Salesforce releases and roadmap signals",
+              "Innovation evaluation and proofs of concept",
+              "Communicating architecture to leadership"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Communication, Presentation & Review Board Practice",
+        "d": "The CTA-style skills that turn a good design into an approved one.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Architecture Storytelling & Artefacts",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Telling the solution story for executives and engineers",
+              "Diagrams that communicate — system landscape, data model, integration, role hierarchy",
+              "Written solution documents",
+              "Handling questions and objections"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Mock Review Board — Scenario 1",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Timed scenario analysis",
+              "Whiteboard solution design",
+              "Presentation and Q&A",
+              "Feedback and iteration"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Mock Review Board — Scenario 2 (AI-Heavy)",
+            "tag": "AI",
+            "topics": [
+              "Scenario with Agentforce, Data 360 and AIforce requirements",
+              "Designing trust, grounding and interoperability under time pressure",
+              "Presentation and defence",
+              "Feedback and iteration"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "Leading Architects, Developers & Consultants",
+            "tag": "THEORY",
+            "topics": [
+              "Technical leadership without authority",
+              "Mentoring and capability building",
+              "Working with sales and pre-sales",
+              "Ethics and professional judgement"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Certifications & Career",
+        "d": "One enterprise architecture, defended in front of a board, with a portfolio employers can verify.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Enterprise Solution Architecture with Agentforce & AIforce",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Multi-cloud solution across Sales, Service and Experience Cloud",
+              "Data, security, integration and identity architecture with LDV strategy",
+              "Agentforce agents grounded in Data 360 with MCP exposure to Claude and Slack",
+              "Well-Architected review, decision records and a defended presentation with a public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "Application Architect — Data Architect, Sharing and Visibility Designer",
+              "System Architect — Integration Architect, Identity and Access Management Architect, Development Lifecycle and Deployment Architect",
+              "Agentforce Specialist and Data Cloud Consultant",
+              "Certified Technical Architect (CTA) review board pathway"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Architecture portfolio — diagrams, ADRs, review outcomes",
+              "Resume rewrite around architecture outcomes",
+              "Architect interview case studies and whiteboard practice",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "25+ Salesforce & AI tools,",
+    "h2b": "one production project.",
+    "items": [
+      "Salesforce",
+      "Sales Cloud",
+      "Service Cloud",
+      "Marketing Cloud",
+      "Data Cloud",
+      "Experience Cloud",
+      "Agentforce",
+      "Atlas Reasoning",
+      "Einstein",
+      "Flow Builder",
+      "Apex",
+      "LWC",
+      "SOQL / SOSL",
+      "OmniStudio",
+      "Salesforce CPQ",
+      "Visualforce",
+      "MuleSoft",
+      "Tableau",
+      "Heroku",
+      "Salesforce CLI",
+      "Workbench",
+      "Trailhead",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Git",
+      "GitHub",
+      "AWS",
+      "Slack",
+      "DevOps Center",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Service Cloud agent on Agentforce",
+        "d": "Build an end-to-end Service Cloud workspace — Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarises cases, drafts replies, and closes tier-1 tickets without a human in the loop.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Live Service Cloud org",
+            "d": " with Case, Account, and Contact workflows wired through Flow Builder and entitlements."
+          },
+          {
+            "n": "02",
+            "t": "Omni-Channel intake",
+            "d": " from web, email, WhatsApp, and Slack — routed to the right queue with skills-based assignment."
+          },
+          {
+            "n": "03",
+            "t": "Agentforce agent",
+            "d": " grounded on Data Cloud knowledge that summarises cases, drafts customer replies, and auto-fills work notes."
+          },
+          {
+            "n": "04",
+            "t": "Atlas Reasoning agent",
+            "d": " that closes recurring tier-1 cases — password resets, return RMAs, status questions — with zero human touch."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~58% case deflection"
+          },
+          {
+            "k": "Avg. resolution",
+            "v": "−45%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Summit Partner panel"
+          }
+        ],
+        "chips": [
+          "Service Cloud",
+          "Agentforce",
+          "Data Cloud",
+          "Atlas Reasoning",
+          "Flow Builder"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Sales Cloud + Einstein revenue copilot",
+        "d": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Sales Cloud",
+          "Einstein",
+          "Agentforce",
+          "CPQ"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Data Cloud unification stream",
+        "d": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data Cloud",
+          "MuleSoft",
+          "Marketing Cloud",
+          "Atlas Reasoning"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI Salesforce agent in a controlled project environment.",
+        "d": "Pick a real partner workflow. Deploy a production agent into a Salesforce org — Agentforce + Atlas Reasoning + Data Cloud — that handles cases, drafts updates, and accelerates service & sales resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready Salesforce Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent‑Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the Salesforce Summit / Crest Partner ecosystem and mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Salesforce Solution Architect",
+        "d": "Design end-to-end solutions across clouds, data, integration and AI."
+      },
+      {
+        "t": "Salesforce Technical Architect",
+        "d": "Own technical design, standards, DevOps and code architecture."
+      },
+      {
+        "t": "Agentforce / AI Solution Architect",
+        "d": "Design agent topology, grounding, trust and MCP interoperability."
+      },
+      {
+        "t": "Salesforce Data Architect",
+        "d": "Data models, LDV, migration and Data 360 architecture."
+      },
+      {
+        "t": "Salesforce Integration Architect",
+        "d": "API, event and MuleSoft architecture across the enterprise."
+      },
+      {
+        "t": "Identity & Security Architect (Salesforce)",
+        "d": "Sharing, Shield, SSO, OAuth and agent identity design."
+      },
+      {
+        "t": "Enterprise Architect — CRM & AI",
+        "d": "Place Salesforce within the wider enterprise and AI landscape."
+      },
+      {
+        "t": "Pre-Sales / Solution Engineer (Architecture)",
+        "d": "Design and present solutions in sales cycles."
+      },
+      {
+        "t": "Design Authority / Architecture Lead",
+        "d": "Run review boards and governance for the Salesforce estate."
+      },
+      {
+        "t": "Certified Technical Architect (career path)",
+        "d": "Progress toward the CTA review board."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take a business problem to a defended architecture — frame it, design data, security, integration and identity, architect Agentforce and Data 360 with AIforce and MCP interoperability, pass a Well-Architected review, and present it to a board."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior CRM/Sales experience?",
+        "a": "No on both counts. About 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA — and zero Salesforce or CRM exposure is assumed. The opening modules cover the platform data model, Setup, and declarative tooling from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Do I get a real Salesforce dev org to build on?",
+        "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant — not a sandbox simulator — so the artifacts you ship are demonstrable to recruiters."
+      },
+      {
+        "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
+        "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
+        "a": "You actually build. The Agentforce track is hands-on — you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a real dev org. Nothing in the agent track is theory-only."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Agentforce raises the stakes on architecture.",
+    "h2b": "Architects decide what scales.",
+    "stats": [
+      {
+        "n": "53",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What Salesforce Architects earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹18–30 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹30–55 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹55–85 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$140K–175K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$175K–220K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$220K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "Salesforce Solution Architect",
+      "Salesforce Technical Architect",
+      "Agentforce / AI Solution Architect",
+      "Salesforce Data Architect",
+      "Salesforce Integration Architect",
+      "Identity & Security Architect (Salesforce)"
+    ]
+  }
+}

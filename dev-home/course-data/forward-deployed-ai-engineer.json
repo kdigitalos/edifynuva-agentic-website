@@ -1,0 +1,1298 @@
+{
+  "slug": "forward-deployed-ai-engineer",
+  "name": "Forward Deployed AI Engineer",
+  "accent": "#6B1FB8",
+  "tint": "#F3EBFC",
+  "brochureProgram": "Forward Deployed AI Engineer",
+  "hero": {
+    "eyebrow": "Agentic AI · MCP · Enterprise delivery",
+    "title": "Forward Deployed AI Engineer",
+    "summary": "A customer-embedded, code-first program: own the journey from an <strong>ambiguous enterprise problem to an adopted production AI system</strong> — run discovery and vision-lock, build agents with the Claude Agent SDK, OpenAI Agents SDK and LangGraph, integrate them into the customer's systems through MCP, and ship with <strong>evals, governance evidence and adoption metrics</strong>.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Engineering Foundations",
+        "m": "Python · FastAPI · SQL · cloud · Docker · Git",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "LLM, RAG & Agent Engineering",
+        "m": "Claude Agent SDK · OpenAI Agents SDK · LangGraph · context engineering",
+        "hot": ""
+      },
+      {
+        "t": "MCP & Enterprise Integration",
+        "m": "MCP servers · Salesforce · ServiceNow · Workday · SAP · legacy APIs",
+        "hot": ""
+      },
+      {
+        "t": "Discovery, Vision-Lock & Delivery",
+        "m": "Stakeholders · use-case scoring · value cases · sprints · UAT",
+        "hot": ""
+      },
+      {
+        "t": "Evals, Security & Governance",
+        "m": "Eval harnesses · red-teaming · EU AI Act · audit evidence",
+        "hot": "New '26"
+      },
+      {
+        "t": "Deployment Practicum & Career",
+        "m": "Live customer-style mission · production launch · squad · career support",
+        "hot": "Career support"
+      }
+    ],
+    "titleA": "Forward Deployed AI",
+    "titleB": "Engineer.",
+    "summaryText": "A customer-embedded, code-first program: take an ambiguous enterprise problem to an adopted production AI system, built with agent SDKs, MCP and evals.",
+    "titlePre": "Become a",
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our Forward Deployed AI Engineer alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What does a Forward Deployed AI Engineer do?",
+    "lead": "A forward deployed AI engineer embeds with a customer and owns the outcome: turns an ambiguous business problem into a scoped AI mission, builds the agents and integrations, ships them into the customer's production systems, and stays until the value is measured.",
+    "body": "Most AI courses end at a demo. This program ends only when you have run a live customer-style engagement from discovery to a production agent system — integrated through MCP into enterprise systems, evaluated, governed and adopted — with the evidence to prove it.",
+    "chainTitle": "The complete delivery chain",
+    "chainSub": "Twelve links, one owner — end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DISCOVER & VISION-LOCK",
+        "items": [
+          "Sponsor, stakeholder & process discovery",
+          "Use-case scoring, value case & cost model",
+          "Data, systems & security readiness",
+          "Guardrails, success metrics & acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD & INTEGRATE",
+        "items": [
+          "Agents with Claude Agent SDK, OpenAI Agents SDK & LangGraph",
+          "RAG, memory & context engineering on customer data",
+          "MCP servers into Salesforce, ServiceNow, SAP & legacy APIs",
+          "FastAPI services, auth & deployment in the customer's cloud"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "PROVE & LAUNCH",
+        "items": [
+          "Eval harnesses, red-teaming & regression suites",
+          "Governance evidence — EU AI Act, NIST, audit trails",
+          "Staged rollout, rollback & hypercare",
+          "Adoption, value dashboards & 90-day review"
+        ]
+      }
+    ]
+  },
+  "landscape": {
+    "kicker": "The forward deployed landscape · 2026",
+    "h2": "Enterprises stopped buying demos. They hire the people who ship.",
+    "h2a": "Enterprises stopped buying demos.",
+    "h2b": "They hire the people who ship.",
+    "items": [
+      {
+        "t": "The FDE model goes mainstream",
+        "layer": "Role",
+        "d": "Pioneered by Palantir and now standard at Anthropic, OpenAI, Salesforce, ServiceNow and the major consultancies — engineers who embed with customers, own the outcome and bring product feedback home. One of the fastest-growing AI job titles of 2026."
+      },
+      {
+        "t": "Agent SDKs & frameworks",
+        "layer": "Build layer",
+        "d": "Claude Agent SDK, OpenAI Agents SDK and Responses API, LangGraph, Google ADK — plus vendor platforms such as Agentforce, ServiceNow AI Agent Studio and Microsoft Copilot Studio that FDEs configure and extend."
+      },
+      {
+        "t": "MCP as the enterprise integration standard",
+        "layer": "Protocol layer",
+        "d": "Salesforce Headless Toolkit, ServiceNow MCP server, GitHub, Slack, Snowflake and thousands of servers speak MCP; A2A and agent skills extend it. FDEs build the custom servers that connect agents to legacy systems."
+      },
+      {
+        "t": "Evals, observability & reliability",
+        "layer": "Proof layer",
+        "d": "Eval datasets, LLM-as-judge, regression suites and tracing — LangSmith, Langfuse, Braintrust, OpenTelemetry. Customers now ask for the eval report before the go-live date."
+      },
+      {
+        "t": "Governance & regulation",
+        "layer": "Trust layer",
+        "d": "EU AI Act obligations phasing in, NIST AI RMF and ISO 42001 adoption, plus vendor trust layers (Salesforce Guardian, ServiceNow AI Control Tower). FDEs produce the evidence pack."
+      },
+      {
+        "t": "Coding agents in delivery",
+        "layer": "Velocity layer",
+        "d": "Claude Code, Codex and Cursor let a small squad deliver what used to take a team — FDEs direct them, review their output and build the skills and MCP servers that make them safe on customer code."
+      }
+    ],
+    "note": "What this means for your career: forward deployed roles pay a premium because they combine engineering with customer delivery — the differentiator is a live engagement you ran from discovery to adopted production system, with eval and governance evidence, not a portfolio of demos."
+  },
+  "who": {
+    "kicker": "Who should join",
+    "h2": "Built for engineers stepping into customer-embedded AI delivery.",
+    "tags": [
+      "Software engineers (any stack)",
+      "AI / ML engineers moving to delivery",
+      "Solutions & integration engineers",
+      "Platform consultants — Salesforce, ServiceNow, Workday",
+      "Data engineers & analysts with code skills",
+      "Technical founders & product engineers"
+    ],
+    "note": "Prior experience: some programming experience recommended. The program refreshes Python and API foundations quickly, then spends most of its time on agents, integration, evals and customer delivery.",
+    "abilKicker": "What you will be able to do",
+    "abilH2": "Own the mission — from problem to adopted system.",
+    "abilities": [
+      {
+        "t": "Run discovery & vision-lock",
+        "d": "Stakeholder interviews, use-case scoring, value cases, guardrails and acceptance criteria."
+      },
+      {
+        "t": "Engineer production agents",
+        "d": "Claude Agent SDK, OpenAI Agents SDK and LangGraph with RAG, memory and tool use."
+      },
+      {
+        "t": "Integrate enterprise systems",
+        "d": "Custom MCP servers, APIs and events into Salesforce, ServiceNow, SAP, Workday and legacy systems."
+      },
+      {
+        "t": "Evaluate & secure",
+        "d": "Eval harnesses, LLM-as-judge, red-teaming, guardrails and tracing."
+      },
+      {
+        "t": "Govern & evidence",
+        "d": "EU AI Act, NIST AI RMF, vendor trust layers and audit-ready evidence packs."
+      },
+      {
+        "t": "Launch & drive adoption",
+        "d": "Deployment in the customer's cloud, rollback, hypercare, training and value review."
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Forward Deployed AI Engineer Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Foundations of Enterprise AI & the FDE Role",
+        "d": "What forward deployed engineering is, why enterprises hire for it, and how the 2026 AI stack fits together.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "The Forward Deployed AI Engineer Role",
+            "tag": "THEORY",
+            "topics": [
+              "Origins — Palantir to Anthropic, OpenAI, Salesforce, ServiceNow",
+              "FDE vs AI engineer vs consultant vs solutions engineer",
+              "Mission ownership and customer embedding",
+              "Career paths and compensation signals"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "The 2026 Enterprise AI Stack",
+            "tag": "NEW '26",
+            "topics": [
+              "Frontier and open-weight models",
+              "Agent SDKs and vendor agent platforms — Agentforce, AI Agent Studio, Copilot Studio",
+              "MCP, A2A and interoperability",
+              "Evals, observability and governance layers"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "How LLMs Work — for Delivery Decisions",
+            "tag": "THEORY",
+            "topics": [
+              "Tokens, context, reasoning modes and cost",
+              "Non-determinism and its consequences for acceptance criteria",
+              "Model selection for enterprise constraints",
+              "Data residency and zero-retention options"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Engineering Environment & Coding Agents",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Python, uv, Git and cloud CLI setup",
+              "Claude Code and Codex CLI as delivery tools",
+              "Secrets, environments and customer sandboxes",
+              "Your first agent in a customer-shaped repo"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Python, APIs & Cloud Refresher",
+        "d": "Enough engineering depth to build and deploy in a customer's environment.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Modern Python for AI Systems",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Typing, dataclasses and Pydantic",
+              "Async and concurrency for LLM calls",
+              "Testing with pytest and mocking",
+              "Project structure and packaging"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "FastAPI Services",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Routes, models and dependency injection",
+              "Streaming responses and background jobs",
+              "Auth, rate limiting and security",
+              "OpenAPI and client generation"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "SQL, Data & Vector Stores",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SQL and PostgreSQL essentials",
+              "pgvector, Qdrant and hybrid storage",
+              "Data pipelines and PII handling",
+              "Text-to-SQL with guardrails"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Cloud, Docker & CI/CD",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Docker and compose",
+              "AWS, Azure and GCP deployment patterns",
+              "GitHub Actions pipelines",
+              "Environments, secrets and observability basics"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Discovery, Scoping & Vision-Lock",
+        "d": "The front end of every engagement — where most AI projects are won or lost.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Stakeholder Discovery & Problem Framing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Sponsor, user and IT stakeholder mapping",
+              "Interview guides and discovery workshops",
+              "Reframing ambiguous asks into problems",
+              "Capturing constraints and non-negotiables"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Use-Case Scoring & Value Cases",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Feasibility, value and risk scoring",
+              "Cost and consumption modelling",
+              "Business case and ROI hypotheses",
+              "Prioritising the first mission"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Data, Systems & Security Readiness",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data inventory and quality assessment",
+              "Systems of record and integration surfaces",
+              "Security, identity and compliance constraints",
+              "Readiness report"
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Vision-Lock — Scope, Guardrails & Acceptance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Vision-lock document and success metrics",
+              "Guardrails and escalation paths",
+              "Acceptance criteria and eval plan",
+              "Sponsor sign-off"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "LLM Engineering & Context Engineering",
+        "d": "Working with models reliably on customer data.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Model APIs & Provider Strategy",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Anthropic, OpenAI, Google and Bedrock APIs",
+              "Open-weight models on-prem with vLLM",
+              "Provider selection for enterprise constraints",
+              "Routing and fallbacks"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Prompting, Structured Outputs & Tool Calling",
+            "tag": "AI",
+            "topics": [
+              "Instruction design and reasoning prompts",
+              "JSON schema and Pydantic outputs",
+              "Tool calling patterns and error handling",
+              "Prompt versioning and caching"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Context Engineering",
+            "tag": "AI",
+            "topics": [
+              "What goes in the context window and why",
+              "Long context vs retrieval",
+              "Memory patterns and summarisation",
+              "Cost and latency trade-offs"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Multimodal & Document Intelligence",
+            "tag": "AI",
+            "topics": [
+              "Documents, images and audio in enterprise workflows",
+              "Extraction pipelines",
+              "Multimodal evaluation",
+              "Common enterprise use cases"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "RAG & Enterprise Knowledge",
+        "d": "Ground agents in the customer's knowledge — and prove the retrieval works.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Ingestion & Chunking at Enterprise Scale",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Parsing SharePoint, Confluence, PDFs and databases",
+              "Chunking, metadata and permissions",
+              "Incremental ingestion",
+              "Document intelligence and OCR"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Vector Search, Hybrid Retrieval & Reranking",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Embedding models and vector stores",
+              "Hybrid search and reranking",
+              "Query rewriting and agentic RAG",
+              "Permission-aware retrieval"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Enterprise Search Integrations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Connecting to Salesforce Data 360, ServiceNow knowledge and SharePoint",
+              "Snowflake, Databricks and warehouse grounding",
+              "Citations and grounding verification",
+              "Freshness and cache strategy"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Evaluating Retrieval",
+            "tag": "AI",
+            "topics": [
+              "Retrieval metrics and golden datasets",
+              "RAGAS and custom eval frameworks",
+              "Iterating on retrieval quality",
+              "Reporting to the customer"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Agent Engineering",
+        "d": "Build agents that finish the job — with the frameworks enterprises use.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Agent Architectures & Design",
+            "tag": "THEORY",
+            "topics": [
+              "The agent loop and planning patterns",
+              "Single vs multi-agent designs",
+              "Human-in-the-loop and approval gates",
+              "When not to build an agent"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Claude Agent SDK",
+            "tag": "NEW '26",
+            "topics": [
+              "Agent loop, built-in tools and subagents",
+              "Hooks, skills and memory",
+              "Building research and operations agents",
+              "Deployment patterns"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "OpenAI Agents SDK & Responses API",
+            "tag": "NEW '26",
+            "topics": [
+              "Agents, tools, handoffs and guardrails",
+              "Sessions and tracing",
+              "Building a support agent",
+              "Comparison and selection"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "LangGraph & Durable Workflows",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Graphs, state and persistence",
+              "Interrupts and human approval",
+              "Long-running and background agents",
+              "LangGraph Platform deployment"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Vendor Agent Platforms",
+            "tag": "NEW '26",
+            "topics": [
+              "Salesforce Agentforce and Agent Builder",
+              "ServiceNow AI Agent Studio",
+              "Microsoft Copilot Studio and Google Agentspace",
+              "When to build custom vs configure a platform"
+            ]
+          },
+          {
+            "n": "6.6",
+            "t": "Multi-Agent Orchestration",
+            "tag": "AI",
+            "topics": [
+              "Supervisor and swarm patterns",
+              "Handoffs and shared state",
+              "Failure handling and fallbacks",
+              "Business agent patterns — support, operations, sales"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "MCP & Enterprise Integration",
+        "d": "Connect agents to the customer's systems — the FDE's core technical skill.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "Model Context Protocol Fundamentals",
+            "tag": "NEW '26",
+            "topics": [
+              "Hosts, clients, servers, tools, resources and prompts",
+              "Transports and auth",
+              "The MCP ecosystem and registries",
+              "Security model"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Building Custom MCP Servers",
+            "tag": "NEW '26",
+            "topics": [
+              "Python and TypeScript SDKs",
+              "Wrapping legacy APIs, databases and files as tools",
+              "Tool contracts agents understand",
+              "Testing and publishing"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Integrating Salesforce, ServiceNow, Workday & SAP",
+            "tag": "NEW '26",
+            "topics": [
+              "Salesforce Headless Toolkit and Agentforce actions",
+              "ServiceNow MCP server and AI Agent Fabric",
+              "Workday and SAP APIs through MCP",
+              "Identity, permissions and audit"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Events, Queues & Enterprise Integration Patterns",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Event-driven and API-led patterns",
+              "Kafka, Platform Events and webhooks",
+              "Idempotency, retries and reconciliation",
+              "Integration testing"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "Agent-to-Agent & Interoperability",
+            "tag": "NEW '26",
+            "topics": [
+              "A2A and agent cards",
+              "Cross-vendor agent orchestration",
+              "Trust boundaries between agents",
+              "Governance across boundaries"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Evals, Guardrails & Security",
+        "d": "Prove it works — and prove it is safe — before the customer finds out.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Evaluation Strategy & Golden Datasets",
+            "tag": "AI",
+            "topics": [
+              "What to measure per use case",
+              "Building golden datasets with the customer",
+              "Offline vs online evaluation",
+              "Evals in CI"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "LLM-as-Judge & Agent Trajectory Evals",
+            "tag": "AI",
+            "topics": [
+              "Judge design and calibration",
+              "Tool-use and task-completion evals",
+              "Braintrust, LangSmith, Langfuse and promptfoo",
+              "Regression suites"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Guardrails & Prompt-Injection Defence",
+            "tag": "AI",
+            "topics": [
+              "Input and output guardrails",
+              "Injection and jailbreak defence",
+              "PII and content filtering",
+              "Permission boundaries for tools"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Red-Teaming & Adversarial Testing",
+            "tag": "AI",
+            "topics": [
+              "Attack taxonomies and automated red-teaming",
+              "Data exfiltration and tool abuse tests",
+              "Findings, fixes and retest",
+              "Reporting to security teams"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Observability, Tracing & Cost Control",
+            "tag": "HANDS-ON",
+            "topics": [
+              "OpenTelemetry for LLM apps",
+              "Traces, token accounting and dashboards",
+              "Alerting and incident response",
+              "Cost budgets and consumption guardrails"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Governance, Risk & Compliance",
+        "d": "Produce the evidence enterprises audit before go-live.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "AI Regulation & Frameworks",
+            "tag": "THEORY",
+            "topics": [
+              "EU AI Act obligations and timelines",
+              "NIST AI RMF and ISO 42001",
+              "Sector rules — finance, health, public sector",
+              "Mapping requirements to controls"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Vendor Trust Layers",
+            "tag": "NEW '26",
+            "topics": [
+              "Salesforce Einstein Trust Layer and Guardian",
+              "ServiceNow AI Control Tower",
+              "Microsoft and Google governance tooling",
+              "Using them as evidence"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Data Privacy, Residency & Consent",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GDPR, DPDP and CCPA in AI systems",
+              "Data residency and zero-retention",
+              "Consent and purpose limitation",
+              "Deletion and retention"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Evidence Packs & Governance Operating Model",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Model cards, eval reports and audit trails",
+              "Risk registers and approvals",
+              "Working with security, legal and audit",
+              "Presenting governance to leadership"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Delivery — Sprints, UAT, Launch & Adoption",
+        "d": "Ship into the customer's production and stay until the value lands.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Agile Delivery for AI Missions",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Epics, stories and acceptance criteria for agents",
+              "Sprint planning and prioritisation",
+              "Demo cadence and feedback loops",
+              "Managing scope in ambiguous work"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "UAT & Acceptance for AI Systems",
+            "tag": "HANDS-ON",
+            "topics": [
+              "UAT design for non-deterministic systems",
+              "Acceptance against eval thresholds",
+              "Defect triage and retest",
+              "Sign-off"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "Deployment, Rollback & Hypercare",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Deploying in the customer's cloud and network",
+              "Feature flags and staged rollouts",
+              "Rollback plans and incident handling",
+              "Hypercare model"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "Adoption, Change & Value Realisation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Training and champions",
+              "Adoption metrics and dashboards",
+              "90-day value review",
+              "Handover to run teams and next-wave backlog"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Consulting & Communication Skills",
+        "d": "The customer-facing half of the role.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Working Inside a Customer Organisation",
+            "tag": "THEORY",
+            "topics": [
+              "Embedding etiquette and stakeholder trust",
+              "Navigating IT, security and procurement",
+              "Managing expectations and scope",
+              "Escalation and conflict"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Workshops, Demos & Executive Communication",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Running discovery and design workshops",
+              "Demos that build confidence",
+              "Executive summaries and decision papers",
+              "Handling hard questions"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "Estimation, Proposals & Product Feedback",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Estimating AI work honestly",
+              "SOWs, assumptions and risks",
+              "Bringing customer feedback back to product",
+              "Documentation and knowledge transfer"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Live Deployment Practicum & Career",
+        "d": "A real customer-style mission from discovery to production — in a squad, with partner mentors.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Practicum — Discovery to Vision-Lock",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Receive an ambiguous enterprise brief",
+              "Discovery, scoring and readiness assessment",
+              "Vision-lock with a sponsor",
+              "Eval plan and guardrails"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Practicum — Build & Integrate",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Agent system with Claude Agent SDK or LangGraph",
+              "Custom MCP servers into enterprise systems",
+              "RAG on customer-shaped data",
+              "Sprint reviews with partner mentors"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Practicum — Prove & Launch",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Eval harness, red-team results and evidence pack",
+              "Deployment, rollback and hypercare",
+              "Adoption and value dashboard",
+              "Public verification URL"
+            ]
+          },
+          {
+            "n": "12.4",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Engagement case study and GitHub portfolio",
+              "Resume rewrite around shipped outcomes",
+              "FDE interview practice — system design, customer scenarios, live coding",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "kicker": "Platform specialisations",
+    "h2a": "Go platform-deep.",
+    "h2b": "Two FDE tracks on the enterprise stacks that hire most.",
+    "sub": "The same forward deployed method — discover, build, integrate, prove, launch — applied to a specific vendor platform, with its agent studio, data layer and governance tooling.",
+    "items": [
+      {
+        "href": "Course Page.dc.html?course=salesforce-fde",
+        "plat": "Salesforce · Agentforce 360",
+        "meta": "12 sections · 50 modules",
+        "t": "Salesforce Forward Deployed AI Engineer",
+        "d": "Ship Agentforce 360 agents grounded in Data 360, connected through AIforce and MCP, governed by the Trust Layer and Salesforce Guardian — from vision-lock to a customer's production org.",
+        "chips": [
+          "Agent Builder",
+          "Agent Script",
+          "Data 360",
+          "Headless Toolkit · MCP",
+          "Testing Center",
+          "Agent Fabric"
+        ],
+        "cta": "View Salesforce FDE program →"
+      },
+      {
+        "href": "Course Page.dc.html?course=servicenow-fde",
+        "plat": "ServiceNow · AI Platform",
+        "meta": "12 sections · 48 modules",
+        "t": "ServiceNow Forward Deployed AI Engineer",
+        "d": "Build Now Assist skills and AI agents in AI Agent Studio, connect them through AI Agent Fabric, MCP and Workflow Data Fabric, and launch under AI Control Tower with evaluation evidence and rollback plans.",
+        "chips": [
+          "AI Agent Studio",
+          "Now Assist Skill Kit",
+          "AI Agent Fabric · MCP",
+          "Workflow Data Fabric",
+          "AI Control Tower"
+        ],
+        "cta": "View ServiceNow FDE program →"
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ GenAI & agentic tools,",
+    "h2b": "one production project.",
+    "items": [
+      "OpenAI",
+      "Anthropic",
+      "Gemini",
+      "Hugging Face",
+      "vLLM",
+      "Ollama",
+      "LangChain",
+      "LangGraph",
+      "LangSmith",
+      "LlamaIndex",
+      "MCP",
+      "A2A",
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "Pinecone",
+      "Chroma",
+      "Weaviate",
+      "Qdrant",
+      "Milvus",
+      "DSPy",
+      "Guardrails",
+      "Nemo Guardrails",
+      "Arize",
+      "Weights & Biases",
+      "MLflow",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "Azure",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "sub": "Three customer-style missions, each threaded through the entire curriculum. By the practicum, you have run the whole engagement — discovery to adopted production system.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Customer mission: service-desk agents shipped into a live enterprise estate",
+        "d": "Take an ambiguous brief from a customer sponsor and own it end to end — discovery and vision-lock, a multi-agent system integrated through custom MCP servers into ServiceNow and Salesforce, evals and governance evidence, then a staged production launch with a 90-day value review.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Discovery & vision-lock",
+            "d": "stakeholder interviews, use-case scoring, data and security readiness, a signed vision-lock with guardrails, success metrics and an eval plan."
+          },
+          {
+            "n": "02",
+            "t": "Agent system & enterprise integration",
+            "d": "Claude Agent SDK or LangGraph agents with human-in-the-loop, custom MCP servers wrapping ServiceNow, Salesforce and a legacy REST API, permission-aware RAG on customer knowledge."
+          },
+          {
+            "n": "03",
+            "t": "Proof & governance",
+            "d": "golden-dataset evals, LLM-as-judge and trajectory tests, red-team findings and fixes, an evidence pack mapped to EU AI Act and NIST AI RMF controls."
+          },
+          {
+            "n": "04",
+            "t": "Launch & adoption",
+            "d": "deployment in the customer's cloud, staged rollout with rollback, hypercare, training and a value dashboard for the 90-day review."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "Adopted production system"
+          },
+          {
+            "k": "Evidence",
+            "v": "Eval + governance pack"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Customer sponsor + partner mentor"
+          }
+        ],
+        "chips": [
+          "Discovery",
+          "Claude Agent SDK",
+          "LangGraph",
+          "MCP",
+          "Evals",
+          "Governance"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Discovery-to-vision-lock sprint",
+        "d": "Run a two-week discovery on a real partner brief — stakeholder interviews, use-case scoring, data and security readiness, value case and cost model — and defend a vision-lock document to a sponsor panel.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Discovery",
+          "Use-case scoring",
+          "Value case",
+          "Vision-lock"
+        ]
+      },
+      {
+        "tag": "Integration",
+        "t": "Enterprise MCP integration & eval harness",
+        "d": "Wrap a legacy system and an enterprise platform — Salesforce or ServiceNow — as custom MCP servers, wire them into an agent, and prove it with a golden-dataset eval suite, red-team report and tracing dashboard.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "MCP",
+          "Salesforce",
+          "ServiceNow",
+          "Evals",
+          "LangSmith"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Live deployment practicum with a hiring partner.",
+        "d": "Join a squad embedded with a partner team. Take their brief from discovery to a production agent system — MCP integration, evals, governance evidence and adoption — reviewed by the sponsor and a partner mentor, with a public verification URL.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Squad practicum",
+          "Partner mentor",
+          "Career support included"
+        ],
+        "download": {
+          "t": "Download the real world project",
+          "d": "Full scope, sample deployment contexts, project milestones, and grading rubric — PDF, 14 pages.",
+          "cta": "Download project"
+        }
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready AI Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of a multi-agent system — LangGraph topology, MCP server fleet, A2A coordination, and an eval harness — evaluated against the LangChain Academy badges, AWS ML Specialty, and Pragmatic AI Engineer credential rubrics.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the AI engineering community and mapped to LangChain Academy and Pragmatic AI Engineer credentials — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your shipped project — multi-agent system, MCP fleet, A2A coordination, eval harness — with a link to the live partner-org deployment. Proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: LangGraph topologies, MCP servers, A2A coordination, eval harnesses, drift monitoring & cost guardrails. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Forward Deployed AI Engineer",
+        "d": "Embed with customers to ship agent systems into production."
+      },
+      {
+        "t": "Forward Deployed Solutions Engineer (Applied AI)",
+        "d": "Own discovery, build and launch for enterprise AI deals."
+      },
+      {
+        "t": "AI Delivery / Implementation Engineer",
+        "d": "Deliver agent programs for consultancies and partners."
+      },
+      {
+        "t": "Agentic AI Engineer",
+        "d": "Design and ship multi-agent systems with MCP tools and evals."
+      },
+      {
+        "t": "AI Integration / MCP Engineer",
+        "d": "Build MCP servers connecting agents to Salesforce, ServiceNow, SAP and legacy systems."
+      },
+      {
+        "t": "Customer Engineer — AI Platforms",
+        "d": "Technical delivery for AI platform vendors and labs."
+      },
+      {
+        "t": "AI Solutions Architect (Applied)",
+        "d": "Design enterprise agent solutions across vendors."
+      },
+      {
+        "t": "AI Quality & Governance Engineer",
+        "d": "Own eval harnesses, red-teaming and compliance evidence."
+      },
+      {
+        "t": "Technical Program Lead — AI Missions",
+        "d": "Run squads delivering AI outcomes for customers."
+      },
+      {
+        "t": "Head of Forward Deployed Engineering (career path)",
+        "d": "Grow toward leading FDE teams and practices."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an ambiguous enterprise problem to an adopted production system — run discovery and vision-lock, build agents with the Claude Agent SDK or LangGraph, integrate them through custom MCP servers, prove them with evals and governance evidence, launch in the customer's cloud and report the value."
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "alumni": {
+    "kicker": "AI Engineer alumni",
+    "h2": "Hundreds of AI engineering careers launched."
+  },
+  "locations": {
+    "kicker": "Our locations",
+    "h2a": "Come chat with us — over coffee,",
+    "h2b": "or over Zoom.",
+    "sub": "One flagship campus in Hyderabad, plus online classes running on Indian and US timezones.",
+    "online": "Weekend and evening classes running on IST and PST. Every online class ships the same project — multi-agent system, MCP fleet, A2A coordination, eval harness — as the on‑campus track."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the GenAI / agentic stack, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior ML experience?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA, and self-taught coders. The opening modules cover the GenAI fundamentals, LangGraph patterns, and agent design from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Will I actually ship production agents, or only build toy demos?",
+        "a": "You actually ship. Every learner deploys a working multi-agent system on LangGraph with MCP-served tools, A2A coordination between agents, and a real eval harness with golden datasets, drift monitoring, and cost guardrails. The project runs in a partner org — not a notebook."
+      },
+      {
+        "q": "Which models, frameworks, and protocols will I use?",
+        "a": "Models: OpenAI, Anthropic, Gemini, Hugging Face, vLLM, Ollama. Frameworks: LangChain, LangGraph, LangSmith, LlamaIndex, DSPy. Protocols: MCP, A2A. Vector DBs: Pinecone, Chroma, Weaviate, Qdrant, Milvus. Safety & obs: Guardrails, NeMo Guardrails, Arize, MLflow, Weights & Biases."
+      },
+      {
+        "q": "Will I prep for AIPMM AI Engineer and Pragmatic Principal Engineer (Multi-Agent Systems) certs?",
+        "a": "Yes. The curriculum is mapped to the AIPMM AI Engineer track and the Pragmatic Principal Engineer (Multi-Agent Systems) credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire AI engineers?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same project — multi-agent system, MCP fleet, A2A coordination, eval harness — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "cta": {
+    "h2a": "One million AI‑native professionals by 2027.",
+    "h2b": "Let's put you in that number.",
+    "sub": "Book a 20‑minute advisor call. We'll map your current role to the right program, talk honestly about timelines, and walk you through a real class's project.",
+    "primary": "Book an advisor call →",
+    "secondary": "Download brochure"
+  },
+  "whyNow": {
+    "kicker": "Why this role, why now",
+    "h2a": "AI moved from demos to deployment.",
+    "h2b": "Hiring followed.",
+    "stats": [
+      {
+        "n": "1,000%+",
+        "d": "Year-on-year growth in Forward Deployed Engineer hiring. One of the fastest-growing roles ever in the tech industry."
+      },
+      {
+        "n": "1,000",
+        "d": "Forward Deployed Engineers Salesforce has publicly committed to hire. EY launched dedicated FDE roles in April 2026."
+      },
+      {
+        "n": "~95%",
+        "d": "of enterprise GenAI pilots deliver no measurable financial return (MIT), because models are not wired into real data and workflows. That last mile is the FDE's job."
+      }
+    ],
+    "sources": "Sources: Perspective AI analysis of 1,000 FDE job posts and Live Data Technologies via Paraform (2026); Christian & Timbers, Jun 2026; MIT research cited by Gain America, 2026."
+  },
+  "howItRuns": true,
+  "salary": {
+    "kicker": "Market pay · 2026",
+    "h2": "What Forward Deployed Engineers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹18–28 LPA",
+        "note": "AI startups, GCCs and product companies. Freshers entering via IT-services AI practices typically start nearer ₹10–18 LPA."
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹28–55 LPA",
+        "note": "SaaS companies, consulting firms and enterprise AI delivery teams. The most active hiring band."
+      },
+      {
+        "label": "Senior · global-remote",
+        "range": "₹55–90 LPA+",
+        "note": "Principal and lead roles, global labs hiring into India and global-remote contracts."
+      }
+    ],
+    "gl": [
+      {
+        "label": "Median base · US postings",
+        "range": "$173,816",
+        "note": "Median salary across 1,000 forward deployed engineer job postings. 70% also mention equity."
+      },
+      {
+        "label": "Frontier-lab total comp",
+        "range": "$300K–550K",
+        "note": "Where posted total-compensation bands cluster for FDE roles in 2026."
+      },
+      {
+        "label": "Principal roles",
+        "range": "$1M+",
+        "note": "Principal FDE roles at OpenAI and Anthropic reportedly clear $1M total compensation."
+      }
+    ],
+    "titles": [
+      "Forward Deployed Engineer",
+      "Forward Deployed AI Engineer",
+      "Applied AI Engineer",
+      "Deployment Solutions Engineer",
+      "Salesforce FDE",
+      "ServiceNow FDE"
+    ]
+  }
+}

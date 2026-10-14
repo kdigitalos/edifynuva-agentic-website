@@ -20,7 +20,7 @@
       phone: countryCode + ' ' + nationalPhone,
       phoneCountryCode: countryCode,
       website: String(values.get('website') || ''),
-      programName: 'Forward Deployed AI Engineer',
+      programName: component.state && component.state.c ? component.state.c.brochureProgram : 'Forward Deployed AI Engineer',
       sourceLabel: 'Dev homepage brochure request',
       formType: 'general',
       pageUrl: location.href
@@ -64,7 +64,7 @@
     if (window.deIntake && window.deIntake.open) window.deIntake.open();
     else if (window.openFreshworksPopup) window.openFreshworksPopup();
     var select = document.querySelector('#de_intake_form [name="programName"]');
-    var program = trigger.getAttribute('data-home-program') || 'Forward Deployed AI Engineer';
+    var program = trigger.getAttribute('data-home-program') || document.body.getAttribute('data-dev-course-program') || 'Forward Deployed AI Engineer';
     if (!select) return;
     function selectProgram() {
       if (!Array.from(select.options).some(function (option) { return option.value === program; })) return false;

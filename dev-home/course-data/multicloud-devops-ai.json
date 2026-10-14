@@ -1,0 +1,1237 @@
+{
+  "slug": "multicloud-devops-ai",
+  "name": "Multi Cloud DevOps & AI",
+  "brochureProgram": "Multi Cloud DevOps & AI",
+  "hero": {
+    "eyebrow": "AWS · Azure · Kubernetes · Terraform · AIOps",
+    "titlePre": "Become a",
+    "titleA": "Multi Cloud DevOps & AI",
+    "titleB": "Engineer.",
+    "summaryText": "A hands-on program: Linux, Docker, Kubernetes and CI/CD, then AWS and Azure with Terraform, observability and AI-assisted operations.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Linux, Git & Scripting",
+        "m": "Linux · Bash · Python for DevOps · Git · GitHub",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Containers, Kubernetes & GitOps",
+        "m": "Docker · Kubernetes · EKS · AKS · Helm · ArgoCD",
+        "hot": ""
+      },
+      {
+        "t": "CI/CD & Azure DevOps",
+        "m": "Jenkins · GitHub Actions · Azure Pipelines · Boards · Repos · Artifacts",
+        "hot": ""
+      },
+      {
+        "t": "AWS & Azure Cloud",
+        "m": "IAM & Entra ID · compute · networking · storage · monitoring · cost",
+        "hot": ""
+      },
+      {
+        "t": "IaC, Observability & DevSecOps",
+        "m": "Terraform · Bicep · Ansible · Prometheus · Grafana · Trivy · Vault",
+        "hot": ""
+      },
+      {
+        "t": "AI for DevOps & Career",
+        "m": "AIOps · DevOps agents · MCP · Claude Code · AWS SAA · AZ-104 · AZ-400",
+        "hot": "New '26"
+      }
+    ],
+    "titleBreak": true,
+    "titleSingleLine": true
+  },
+  "partnersLabel": "Where our DevOps alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is the Multi Cloud DevOps & AI program?",
+    "lead": "A multi-cloud DevOps engineer builds and runs the delivery platform — pipelines, containers, Kubernetes, infrastructure as code and observability — across AWS and Azure, and now uses AI agents to operate it.",
+    "body": "Most DevOps courses stop at one cloud and one pipeline tool. This program ends only when you have provisioned EKS and AKS from Terraform, delivered the same application through Jenkins, GitHub Actions and Azure Pipelines, wired GitOps, monitoring and security scanning, and put an operations agent with MCP access under guardrails.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "FOUNDATIONS",
+        "items": [
+          "Linux, Bash & Python for DevOps",
+          "Git, GitHub & branching strategies",
+          "Docker, registries & image security",
+          "Cloud & networking fundamentals — AWS & Azure"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD & DELIVER",
+        "items": [
+          "Kubernetes on EKS & AKS with Helm & ArgoCD",
+          "Jenkins, GitHub Actions & Azure Pipelines",
+          "Azure DevOps — Boards, Repos, Artifacts, Test Plans",
+          "Terraform, Bicep & Ansible across both clouds"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "RUN & GOVERN",
+        "items": [
+          "Prometheus, Grafana, logging & tracing",
+          "DevSecOps — scanning, secrets & compliance",
+          "AIOps, DevOps agents & MCP for infrastructure",
+          "FinOps, SRE practices & certifications"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best Multi Cloud DevOps & AI Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Fundamentals of IT, Cloud & AI",
+        "d": "How software delivery, cloud and AI operations fit together — and where a DevOps engineer works in 2026.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "SDLC, Agile & DevOps Culture",
+            "tag": "THEORY",
+            "topics": [
+              "Application lifecycle and Agile / Scrum",
+              "DevOps — the infinity loop and SDLC integration",
+              "Platform engineering and SRE roles",
+              "Career pathways and certifications — AWS, Azure, CKA"
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "Cloud Computing Fundamentals — AWS & Azure",
+            "tag": "THEORY",
+            "topics": [
+              "IaaS, PaaS and SaaS",
+              "AWS and Azure account structure, regions and pricing",
+              "Shared responsibility model",
+              "Choosing a cloud — and why multi-cloud"
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Networking Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "IP, DNS, ports and protocols",
+              "VPC and VNet, subnets, security groups and NSGs",
+              "Load balancers and gateways",
+              "Launching an EC2 instance and an Azure VM"
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "The AI Landscape for Operations",
+            "tag": "NEW '26",
+            "topics": [
+              "LLMs, agents and MCP at a glance",
+              "AIOps and AI-assisted operations",
+              "Coding agents — Claude Code, Cursor, Copilot",
+              "Responsible AI and security basics"
+            ]
+          },
+          {
+            "n": "1.5",
+            "t": "Developer Environment & Coding Agents",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Terminal, Git and VS Code",
+              "AWS CLI and Azure CLI",
+              "Claude Code and Cursor for infrastructure code",
+              "Reviewing AI-generated configuration"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Linux & Scripting",
+        "d": "The operating system underneath everything — and the shell that automates it.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Linux Essentials",
+            "tag": "HANDS-ON",
+            "topics": [
+              "File system, permissions and users",
+              "Processes, services and systemd",
+              "Package management",
+              "Networking commands and troubleshooting"
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Bash Scripting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Variables, conditionals and loops",
+              "Functions and error handling",
+              "Text processing — grep, sed, awk",
+              "Automated deployment scripts"
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Python for DevOps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Python fundamentals for operations",
+              "boto3 and Azure SDK",
+              "Automation scripts and CLIs",
+              "APIs, JSON and YAML handling"
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Linux Administration & Hardening",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SSH, keys and access control",
+              "Firewalls and logging",
+              "Cron and scheduled jobs",
+              "Security hardening basics"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Git, GitHub & Collaboration",
+        "d": "Source control and the workflows delivery teams run on.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Git Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Repositories, commits and branches",
+              "Merging, rebasing and conflicts",
+              "Tags and releases",
+              "Git internals at a glance"
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "GitHub & Pull Request Workflows",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Forks, pull requests and code review",
+              "Branch protection and CODEOWNERS",
+              "Issues, projects and discussions",
+              "GitHub Copilot in review"
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "Branching Strategies",
+            "tag": "THEORY",
+            "topics": [
+              "GitFlow, trunk-based and GitHub Flow",
+              "Release and hotfix branches",
+              "Monorepos vs polyrepos",
+              "Choosing a strategy"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Containers & Kubernetes",
+        "d": "Package once, run anywhere — then orchestrate at scale.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Docker Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Images, containers and registries",
+              "Dockerfiles and multi-stage builds",
+              "Volumes and networking",
+              "Docker Compose"
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Container Registries & Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ECR, ACR and Docker Hub",
+              "Image scanning with Trivy",
+              "Signing and SBOMs",
+              "Base image hygiene"
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Kubernetes Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Architecture — control plane and nodes",
+              "Pods, Deployments, Services and Ingress",
+              "ConfigMaps, Secrets and volumes",
+              "kubectl workflows"
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Kubernetes in Production",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Namespaces, RBAC and network policies",
+              "Autoscaling — HPA, VPA, Karpenter",
+              "Resource limits and probes",
+              "Troubleshooting"
+            ]
+          },
+          {
+            "n": "4.5",
+            "t": "Managed Kubernetes — EKS & AKS",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Provisioning EKS and AKS",
+              "IAM / Entra ID integration",
+              "Cluster upgrades and node pools",
+              "Cost management"
+            ]
+          },
+          {
+            "n": "4.6",
+            "t": "Helm, Kustomize & GitOps with ArgoCD",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Helm charts and values",
+              "Kustomize overlays",
+              "ArgoCD and GitOps workflows",
+              "Progressive delivery with Argo Rollouts"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "CI/CD Pipelines",
+        "d": "Three pipeline platforms — one mental model.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "CI/CD Concepts",
+            "tag": "THEORY",
+            "topics": [
+              "Continuous integration, delivery and deployment",
+              "Pipeline stages and artefacts",
+              "Deployment strategies — rolling, blue-green, canary",
+              "Quality gates"
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Jenkins",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Installation and agents",
+              "Declarative pipelines and shared libraries",
+              "SonarQube and Nexus integration",
+              "Deploying to Kubernetes"
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "GitHub Actions",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Workflows, jobs and matrix builds",
+              "Reusable workflows and OIDC to cloud",
+              "Build, test, scan, push to ECR / ACR",
+              "Deploy to EKS / AKS with smoke tests"
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Azure Pipelines",
+            "tag": "HANDS-ON",
+            "topics": [
+              "YAML pipelines, stages and templates",
+              "Variable groups and Key Vault",
+              "Environments, approvals and gates",
+              "Multi-cloud deployments from Azure Pipelines"
+            ]
+          },
+          {
+            "n": "5.5",
+            "t": "Artefacts, Testing & Quality Gates",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Nexus and Azure Artifacts",
+              "Unit, integration and smoke tests in pipelines",
+              "SonarQube quality gates",
+              "Release management"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Azure DevOps (ALM)",
+        "d": "The complete Microsoft application lifecycle stack — a hard requirement for GCC and large-enterprise roles.",
+        "modules": [
+          {
+            "n": "6.1",
+            "t": "Azure Boards",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Work items, backlogs and sprints",
+              "Boards, queries and dashboards",
+              "GitHub integration",
+              "Process customisation"
+            ]
+          },
+          {
+            "n": "6.2",
+            "t": "Azure Repos",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Git repositories and branch policies",
+              "Pull request workflows",
+              "Importing from GitHub",
+              "Security and permissions"
+            ]
+          },
+          {
+            "n": "6.3",
+            "t": "Azure Pipelines — Advanced",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Self-hosted agents and agent pools",
+              "Service connections to AWS and Azure",
+              "Templates and pipeline libraries",
+              "Deployment jobs and strategies"
+            ]
+          },
+          {
+            "n": "6.4",
+            "t": "Azure Artifacts & Test Plans",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Package feeds — npm, Maven, NuGet, Python",
+              "Upstream sources",
+              "Test Plans and manual testing",
+              "Traceability from story to release"
+            ]
+          },
+          {
+            "n": "6.5",
+            "t": "Azure DevOps Administration & AZ-400 Alignment",
+            "tag": "THEORY",
+            "topics": [
+              "Organisations, projects and security",
+              "Auditing and compliance",
+              "GitHub Enterprise vs Azure DevOps",
+              "AZ-400 exam objectives"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "AWS Cloud",
+        "d": "Solutions Architect depth on the largest cloud.",
+        "modules": [
+          {
+            "n": "7.1",
+            "t": "IAM, Accounts & Organizations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Users, roles and policies",
+              "Organizations and SCPs",
+              "Identity federation and SSO",
+              "Least privilege in practice"
+            ]
+          },
+          {
+            "n": "7.2",
+            "t": "Compute — EC2, Auto Scaling & Lambda",
+            "tag": "HANDS-ON",
+            "topics": [
+              "EC2 instance types and AMIs",
+              "Auto Scaling and load balancing",
+              "Lambda and API Gateway",
+              "ECS and Fargate"
+            ]
+          },
+          {
+            "n": "7.3",
+            "t": "Networking — VPC & Edge",
+            "tag": "HANDS-ON",
+            "topics": [
+              "VPC design, subnets and routing",
+              "NAT, VPN and Transit Gateway",
+              "Route 53 and CloudFront",
+              "Security groups and NACLs"
+            ]
+          },
+          {
+            "n": "7.4",
+            "t": "Storage & Databases",
+            "tag": "HANDS-ON",
+            "topics": [
+              "S3, EBS and EFS",
+              "RDS, Aurora and DynamoDB",
+              "Backups and lifecycle policies",
+              "Data protection"
+            ]
+          },
+          {
+            "n": "7.5",
+            "t": "Monitoring, Cost & Well-Architected",
+            "tag": "HANDS-ON",
+            "topics": [
+              "CloudWatch and CloudTrail",
+              "Cost Explorer and Trusted Advisor",
+              "Well-Architected Framework",
+              "AWS Solutions Architect Associate alignment"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Azure Cloud",
+        "d": "The enterprise cloud — from Entra ID to AKS, with AZ-104 and AZ-900 alignment.",
+        "modules": [
+          {
+            "n": "8.1",
+            "t": "Azure Fundamentals & Governance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Subscriptions, management groups and resource groups",
+              "Azure Portal, CLI and Cloud Shell",
+              "Azure Policy, tags and locks",
+              "Cost Management and Advisor"
+            ]
+          },
+          {
+            "n": "8.2",
+            "t": "Identity — Microsoft Entra ID & RBAC",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Entra ID users, groups and service principals",
+              "Managed identities",
+              "Role-based access control",
+              "Conditional access and PIM basics"
+            ]
+          },
+          {
+            "n": "8.3",
+            "t": "Compute — VMs, App Service, Functions & Containers",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Virtual machines and scale sets",
+              "App Service and deployment slots",
+              "Azure Functions",
+              "Container Apps and ACR"
+            ]
+          },
+          {
+            "n": "8.4",
+            "t": "Networking — VNet, Load Balancing & Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "VNets, subnets, peering and NSGs",
+              "Load Balancer, Application Gateway and Front Door",
+              "VPN Gateway and ExpressRoute basics",
+              "Azure Firewall and Bastion"
+            ]
+          },
+          {
+            "n": "8.5",
+            "t": "Storage & Databases",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Storage accounts, Blob and Files",
+              "Azure SQL and Cosmos DB",
+              "Backup and Site Recovery",
+              "Data protection and encryption"
+            ]
+          },
+          {
+            "n": "8.6",
+            "t": "Monitoring, Security & Landing Zones",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Azure Monitor, Log Analytics and Application Insights",
+              "Microsoft Defender for Cloud",
+              "Key Vault",
+              "Landing zones and AZ-104 alignment"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Infrastructure as Code & Configuration",
+        "d": "Provision both clouds from code — repeatably and reviewably.",
+        "modules": [
+          {
+            "n": "9.1",
+            "t": "Terraform Fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "HCL, providers and resources",
+              "Variables, outputs and state",
+              "Plan, apply and destroy",
+              "Remote state with S3 and Azure Storage"
+            ]
+          },
+          {
+            "n": "9.2",
+            "t": "Terraform for AWS & Azure",
+            "tag": "HANDS-ON",
+            "topics": [
+              "AWS provider — VPC, EC2, EKS",
+              "Azure provider — VNet, VM, AKS",
+              "Modules and workspaces",
+              "Multi-cloud deployments"
+            ]
+          },
+          {
+            "n": "9.3",
+            "t": "Bicep, ARM & CloudFormation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Bicep for Azure",
+              "ARM templates (overview)",
+              "CloudFormation for AWS",
+              "Choosing an IaC tool"
+            ]
+          },
+          {
+            "n": "9.4",
+            "t": "Ansible & Configuration Management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Inventories, playbooks and roles",
+              "Idempotency",
+              "Ansible with cloud dynamic inventories",
+              "Configuration drift"
+            ]
+          },
+          {
+            "n": "9.5",
+            "t": "IaC Testing, Policy & Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Terraform validate, tflint and Checkov",
+              "Policy as code with OPA and Sentinel",
+              "Secrets management",
+              "AI-assisted IaC review"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Observability, SRE & Security (DevSecOps)",
+        "d": "Run systems people can trust — and prove it.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Monitoring with Prometheus & Grafana",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Metrics, exporters and PromQL",
+              "Grafana dashboards and alerts",
+              "Alertmanager",
+              "SLIs, SLOs and error budgets"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Logging & Tracing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ELK / OpenSearch and Loki",
+              "OpenTelemetry traces",
+              "CloudWatch and Azure Monitor correlation",
+              "Structured logging"
+            ]
+          },
+          {
+            "n": "10.3",
+            "t": "SRE Practices",
+            "tag": "THEORY",
+            "topics": [
+              "Incident management and on-call",
+              "Post-mortems and blameless culture",
+              "Capacity planning",
+              "Chaos engineering basics"
+            ]
+          },
+          {
+            "n": "10.4",
+            "t": "DevSecOps & Supply Chain Security",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SAST, DAST and dependency scanning",
+              "Trivy, Snyk and SonarQube in pipelines",
+              "Secrets scanning and Vault",
+              "SBOMs and signing"
+            ]
+          },
+          {
+            "n": "10.5",
+            "t": "Cloud Security & Compliance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "AWS Security Hub and Microsoft Defender for Cloud",
+              "CIS benchmarks",
+              "Compliance evidence",
+              "Zero trust basics"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "AI for DevOps — AIOps, Agents & MCP",
+        "d": "Use AI to run infrastructure — and govern it.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "LLM Fundamentals for Operations",
+            "tag": "THEORY",
+            "topics": [
+              "How LLMs work — tokens, context, cost",
+              "Structured outputs and tool calling",
+              "Hallucination and its operational consequences",
+              "Model selection"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "AI-Assisted Infrastructure Coding",
+            "tag": "AI",
+            "topics": [
+              "Claude Code and Cursor for Terraform, Kubernetes and pipelines",
+              "Spec-first infrastructure changes",
+              "Reviewing and testing generated IaC",
+              "Team conventions"
+            ]
+          },
+          {
+            "n": "11.3",
+            "t": "AIOps — Intelligent Monitoring & Incident Response",
+            "tag": "AI",
+            "topics": [
+              "Anomaly detection and alert correlation",
+              "LLM-assisted runbooks and root-cause analysis",
+              "Amazon Q, Azure Copilot and Datadog / PagerDuty AI",
+              "Human-in-the-loop remediation"
+            ]
+          },
+          {
+            "n": "11.4",
+            "t": "Building DevOps Agents",
+            "tag": "AI",
+            "topics": [
+              "Agent frameworks — Claude Agent SDK, LangGraph",
+              "Agents for triage, deployment and cost review",
+              "Guardrails, approvals and audit",
+              "Evaluating agent behaviour"
+            ]
+          },
+          {
+            "n": "11.5",
+            "t": "MCP for Infrastructure",
+            "tag": "NEW '26",
+            "topics": [
+              "Model Context Protocol basics",
+              "AWS, Azure, Kubernetes and GitHub MCP servers",
+              "Building custom MCP servers for internal tools",
+              "Security and permissions for agent access"
+            ]
+          },
+          {
+            "n": "11.6",
+            "t": "Governance, FinOps & Responsible AI in Operations",
+            "tag": "AI",
+            "topics": [
+              "Cost optimisation with AI",
+              "Policy and approvals for autonomous actions",
+              "Audit trails",
+              "EU AI Act and NIST AI RMF awareness"
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Capstone, Certifications & Career",
+        "d": "A multi-cloud platform with pipelines, observability and an operations agent — verifiable by employers.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Capstone — Multi-Cloud Platform",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Terraform-provisioned EKS and AKS with networking and identity",
+              "Jenkins, GitHub Actions and Azure Pipelines delivering the same app",
+              "GitOps with ArgoCD, Prometheus / Grafana and security scanning",
+              "Public verification URL"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Capstone — DevOps Agent with MCP",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Operations agent for triage and deployment checks",
+              "MCP servers for AWS, Azure and Kubernetes",
+              "Guardrails, approvals and audit",
+              "Demo and write-up"
+            ]
+          },
+          {
+            "n": "12.3",
+            "t": "Certification Preparation",
+            "tag": "THEORY",
+            "topics": [
+              "AWS Solutions Architect Associate",
+              "Microsoft AZ-900 and AZ-104",
+              "Microsoft AZ-400 DevOps Engineer Expert",
+              "CKA and Terraform Associate"
+            ]
+          },
+          {
+            "n": "12.4",
+            "t": "Portfolio, Resume & Interviews",
+            "tag": "HANDS-ON",
+            "topics": [
+              "GitHub portfolio with architecture diagrams",
+              "Resume rewrite around platforms shipped",
+              "DevOps interview practice — scenarios, troubleshooting, system design",
+              "Warm introductions to hiring partners"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "32+ DevOps & AI Ops tools,",
+    "h2b": "one production project.",
+    "items": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Ansible",
+      "Packer",
+      "Vault",
+      "Consul",
+      "Jenkins",
+      "GitHub Actions",
+      "GitLab CI",
+      "CircleCI",
+      "ArgoCD",
+      "Flux",
+      "Helm",
+      "Kustomize",
+      "Prometheus",
+      "Grafana",
+      "ELK",
+      "Datadog",
+      "New Relic",
+      "Loki",
+      "Tempo",
+      "Jaeger",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Cursor AI",
+      "GitHub"
+    ]
+  },
+  "projects": {
+    "kicker": "Real-time projects",
+    "h2a": "You don't watch videos. You",
+    "h2b": "ship software.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Production multi-cloud platform with AI Ops",
+        "d": "Build an end-to-end platform across AWS, Azure, and GCP — Terraform-baked infrastructure, ArgoCD-managed Kubernetes, Prometheus + Grafana + Loki + Tempo observability, and a LangGraph AI Ops agent that triages alerts and drafts post-mortems for the on-call SRE.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Multi-cloud GitOps pipeline",
+            "d": "Terraform + Packer baselines for AWS/Azure/GCP, ArgoCD-managed K8s manifests, branch-based environments, signed commits and policy-as-code."
+          },
+          {
+            "n": "02",
+            "t": "K8s platform with golden paths",
+            "d": "Helm/Kustomize charts, secrets via Vault, service mesh, autoscaling, multi-region failover, blue/green + canary rollouts."
+          },
+          {
+            "n": "03",
+            "t": "Observability stack",
+            "d": "Prometheus + Grafana + Loki + Tempo, SLOs and error budgets, on-call runbooks in Confluence/Notion, Datadog APM for app teams."
+          },
+          {
+            "n": "04",
+            "t": "AI Ops agent",
+            "d": "a LangGraph agent that triages alerts, drafts post-mortems, suggests rollbacks, and exposes runbooks via an MCP server to incident responders."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Outcome",
+            "v": "~70% MTTR reduction"
+          },
+          {
+            "k": "Deploy success",
+            "v": "99.95%"
+          },
+          {
+            "k": "Reviewer",
+            "v": "Senior SRE panel"
+          }
+        ],
+        "chips": [
+          "Terraform",
+          "K8s",
+          "ArgoCD",
+          "Prometheus",
+          "LangGraph"
+        ]
+      },
+      {
+        "tag": "Enterprise",
+        "t": "Cloud cost & FinOps agent",
+        "d": "Wire AWS / Azure / GCP cost APIs into a daily reporting agent — anomaly detection on spend, recommendation engine for right-sizing, Slack alerts with AI-drafted business context.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "FinOps",
+          "AWS",
+          "Azure",
+          "LangChain"
+        ]
+      },
+      {
+        "tag": "Real-time",
+        "t": "Self-healing K8s incident loop",
+        "d": "Build a Prometheus → AlertManager → LangGraph triage agent → ArgoCD rollback loop with hand-off to human SREs only when the agent's confidence is below threshold.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "K8s",
+          "LangGraph",
+          "ArgoCD",
+          "Self-healing"
+        ]
+      },
+      {
+        "tag": "Project",
+        "t": "Your AI DevOps platform in a controlled project environment.",
+        "d": "Pick a real partner platform team. Deploy a production multi-cloud GitOps + observability + AI Ops stack — Terraform infrastructure, ArgoCD pipelines, Prometheus stack, LangGraph triage agent — into a partner team that's running it for real users.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Production-style capstone",
+          "Career support included"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready DevOps Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of a multi-cloud platform — GitOps pipeline, K8s platform, observability stack, and an AI Ops triage agent — evaluated against the AWS Solutions Architect, CKA (Certified Kubernetes Administrator), and Terraform Associate credential rubrics.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the platform engineering community and mapped to AWS Solutions Architect and CKA (Certified Kubernetes Administrator) credentials — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your shipped project — GitOps pipeline, K8s platform, observability stack, AI Ops agent — with a link to the live partner-org deployment. Proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: GitOps pipelines, K8s platforms, observability stacks, AI Ops triage, FinOps & SLOs. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "DevOps Engineer",
+        "d": "Pipelines, containers and infrastructure across AWS and Azure."
+      },
+      {
+        "t": "Cloud Engineer (AWS / Azure)",
+        "d": "Provision, secure and operate cloud infrastructure."
+      },
+      {
+        "t": "Azure DevOps Engineer",
+        "d": "Boards, Repos, Pipelines and Artifacts for enterprise delivery."
+      },
+      {
+        "t": "Site Reliability Engineer",
+        "d": "Observability, SLOs, incident response and automation."
+      },
+      {
+        "t": "Platform Engineer",
+        "d": "Kubernetes, GitOps and internal developer platforms."
+      },
+      {
+        "t": "Infrastructure as Code Engineer",
+        "d": "Terraform, Bicep and Ansible at scale."
+      },
+      {
+        "t": "DevSecOps Engineer",
+        "d": "Supply-chain security, scanning, secrets and compliance."
+      },
+      {
+        "t": "AIOps / Automation Engineer",
+        "d": "AI-assisted operations, DevOps agents and MCP integrations."
+      },
+      {
+        "t": "Release / Build Engineer",
+        "d": "Jenkins, GitHub Actions and Azure Pipelines release management."
+      },
+      {
+        "t": "Cloud / DevOps Architect (career path)",
+        "d": "Grow toward designing multi-cloud platforms."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can build and run a platform on both clouds — Terraform-provisioned EKS and AKS, the same application delivered through Jenkins, GitHub Actions and Azure Pipelines, GitOps with ArgoCD, Prometheus and Grafana, security scanning, and an operations agent with MCP access under guardrails."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the DevOps stack, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "Do I need a CS background or prior cloud experience?",
+        "a": "No on both counts. Roughly 40% of every class comes from non-CS streams — mechanical, electrical, BCom, BBA, sysadmins, and self-taught coders. The opening modules cover the Linux fundamentals, networking, and Git basics from scratch. What you do need is consistency and regular practice."
+      },
+      {
+        "q": "Will I actually run a production platform, or only do tutorials?",
+        "a": "You actually run it. Every learner stands up a multi-cloud GitOps pipeline (Terraform on AWS/Azure/GCP), a Kubernetes platform with ArgoCD-managed deploys, a Prometheus/Grafana/Loki/Tempo observability stack, and a LangGraph AI Ops triage agent. The project runs on a partner platform — not a tutorial."
+      },
+      {
+        "q": "Which tools, clouds, and AI models will I use?",
+        "a": "Clouds: AWS, Azure, GCP. IaC: Terraform, Packer, Ansible, Vault, Consul. K8s: Docker, Kubernetes, Helm, Kustomize, ArgoCD, Flux. CI/CD: Jenkins, GitHub Actions, GitLab CI, CircleCI. Observability: Prometheus, Grafana, ELK, Datadog, New Relic, Loki, Tempo, Jaeger. AI Ops: OpenAI, LangChain, LangGraph, MCP."
+      },
+      {
+        "q": "Will I prep for AIPMM DevOps Engineer and Pragmatic Principal DevOps Engineer certs?",
+        "a": "Yes. The curriculum is mapped to the AIPMM DevOps Engineer track and the Pragmatic Principal DevOps Engineer credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+      },
+      {
+        "q": "How is the learning workload structured?",
+        "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+      },
+      {
+        "q": "Is placement support really 1:1, and which companies hire DevOps engineers?",
+        "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+      },
+      {
+        "q": "Online, weekend, or on-campus?",
+        "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project — GitOps pipeline, K8s platform, observability stack, AI Ops agent — only the schedule changes."
+      },
+      {
+        "q": "What if I fall behind, or can't continue mid-class?",
+        "a": "Freeze your seat for up to 90 days and rejoin the next class — no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "AI workloads run in the cloud.",
+    "h2b": "DevOps engineers keep them running.",
+    "stats": [
+      {
+        "n": "59",
+        "d": "Modules across 12 sections, from foundations to production work."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "4",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What DevOps Engineers earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹5–10 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹12–26 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹26–45 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$100K–135K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$135K–175K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$175K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "DevOps Engineer",
+      "Cloud Engineer (AWS / Azure)",
+      "Azure DevOps Engineer",
+      "Site Reliability Engineer",
+      "Platform Engineer",
+      "Infrastructure as Code Engineer"
+    ]
+  }
+}

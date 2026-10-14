@@ -1,0 +1,998 @@
+{
+  "slug": "servicenow-admin",
+  "name": "ServiceNow AI Platform Admin (ITSM)",
+  "brochureProgram": "ServiceNow AI Platform Admin (ITSM)",
+  "hero": {
+    "eyebrow": "Platform admin · ITSM · Now Assist · CSA-aligned",
+    "titlePre": "Become a",
+    "titleA": "ServiceNow AI Platform",
+    "titleB": "Admin.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Configure, secure and operate the Now Platform and ITSM, then activate Now Assist and govern AI agents in production.",
+    "primaryCta": "Talk to your coach →",
+    "secondaryCta": "Download programme brochure",
+    "proof": [
+      {
+        "n": "100K+",
+        "l": "alumni community"
+      },
+      {
+        "n": "1,000+",
+        "l": "hiring partners"
+      },
+      {
+        "n": "4.8/5",
+        "l": "avg class rating"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "18 modules + capstone",
+        "m": "Platform foundations → governed enterprise AI",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Now Assist & AI Agent Studio",
+        "m": "AI Admin Hub · Skill Kit · AI Control Tower",
+        "hot": ""
+      },
+      {
+        "t": "Capstone: Autonomous IT Service Ops",
+        "m": "12 deliverables · governance go-live review",
+        "hot": ""
+      },
+      {
+        "t": "Portfolio evidence, not certificates",
+        "m": "11 workplace artifacts across the platform",
+        "hot": ""
+      },
+      {
+        "t": "CSA-aligned · career support",
+        "m": "10 target roles · placement access",
+        "hot": "Career support"
+      }
+    ]
+  },
+  "partnersLabel": "Where our ServiceNow alumni work",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What is a ServiceNow AI Platform Admin?",
+    "lead": "A ServiceNow AI Platform Admin configures, secures, and operates the Now Platform so AI-powered workflows run reliably in production.",
+    "body": "Most admin courses end at tables, forms, and update sets. This program ends only when your instance runs governed AI agents — built in AI Agent Studio, monitored, and connected to a measurable business outcome.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Foundations to production, end to end.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "CONFIGURE",
+        "items": [
+          "Tables & data model",
+          "Forms & lists",
+          "Security & ACLs",
+          "Update sets"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "AUTOMATE",
+        "items": [
+          "Flow Designer",
+          "Business rules",
+          "Integrations",
+          "AI Agent Studio"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "OPERATE",
+        "items": [
+          "Monitoring & analytics",
+          "Release & upgrades",
+          "Adoption",
+          "Value"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "World's Best ServiceNow AI Platform Admin (ITSM) Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "ServiceNow and the AI Platform",
+        "d": "Build a clear mental model of ServiceNow as an enterprise platform for AI, data and workflows.",
+        "modules": [
+          {
+            "n": "01.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "ServiceNow platform purpose, architecture and product ecosystem",
+              "Instances, environments, applications, modules and records",
+              "From workflow platform to AI platform",
+              "Predictive AI, generative AI and agentic AI in simple terms",
+              "Now Assist, AI agents, AI Admin Hub, AI Agent Studio and AI Control Tower",
+              "Administrator, developer, platform owner, AI steward and process-owner responsibilities",
+              "Shared responsibility across platform, security, data, risk and business teams",
+              "Personal Developer Instance and lab-environment orientation"
+            ]
+          },
+          {
+            "n": "01.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Create an instance orientation map and identify the administrative surfaces used throughout the program."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "User Interface, Navigation and Admin Productivity",
+        "d": "Learn to work confidently with the platform interface before performing advanced administration.",
+        "modules": [
+          {
+            "n": "02.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Next Experience navigation and administrator workspaces",
+              "Application navigator, menus, modules and favorites",
+              "Lists, forms, related lists, filters and breadcrumbs",
+              "Search, condition builder and encoded-query awareness",
+              "Personalization versus system-wide configuration",
+              "Form and list configuration, views and basic branding",
+              "Plugins, applications, licensing awareness and feature availability",
+              "Safe exploration and documentation of configuration changes"
+            ]
+          },
+          {
+            "n": "02.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Configure an administrator-focused incident list and form view without disrupting other personas."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Data and Database Fundamentals for AI-Ready Administration",
+        "d": "Understand how ServiceNow stores, relates, secures and exposes the data used by workflows and AI.",
+        "modules": [
+          {
+            "n": "03.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Tables, records, fields, dictionaries and schema maps",
+              "Task-table inheritance and extending platform tables",
+              "Reference fields, relationships, dot walking and data integrity",
+              "Custom tables and scoped application data",
+              "Import Sets, Transform Maps and data-quality controls",
+              "Structured versus unstructured data",
+              "AI grounding, retrieval and the importance of trustworthy source data",
+              "Data classification, ownership, retention and sensitive-field awareness",
+              "Introduction to Workflow Data Fabric and governed enterprise context"
+            ]
+          },
+          {
+            "n": "03.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Build a small data-readiness assessment and remediate duplicate, incomplete and poorly classified records."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Users, Groups, Roles and Access Controls",
+        "d": "Design secure access for people, applications, skills and AI agents.",
+        "modules": [
+          {
+            "n": "04.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "User lifecycle and administrator responsibilities",
+              "Group-based role assignment and delegated administration",
+              "Role inheritance and separation of duties",
+              "ACL anatomy: table, field, create, read, write, delete and execute",
+              "Conditions, scripts, debugging and impersonation-based testing",
+              "Least privilege and protection of sensitive enterprise data",
+              "AI-specific access concepts: invocation access, user identities and role masking",
+              "Controlling what an agentic workflow, agent or tool can access and perform",
+              "Privileged-role governance for AI administration and skill development"
+            ]
+          },
+          {
+            "n": "04.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Secure an AI-assisted incident scenario using group roles, field ACLs and controlled impersonation tests."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Platform Configuration, Customization and Scripting Essentials",
+        "d": "Develop the technical fluency needed to configure and troubleshoot an AI-enabled instance.",
+        "modules": [
+          {
+            "n": "05.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Configuration versus customization",
+              "Fields, choice lists, views, related lists and form design",
+              "UI Policies, Data Policies and Client Scripts",
+              "Business Rules, Script Includes and GlideRecord awareness",
+              "System properties, events, notifications and scheduled jobs",
+              "Update Sets, application scope and configuration traceability",
+              "Choosing declarative configuration before scripting",
+              "Upgrade-safe design, technical debt and maintainability",
+              "Where scripts may be exposed as controlled tools for AI agents"
+            ]
+          },
+          {
+            "n": "05.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Configure validation, routing and notification behavior for a service request, then test expected and exception paths."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "ITIL Foundations and Service Management Thinking",
+        "d": "Learn the service-management principles that keep automation and AI focused on business value.",
+        "modules": [
+          {
+            "n": "06.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "ITIL 4 Service Value System and Service Value Chain",
+              "Guiding principles and continual improvement",
+              "Four dimensions of service management",
+              "Key practices and ServiceNow process alignment",
+              "Value streams, outcomes, risks, controls and metrics",
+              "Human accountability in automated and AI-supported processes",
+              "Selecting use cases that improve services rather than add novelty"
+            ]
+          },
+          {
+            "n": "06.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "ACTIVITYEvaluate an AI use case using value, feasibility, data readiness, risk and human-oversight criteria."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "ITSM Administration and AI-Assisted Service Operations",
+        "d": "Connect platform administration with the service processes where Now Assist and AI agents create day-to-day value.",
+        "modules": [
+          {
+            "n": "07.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "ITSM architecture and core applications",
+              "Incident lifecycle, categorization, priority and assignment",
+              "Service requests, catalog items, approvals and fulfilment",
+              "SLAs, notifications, escalations and service-desk experience",
+              "AI-assisted summarization, resolution-note generation and reply recommendations",
+              "AI Search, self-service and virtual-agent experiences",
+              "Measuring deflection, handling time, resolution quality and user experience",
+              "Preventing automation from bypassing ownership and escalation controls"
+            ]
+          },
+          {
+            "n": "07.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Configure and test an AI-assisted incident journey from intake through resolution and closure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "CMDB, CSDM and Context for Enterprise AI",
+        "d": "Build the service and configuration context required for better operational decisions and grounded AI responses.",
+        "modules": [
+          {
+            "n": "08.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Configuration Items, classes, attributes and relationships",
+              "CMDB Health, completeness, correctness and compliance",
+              "Business services, service offerings, application services and infrastructure",
+              "CSDM domains and practical adoption principles",
+              "Relating incidents, problems and changes to affected services and CIs",
+              "Using service context to improve AI routing, impact analysis and recommendations",
+              "Ownership, attestation, reconciliation and data stewardship",
+              "Common CMDB mistakes that weaken AI outcomes"
+            ]
+          },
+          {
+            "n": "08.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Model a business service and trace how a failing CI influences an AI-supported incident and change decision."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Incident and Request Administration",
+        "d": "Configure high-volume operational processes that provide strong foundations for AI adoption.",
+        "modules": [
+          {
+            "n": "09.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Intake channels and standardized data capture",
+              "Assignment rules, lookup rules and decision logic",
+              "Priority, impact, urgency and major-incident controls",
+              "Catalog item variables, approvals and fulfilment tasks",
+              "Knowledge suggestions and self-service enablement",
+              "Human approval points for high-impact AI actions",
+              "Test cases for normal, exception, unauthorized and low-confidence outcomes"
+            ]
+          },
+          {
+            "n": "09.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Build a controlled fulfilment flow in which AI recommends an action but a human approves privileged execution."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Problem Management and AI-Assisted Root-Cause Work",
+        "d": "Use platform data and AI assistance to identify patterns while preserving analyst judgment.",
+        "modules": [
+          {
+            "n": "10.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Reactive and proactive problem detection",
+              "Problem, problem task, known error and workaround records",
+              "Incident clustering and trend analysis concepts",
+              "Root-cause investigation, evidence and hypothesis validation",
+              "Knowledge and change relationships",
+              "Appropriate and inappropriate uses of generative output in diagnosis",
+              "Quality checks for AI-generated investigation summaries"
+            ]
+          },
+          {
+            "n": "10.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Analyze recurring incidents, create a problem record, document a validated workaround and initiate a controlled change."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Change Enablement, Risk and Human Approval",
+        "d": "Administer change workflows that balance velocity, reliability and AI-enabled recommendations.",
+        "modules": [
+          {
+            "n": "11.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Standard, normal and emergency change models",
+              "States, transitions, approvals and Change Advisory Board processes",
+              "Risk, conflict and schedule assessment",
+              "Unauthorized-change controls and post-implementation review",
+              "AI-generated summaries, plans and risk recommendations",
+              "Mandatory human review for high-impact or irreversible actions",
+              "Auditability and evidence retention for AI-assisted decisions"
+            ]
+          },
+          {
+            "n": "11.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Configure a change model with risk-based approvals and test an AI recommendation against an administrator-defined control checklist."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Knowledge, AI Search and Grounding Readiness",
+        "d": "Prepare trusted knowledge so Now Assist, search experiences and AI agents can produce more useful results.",
+        "modules": [
+          {
+            "n": "12.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Knowledge bases, categories, roles and ownership",
+              "Article authoring, templates, review, approval and retirement",
+              "User Criteria and controlled knowledge access",
+              "Findability, titles, metadata, feedback and article quality",
+              "Knowledge readiness for generative AI and retrieval",
+              "Preventing inaccessible or sensitive knowledge from leaking into responses",
+              "Content freshness, conflicting answers and source traceability",
+              "Knowledge gaps identified through unsuccessful searches and conversations"
+            ]
+          },
+          {
+            "n": "12.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Build a governed knowledge base, publish an article through review and test retrieval with authorized and unauthorized personas."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "13",
+        "t": "Integrations and Workflow Data Fabric Foundations",
+        "d": "Connect internal and external context without losing governance or operational control.",
+        "modules": [
+          {
+            "n": "13.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "REST, SOAP, webhooks and Integration Hub concepts",
+              "Connections, credentials, spokes and reusable actions",
+              "Import, synchronization and error-handling patterns",
+              "Workflow Data Fabric: connected, contextualized and governed data",
+              "Structured and unstructured enterprise sources",
+              "Zero-copy concepts and when data should remain in its source system",
+              "Data provenance, access, quality and freshness for AI consumption",
+              "Introduction to governed tool access through Action Fabric, MCP and agent-to-agent patterns"
+            ]
+          },
+          {
+            "n": "13.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Design a secure integration and context map for an AI agent that needs ServiceNow and external-system information."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "14",
+        "t": "Flow Designer and Intelligent Automation",
+        "d": "Move from deterministic automation to controlled agentic execution.",
+        "modules": [
+          {
+            "n": "14.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Triggers, actions, data pills, conditions and flow logic",
+              "Subflows, custom actions, approvals, notifications and error handling",
+              "Reusable components and operational logging",
+              "Deterministic, probabilistic and hybrid workflow patterns",
+              "Deciding whether to use a rule, flow, Now Assist skill or AI agent",
+              "Exposing approved flows and actions as tools",
+              "Human-in-the-loop and human-on-the-loop controls",
+              "Rollback, idempotency and prevention of repeated execution"
+            ]
+          },
+          {
+            "n": "14.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Build a hybrid workflow that uses deterministic validation, AI-assisted interpretation and a controlled fulfilment action."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "15",
+        "t": "Reporting, Analytics and AI Value Measurement",
+        "d": "Create visibility into service operations, platform health and AI adoption.",
+        "modules": [
+          {
+            "n": "15.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Reports, dashboards and Performance Analytics concepts",
+              "Indicators, breakdowns, targets and scheduled collection",
+              "Data quality and misleading-metric risks",
+              "Operational AI measures: adoption, completion, fallback, escalation and exception rates",
+              "Quality measures: groundedness, correctness, relevance and user feedback",
+              "Risk measures: blocked content, unauthorized attempts and policy exceptions",
+              "Consumption and value measures",
+              "Generative AI Controller usage and activity awareness",
+              "Executive, admin, service-owner and governance views"
+            ]
+          },
+          {
+            "n": "15.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Create an AI operations dashboard and write an evidence-based monthly service review."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "16",
+        "t": "Now Assist and AI Admin Hub",
+        "d": "Activate, configure and support generative AI capabilities on the ServiceNow AI Platform.",
+        "modules": [
+          {
+            "n": "16.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Now Assist architecture, subscriptions, eligible applications and skills",
+              "AI Admin Hub navigation, account information and readiness views",
+              "Installing, activating, editing and archiving skills",
+              "Skill configuration for common ITSM use cases",
+              "Default and target model awareness",
+              "User data usage policies, domain considerations and privacy",
+              "Usage analysis and administrator troubleshooting",
+              "Diagnosing unavailable, inactive, poorly configured or low-quality skills",
+              "Deployment channels including Now Assist panel, context menu, Virtual Agent, flows and UI actions"
+            ]
+          },
+          {
+            "n": "16.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Activate and configure a Now Assist skill, validate it with representative records and document a production-readiness decision."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "17",
+        "t": "AI Skill Kit, AI Agent Studio and Agentic Workflows",
+        "d": "Configure reusable AI skills and autonomous workflows within clear boundaries.",
+        "modules": [
+          {
+            "n": "17.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "Prompt anatomy: instructions, inputs, context, constraints and output format",
+              "Creating, cloning, testing, evaluating and publishing custom skills",
+              "Skill roles and separation between authoring, publishing and activation",
+              "AI agent, tool, trigger, agentic workflow and orchestrator concepts",
+              "Creating and configuring an agent in AI Agent Studio",
+              "Platform tools, AI actions, flows, scripts, knowledge and external tools",
+              "Multi-agent collaboration and handoffs",
+              "ACLs, user identity, role masking and approval design",
+              "AI Guardian and prompt-injection protection concepts",
+              "Test datasets, expected outcomes, negative testing and red-team scenarios",
+              "Operational safeguards, including prevention and stopping of runaway repeated triggers",
+              "Promotion, monitoring, feedback and retirement"
+            ]
+          },
+          {
+            "n": "17.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Build and test an AI agent that triages a recurring service issue, retrieves authorized knowledge, proposes an action and escalates privileged execution for human approval."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "18",
+        "t": "AI Control Tower, Governance and Production Operations",
+        "d": "Manage AI as a governed enterprise capability rather than a collection of experiments.",
+        "modules": [
+          {
+            "n": "18.1",
+            "t": "Topics",
+            "tag": "LAB",
+            "topics": [
+              "AI strategy, ownership and operating-model foundations",
+              "AI Control Tower purpose, personas and navigation",
+              "AI asset inventory: systems, models, datasets, prompts, skills, agents and workflows",
+              "Asset owners, AI stewards and lifecycle states",
+              "Risk classification, controls, approvals and evidence",
+              "Regulatory and organizational policy alignment",
+              "ServiceNow and third-party AI asset visibility concepts",
+              "Usage, performance, value and compliance monitoring",
+              "Incident response for unsafe, incorrect or runaway AI behavior",
+              "Change control, versioning, rollback and decommissioning",
+              "Multi-instance promotion strategy and operational handover"
+            ]
+          },
+          {
+            "n": "18.2",
+            "t": "Hands-on lab",
+            "tag": "LAB",
+            "topics": [
+              "Register and assess an AI use case, map its assets and dependencies, assign ownership, define controls, and conduct a go-live governance review."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools you'll master",
+    "h2a": "The ServiceNow AI Platform stack,",
+    "h2b": "end to end.",
+    "items": [
+      "ServiceNow",
+      "Studio / App Engine",
+      "UI Builder",
+      "Service Portal",
+      "Flow Designer",
+      "Now Assist",
+      "AI Agent Studio",
+      "Virtual Agent",
+      "Predictive Intelligence",
+      "Automated Test Framework",
+      "Performance Analytics",
+      "CMDB",
+      "MID Server",
+      "Discovery",
+      "Service Mapping",
+      "Event Management",
+      "Integration Hub",
+      "JavaScript",
+      "GlideRecord",
+      "REST API",
+      "GraphQL",
+      "OpenAI",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Git",
+      "GitHub",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "Cursor AI"
+    ]
+  },
+  "projects": {
+    "kicker": "Hands-on labs & portfolio evidence",
+    "h2a": "You don't watch videos. You leave with",
+    "h2b": "workplace evidence.",
+    "items": [
+      {
+        "tag": "Capstone",
+        "t": "Autonomous IT Service Operations — from idea to governed go-live.",
+        "d": "A fictional enterprise receives a high volume of repetitive incidents. Knowledge is fragmented, routing is inconsistent, resolution notes vary in quality and privileged fulfilment actions require strong control. Leadership wants better service speed without compromising data security, auditability or human accountability.",
+        "steps": [],
+        "facts": [],
+        "chips": []
+      },
+      {
+        "tag": "Portfolio evidence",
+        "t": "You don't watch videos. You leave with workplace evidence.",
+        "d": "Every module ends in a lab, and every lab produces an artifact you can show an employer — eleven capabilities, eleven pieces of proof.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Platform administration",
+          "Security",
+          "Data readiness",
+          "ITSM",
+          "CMDB / CSDM",
+          "Automation",
+          "Now Assist",
+          "Custom AI skill",
+          "Agentic AI",
+          "Governance",
+          "Operations"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "cert": {
+    "kicker": "Program certifications",
+    "h2a": "An",
+    "h2b": "Agent‑Ready",
+    "h2c": "credential, not a participation trophy.",
+    "card": {
+      "org": "Edify Nuva · Institute Certificate",
+      "title": "Agent‑Ready ServiceNow Engineer",
+      "to": "Spandana Bala",
+      "body": "For the successful design, build, and production deployment of an AI agent on the ServiceNow Now Assist + AI Agent Studio platform, evaluated against the 2026 Agent‑Ready rubric and CSA / CAD competencies.",
+      "signer": "Manikanta Kona",
+      "signerRole": "CEO · Edify Nuva",
+      "code": "AGENTREADY2026"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Industry‑recognized",
+        "d": "Co‑branded with the ServiceNow Elite Partner ecosystem and mapped to CSA, CAD and CIS — names that hiring managers already scan for on resumes."
+      },
+      {
+        "n": "02",
+        "t": "Project artifact included",
+        "d": "Every certificate carries your project project name, the partner org, and a link to the deployed Now Assist + AI Agent Studio artifact — proof, not a promise."
+      },
+      {
+        "n": "03",
+        "t": "Enhanced skill validation",
+        "d": "Graded against the 2026 Agent‑Ready rubric: ITSM design, Flow Designer build, Now Assist deployment, safety and monitoring. No pass/fail — a level 1‑5 band."
+      },
+      {
+        "n": "04",
+        "t": "Verifiable on a public URL",
+        "d": "Each credential has a public verification page recruiters can check in 10 seconds — no PDF back‑and‑forth."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "ServiceNow Platform Administrator",
+        "d": "Own instance configuration, access, data quality and upgrade-safe changes."
+      },
+      {
+        "t": "ServiceNow AI Platform Administrator",
+        "d": "Run Now Assist, AI agents and governance across the AI Platform."
+      },
+      {
+        "t": "Now Assist Administrator",
+        "d": "Activate, configure and troubleshoot generative AI skills in AI Admin Hub."
+      },
+      {
+        "t": "ServiceNow AI Operations Analyst",
+        "d": "Monitor AI usage, quality, risk and consumption; keep agents behaving safely."
+      },
+      {
+        "t": "ServiceNow ITSM Administrator",
+        "d": "Administer incident, problem, change, request and knowledge processes."
+      },
+      {
+        "t": "AI Governance / Control Tower Analyst",
+        "d": "Inventory AI assets, classify risk and manage lifecycle and compliance."
+      },
+      {
+        "t": "Platform Support Analyst",
+        "d": "Support users, triage platform issues and maintain operational health."
+      },
+      {
+        "t": "Junior ServiceNow Consultant",
+        "d": "Translate requirements into governed platform and AI configuration."
+      },
+      {
+        "t": "Platform Product Analyst",
+        "d": "Connect platform capability to service outcomes and adoption."
+      },
+      {
+        "t": "AI Enablement Specialist",
+        "d": "Help teams adopt AI features with training, guardrails and evidence."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take a use case from idea to governed operations — assess readiness, configure the platform, protect data, test normal and unsafe scenarios, measure outcomes, document support procedures and communicate trade-offs."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions we actually get —",
+    "h2b": "answered honestly.",
+    "sub": "Straight answers on prerequisites, the platform, certifications, and placement. If something's missing, book a 20-minute advisor call — no slides, no pitch.",
+    "items": [
+      {
+        "q": "What is a ServiceNow AI Platform Administrator?",
+        "a": "A ServiceNow AI Platform Administrator manages the platform foundations and operational controls that allow enterprise AI capabilities to work safely. Responsibilities may include platform configuration, access, data and knowledge readiness, Now Assist skill activation, AI agent administration, monitoring, troubleshooting, governance and production support."
+      },
+      {
+        "q": "Is this course suitable for beginners?",
+        "a": "Yes. The program begins with ServiceNow navigation, data, users, roles, security and ITSM foundations before introducing Now Assist, AI skills, agents and governance."
+      },
+      {
+        "q": "Do I need coding experience?",
+        "a": "No. The course introduces only the scripting concepts needed to understand configuration, access, automation and troubleshooting. Most learning uses administrator and low-code capabilities."
+      },
+      {
+        "q": "Is this only a Now Assist course?",
+        "a": "No. Now Assist is one important part of the program. Learners also study platform administration, ITSM, CMDB/CSDM, knowledge, Flow Designer, analytics, AI Agent Studio, AI Control Tower, Workflow Data Fabric concepts, security and production operations."
+      },
+      {
+        "q": "What is the difference between Now Assist and an AI agent?",
+        "a": "Now Assist provides generative AI capabilities such as summarization, content generation and recommendations within ServiceNow experiences. AI agents can pursue goals through multiple steps, use approved tools and collaborate within an agentic workflow. In practice, agents may use Now Assist skills as part of their work."
+      },
+      {
+        "q": "What is AI Admin Hub?",
+        "a": "AI Admin Hub is an administration experience used to review, activate, configure, analyze and troubleshoot eligible Now Assist skills and related settings."
+      },
+      {
+        "q": "What is AI Agent Studio?",
+        "a": "AI Agent Studio is the ServiceNow experience for creating, configuring, testing and managing AI agents and agentic workflows, including their tools, triggers and access controls."
+      },
+      {
+        "q": "What is AI Control Tower?",
+        "a": "AI Control Tower provides centralized visibility and governance across AI systems and assets. It helps organizations manage lifecycle, ownership, risk, compliance, performance and value across models, prompts, datasets, skills, agents and workflows."
+      },
+      {
+        "q": "Will I build an AI agent?",
+        "a": "Yes. Subject to training-instance licensing, learners configure and test an agentic use case in AI Agent Studio. If a capability is not licensed in the learner instance, the same outcome is taught through instructor demonstrations and detailed design-and-testing simulations."
+      },
+      {
+        "q": "Does the course cover AI security?",
+        "a": "Yes. Learners work with least privilege, ACLs, identities, role masking, human approvals, data protection, prompt-injection awareness, negative testing, logging, operational safeguards and incident response."
+      }
+    ]
+  },
+  "whyNow": {
+    "draft": true,
+    "kicker": "Why this role, why now",
+    "h2a": "Every ServiceNow instance is turning on AI.",
+    "h2b": "Admins who can govern it lead the rollout.",
+    "stats": [
+      {
+        "n": "18",
+        "d": "Curriculum modules, from platform foundations to a production-ready portfolio."
+      },
+      {
+        "n": "32+",
+        "d": "Tools and platforms you use hands-on during the program."
+      },
+      {
+        "n": "2",
+        "d": "Portfolio projects threaded through the curriculum."
+      }
+    ],
+    "sources": "Draft: replace with sourced market figures before publishing. Current numbers describe the program."
+  },
+  "salary": {
+    "draft": true,
+    "kicker": "Market pay · 2026",
+    "h2": "What ServiceNow Admins earn.",
+    "in": [
+      {
+        "label": "Entry · 0–2 years",
+        "range": "₹4–8 LPA",
+        "note": ""
+      },
+      {
+        "label": "Mid · 3–6 years",
+        "range": "₹9–18 LPA",
+        "note": ""
+      },
+      {
+        "label": "Senior · lead",
+        "range": "₹18–30 LPA+",
+        "note": ""
+      }
+    ],
+    "gl": [
+      {
+        "label": "US · entry",
+        "range": "$80K–100K",
+        "note": ""
+      },
+      {
+        "label": "US · mid to senior",
+        "range": "$100K–130K",
+        "note": ""
+      },
+      {
+        "label": "US · lead / principal",
+        "range": "$130K+",
+        "note": ""
+      }
+    ],
+    "titles": [
+      "ServiceNow Platform Administrator",
+      "ServiceNow AI Platform Administrator",
+      "Now Assist Administrator",
+      "ServiceNow AI Operations Analyst",
+      "ServiceNow ITSM Administrator",
+      "AI Governance / Control Tower Analyst"
+    ]
+  }
+}
