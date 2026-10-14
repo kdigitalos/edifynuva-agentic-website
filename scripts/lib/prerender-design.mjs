@@ -43,6 +43,7 @@ export function prepareDesign(html,seed={}){
  js=js.replaceAll('[].concat(list, list, list, list, list, list)','[].concat(list, list)');
  js=js.replace("src: x.f, alt: '', style:","src: x.f, alt: '', width: 28, height: 28, loading: 'lazy', decoding: 'async', style:");
  const tpl=doc.querySelector('x-dc');
+ tpl.querySelectorAll('#curriculum [style-hover]').forEach(el=>el.removeAttribute('style-hover'));
  // Draft market figures stay out of public page text and the advisor corpus.
  if (!seed.c) tpl.querySelectorAll('[data-screen-label="Roles and salary"],[data-screen-label="Why now"]').forEach(el=>el.remove());
  tpl.querySelectorAll('helmet title,sc-helmet title').forEach(x=>x.remove());
@@ -59,9 +60,17 @@ export function prepareDesign(html,seed={}){
   const action=el.getAttribute('onclick')||el.getAttribute('sc-camel-on-click');
   const match=action?.match(/^\{\{ ([smfp])\.toggle \}\}$/);
   if(match)el.setAttribute('aria-expanded','{{ '+match[1]+'.open }}');
+  if(el.closest('#curriculum')) {
+   if(action==='{{ toggleAllSecs }}')el.setAttribute('data-de-disclosure','all');
+   else if(match&&['s','m'].includes(match[1]))el.setAttribute('data-de-disclosure',match[1]==='s'?'section':'module');
+  }
  }
  for (const el of tpl.querySelectorAll('table,thead,tbody,tfoot,tr,sc-raw-table,sc-raw-thead,sc-raw-tbody,sc-raw-tr')) for (const child of [...el.childNodes]) if (child.nodeType===3 && !child.textContent.trim()) child.remove();
  const props=JSON.parse(script.getAttribute('data-props')||'{}');
+ if(seed.curriculumHTML){
+  tpl.querySelector('#curriculum').innerHTML='{{ staticCurriculum }}';
+  js=js.replace('const vals = {', 'const vals = {staticCurriculum: React.createElement("div", {dangerouslySetInnerHTML: {__html: this.state.curriculumHTML}}),');
+ }
  const parsed={template:tpl.innerHTML,js,props};dom.window.close();return parsed;
 }
 

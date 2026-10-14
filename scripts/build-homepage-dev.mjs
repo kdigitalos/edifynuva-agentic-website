@@ -21,7 +21,7 @@ const records=await Promise.all(routes.map(async item=>[item,await readFile(reso
 const runtime=hydrationRuntime(await readFile(resolve(root,'dev-home/assets/dc-runtime.js'),'utf8'));
 await writeFile(resolve(root,'dist/dev-home/assets/dc-site-runtime.js'),runtime);
 const baseVersion=await readFile(resolve(root,'dist/asset-version.json'));
-const version=assetVersion([['base',baseVersion],['home',Buffer.from(page)],['course',Buffer.from(courseTemplate)],['lower',Buffer.from(lower)],['shared',Buffer.from(JSON.stringify(shared))],['adapter',Buffer.from(runtime)],['controls',await readFile(resolve(root,'dev-home/site-controls.js'))],['media',await readFile(resolve(root,'dev-home/media.js'))],['review',await readFile(resolve(root,'dev-home/review.css'))],...records.map(([item,bytes])=>[item.slug,bytes])]);
+const version=assetVersion([['base',baseVersion],['home',Buffer.from(page)],['course',Buffer.from(courseTemplate)],['lower',Buffer.from(lower)],['shared',Buffer.from(JSON.stringify(shared))],['adapter',Buffer.from(runtime)],['curriculum',await readFile(resolve(root,'dev-home/curriculum.js'))],['controls',await readFile(resolve(root,'dev-home/site-controls.js'))],['media',await readFile(resolve(root,'dev-home/media.js'))],['review',await readFile(resolve(root,'dev-home/review.css'))],...records.map(([item,bytes])=>[item.slug,bytes])]);
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const json=value=>JSON.stringify(value).replaceAll('<','\\u003c');
 const corpus=[];
@@ -40,7 +40,7 @@ function metadata(html,{title,description,path,programId,course}){
  const controls=d.createElement('script');controls.src='/dev-home/site-controls.js';controls.defer=true;d.head.append(controls);
  const note=d.createElement('div');note.id='de-dev-notice';note.setAttribute('role','note');note.style.cssText='background:#311159;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial;position:relative;z-index:999';note.textContent='Edify Nuva · Dev testing — synthetic enquiries only. WhatsApp: +91 9515175554; CRM messages are restricted to approved test recipients.';d.body.prepend(note);
  const nojs=d.createElement('noscript');nojs.innerHTML='<style>[data-de-background]{background-image:var(--de-bg)!important}[data-de-accordion-panel][hidden]{display:block!important}</style>';d.body.append(nojs);
- return d.documentElement.outerHTML;
+ const result=d.documentElement.outerHTML;d.defaultView.close();return result;
 }
 async function publish(file,html){
  const doc=new JSDOM(html).window.document;
@@ -49,6 +49,7 @@ async function publish(file,html){
  const text=doc.body.textContent.replace(/\s+/g,' ').trim();
  const row=routes.find(r=>r.route===path);
  corpus.push({id:path,title:row?.programName||'Edify Nuva',url:origin+path,description:doc.querySelector('meta[name="description"]').content,text:text.slice(0,30000),metadata:{type:row?'program':'home'}});
+ doc.defaultView.close();
  await writeFile(resolve(root,'dist',file),'<!DOCTYPE html>\n'+versionAssetUrls(html,version));
 }
 const lowerParsed=prepareDesign(lower);
@@ -63,7 +64,15 @@ for(const [item,bytes]of records){
  const source=await readFile(resolve(root,file),'utf8');
  let html=courseTemplate.replace(/<head>[\s\S]*?<\/head>/,'<head>'+bootstrap+'</head>')
   .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-dev-course-program="'+escape(item.programName)+'">');
- const parsed=prepareDesign(html,{c,s:shared,openSecs:[0]});
+ const first=prepareDesign(html,{c,s:shared,openSecs:[0]});
+ first.imports=[{name:'Site Lower',...lowerParsed}];
+ const rendered=await renderDesign(html,first,runtime);
+ const d=new JSDOM(rendered).window.document;
+ d.querySelectorAll('#curriculum [data-de-disclosure]:not([data-de-disclosure=all])').forEach((button,i)=>{
+  const panel=button.nextElementSibling;panel.id='de-curriculum-panel-'+i;button.setAttribute('aria-controls',panel.id);
+ });
+ const curriculumHTML=d.querySelector('#curriculum').innerHTML;d.defaultView.close();
+ const parsed=prepareDesign(html,{c,s:shared,openSecs:[0],curriculumHTML});
  parsed.imports=[{name:'Site Lower',...lowerParsed}];
  html=await renderDesign(html,parsed,runtime);
  const summary=c.hero.summaryText;
