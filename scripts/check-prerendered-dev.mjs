@@ -13,6 +13,11 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  if(d.querySelectorAll('h1').length!==1||d.querySelector('h1').textContent.includes('{{'))fail(path+': unresolved heading');
  if(d.querySelector('.sc-placeholder,.sc-has-error,x-dc'))fail(path+': missing static content');
  if(d.querySelectorAll('meta[name=viewport]').length!==1)fail(path+': duplicate viewport');
+ for(const el of d.querySelectorAll('[data-de-background]')){
+  const image=el.style.getPropertyValue('--de-bg');
+  if(/url\(\s*[\"']?dev-home\//.test(image))fail(path+': background image must use a root-relative URL');
+  for(const match of image.matchAll(/url\(\s*[\"']?(\/dev-home\/[^\"'\)]+)[\"']?\)/g))if(!existsSync(resolve('dist','.'+match[1])))fail(path+': missing deferred image '+match[1]);
+ }
  const description=d.querySelector('meta[name=description]')?.content;
  const title=d.querySelector('meta[property="og:title"]')?.content;
  if(!description||descriptions.has(description)||!title||titles.has(title))fail(path+': duplicate metadata');

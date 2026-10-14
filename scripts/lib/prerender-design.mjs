@@ -15,7 +15,7 @@ export function hydrationRuntime(source){
         if (from in props) { props[to] = props[from]; delete props[from]; }
       }
       if (props.style && /url\\(/.test(props.style.backgroundImage || "")) {
-        props.style = {...props.style, "--de-bg": props.style.backgroundImage};
+        props.style = {...props.style, "--de-bg": props.style.backgroundImage.replace(/url\\(\\s*(['"]?)dev-home\\//g, "url($1/dev-home/")};
         delete props.style.backgroundImage;
         props["data-de-background"] = "";
       }

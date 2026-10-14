@@ -18,3 +18,13 @@ test('static rendering retains a closed panel, safely embeds text, and binds ini
 test('runtime vendor changes fail closed rather than producing an unreviewed hydration adapter',()=>{
  assert.throws(()=>hydrationRuntime('unexpected vendor update'),/must be reviewed/);
 });
+
+test('deferred backgrounds stay rooted when referenced from the shared stylesheet',async()=>{
+ const page=`<!doctype html><html><head></head><body><x-dc><div style="background-image:url(dev-home/images/brands/servicenow.webp);width:24px;height:24px"></div></x-dc><script data-dc-script>class Component extends DCLogic { renderVals(){return {};} }</script></body></html>`;
+ const html=await renderDesign(page,prepareDesign(page),hydrationRuntime(runtime));
+ const dom=new JSDOM(html);try{
+  const el=dom.window.document.querySelector('[data-de-background]');
+  assert.ok(el.style.getPropertyValue('--de-bg').includes('/dev-home/images/brands/servicenow.webp'));
+  assert.equal(el.style.backgroundImage,'');
+ }finally{dom.window.close();}
+});
