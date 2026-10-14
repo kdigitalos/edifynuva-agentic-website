@@ -21,7 +21,7 @@ const records=await Promise.all(routes.map(async item=>[item,await readFile(reso
 const runtime=hydrationRuntime(await readFile(resolve(root,'dev-home/assets/dc-runtime.js'),'utf8'));
 await writeFile(resolve(root,'dist/dev-home/assets/dc-site-runtime.js'),runtime);
 const baseVersion=await readFile(resolve(root,'dist/asset-version.json'));
-const version=assetVersion([['base',baseVersion],['home',Buffer.from(page)],['course',Buffer.from(courseTemplate)],['lower',Buffer.from(lower)],['shared',Buffer.from(JSON.stringify(shared))],['adapter',Buffer.from(runtime)],['curriculum',await readFile(resolve(root,'dev-home/curriculum.js'))],['controls',await readFile(resolve(root,'dev-home/site-controls.js'))],['media',await readFile(resolve(root,'dev-home/media.js'))],['review',await readFile(resolve(root,'dev-home/review.css'))],...records.map(([item,bytes])=>[item.slug,bytes])]);
+const version=assetVersion([['base',baseVersion],['home',Buffer.from(page)],['course',Buffer.from(courseTemplate)],['lower',Buffer.from(lower)],['shared',Buffer.from(JSON.stringify(shared))],['adapter',Buffer.from(runtime)],['homepage',await readFile(resolve(root,'dev-home/homepage.js'))],['curriculum',await readFile(resolve(root,'dev-home/curriculum.js'))],['controls',await readFile(resolve(root,'dev-home/site-controls.js'))],['media',await readFile(resolve(root,'dev-home/media.js'))],['review',await readFile(resolve(root,'dev-home/review.css'))],...records.map(([item,bytes])=>[item.slug,bytes])]);
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const json=value=>JSON.stringify(value).replaceAll('<','\\u003c');
 const corpus=[];
@@ -53,7 +53,12 @@ async function publish(file,html){
  await writeFile(resolve(root,'dist',file),'<!DOCTYPE html>\n'+versionAssetUrls(html,version));
 }
 const lowerParsed=prepareDesign(lower);
-const homeParsed=prepareDesign(page);homeParsed.imports=[{name:'Site Lower',...lowerParsed}];
+const initialHome=prepareDesign(page);initialHome.imports=[{name:'Site Lower',...lowerParsed}];
+const renderedHome=await renderDesign(page,initialHome,runtime);
+const homeDoc=new JSDOM(renderedHome).window.document;
+homeDoc.querySelectorAll('[data-de-feature]').forEach((button,i)=>{const panel=button.nextElementSibling;panel.id='de-feature-panel-'+i;button.setAttribute('aria-controls',panel.id);});
+const mainHTML=homeDoc.querySelector('main').innerHTML;homeDoc.defaultView.close();
+const homeParsed=prepareDesign(page,{mainHTML});homeParsed.imports=[{name:'Site Lower',...lowerParsed}];
 let home=await renderDesign(page,homeParsed,runtime);
 home=metadata(home,{title:'AI & Enterprise Training in Hyderabad | Edify Nuva',description:'Build practical skills in AI engineering, ServiceNow, Salesforce, data and full-stack development with mentor-led campus and live online programs.',path:'/'});
 await publish('index.html',home);
