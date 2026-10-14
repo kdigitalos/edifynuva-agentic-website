@@ -16,7 +16,7 @@ const records=await Promise.all(routes.map(async item=>[item,await readFile(reso
 const runtime=hydrationRuntime(await readFile(resolve(root,'dev-home/assets/dc-runtime.js'),'utf8'));
 await writeFile(resolve(root,'dist/dev-home/assets/dc-site-runtime.js'),runtime);
 const baseVersion=await readFile(resolve(root,'dist/asset-version.json'));
-const version=assetVersion([['base',baseVersion],['home',Buffer.from(page)],['course',Buffer.from(courseTemplate)],['lower',Buffer.from(lower)],['shared',Buffer.from(JSON.stringify(shared))],['adapter',Buffer.from(runtime)],['homepage',await readFile(resolve(root,'dev-home/homepage.js'))],['curriculum',await readFile(resolve(root,'dev-home/curriculum.js'))],['controls',await readFile(resolve(root,'dev-home/site-controls.js'))],['media',await readFile(resolve(root,'dev-home/media.js'))],['review',await readFile(resolve(root,'dev-home/review.css'))],...records.map(([item,bytes])=>[item.slug,bytes])]);
+const version=assetVersion([['base',baseVersion],['home',Buffer.from(page)],['course',Buffer.from(courseTemplate)],['lower',Buffer.from(lower)],['shared',Buffer.from(JSON.stringify(shared))],['adapter',Buffer.from(runtime)],['homepage',await readFile(resolve(root,'dev-home/homepage.js'))],['curriculum',await readFile(resolve(root,'dev-home/curriculum.js'))],['controls',await readFile(resolve(root,'dev-home/site-controls.js'))],['course-navigation',await readFile(resolve(root,'dev-home/course-navigation.js'))],['media',await readFile(resolve(root,'dev-home/media.js'))],['review',await readFile(resolve(root,'dev-home/review.css'))],...records.map(([item,bytes])=>[item.slug,bytes])]);
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const json=value=>JSON.stringify(value).replaceAll('<','\\u003c');
 const corpus=[];
@@ -64,7 +64,7 @@ for(const [item,bytes]of records){
  const c=JSON.parse(bytes),file=item.route.slice(1)+'.html';
  const source=await readFile(resolve(root,file),'utf8');
  let html=courseTemplate.replace(/<head>[\s\S]*?<\/head>/,'<head>'+bootstrap+'</head>')
-  .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-dev-course-program="'+escape(item.programName)+'">');
+  .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-de-course-layout data-dev-course-program="'+escape(item.programName)+'">');
  const first=prepareDesign(html,{c,s:shared,openSecs:[0]});
  first.imports=[{name:'Site Lower',...lowerParsed}];
  const rendered=await renderDesign(html,first,runtime);

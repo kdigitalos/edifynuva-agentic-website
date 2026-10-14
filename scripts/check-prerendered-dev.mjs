@@ -29,6 +29,10 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  const graph=JSON.parse(d.querySelector('script[type="application/ld+json"]').textContent)['@graph'];
  if(!graph.some(x=>x['@type']==='EducationalOrganization'))fail(path+': missing organisation');
  if(item.route!=='/'){
+  if(!d.body.hasAttribute('data-de-course-layout')||!d.querySelector('.de-course-hero-grid')||!d.querySelector('.de-course-snapshot'))fail(path+': missing shared course layout');
+  const nav=d.querySelector('nav[aria-label="Program sections"]');
+  if(!nav||nav.querySelectorAll('a[href^="#"]').length!==12)fail(path+': missing section navigation');
+  for(const a of nav.querySelectorAll('a[href^="#"]'))if(!d.getElementById(a.getAttribute('href').slice(1)))fail(path+': missing navigation target');
   const c=JSON.parse(readFileSync('dev-home/course-data/'+item.slug+'.json','utf8'));
   const course=graph.find(x=>x['@type']==='Course');
   if(course?.url!==canonical||course?.name!==item.programName)fail(path+': invalid Course identity');

@@ -32,17 +32,17 @@ main section[id]{scroll-margin-top:150px}
 <div style="min-height:100vh;background:#F7F2EC">
 <main id="main-content"><sc-if value="{{ hasLoadError }}"><p role="alert" style="padding:24px;color:#9b123b">{{ loadError }}</p></sc-if>
 
-<section data-screen-label="Hero" style="max-width:1240px;margin:0 auto;padding:64px 32px 56px">
+<section data-screen-label="Hero" class="de-course-container" style="max-width:1240px;margin:0 auto;padding:64px 32px 56px">
   <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:#6B5E74;margin-bottom:26px">
     <a href="index.html" style="color:#6B5E74" style-hover="color:#0E0A14">Home</a><span>/</span><a href="programs.html" style="color:#6B5E74" style-hover="color:#0E0A14">Programs</a><span>/</span><span style="color:#0E0A14;font-weight:600">{{ c.name }}</span>
   </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
+  <div class="de-course-hero-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
     <div style="min-width:0;container-type:inline-size">
       <div style="display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid #E7E1DA;border-radius:999px;background:#fff;font-size:13px;font-weight:600;color:#3B2E4A;max-width:100%;line-height:1.4">
         <span style="width:8px;height:8px;border-radius:50%;background:#C7197A;animation:en-pulse 1.6s infinite;flex-shrink:0"></span>
         <span>{{ c.hero.eyebrow }}</span>
       </div>
-      <h1 style="margin:22px 0 0;font-size:min(clamp(44px,6vw,84px),11.4cqi);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance"><span style="display:inline-block">{{ c.hero.titlePre }}</span> <sc-if value="{{ c.hero.titleBreak }}" hint-placeholder-val="{{ false }}"><br></sc-if><sc-if value="{{ titleWraps }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">{{ c.hero.titleA }}</span></sc-if><sc-if value="{{ c.hero.titleSingleLine }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;white-space:nowrap;line-height:1.08;padding:0 .08em"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">{{ c.hero.titleA }}</span></span></sc-if><sc-if value="{{ hasTitleB }}" hint-placeholder-val="{{ true }}"><sc-if value="{{ c.hero.titleBreak }}" hint-placeholder-val="{{ false }}"><br></sc-if> <span style="display:inline-block">{{ c.hero.titleB }}</span></sc-if></h1>
+      <h1 class="de-course-title" style="margin:22px 0 0;font-size:min(clamp(44px,6vw,84px),11.4cqi);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance"><span style="display:inline-block">{{ c.hero.titlePre }}</span> <sc-if value="{{ c.hero.titleBreak }}" hint-placeholder-val="{{ false }}"><br></sc-if><sc-if value="{{ titleWraps }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">{{ c.hero.titleA }}</span></sc-if><sc-if value="{{ c.hero.titleSingleLine }}" hint-placeholder-val="{{ false }}"><span class="de-course-role-line" style="display:inline-block;white-space:nowrap;line-height:1.08;padding:0 .08em"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">{{ c.hero.titleA }}</span></span></sc-if><sc-if value="{{ hasTitleB }}" hint-placeholder-val="{{ true }}"><sc-if value="{{ c.hero.titleBreak }}" hint-placeholder-val="{{ false }}"><br></sc-if> <span style="display:inline-block">{{ c.hero.titleB }}</span></sc-if></h1>
       <p style="margin:24px 0 0;max-width:580px;font-size:18px;line-height:1.6;color:#3B2E4A;text-wrap:pretty">{{ c.hero.summaryText }}</p>
       <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
         <a href="#apply" data-home-enquiry="true" data-home-program="{{ c.brochureProgram }}" style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:linear-gradient(90deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;font-weight:600;font-size:16px" style-hover="color:#fff;filter:brightness(1.08)">{{ c.hero.primaryCta }}</a>
@@ -50,7 +50,7 @@ main section[id]{scroll-margin-top:150px}
       </div>
     </div>
 
-    <aside style="min-width:0;max-width:520px;width:100%;justify-self:end;background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:16px;box-shadow:0 30px 60px -40px rgba(42,16,84,.35)">
+    <aside class="de-course-snapshot" style="min-width:0;max-width:520px;width:100%;justify-self:end;background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:16px;box-shadow:0 30px 60px -40px rgba(42,16,84,.35)">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:2px 4px 10px">
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Program snapshot</div>
         <a href="#curriculum" style="font-size:14px;font-weight:600;white-space:nowrap">Full curriculum →</a>
@@ -61,7 +61,7 @@ main section[id]{scroll-margin-top:150px}
             <span style="width:34px;height:34px;border-radius:10px;background:#F3EBFC;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#6B1FB8">{{ s.n }}</span>
             <span style="display:block;min-width:0;overflow:hidden">
               <span style="display:block;font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.25">{{ s.t }}</span>
-              <span style="display:block;font-size:12.5px;color:#6B5E74;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ s.m }}</span>
+              <span class="de-course-snapshot-detail" style="display:block;font-size:12.5px;color:#6B5E74;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ s.m }}</span>
             </span>
             <sc-if value="{{ s.hasHot }}" hint-placeholder-val="{{ false }}"><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#FDE8F1;color:#A3115F;font-size:12px;font-weight:700;white-space:nowrap">{{ s.hot }}</span></sc-if>
           </a>
@@ -82,16 +82,16 @@ main section[id]{scroll-margin-top:150px}
   </div>
 </section>
 
-
+<nav class="de-course-nav" aria-label="Program sections"><div class="de-course-container de-course-nav-inner"><div class="de-course-nav-desktop"><span>Explore this program</span><a href="#overview">Overview</a><a href="#curriculum">Curriculum</a><a href="#projects">Projects</a><a href="#instructors">Instructors</a><a href="#careers">Careers</a><a href="#faq">FAQs</a></div><details class="de-course-nav-mobile"><summary>Explore this program <span aria-hidden="true">⌄</span></summary><div><a href="#overview">Overview</a><a href="#curriculum">Curriculum</a><a href="#projects">Projects</a><a href="#instructors">Instructors</a><a href="#careers">Careers</a><a href="#faq">FAQs</a></div></details></div></nav>
 <section data-screen-label="Logos" style="border-bottom:1px solid #E7E1DA;background:#F0EEE9;padding:36px 0;overflow:hidden">
-  <div style="max-width:1240px;margin:0 auto 22px;padding:0 32px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><div style="font-size:20px;font-weight:700;letter-spacing:-.01em">{{ c.partnersLabel }}</div><a href="#alumni" style="font-size:14.5px;font-weight:600">See alumni stories →</a></div>
+  <div class="de-course-container" style="max-width:1240px;margin:0 auto 22px;padding:0 32px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><div style="font-size:20px;font-weight:700;letter-spacing:-.01em">{{ c.partnersLabel }}</div><a href="#alumni" style="font-size:14.5px;font-weight:600">See alumni stories →</a></div>
   <div style="-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)">{{ marquee }}</div>
 </section>
 
 <section id="overview" data-screen-label="What an FDE does" style="position:relative;overflow:hidden;margin-top:0">
   <div style="position:absolute;right:-180px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.28),rgba(167,139,250,0) 68%);pointer-events:none"></div>
   <div style="position:absolute;left:-220px;bottom:-200px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,133,178,.18),rgba(255,133,178,0) 68%);pointer-events:none"></div>
-  <div style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,5vw,72px);align-items:center">
+  <div class="de-course-container" style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,5vw,72px);align-items:center">
     <div style="min-width:0;display:flex;flex-direction:column">
       <div style="display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#6B1FB8;font-weight:600"><span style="width:40px;height:1.5px;background:#6B1FB8"></span><span>{{ c.direct.kicker }}</span><sc-if value="{{ c.direct.draft }}" hint-placeholder-val="{{ false }}"><span style="padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700;letter-spacing:0;text-transform:none;font-family:'Inter Tight',sans-serif">Draft · review copy</span></sc-if></div>
       <h2 style="margin:22px 0 0;font-size:clamp(40px,4.8vw,68px);line-height:1;letter-spacing:-.035em;font-weight:800;text-wrap:balance">{{ c.direct.q }}</h2>
@@ -123,7 +123,7 @@ main section[id]{scroll-margin-top:150px}
 </section>
 
 <sc-if value="{{ hasWhyNow }}" hint-placeholder-val="{{ true }}">
-<section data-screen-label="Why now" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Why now" class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="max-width:760px">
     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.whyNow.kicker }}</span><sc-if value="{{ c.whyNow.draft }}" hint-placeholder-val="{{ false }}"><span style="padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700">Draft · review copy &amp; sources</span></sc-if></div>
     <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.whyNow.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.whyNow.h2b }}</span></h2>
@@ -141,7 +141,7 @@ main section[id]{scroll-margin-top:150px}
 </sc-if>
 
 <sc-if value="{{ hasHowItRuns }}" hint-placeholder-val="{{ true }}">
-<section data-screen-label="How it runs" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="How it runs" class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6B1FB8">How the program runs</div>
   <h2 style="margin:18px 0 0;font-size:clamp(44px,5.4vw,80px);line-height:1;letter-spacing:-.045em;font-weight:800">Two tracks, run in parallel.<br><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.02em">One deployment at the end.</span></h2>
   <p style="margin:22px 0 0;max-width:900px;font-size:clamp(17px,1.5vw,21px);line-height:1.55;color:#3B2E4A;text-wrap:pretty">You learn the customer side and the engineering side together — then bring both into one deployment practicum.</p>
@@ -217,7 +217,7 @@ main section[id]{scroll-margin-top:150px}
 
 
 <section id="curriculum" data-screen-label="Curriculum" style="background:#fff;border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;margin-top:96px">
-  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+  <div class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
       <div style="max-width:760px">
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.curriculum.kicker }}</div>
@@ -243,7 +243,7 @@ main section[id]{scroll-margin-top:150px}
             </span>
           </button>
           <sc-if value="{{ s.open }}" hint-placeholder-val="{{ false }}">
-            <div style="padding:0 12px 24px 84px;display:grid;gap:8px">
+            <div class="de-course-modules" style="padding:0 12px 24px 84px;display:grid;gap:8px">
               <sc-for list="{{ s.modules }}" as="m" hint-placeholder-count="4">
                 <div style="border-radius:14px;background:#fff;border:1px solid #E7E1DA;overflow:hidden">
                   <button onClick="{{ m.toggle }}" style="width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:14px 16px;background:none;border:0;cursor:pointer;font:inherit;color:#0E0A14;text-align:left">
@@ -253,7 +253,7 @@ main section[id]{scroll-margin-top:150px}
                     <span style="font-size:18px;color:#6B1FB8;width:18px;text-align:center">{{ m.chev }}</span>
                   </button>
                   <sc-if value="{{ m.open }}" hint-placeholder-val="{{ false }}">
-                    <div style="padding:0 16px 16px 72px;display:grid;gap:8px">
+                    <div class="de-course-topics" style="padding:0 16px 16px 72px;display:grid;gap:8px">
                       <sc-for list="{{ m.topics }}" as="tp" hint-placeholder-count="4">
                         <div style="display:grid;grid-template-columns:10px 1fr;gap:12px;font-size:14.5px;line-height:1.5;color:#3B2E4A"><i style="width:6px;height:6px;border-radius:2px;background:#C7197A;margin-top:8px"></i><span>{{ tp }}</span></div>
                       </sc-for>
@@ -276,7 +276,7 @@ main section[id]{scroll-margin-top:150px}
   </div>
 </section>
 
-<section id="projects" data-screen-label="Projects" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section id="projects" data-screen-label="Projects" class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
     <div style="max-width:720px">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.projects.kicker }}</div>
@@ -312,7 +312,7 @@ main section[id]{scroll-margin-top:150px}
     </sc-if>
   </article>
 
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:16px">
+  <div class="de-course-project-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:16px">
     <sc-for list="{{ otherProj }}" as="p" hint-placeholder-count="3">
       <article style="border-radius:22px;background:#fff;border:1px solid #E7E1DA;padding:28px;display:flex;flex-direction:column;gap:12px">
         <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:{{ p.color }};font-weight:700">{{ p.tag }}</div>
@@ -334,7 +334,7 @@ main section[id]{scroll-margin-top:150px}
   </div>
 </section>
 
-<section data-screen-label="Tools" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Tools" class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
     <div style="max-width:720px">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.tools.kicker }}</div>
@@ -349,7 +349,7 @@ main section[id]{scroll-margin-top:150px}
 </section>
 
 <sc-if value="{{ hasSpecs }}" hint-placeholder-val="{{ true }}">
-<section data-screen-label="Platform tracks" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Platform tracks" class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
     <div style="max-width:720px">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.specs.kicker }}</div>
@@ -386,7 +386,7 @@ main section[id]{scroll-margin-top:150px}
 <section id="instructors" data-screen-label="Instructors" style="position:relative;overflow:hidden">
   <div style="position:absolute;right:-260px;top:-300px;width:760px;height:760px;border-radius:50%;border:1.5px solid rgba(167,139,250,.22);pointer-events:none"></div>
   <div style="position:absolute;right:-200px;top:-200px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.2),rgba(167,139,250,0) 68%);pointer-events:none"></div>
-  <div style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px 24px">
+  <div class="de-course-container" style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px 24px">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px">
       <div style="min-width:0;max-width:640px">
         <div style="display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#6B1FB8;font-weight:600"><span style="width:40px;height:1.5px;background:#6B1FB8"></span><span>{{ c.instructors.kicker }}</span></div>
@@ -401,7 +401,7 @@ main section[id]{scroll-margin-top:150px}
         </div>
       </div>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:24px;margin-top:48px">
+    <div class="de-course-instructor-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:24px;margin-top:48px">
       <sc-for list="{{ instructors }}" as="in" hint-placeholder-count="2">
         <article style="min-width:0;background:linear-gradient(160deg,#fff 55%,{{ in.wash }});border:1px solid #EAE4F2;border-radius:28px;padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;box-shadow:0 40px 80px -56px rgba(74,32,140,.35)">
           <div style="display:flex;flex-wrap:wrap;gap:24px 28px;align-items:flex-start">
@@ -438,7 +438,7 @@ main section[id]{scroll-margin-top:150px}
   </div>
 </section>
 
-<section data-screen-label="Certificate" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Certificate" class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;align-items:center">
     <div style="min-width:0">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.cert.kicker }}</div>
@@ -468,7 +468,7 @@ main section[id]{scroll-margin-top:150px}
 
 <sc-if value="{{ hasSalary }}" hint-placeholder-val="{{ true }}">
 <section id="salary" data-screen-label="Market pay" style="background:#fff;border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;margin-top:96px">
-  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+  <div class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
       <div style="max-width:680px">
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.salary.kicker }}</div><sc-if value="{{ c.salary.draft }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700">Draft · figures need a source</span></sc-if>
@@ -497,7 +497,7 @@ main section[id]{scroll-margin-top:150px}
 </sc-if>
 
 <section id="careers" data-screen-label="Roles" style="">
-  <div style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+  <div class="de-course-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
     <div style="max-width:720px">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">{{ c.careers.kicker }}</div><sc-if value="{{ c.careers.draft }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;background:#FFF1C2;color:#7A5300;font-size:12px;font-weight:700">Draft · review roles</span></sc-if>
       <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">{{ c.careers.h2a }} <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">{{ c.careers.h2b }}</span></h2>
@@ -520,7 +520,7 @@ main section[id]{scroll-margin-top:150px}
 <section data-screen-label="Placement" style="position:relative;overflow:hidden">
   <div style="position:absolute;right:-160px;top:-180px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.24),rgba(167,139,250,0) 68%);pointer-events:none"></div>
   <div style="position:absolute;left:-220px;bottom:-240px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,133,178,.16),rgba(255,133,178,0) 68%);pointer-events:none"></div>
-  <div style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,5vw,72px);align-items:center">
+  <div class="de-course-container" style="position:relative;max-width:1240px;margin:0 auto;padding:96px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,5vw,72px);align-items:center">
     <div style="min-width:0">
       <div style="display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#6B1FB8;font-weight:600"><span style="width:40px;height:1.5px;background:#6B1FB8"></span><span>Job placement support</span></div>
       <h2 style="margin:24px 0 0;font-size:clamp(44px,5.4vw,80px);line-height:.98;letter-spacing:-.04em;font-weight:800;text-wrap:balance">Your first AI Engineer offer isn't luck. It's <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em">built.</span></h2>
