@@ -65,6 +65,10 @@ for(const [item,bytes]of records){
  const source=await readFile(resolve(root,file),'utf8');
  let html=courseTemplate.replace(/<head>[\s\S]*?<\/head>/,'<head>'+bootstrap+'</head>')
   .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-de-course-layout data-dev-course-program="'+escape(item.programName)+'">');
+ // Root asset resolution must not send course fragment links to the homepage.
+ const linkDoc=new JSDOM(html).window.document;
+ for(const a of linkDoc.querySelectorAll('a[href^="#"]'))a.setAttribute('href',item.route+a.getAttribute('href'));
+ html='<!DOCTYPE html>'+linkDoc.documentElement.outerHTML;linkDoc.defaultView.close();
  const first=prepareDesign(html,{c,s:shared,openSecs:[0]});
  first.imports=[{name:'Site Lower',...lowerParsed}];
  const rendered=await renderDesign(html,first,runtime);

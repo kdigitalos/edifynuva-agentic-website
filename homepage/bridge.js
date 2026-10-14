@@ -60,6 +60,13 @@
   document.addEventListener('click', function (event) {
     var trigger = event.target.closest && event.target.closest('[data-home-enquiry]');
     if (!trigger && document.body.hasAttribute('data-dev-course-program') && event.target.closest) trigger = event.target.closest('a[href="#brochure"],a[href="#apply"]');
+    if (!trigger && document.body.hasAttribute('data-dev-course-program') && event.target.closest) {
+      var courseLink = event.target.closest('a[href]');
+      if (courseLink) {
+        var destination = new URL(courseLink.href, location.href);
+        if (destination.origin === location.origin && destination.pathname === location.pathname && /^(#brochure|#apply)$/.test(destination.hash)) trigger = courseLink;
+      }
+    }
     if (!trigger) return;
     event.preventDefault();
     if (window.deIntake && window.deIntake.open) window.deIntake.open();
