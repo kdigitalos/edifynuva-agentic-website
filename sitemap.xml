@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.edifynuva.com/</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/ai-data-engineering-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -241,7 +241,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/datascience-ai-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -252,7 +252,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/ai-agentic-engineer-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -263,7 +263,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/business-analyst-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -274,7 +274,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/ai-cybersecurity-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -285,7 +285,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/data-analyst-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -296,7 +296,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/multicloud-devops-ai-agents-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/fullstack-ai-agents-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -318,7 +318,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/python-ai-agents-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -329,7 +329,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/full-stack-java-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -340,7 +340,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/power-bi-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -351,7 +351,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-agentforce-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -362,13 +362,13 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-all-clouds-masters-course</loc>
-    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-platform-owner-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -379,7 +379,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-admin-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -390,7 +390,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-development-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -401,7 +401,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-itsm-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-hrsd-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-csm-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -456,7 +456,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-grc-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -467,7 +467,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-masters-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -489,7 +489,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-development-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -500,7 +500,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-revenue-cloud-course</loc>
-    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -511,7 +511,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-marketing-cloud-course</loc>
-    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -522,7 +522,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-data-cloud-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -539,14 +539,14 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-platform-owner-course</loc>
-    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc><image:title>Salesforce Platform Owner Course — Edify Nuva</image:title><image:caption>Roadmap, governance, releases, adoption and value across Salesforce, Agentforce and Data 360.</image:caption></image:image>
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-solution-architect-course</loc>
-    <lastmod>2026-09-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc><image:title>Salesforce Solution and Technical Architect Course — Edify Nuva</image:title><image:caption>Data, security, identity, integration, Agentforce and AIforce architecture.</image:caption></image:image>
@@ -571,7 +571,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-solution-architect-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -582,7 +582,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-forward-deployed-ai-engineer-course</loc>
-    <lastmod>2026-09-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -593,7 +593,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/salesforce-forward-deployed-ai-engineer-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -604,7 +604,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/quality-engineering-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -621,7 +621,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/forward-deployed-ai-engineer-course</loc>
-    <lastmod>2026-08-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -663,7 +663,7 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-spm-course</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -674,14 +674,14 @@
   </url>
   <url>
     <loc>https://www.edifynuva.com/programs/servicenow-masters-course</loc>
-    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://www.edifynuva.com/programs/ai-product-owner-course</loc><lastmod>2026-09-17</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><image:image><image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc><image:title>AI Product Manager &amp; Product Owner Course — Edify Nuva</image:title><image:caption>AI product discovery, strategy, integrated backlogs, evaluation gates, governed launches and production learning.</image:caption></image:image></url>
+  <url><loc>https://www.edifynuva.com/programs/ai-product-owner-course</loc><lastmod>2026-10-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><image:image><image:loc>https://www.edifynuva.com/images/og-cover.webp</image:loc><image:title>AI Product Manager &amp; Product Owner Course — Edify Nuva</image:title><image:caption>AI product discovery, strategy, integrated backlogs, evaluation gates, governed launches and production learning.</image:caption></image:image></url>
   <url>
     <loc>https://www.edifynuva.com/programs/ai-product-manager-course</loc>
-    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
