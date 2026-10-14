@@ -74,7 +74,7 @@
       </div>
     </figure>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:12px">
+    <div class="de-home-testimonials" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:12px">
       <sc-for list="{{ quoteCards }}" as="q" hint-placeholder-count="0">
         <button sc-camel-on-click="{{ q.select }}" style="display:flex;flex-direction:column;gap:16px;padding:22px;border-radius:18px;background:{{ q.bg }};border:1.5px solid {{ q.border }};color:#fff;font:inherit;text-align:left;cursor:pointer">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">

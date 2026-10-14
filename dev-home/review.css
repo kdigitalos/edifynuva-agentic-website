@@ -27,3 +27,11 @@ de-resource-header{min-height:84px}
  body[data-page="index"] .de-home-container{max-width:1600px!important}
  body[data-page="index"] .de-home-featured{max-width:700px!important}
 }
+
+/* Keep the role name together and reading sections comfortable on wide screens. */
+@media(min-width:1200px){
+ body[data-page="index"] .de-home-hero-title>span{display:block;white-space:nowrap}
+ body[data-page="index"] .de-home-testimonials{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ body[data-page="index"] [data-screen-label="What is an FDE"] p{max-width:600px}
+ body[data-page="index"] [data-screen-label="Two tracks"]>p{max-width:720px!important}
+}
