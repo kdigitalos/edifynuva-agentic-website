@@ -66,7 +66,7 @@ body[data-de-course-layout] .de-course-topics{max-width:900px}
  body[data-de-course-layout] .de-home-testimonials{grid-template-columns:repeat(3,minmax(0,1fr))!important}
  body[data-de-course-layout] .de-course-nav{position:sticky;top:84px;z-index:10500}
  body[data-de-course-layout] .de-course-nav-desktop{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
- body[data-de-course-layout] .de-course-nav-desktop>span{margin-right:auto;font-size:13px;font-weight:700;color:#6b5e74}
+ body[data-de-course-layout] .de-course-nav-desktop>span{margin-right:20px;font-size:13px;font-weight:700;color:#6b5e74}
  body[data-de-course-layout] .de-course-nav-mobile{display:none}
  body[data-de-course-layout] section[id]{scroll-margin-top:176px!important}
 }
