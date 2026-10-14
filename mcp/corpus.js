@@ -5,12 +5,16 @@ import { fileURLToPath } from 'node:url';
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const productionOrigin = 'https://www.edifynuva.com';
 const maxDocumentCharacters = 30_000;
-// This public corpus is produced from the same pre-rendered Dev pages.
-// Production stays on its existing source until the reviewed release is promoted.
+// Generated public content must match the environment origin; private CRM data is never included.
 let previewDocuments = new Map();
-if (process.env.WEBSITE_DEV_ENV === '1' || process.env.ENVIRONMENT_NAME === 'admissions-dev') {
+const generatedOrigin = process.env.ENVIRONMENT_NAME === 'admissions-production' && process.env.WEBSITE_DEV_ENV === '0' ? productionOrigin : (process.env.WEBSITE_DEV_ENV === '1' || process.env.ENVIRONMENT_NAME === 'admissions-dev') ? 'https://edifynuva-admissions-website-dev.vercel.app' : null;
+if (generatedOrigin) {
   const file = path.join(projectRoot, 'mcp/generated/public-preview.json');
-  if (fs.existsSync(file)) previewDocuments = new Map(JSON.parse(fs.readFileSync(file, 'utf8')).map(item => [item.id, item]));
+  if (fs.existsSync(file)) {
+    const documents = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (documents.length !== 37 || documents.some(item => !item.url.startsWith(generatedOrigin + '/'))) throw new Error('Generated website corpus does not match this environment.');
+    previewDocuments = new Map(documents.map(item => [item.id, item]));
+  }
 }
 
 const excludedPaths = new Set([

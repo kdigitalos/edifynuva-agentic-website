@@ -1,6 +1,8 @@
 import {readFileSync,existsSync} from 'node:fs';
 import {JSDOM} from 'jsdom';
 import {resolve} from 'node:path';
+const production=process.argv.includes('--production');
+const origin=production?'https://www.edifynuva.com':'https://edifynuva-admissions-website-dev.vercel.app';
 const routes=JSON.parse(readFileSync('dev-home/course-routes.json','utf8'));
 const descriptions=new Set(),titles=new Set();
 const fail=message=>{throw new Error(message);};
@@ -8,8 +10,9 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  const path=item.route==='/'?'dist/index.html':'dist'+item.route+'.html';
  const dom=new JSDOM(readFileSync(path,'utf8')),d=dom.window.document;
  const canonical=d.querySelector('link[rel=canonical]')?.href;
- if(canonical!=='https://edifynuva-admissions-website-dev.vercel.app'+item.route)fail(path+': incorrect canonical');
- if(d.documentElement.lang!=='en'||!d.querySelector('meta[name=robots]')?.content.includes('noindex'))fail(path+': Dev language/indexing mismatch');
+ if(canonical!==origin+item.route)fail(path+': incorrect canonical');
+ if(d.documentElement.lang!=='en'||d.querySelector('meta[name=robots]')?.content!==(production?'index,follow':'noindex,nofollow,noarchive'))fail(path+': Dev language/indexing mismatch');
+ if(production&&(d.querySelector('#de-dev-notice')||d.title.endsWith(' · Dev')||d.querySelector('script[src^="/dev-home/bridge.js"]')))fail(path+': Dev controls leaked into Production');
  if(d.querySelectorAll('h1').length!==1||d.querySelector('h1').textContent.includes('{{'))fail(path+': unresolved heading');
  if(d.querySelector('.sc-placeholder,.sc-has-error,x-dc'))fail(path+': missing static content');
  if(d.querySelectorAll('meta[name=viewport]').length!==1)fail(path+': duplicate viewport');
@@ -37,13 +40,13 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  if(d.body.textContent.includes('{{'))fail(path+': unresolved visible expressions');
  for(const a of d.querySelectorAll('a[href]')){
   if(a.href.includes('/forward-deployed-ai-engineer-course.html?course='))fail(path+': stale course query route');
-  const u=new URL(a.href,'https://edifynuva-admissions-website-dev.vercel.app');
-  if(u.origin==='https://edifynuva-admissions-website-dev.vercel.app'&&u.pathname.startsWith('/programs/')){
+  const u=new URL(a.href,origin);
+  if(u.origin===origin&&u.pathname.startsWith('/programs/')){
    const target=resolve('dist','.'+u.pathname.replace(/\.html$/,'')+'.html');if(!existsSync(target))fail(path+': missing course link '+u.pathname);
   }
  }
  dom.window.close();
 }
 const corpus=JSON.parse(readFileSync('mcp/generated/public-preview.json','utf8'));
-if(corpus.length!==37||corpus.some(x=>!x.text||x.text.includes('{{')))fail('Public MCP corpus does not match the static pages');
-console.log('37 generated Dev pages: complete curriculum, unique metadata, schema, language, stable routes, noindex and public corpus checks passed.');
+if(corpus.length!==37||corpus.some(x=>!x.text||x.text.includes('{{')||!x.url.startsWith(origin+'/')))fail('Public MCP corpus does not match the static pages');
+console.log('37 generated '+(production?'Production':'Dev')+' pages: complete curriculum, unique metadata, schema, language, stable routes, indexing and public corpus checks passed.');

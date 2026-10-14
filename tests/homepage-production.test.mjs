@@ -45,3 +45,17 @@ test('Production homepage adapter refuses Dev and unrelated hosts',async()=>{
   }finally{dom.window.close();}
  }
 });
+test('Production course brochure requests preserve the selected course instead of defaulting to FDE',async()=>{
+ const {dom,event,component}=fixture('www.edifynuva.com');
+ try{
+  component.state.c={brochureProgram:'ServiceNow AI Platform Admin (ITSM)'};
+  dom.window.fetch=async(url,request)=>{
+   const payload=JSON.parse(request.body);
+   assert.equal(payload.programName,'ServiceNow AI Platform Admin (ITSM)');
+   assert.equal(payload.sourceLabel,'Homepage brochure request');
+   return {ok:true,json:async()=>({ok:true,number:'LEAD-99903'})};
+  };
+  await dom.window.deHomepageSubmitBrochure(event,component);
+  assert.equal(component.state.reference,'LEAD-99903');
+ }finally{dom.window.close();}
+});
