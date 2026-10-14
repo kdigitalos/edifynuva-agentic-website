@@ -8,7 +8,7 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 
 - [Home](https://www.edifynuva.com/): Institute overview, programs, projects and learner support.
 - [About](https://www.edifynuva.com/about): Organization, learning model and institute background.
-- [Programs](https://www.edifynuva.com/programs): Compare all 33 active programs across ServiceNow, Salesforce, AI and data, and the application stack.
+- [Programs](https://www.edifynuva.com/programs): Compare all 36 active programs across ServiceNow, Salesforce, AI and data, and the application stack.
 - [Learning Experience](https://www.edifynuva.com/learning-experience): Guided view of project-led learning, mentor review, practical evidence and learner support.
 - [For Organizations](https://www.edifynuva.com/for-organizations): Corporate training, talent and AI capability partnership pathways.
 - [ServiceNow Strategic Portfolio Management](https://www.edifynuva.com/programs/servicenow-spm-course): Strategy, demand, portfolio, project, resource, financial, agile, analytics and governed AI-assisted implementation capability.
@@ -29,7 +29,7 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 
 ## Approved program catalog
 
-### ServiceNow (10)
+### ServiceNow (11)
 
 - [ServiceNow AI Platform Admin (ITSM)](https://www.edifynuva.com/programs/servicenow-admin-course)
 - [ServiceNow AI Platform Developer (ITSM)](https://www.edifynuva.com/programs/servicenow-development-course)
@@ -43,7 +43,7 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 - [ServiceNow Solution Architect](https://www.edifynuva.com/programs/servicenow-solution-architect-course)
 - [ServiceNow Forward Deployed AI Engineer](https://www.edifynuva.com/programs/servicenow-forward-deployed-ai-engineer-course)
 
-### Salesforce (9)
+### Salesforce (10)
 
 - [Salesforce Masters](https://www.edifynuva.com/programs/salesforce-all-clouds-masters-course)
 - [Salesforce Admin & Agentforce](https://www.edifynuva.com/programs/salesforce-agentforce-course)

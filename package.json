@@ -18,7 +18,7 @@
     "dev:local": "node --env-file=.env.local scripts/dev-local.mjs",
     "check:brand": "python3 scripts/audit_brand.py",
     "build:production": "node scripts/check-production-build.mjs && node scripts/build-production.mjs",
-    "build:homepage-dev": "node scripts/check-production-build.mjs && node scripts/check-homepage-dev.mjs && node scripts/build-production.mjs && node scripts/build-homepage-dev.mjs"
+    "build:homepage-dev": "node scripts/check-production-build.mjs && node scripts/check-homepage-dev.mjs && node scripts/build-production.mjs && node scripts/build-homepage-dev.mjs && node scripts/check-prerendered-dev.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/node": "^2.0.0",
@@ -26,7 +26,9 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "jsdom": "^29.1.1"
+    "jsdom": "^29.1.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
   },
   "engines": {
     "node": "24.x"

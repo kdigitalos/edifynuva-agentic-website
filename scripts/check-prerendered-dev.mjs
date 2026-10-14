@@ -1,0 +1,44 @@
+import {readFileSync,existsSync} from 'node:fs';
+import {JSDOM} from 'jsdom';
+import {resolve} from 'node:path';
+const routes=JSON.parse(readFileSync('dev-home/course-routes.json','utf8'));
+const descriptions=new Set(),titles=new Set();
+const fail=message=>{throw new Error(message);};
+for(const item of [{route:'/',programName:'Homepage'},...routes]){
+ const path=item.route==='/'?'dist/index.html':'dist'+item.route+'.html';
+ const dom=new JSDOM(readFileSync(path,'utf8')),d=dom.window.document;
+ const canonical=d.querySelector('link[rel=canonical]')?.href;
+ if(canonical!=='https://edifynuva-admissions-website-dev.vercel.app'+item.route)fail(path+': incorrect canonical');
+ if(d.documentElement.lang!=='en'||!d.querySelector('meta[name=robots]')?.content.includes('noindex'))fail(path+': Dev language/indexing mismatch');
+ if(d.querySelectorAll('h1').length!==1||d.querySelector('h1').textContent.includes('{{'))fail(path+': unresolved heading');
+ if(d.querySelector('.sc-placeholder,.sc-has-error,x-dc'))fail(path+': missing static content');
+ if(d.querySelectorAll('meta[name=viewport]').length!==1)fail(path+': duplicate viewport');
+ const description=d.querySelector('meta[name=description]')?.content;
+ const title=d.querySelector('meta[property="og:title"]')?.content;
+ if(!description||descriptions.has(description)||!title||titles.has(title))fail(path+': duplicate metadata');
+ descriptions.add(description);titles.add(title);
+ if(!d.querySelector('meta[property="og:type"]'))fail(path+': missing social type');
+ const graph=JSON.parse(d.querySelector('script[type="application/ld+json"]').textContent)['@graph'];
+ if(!graph.some(x=>x['@type']==='EducationalOrganization'))fail(path+': missing organisation');
+ if(item.route!=='/'){
+  const c=JSON.parse(readFileSync('dev-home/course-data/'+item.slug+'.json','utf8'));
+  const course=graph.find(x=>x['@type']==='Course');
+  if(course?.url!==canonical||course?.name!==item.programName)fail(path+': invalid Course identity');
+  if(!d.querySelector('#curriculum')||!d.querySelector('[data-de-accordion-panel]'))fail(path+': missing curriculum');
+  const text=d.querySelector('#curriculum').textContent;
+  for(const section of c.curriculum.sections)for(const module of section.modules)if(!text.includes(module.t||module.title||module.name))fail(path+': missing closed module '+JSON.stringify(module));
+ }
+ d.querySelectorAll('script,style,noscript').forEach(x=>x.remove());
+ if(d.body.textContent.includes('{{'))fail(path+': unresolved visible expressions');
+ for(const a of d.querySelectorAll('a[href]')){
+  if(a.href.includes('/forward-deployed-ai-engineer-course.html?course='))fail(path+': stale course query route');
+  const u=new URL(a.href,'https://edifynuva-admissions-website-dev.vercel.app');
+  if(u.origin==='https://edifynuva-admissions-website-dev.vercel.app'&&u.pathname.startsWith('/programs/')){
+   const target=resolve('dist','.'+u.pathname.replace(/\.html$/,'')+'.html');if(!existsSync(target))fail(path+': missing course link '+u.pathname);
+  }
+ }
+ dom.window.close();
+}
+const corpus=JSON.parse(readFileSync('mcp/generated/public-preview.json','utf8'));
+if(corpus.length!==37||corpus.some(x=>!x.text||x.text.includes('{{')))fail('Public MCP corpus does not match the static pages');
+console.log('37 generated Dev pages: complete curriculum, unique metadata, schema, language, stable routes, noindex and public corpus checks passed.');

@@ -6,3 +6,13 @@ html{scroll-behavior:smooth}body{margin:0}#dc-root{height:auto!important}main{mi
 #freshworks_form_overlay .freshworks_form_overlay_header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #e7e1da}
 #freshworks_form_overlay .h4title{margin:0;font-size:24px;line-height:1.25}
 #freshworks_form_overlay .freshworks_form_overlay_close_button{width:44px;height:44px;flex:none;border:1px solid #e7e1da;border-radius:12px;background:#fff;font:24px/1 sans-serif;cursor:pointer}
+/* Keep collapsed curriculum/FAQ content in the initial HTML. */
+[hidden]{display:none!important}
+[data-de-background].de-media-ready{background-image:var(--de-bg)!important}
+.sc-host{min-width:0}
+/* Colour contrast and motion treatment shared by the static and hydrated view. */
+main [style*="color: rgb(198, 154, 58)"],main [style*="color:#C69A3A"]{color:#79591c!important}
+@media(prefers-reduced-motion:reduce){#dc-root *,#dc-root *:before{animation:none!important;transition:none!important}}
+
+de-resource-header{min-height:84px}
+@media(max-width:1100px){de-resource-header{min-height:68px}}

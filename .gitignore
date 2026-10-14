@@ -28,3 +28,6 @@ __pycache__/
 
 # Generated public deployment assets
 dist/
+
+# Public corpus generated from the exact Dev deployment output
+mcp/generated/

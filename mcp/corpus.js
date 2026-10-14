@@ -5,6 +5,13 @@ import { fileURLToPath } from 'node:url';
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const productionOrigin = 'https://www.edifynuva.com';
 const maxDocumentCharacters = 30_000;
+// This public corpus is produced from the same pre-rendered Dev pages.
+// Production stays on its existing source until the reviewed release is promoted.
+let previewDocuments = new Map();
+if (process.env.WEBSITE_DEV_ENV === '1' || process.env.ENVIRONMENT_NAME === 'admissions-dev') {
+  const file = path.join(projectRoot, 'mcp/generated/public-preview.json');
+  if (fs.existsSync(file)) previewDocuments = new Map(JSON.parse(fs.readFileSync(file, 'utf8')).map(item => [item.id, item]));
+}
 
 const excludedPaths = new Set([
   '/404',
@@ -108,6 +115,7 @@ function buildDocument(url) {
   const pathname = normalizePath(url);
   if (excludedPaths.has(pathname)) return null;
 
+  if (previewDocuments.has(pathname)) return previewDocuments.get(pathname);
   const file = routeToFile(pathname);
   if (!file) return null;
   const html = fs.readFileSync(file, 'utf8');
@@ -231,7 +239,7 @@ export function listPrograms({ category, query, limit = 50 } = {}) {
       id: program.id,
       name: program.name,
       category: categories.get(program.category)?.name || program.category,
-      url: `${productionOrigin}${normalizePath(program.route)}`
+      url: previewDocuments.get(normalizePath(program.route))?.url || `${productionOrigin}${normalizePath(program.route)}`
     }));
 }
 
@@ -248,7 +256,7 @@ export function getProgram(idOrSlug) {
     id: program.id,
     name: program.name,
     category: categories.get(program.category)?.name || program.category,
-    url: `${productionOrigin}${normalizePath(program.route)}`,
+    url: previewDocuments.get(normalizePath(program.route))?.url || `${productionOrigin}${normalizePath(program.route)}`,
     description: document?.description || '',
     content: document?.text || ''
   };

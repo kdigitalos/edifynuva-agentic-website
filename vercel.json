@@ -4,7 +4,7 @@
   "trailingSlash": false,
   "functions": {
     "api/mcp.js": {
-      "includeFiles": "{data/program-catalog.json,sitemap.xml,*.html,programs/*.html,resources/**/*.html,demos/*.html}"
+      "includeFiles": "{data/program-catalog.json,sitemap.xml,*.html,programs/*.html,resources/**/*.html,demos/*.html,mcp/generated/*.json}"
     }
   },
   "redirects": [

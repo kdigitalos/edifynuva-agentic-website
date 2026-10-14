@@ -4,11 +4,12 @@
   var hostname = window.location.hostname.toLowerCase();
   var isAdmissionsDev = hostname === 'edifynuva-admissions-website-dev.vercel.app' || /^edifynuva-admissions-website-[a-z0-9-]+\.vercel\.app$/.test(hostname);
   if (isAdmissionsDev) {
-    var banner=document.createElement('div');
+    var banner=document.getElementById('de-dev-notice') || document.createElement('div');
+    banner.id='de-dev-notice';
     banner.textContent='Edify Nuva · Dev testing — synthetic enquiries only. WhatsApp: +91 9515175554; CRM messages are restricted to approved test recipients.';
     banner.setAttribute('role','note');
     banner.style.cssText='background:#311159;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial;position:relative;z-index:999';
-    document.body.prepend(banner);
+    if (!banner.parentNode) document.body.prepend(banner);
     if (/^\/thankyou(?:\.html)?$/.test(location.pathname)) {
       try {var number=sessionStorage.getItem('edify_enquiry_number');if(/^LEAD-\d+$/.test(number || '')){var receipt=document.createElement('p');receipt.textContent='Your enquiry reference: '+number;receipt.style.cssText='text-align:center;padding:16px;font-weight:700';banner.after(receipt);}}catch(_){}
     }
