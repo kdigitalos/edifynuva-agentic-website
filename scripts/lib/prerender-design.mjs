@@ -40,7 +40,8 @@ export function prepareDesign(html,seed={}){
  js=js.replace(/componentDidUpdate\(prev\) \{[\s\S]*?\n  \}/,'componentDidUpdate() {}');
  js=js.replace('hasSalary: !!c.salary,','hasSalary: !!c.salary && !c.salary.draft,');
  js=js.replace(': HOME_FAQS;', ': HOME_FAQS.filter(f => !/earn|salary/i.test(f.q));');
- js=js.replaceAll('[].concat(list, list, list, list, list, list)','[].concat(list, list)');
+ // Keep the full repeating logo track: half of it must cover wide viewports
+ // throughout the animation, including the reverse row and loop boundary.
  js=js.replace("src: x.f, alt: '', style:","src: x.f, alt: '', width: 28, height: 28, loading: 'lazy', decoding: 'async', style:");
  const tpl=doc.querySelector('x-dc');
  if(!seed.c)tpl.querySelectorAll('main [style-hover]').forEach(el=>el.removeAttribute('style-hover'));
