@@ -10,7 +10,7 @@
 <x-dc>
 <div data-site-lower="true">
 <section data-screen-label="All programs" style="background:#F0EEE9;border-top:1px solid #E7E1DA">
-  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+  <div class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
       <div style="max-width:640px">
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Not the right fit?</div>
@@ -38,7 +38,7 @@
 </section>
 
 <section id="alumni" data-screen-label="Testimonials" style="background:#0E0A14;color:#fff">
-  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+  <div class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px">
     <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#D1A8FF">Hiring partners</div>
     <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:14px">
       <h2 style="margin:0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;max-width:720px;text-wrap:balance">What the teams hiring our graduates <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">say.</span></h2>
@@ -165,7 +165,7 @@
   </div>
 </section>
 
-<section data-screen-label="Events" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Events" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
     <div style="max-width:700px">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Events</div>
@@ -211,7 +211,7 @@
   </div>
 </section>
 
-<section data-screen-label="Campus" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Campus" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
     <div style="max-width:700px">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Campus · Hyderabad</div>
@@ -242,7 +242,7 @@
   </div>
 </section>
 
-<section data-screen-label="In the media" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="In the media" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="max-width:760px">
     <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:#6B1FB8">Edify in the media</div>
     <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Covered by the press <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">since 2017.</span></h2>
@@ -324,7 +324,7 @@
 </section>
 
 <sc-if value="{{ showBrochure }}" hint-placeholder-val="{{ true }}">
-<section id="brochure" data-screen-label="Brochure" style="max-width:1240px;margin:0 auto;padding:96px 32px 48px">
+<section id="brochure" data-screen-label="Brochure" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 48px">
   <div style="border-radius:28px;padding:clamp(32px,5vw,64px);background:linear-gradient(120deg,#1F3FCF,#6B1FB8 55%,#C7197A);color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px;align-items:center">
     <div>
       <h2 style="margin:0;font-size:clamp(30px,3.4vw,48px);line-height:1.04;letter-spacing:-.028em;font-weight:700">Get the full program brochure.</h2>
@@ -347,7 +347,7 @@
 </section>
 </sc-if>
 
-<section data-screen-label="Contact" style="max-width:1240px;margin:0 auto;padding:48px 32px 96px">
+<section data-screen-label="Contact" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:48px 32px 96px">
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px">
     <div style="padding:30px;border-radius:20px;background:#fff;border:1px solid #E7E1DA">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Flagship campus · Hyderabad</div>
@@ -369,7 +369,7 @@
   </div>
 </section>
 
-<section data-screen-label="Million CTA" style="max-width:1240px;margin:0 auto;padding:24px 32px 72px">
+<section data-screen-label="Million CTA" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:24px 32px 72px">
   <sc-if value="{{ ctaAnchors }}" hint-placeholder-val="{{ false }}"><span id="apply"></span><span id="brochure"></span></sc-if>
   <div style="border-radius:28px;padding:clamp(32px,5vw,64px);background:linear-gradient(110deg,#1F3FCF,#6B1FB8 50%,#D14B8F);color:#fff;display:flex;flex-wrap:wrap;gap:32px 56px;align-items:center;justify-content:space-between">
     <h2 style="flex:1 1 460px;min-width:0;margin:0;font-size:clamp(34px,4.2vw,60px);line-height:1.02;letter-spacing:-.035em;font-weight:800;text-wrap:balance">One million <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em">AI-native</span> professionals by 2027. Let's put you in that number.</h2>
@@ -384,7 +384,7 @@
 </section>
 
 <footer data-screen-label="Footer" style="background:#0E0A14;color:#fff">
-  <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,72px) clamp(20px,4vw,32px) 0">
+  <div class="de-home-container" style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,72px) clamp(20px,4vw,32px) 0">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px;padding-bottom:48px;border-bottom:1px solid #2C2236">
       <div style="max-width:620px">
         <div style="font-size:clamp(30px,3.4vw,48px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">Learn AI. Deploy Agents. <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;background:linear-gradient(90deg,#8FA3FF,#D1A8FF 50%,#FF85B2);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em">Own Outcomes.</span></div>

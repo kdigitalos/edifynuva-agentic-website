@@ -436,8 +436,8 @@ a:hover{color:#C7197A}
 </style>
 </helmet>
 <div style="min-height:100vh;background:#F7F2EC">
-<main id="main-content"><section data-screen-label="Hero" style="max-width:1240px;margin:0 auto;padding:72px 32px 56px">
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
+<main id="main-content"><section data-screen-label="Hero" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:72px 32px 56px">
+  <div class="de-home-hero-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
     <div style="min-width:0">
       <div style="display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid #E7E1DA;border-radius:999px;background:#fff;font-size:13px;font-weight:600;color:#3B2E4A">
         <span style="width:8px;height:8px;border-radius:50%;background:#C7197A;animation:en-pulse 1.6s infinite"></span>
@@ -456,7 +456,7 @@ a:hover{color:#C7197A}
       </div>
     </div>
 
-    <aside style="min-width:0;max-width:520px;width:100%;justify-self:end;background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:16px;box-shadow:0 30px 60px -40px rgba(42,16,84,.35)">
+    <aside class="de-home-featured" style="min-width:0;max-width:520px;width:100%;justify-self:end;background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:16px;box-shadow:0 30px 60px -40px rgba(42,16,84,.35)">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:2px 4px 10px">
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Featured programs</div>
         <a href="programs.html" style="font-size:14px;font-weight:600">Explore all 36 →</a>
@@ -511,11 +511,11 @@ a:hover{color:#C7197A}
 </section>
 
 <section data-screen-label="Logos" style="border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;background:#F0EEE9;padding:36px 0;overflow:hidden">
-  <div style="max-width:1240px;margin:0 auto 22px;padding:0 32px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><div style="font-size:20px;font-weight:700;letter-spacing:-.01em">Our alumni work at</div><a href="alumni.html" style="font-size:14.5px;font-weight:600">See alumni stories →</a></div>
+  <div class="de-home-container" style="max-width:1240px;margin:0 auto 22px;padding:0 32px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><div style="font-size:20px;font-weight:700;letter-spacing:-.01em">Our alumni work at</div><a href="alumni.html" style="font-size:14.5px;font-weight:600">See alumni stories →</a></div>
   <div style="-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)">{{ marquee }}</div>
 </section>
 
-<section data-screen-label="What is an FDE" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="What is an FDE" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px;align-items:start">
     <div>
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">What is a Forward Deployed Engineer?</div>
@@ -547,7 +547,7 @@ a:hover{color:#C7197A}
   </div>
 </section>
 
-<section data-screen-label="Why now" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Why now" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="max-width:760px">
     <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Why this role, why now</div>
     <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;text-wrap:balance">AI moved from demos to deployment. <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">Hiring followed.</span></h2>
@@ -569,7 +569,7 @@ a:hover{color:#C7197A}
   <p style="margin:16px 0 0;font-size:12.5px;color:#6B5E74;line-height:1.55">Sources: Perspective AI analysis of 1,000 FDE job posts and Live Data Technologies via Paraform (2026); Christian &amp; Timbers, Jun 2026; MIT research cited by Gain America, 2026.</p>
 </section>
 
-<section data-screen-label="Two tracks" style="max-width:1240px;margin:0 auto;padding:96px 32px">
+<section data-screen-label="Two tracks" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px">
   <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6B1FB8">How the program runs</div>
   <h2 style="margin:18px 0 0;font-size:clamp(44px,5.4vw,80px);line-height:1;letter-spacing:-.045em;font-weight:800">Two tracks, run in parallel.<br><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.02em">One deployment at the end.</span></h2>
   <p style="margin:22px 0 0;max-width:900px;font-size:clamp(17px,1.5vw,21px);line-height:1.55;color:#3B2E4A;text-wrap:pretty">You learn the customer side and the engineering side together — then bring both into one deployment practicum.</p>
@@ -641,7 +641,7 @@ a:hover{color:#C7197A}
   </div>
 </section>
 
-<section id="platform-fde" data-screen-label="Platform FDE tracks" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section id="platform-fde" data-screen-label="Platform FDE tracks" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
     <div style="max-width:720px">
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Platform FDE tracks</div>
@@ -698,7 +698,7 @@ a:hover{color:#C7197A}
 </section>
 
 <section data-screen-label="Roles and salary" style="background:#fff;border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;margin-top:96px">
-  <div style="max-width:1240px;margin:0 auto;padding:96px 32px">
+  <div class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
       <div style="max-width:680px">
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Market pay · 2026</div>
@@ -730,7 +730,7 @@ a:hover{color:#C7197A}
   </div>
 </section>
 
-<section data-screen-label="Placement" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<section data-screen-label="Placement" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:48px;align-items:start">
     <div>
       <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Placement support</div>
@@ -748,7 +748,7 @@ a:hover{color:#C7197A}
   </div>
 </section>
 
-<section id="apply" data-screen-label="Admission" style="max-width:1240px;margin:0 auto;padding:96px 32px">
+<section id="apply" data-screen-label="Admission" class="de-home-container" style="max-width:1240px;margin:0 auto;padding:96px 32px">
   <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B1FB8">Admission process</div>
   <h2 style="margin:14px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.04;letter-spacing:-.028em;font-weight:700;max-width:760px;text-wrap:balance">Four steps from application to <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">day one.</span></h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:48px">
