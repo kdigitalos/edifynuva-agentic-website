@@ -24,6 +24,8 @@ const org={'@type':'EducationalOrganization','@id':'https://www.edifynuva.com/#o
 const bootstrap=page.match(/<head>([\s\S]*?)<meta charset/)[1].replace(/<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link rel="canonical"[^>]*>/g,'').replace('/dev-home/assets/dc-runtime.js','/dev-home/assets/dc-site-runtime.js');
 function metadata(html,{title,description,path,programId,course}){
  const d=new JSDOM(html).window.document;
+ for(const x of d.head.querySelectorAll('link[rel="icon"]'))x.remove();
+ d.head.insertAdjacentHTML('beforeend','<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png?v=20261021">');
  for(const x of d.head.querySelectorAll('meta[charset],meta[name="viewport"],title,meta[name="description"],meta[name="robots"],meta[property^="og:"],meta[name^="twitter:"],link[rel="canonical"],link[rel="preconnect"],script[type="application/ld+json"]'))x.remove();
  const canonical=origin+path;
  const graph=[org,{'@type':'WebSite','@id':'https://www.edifynuva.com/#website',name:'Edify Nuva',url:'https://www.edifynuva.com/',publisher:{'@id':org['@id']}}];
