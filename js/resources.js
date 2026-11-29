@@ -237,7 +237,7 @@
   }
   class ResourceHeader extends HTMLElement{
     connectedCallback(){
-      var primaryNavigation=navArea('fde','FDE Programs',fdeMenu(),'r-secondary-menu r-fde-menu')+navArea('programs','Programs',programMenu(),'r-programs-menu')+navAreas.map(function(area){return navArea(area[0],area[1],navAreaMenu(area[2]),'r-secondary-menu');}).join('');
+      var primaryNavigation=navArea('fde','FDE Programs',fdeMenu(),'r-secondary-menu r-fde-menu')+navArea('programs','Programs',programMenu(),'r-programs-menu')+navAreas.filter(function(area){return area[0]!=='organizations';}).map(function(area){return navArea(area[0],area[1],navAreaMenu(area[2]),'r-secondary-menu');}).join('');
       this.innerHTML='<header class="r-site-header"><div class="r-wrap r-nav">'+
         '<a class="r-brand" href="'+url('index.html')+'"><img src="'+url('images/logo.webp')+'" width="140" height="128" alt="" aria-hidden="true"><span><strong>Edify Nuva</strong><small>FDE AI Institute</small></span></a>'+
         '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book Demo</button></div></nav>'+
