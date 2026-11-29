@@ -11,7 +11,7 @@ function header({url='https://edifynuva-admissions-website-dev.vercel.app/',mark
 }
 test('Dev FDE navigation links all published pathways and distinctly labelled registered previews',()=>{
  const dom=header(),d=dom.window.document,menu=d.querySelector('.r-fde-menu');
- const names=[...d.querySelectorAll('.r-links>.r-nav-area>button')].map(x=>x.textContent.trim());assert.ok(names[0].startsWith('Programs'));assert.ok(names[1].startsWith('FDE Programs'));
+ const names=[...d.querySelectorAll('.r-links>.r-nav-area>button')].map(x=>x.textContent.trim());assert.ok(names[0].startsWith('FDE Programs'));assert.ok(names[1].startsWith('Programs'));
  assert.equal(menu.querySelectorAll('.r-fde-programs a').length,7);assert.equal(menu.querySelectorAll('em').length,4);
  for(const {slug} of registry)assert.ok(menu.querySelector(`a[href="previews/${slug}"]`));
  for(const a of menu.querySelectorAll('.r-fde-programs a[href^="programs/"]'))assert.ok(existsSync(new URL('../'+a.getAttribute('href'),import.meta.url)));
