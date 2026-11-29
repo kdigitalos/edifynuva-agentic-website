@@ -15,6 +15,9 @@ const page=await readFile(resolve(root,'dev-home/home.dc.html'),'utf8');
 const courseTemplate=await readFile(resolve(root,'dev-home/course.dc.html'),'utf8');
 const lower=await readFile(resolve(root,'dev-home/lower.dc.html'),'utf8');
 const routes=JSON.parse(await readFile(resolve(root,'dev-home/course-routes.json'),'utf8'));
+const catalog=JSON.parse(await readFile(resolve(root,'data/program-catalog.json'),'utf8'));
+const activePrograms=catalog.programs.filter(p=>p.status==='active');
+const legacyPrograms=activePrograms.filter(p=>!routes.some(r=>r.route===p.route));
 const shared=JSON.parse(await readFile(resolve(root,'dev-home/shared.json'),'utf8'));
 const records=await Promise.all(routes.map(async item=>[item,await readFile(resolve(root,'dev-home/course-data',item.slug+'.json'))]));
 const runtime=hydrationRuntime(await readFile(resolve(root,'dev-home/assets/dc-runtime.js'),'utf8'));
@@ -26,7 +29,7 @@ const json=value=>JSON.stringify(value).replaceAll('<','\\u003c');
 const corpus=[];
 const org={'@type':'EducationalOrganization','@id':'https://www.edifynuva.com/#organization',name:'Edify Nuva',url:'https://www.edifynuva.com/',logo:'https://www.edifynuva.com/images/logo.webp',telephone:'+91 9963471616',address:{'@type':'PostalAddress',streetAddress:'11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli',addressLocality:'Hyderabad',addressRegion:'Telangana',postalCode:'500032',addressCountry:'IN'}};
 const bootstrap=page.match(/<head>([\s\S]*?)<meta charset/)[1].replace(/<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link rel="canonical"[^>]*>/g,'').replace('/dev-home/assets/dc-runtime.js','/dev-home/assets/dc-site-runtime.js');
-function metadata(html,{title,description,path,programId,course}){
+function metadata(html,{title,description,path,programId,course,legacy=false}){
  const d=new JSDOM(html).window.document;
  d.body.dataset.fdePreviews=String(!production);
  for(const x of d.head.querySelectorAll('link[rel="icon"]'))x.remove();
@@ -38,8 +41,8 @@ function metadata(html,{title,description,path,programId,course}){
  d.documentElement.lang='en';
  d.head.insertAdjacentHTML('afterbegin',`<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escape(title)}${production?'':' · Dev'}</title><meta name="description" content="${escape(description)}"><meta name="robots" content="${production?'index,follow':'noindex,nofollow,noarchive'}"><link rel="canonical" href="${canonical}"><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(description)}"><meta property="og:type" content="${course?'article':'website'}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escape(title)}"><meta name="twitter:description" content="${escape(description)}"><meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">${programId||''}<script type="application/ld+json">${json({'@context':'https://schema.org','@graph':graph})}</script>`);
  for(const x of d.head.querySelectorAll('script[src]'))if(x.src.includes('/assets/dc-runtime.js'))x.setAttribute('src','/dev-home/assets/dc-site-runtime.js');
- for(const el of d.head.querySelectorAll('script[src]')) if (/\/(resources|de-intake-form|site-governance)\.js/.test(el.getAttribute('src'))) el.remove();
- const controls=d.createElement('script');controls.src='/dev-home/site-controls.js';controls.defer=true;d.head.append(controls);
+ if(!legacy)for(const el of d.head.querySelectorAll('script[src]')) if (/\/(resources|de-intake-form|site-governance)\.js/.test(el.getAttribute('src'))) el.remove();
+ if(!legacy){const controls=d.createElement('script');controls.src='/dev-home/site-controls.js';controls.defer=true;d.head.append(controls);}
  if(production){const bridge=d.querySelector('script[src="/dev-home/bridge.js"]');if(bridge)bridge.setAttribute('src','/homepage/bridge.js');}
  if(!production){const note=d.createElement('div');note.id='de-dev-notice';note.setAttribute('role','note');note.style.cssText='background:#311159;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial;position:relative;z-index:999';note.textContent='Edify Nuva · Dev testing — synthetic enquiries only. WhatsApp: +91 9515175554; CRM messages are restricted to approved test recipients.';d.body.prepend(note);}
  const nojs=d.createElement('noscript');nojs.innerHTML='<style>[data-de-background]{background-image:var(--de-bg)!important}[data-de-accordion-panel][hidden]{display:block!important}</style>';d.body.append(nojs);
@@ -50,8 +53,8 @@ async function publish(file,html){
  const path=file==='index.html'?'/':'/'+file.replace(/\.html$/,'');
  doc.querySelectorAll('script,style,noscript').forEach(el=>el.remove());
  const text=doc.body.textContent.replace(/\s+/g,' ').trim();
- const row=routes.find(r=>r.route===path);
- corpus.push({id:path,title:row?.programName||'Edify Nuva',url:origin+path,description:doc.querySelector('meta[name="description"]').content,text:text.slice(0,30000),metadata:{type:row?'program':'home'}});
+ const row=activePrograms.find(r=>r.route===path);
+ corpus.push({id:path,title:row?.name||'Edify Nuva',url:origin+path,description:doc.querySelector('meta[name="description"]').content,text:text.slice(0,30000),metadata:{type:row?'program':'home'}});
  doc.defaultView.close();
  await writeFile(resolve(root,'dist',file),'<!DOCTYPE html>\n'+versionAssetUrls(html,version));
 }
@@ -74,6 +77,15 @@ for(const [item,bytes]of records){
  const summary=c.hero.summaryText;
  const description=summary.length>170?summary.slice(0,166).replace(/\s+\S*$/,'')+'…':summary;
  html=metadata(html,{title:item.programName+' | Edify Nuva',description,path:item.route,programId:source.match(/<meta name="de-program-id"[^>]*>/)?.[0],course:{name:item.programName,description:summary}});
+ await publish(file,html);
+}
+for(const item of legacyPrograms){
+ const file=item.route.slice(1)+'.html';
+ const source=await readFile(resolve(root,file),'utf8');
+ const d=new JSDOM(source).window.document;
+ const description=d.querySelector('meta[name=description]').content;
+ d.defaultView.close();
+ const html=metadata(source,{title:item.name+' | Edify Nuva',description,path:item.route,course:{name:item.name,description},legacy:true});
  await publish(file,html);
 }
 if(!production){
@@ -100,6 +112,6 @@ await writeFile(resolve(root,'mcp/generated/public-preview.json'),json(corpus));
 await writeFile(resolve(root,'dist/asset-version.json'),JSON.stringify({version})+'\n');
 if(production)await cp(resolve(root,'dev-home/production-robots.example.txt'),resolve(root,'dist/robots.txt'));
 else await writeFile(resolve(root,'dist/robots.txt'),'User-agent: *\nDisallow: /\n');
-console.log('Pre-rendered '+(production?'Production':'Dev')+' homepage, 36 complete course pages and matching public MCP corpus prepared.');
+console.log('Pre-rendered '+(production?'Production':'Dev')+' homepage, '+activePrograms.length+' course pages and matching public MCP corpus prepared.');
 
 }

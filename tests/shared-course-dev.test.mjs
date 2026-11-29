@@ -5,7 +5,7 @@ import vm from 'node:vm';
 const root=new URL('../',import.meta.url);
 const read=p=>readFileSync(new URL(p,root),'utf8');
 const routes=JSON.parse(read('dev-home/course-routes.json'));
-test('all 36 approved programs render the shared course model at their existing routes',()=>{
+test('the 36 reviewed course designs render the shared course model at their existing routes',()=>{
  const catalogue=JSON.parse(read('data/program-catalog.json')).programs.filter(p=>p.status==='active');
  const script=read('dev-home/course.dc.html').match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
  const C=vm.runInNewContext(script+';Component;',{DCLogic:class{props={};setState(s){Object.assign(this.state,s);}},React:{createElement(...args){return args;}},Date,URLSearchParams});

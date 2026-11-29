@@ -12,7 +12,7 @@ export function programDirectorySchema(catalog, html) {
     throw new Error('Programs directory must contain each approved program exactly once before generating schema.');
   }
   return {
-    description: `Compare all ${programs.length} Edify Nuva programs across ServiceNow, Salesforce, AI and data, and the application stack, with practical project-based learning.`,
+    description: `Compare all ${programs.length} Edify Nuva programs across ServiceNow, Salesforce, Workday, AI and data, and the application stack, with practical project-based learning.`,
     numberOfItems: directory.length,
     itemListOrder: 'https://schema.org/ItemListUnordered',
     itemListElement: directory.map((program, index) => ({

@@ -205,12 +205,12 @@ const sharedHeaderStyles = fs.readFileSync(path.join(root, 'css', 'site-header.c
 if (!/class="r-program-rail" role="tablist"/.test(sharedNavigation) || !/aria-selected=/.test(sharedNavigation)) failures.push('resources.js: accessible Programs platform rail is missing');
 if (!/\.r-program-rail/.test(sharedHeaderStyles) || !/\.r-program-group\.is-active/.test(sharedHeaderStyles)) failures.push('site-header.css: Programs platform rail styles are missing');
 // Inspect the rendered Production menu: Dev previews may be defined in shared
-// code, but paused programmes and preview links must not be advertised publicly.
+// code, but preview links must not be advertised publicly.
 const productionNavigation=new JSDOM('<body data-no-breadcrumbs data-fde-previews="false"><de-resource-header></de-resource-header></body>',{url:'https://www.edifynuva.com/',runScripts:'outside-only'});
 productionNavigation.window.matchMedia=()=>({matches:false});
 productionNavigation.window.eval(sharedNavigation);
 const productionHeader=productionNavigation.window.document.querySelector('de-resource-header');
-if (/workday/i.test(productionHeader.textContent)||[...productionHeader.querySelectorAll('a')].some(a=>/\/(previews\/|programs\/workday-|courses\/workday-)/.test(a.href))) failures.push('resources.js: paused Workday or design previews appear in Production navigation');
+if ([...productionHeader.querySelectorAll('a')].some(a=>/\/previews\//.test(a.href))) failures.push('resources.js: design previews appear in Production navigation');
 productionNavigation.window.close();
 if (!sharedNavigation.includes('programs/servicenow-spm-course.html')) failures.push('resources.js: ServiceNow navigation is missing servicenow-spm-course');
 for (const selector of ['.r-standard-breadcrumbs', '.r-crumb', '.crumb', '.crumbs', '.f-crumb', '.pm-breadcrumb', '.wd-crumb', '[aria-label="Breadcrumb"]']) {
@@ -230,8 +230,8 @@ if (/<x-dc>/i.test(home)) {
   } catch { failures.push('index.html: featured program data is invalid'); }
 } else if ((home.match(/class="enroll-item[^"\n]*"[^>]*data-platform=/g) || []).length !== 5) failures.push('index.html: expected five enriched featured-program rows');
 const guidedJourneys = fs.readFileSync(path.join(root, 'js', 'guided-journeys.js'), 'utf8');
-if (!/categories=\['servicenow','salesforce','ai','application'\]/.test(guidedJourneys)) failures.push('guided-journeys.js: Programs explorer must include all four active families');
-if (/workday:'Workday'/.test(guidedJourneys)) failures.push('guided-journeys.js: paused Workday family must not be available for comparison');
+if (!/categories=\['servicenow','salesforce','ai','application','workday'\]/.test(guidedJourneys)) failures.push('guided-journeys.js: Programs explorer must include all five active families');
+if (!/workday:'Workday'/.test(guidedJourneys)) failures.push('guided-journeys.js: restored Workday comparison label is missing');
 if (/business:'Business Stack'/.test(guidedJourneys)) failures.push('guided-journeys.js: retired Business Stack comparison label must be removed');
 for (const file of pages) {
   const html = fs.readFileSync(file, 'utf8');

@@ -56,10 +56,10 @@ test('preview copy and CTAs do not imply a confirmed batch or official qualifica
  dom.window.close();
 });
 
-test('course preview does not change the approved catalogue or paused Workday routes',()=>{
+test('FDE preview stays separate from the restored Workday catalogue',()=>{
  const catalog=JSON.parse(read('data/program-catalog.json'));
- assert.equal(catalog.programs.filter(x=>x.status==='active').length,36);
- assert.equal(catalog.programs.filter(x=>x.category==='workday'&&x.status==='paused').length,10);
+ assert.equal(catalog.programs.filter(x=>x.status==='active').length,46);
+ assert.equal(catalog.programs.filter(x=>x.category==='workday'&&x.status==='active').length,10);
  assert.ok(!JSON.parse(read('dev-home/course-routes.json')).some(x=>/workday-fde/.test(x.route)));
  assert.ok(!read('sitemap.xml').includes('/previews/'));
 });

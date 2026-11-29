@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "approvedAt": "2026-09-17",
+  "approvedAt": "2026-11-29",
   "publication": {
     "catalogStatus": "approved",
     "websiteMigrationStatus": "complete",
-    "currentPublishedHeadlineCount": 36,
+    "currentPublishedHeadlineCount": 46,
     "websitePricingPolicy": "internal-only-do-not-publish",
     "pricingSource": "Maintained outside the public website repository",
-    "note": "The 36-active-program catalog is implemented across public surfaces. Ten Workday programs are temporarily paused and retained for later restoration; retired records remain excluded."
+    "note": "The 46-active-program catalog restores ten Workday programs in Dev for review. Retired records remain excluded."
   },
   "countingPolicy": {
-    "approvedProgramCount": 36,
-    "approvedPublicLabel": "36 programs",
-    "totalActiveOfferingCount": 36,
+    "approvedProgramCount": 46,
+    "approvedPublicLabel": "46 programs",
+    "totalActiveOfferingCount": 46,
     "rule": "Every active entry in this catalog is an approved Edify Nuva program. Paused and retired entries are retained for history but excluded from public counts, navigation, directory, sitemap and AI-discovery surfaces."
   },
   "categories": [
@@ -35,6 +35,11 @@
       "id": "application-stack",
       "name": "Application Stack",
       "approvedCount": 7
+    },
+    {
+      "id": "workday",
+      "name": "Workday",
+      "approvedCount": 10
     }
   ],
   "programs": [
@@ -212,7 +217,7 @@
       "route": "/programs/workday-hcm-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-finance",
@@ -220,7 +225,7 @@
       "route": "/programs/workday-finance-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-integrations",
@@ -228,7 +233,7 @@
       "route": "/programs/workday-integrations-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-analytics",
@@ -236,7 +241,7 @@
       "route": "/programs/workday-analytics-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-adaptive-planning",
@@ -244,7 +249,7 @@
       "route": "/programs/workday-adaptive-planning-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-ai-agents",
@@ -252,7 +257,7 @@
       "route": "/programs/workday-ai-agents-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-recruiting",
@@ -260,7 +265,7 @@
       "route": "/programs/workday-recruiting-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-payroll",
@@ -268,7 +273,7 @@
       "route": "/programs/workday-payroll-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-time-absence",
@@ -276,7 +281,7 @@
       "route": "/programs/workday-time-absence-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "workday-ai-masters",
@@ -284,7 +289,7 @@
       "route": "/programs/workday-ai-masters-course",
       "category": "workday",
       "pageStatus": "published",
-      "status": "paused"
+      "status": "active"
     },
     {
       "id": "ai-engineer",

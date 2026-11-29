@@ -4,6 +4,8 @@ import {resolve} from 'node:path';
 const production=process.argv.includes('--production');
 const origin=production?'https://www.edifynuva.com':'https://edifynuva-admissions-website-dev.vercel.app';
 const routes=JSON.parse(readFileSync('dev-home/course-routes.json','utf8'));
+const catalog=JSON.parse(readFileSync('data/program-catalog.json','utf8'));
+const legacy=catalog.programs.filter(p=>p.status==='active'&&!routes.some(r=>r.route===p.route));
 const descriptions=new Set(),titles=new Set();
 const fail=message=>{throw new Error(message);};
 for(const item of [{route:'/',programName:'Homepage'},...routes]){
@@ -50,5 +52,13 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  dom.window.close();
 }
 const corpus=JSON.parse(readFileSync('mcp/generated/public-preview.json','utf8'));
-if(corpus.length!==37||corpus.some(x=>!x.text||x.text.includes('{{')||!x.url.startsWith(origin+'/')))fail('Public MCP corpus does not match the static pages');
-console.log('37 generated '+(production?'Production':'Dev')+' pages: complete curriculum, unique metadata, schema, language, stable routes, indexing and public corpus checks passed.');
+for(const item of legacy){
+ const d=new JSDOM(readFileSync('dist'+item.route+'.html','utf8')).window.document;
+ if(d.querySelector('meta[http-equiv=refresh]')||d.querySelector('link[rel=canonical]')?.href!==origin+item.route)fail(item.route+': restored route is redirected or has the wrong canonical');
+ if(d.querySelector('meta[name=robots]')?.content!==(production?'index,follow':'noindex,nofollow,noarchive'))fail(item.route+': restored page indexing mismatch');
+ if(d.querySelectorAll('h1').length!==1||!d.querySelector('de-resource-header'))fail(item.route+': restored page structure is incomplete');
+ if(!d.body.textContent.includes('curriculum'))fail(item.route+': retained curriculum is missing');
+ d.defaultView.close();
+}
+if(corpus.length!==catalog.programs.filter(p=>p.status==='active').length+1||corpus.some(x=>!x.text||x.text.includes('{{')||!x.url.startsWith(origin+'/')))fail('Public MCP corpus does not match the static pages');
+console.log((routes.length+legacy.length+1)+' generated '+(production?'Production':'Dev')+' pages: complete curriculum, unique metadata, schema, language, stable routes, indexing and public corpus checks passed.');

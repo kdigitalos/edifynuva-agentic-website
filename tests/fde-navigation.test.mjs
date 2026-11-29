@@ -19,7 +19,7 @@ test('Dev FDE navigation presents all seven pathways equally',()=>{
 });
 test('Production and unknown deployment hosts do not advertise Dev previews',()=>{
  for(const options of [{url:'https://www.edifynuva.com/'},{url:'https://edifynuva-admissions-website-unknown.vercel.app/'},{marker:'data-fde-previews="false"'}]){
-  const dom=header(options),menu=dom.window.document.querySelector('.r-fde-menu');assert.equal(menu.querySelectorAll('.r-fde-programs a').length,3);assert.equal(menu.querySelectorAll('a[href^="previews/"]').length,0);assert.doesNotMatch(menu.textContent,/Workday|Snowflake|Databricks|Dev preview/);dom.window.close();
+  const dom=header(options),menu=dom.window.document.querySelector('.r-fde-menu');assert.equal(menu.querySelectorAll('.r-fde-programs a').length,3);assert.equal(menu.querySelectorAll('a[href^="previews/"]').length,0);assert.doesNotMatch(menu.textContent,/Workday FDE|Snowflake|Databricks|Dev preview/);dom.window.close();
  }
  const dom=header({url:'https://reviewed-dev-release.vercel.app/',marker:'data-fde-previews="true"'});assert.equal(dom.window.document.querySelectorAll('.r-fde-programs a').length,7);dom.window.close();
  assert.match(readFileSync(new URL('../scripts/lib/build-reviewed-site.mjs',import.meta.url),'utf8'),/d\.body\.dataset\.fdePreviews=String\(!production\)/);

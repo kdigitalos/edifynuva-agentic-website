@@ -49,16 +49,6 @@
       "permanent": false
     },
     {
-      "source": "/programs/workday-:path*",
-      "destination": "/programs",
-      "permanent": false
-    },
-    {
-      "source": "/courses/workday-:path*",
-      "destination": "/programs",
-      "permanent": false
-    },
-    {
       "source": "/fde-knowledge-hub",
       "destination": "/fde-hub",
       "permanent": true

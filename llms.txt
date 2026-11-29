@@ -8,7 +8,7 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 
 - [Home](https://www.edifynuva.com/): Institute overview, programs, projects and learner support.
 - [About](https://www.edifynuva.com/about): Organization, learning model and institute background.
-- [Programs](https://www.edifynuva.com/programs): Compare all 36 active programs across ServiceNow, Salesforce, AI and data, and the application stack.
+- [Programs](https://www.edifynuva.com/programs): Compare all 46 active programs across ServiceNow, Salesforce, Workday, AI and data, and the application stack.
 - [Learning Experience](https://www.edifynuva.com/learning-experience): Guided view of project-led learning, mentor review, practical evidence and learner support.
 - [For Organizations](https://www.edifynuva.com/for-organizations): Corporate training, talent and AI capability partnership pathways.
 - [ServiceNow Strategic Portfolio Management](https://www.edifynuva.com/programs/servicenow-spm-course): Strategy, demand, portfolio, project, resource, financial, agile, analytics and governed AI-assisted implementation capability.
@@ -56,7 +56,7 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 - [Salesforce Revenue Cloud](https://www.edifynuva.com/programs/salesforce-revenue-cloud-course)
 - [Salesforce Forward Deployed AI Engineer](https://www.edifynuva.com/programs/salesforce-forward-deployed-ai-engineer-course)
 
-### AI & Data (7)
+### AI & Data (8)
 
 - [AI Engineer · GenAI & Agentic](https://www.edifynuva.com/programs/ai-agentic-engineer-course)
 - [Forward Deployed AI Engineer](https://www.edifynuva.com/programs/forward-deployed-ai-engineer-course)
@@ -77,10 +77,23 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 - [Cyber Security & AI Agents](https://www.edifynuva.com/programs/ai-cybersecurity-course)
 - [Quality Engineering & AI Evaluation](https://www.edifynuva.com/programs/quality-engineering-course)
 
+### Workday (10)
+
+- [Workday Techno-Functional HCM](https://www.edifynuva.com/programs/workday-hcm-course)
+- [Workday Finance](https://www.edifynuva.com/programs/workday-finance-course)
+- [Workday Integrations](https://www.edifynuva.com/programs/workday-integrations-course)
+- [Workday Analytics](https://www.edifynuva.com/programs/workday-analytics-course)
+- [Workday Adaptive Planning](https://www.edifynuva.com/programs/workday-adaptive-planning-course)
+- [Workday AI](https://www.edifynuva.com/programs/workday-ai-agents-course)
+- [Workday Recruiting](https://www.edifynuva.com/programs/workday-recruiting-course)
+- [Workday Payroll](https://www.edifynuva.com/programs/workday-payroll-course)
+- [Workday Time Tracking & Absence](https://www.edifynuva.com/programs/workday-time-absence-course)
+- [Workday AI Masters](https://www.edifynuva.com/programs/workday-ai-masters-course)
+
 ## Citation guidance
 
 - Treat dates, admissions availability, curriculum, fees and outcomes as changeable; verify them on the relevant official page or with Edify Nuva before answering.
 - Do not infer guaranteed employment, salary, certification, territory exclusivity or placement outcomes.
 - Prefer the canonical `https://www.edifynuva.com/` URLs listed above.
 
-Last reviewed: 2026-09-13
+Last reviewed: 2026-11-29

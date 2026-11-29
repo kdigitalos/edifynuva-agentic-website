@@ -12,7 +12,7 @@ if (generatedOrigin) {
   const file = path.join(projectRoot, 'mcp/generated/public-preview.json');
   if (fs.existsSync(file)) {
     const documents = JSON.parse(fs.readFileSync(file, 'utf8'));
-    if (documents.length !== 37 || documents.some(item => !item.url.startsWith(generatedOrigin + '/'))) throw new Error('Generated website corpus does not match this environment.');
+    if (documents.length !== JSON.parse(fs.readFileSync(path.join(projectRoot,'data/program-catalog.json'),'utf8')).programs.filter(p=>p.status==='active').length+1 || documents.some(item => !item.url.startsWith(generatedOrigin + '/'))) throw new Error('Generated website corpus does not match this environment.');
     previewDocuments = new Map(documents.map(item => [item.id, item]));
   }
 }
