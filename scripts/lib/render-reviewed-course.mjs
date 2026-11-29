@@ -9,6 +9,37 @@ export async function renderReviewedCourse({template,bootstrap,c,shared,lowerPar
  let html=template.replace(/<head>[\s\S]*?<\/head>/,'<head>'+bootstrap+'</head>')
   .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-de-course-layout data-dev-course-program="'+escape(programName)+'">');
  const doc=new JSDOM(html).window.document;
+ if(c.platform==='SAP'){
+  // Preserve the shared course layout while making its fixed career copy
+  // relevant to functional SAP specialists as well as developers.
+  const placement=doc.querySelector('[data-screen-label="Placement"]');
+  const labels=new Map([
+   ['Job placement support','Career preparation'],
+   ['/ LinkedIn + intros','/ Professional profile'],
+   ["Your first AI Engineer offer isn't luck. It's ",'Turn your SAP learning into '],
+   ['built.','workplace evidence.'],
+   ['Get portfolio, resume, LinkedIn, and warm-intro support to land your first AI engineering role.','Prepare project explanations, configuration workbooks, test evidence and a reviewed professional profile. Career-service details are confirmed with your advisor.'],
+   ['Showcase agents, MCP work, and outcomes.','Show configuration, code or analysis with traceable test results.'],
+   ['Position your shipped systems and impact clearly.','Explain your own contribution and label simulated work accurately.'],
+   ['Profile polish plus warm introductions to AI-first teams.','Prepare a reviewed profile and discuss relevant SAP role requirements.']
+  ]);
+  const walk=doc.createTreeWalker(placement,4);let node;
+  while((node=walk.nextNode()))if(labels.has(node.textContent))node.textContent=labels.get(node.textContent);
+  const referencesSection=doc.querySelector('[data-screen-label="Certificate"]');
+  if(referencesSection&&c.officialSources?.length){
+   const references=doc.createElement('aside');references.className='de-course-container';
+   references.setAttribute('aria-label','Official SAP references');
+   references.style.cssText='max-width:1240px;margin:24px auto 0;padding:0 32px 32px;font-size:14px;line-height:1.6';
+   const label=doc.createElement('p');label.textContent='Official SAP learning and certification references · reviewed 29 November 2026';references.append(label);
+   const list=doc.createElement('ul');
+   for(const source of c.officialSources){
+    const target=new URL(source.url);
+    if(target.protocol!=='https:'||!['learning.sap.com','architecture.learning.sap.com','news.sap.com','support.sap.com'].includes(target.hostname))throw new Error('Invalid SAP course reference');
+    const item=doc.createElement('li'),link=doc.createElement('a');link.href=target.href;link.textContent=source.title;item.append(link);list.append(item);
+   }
+   references.append(list);referencesSection.append(references);
+  }
+ }
  if(preview){
   doc.body.setAttribute('data-course-preview',c.slug);
   // Keep the existing CTA layout without advertising an unconfirmed batch/brochure.

@@ -4,15 +4,15 @@
   "publication": {
     "catalogStatus": "approved",
     "websiteMigrationStatus": "complete",
-    "currentPublishedHeadlineCount": 46,
+    "currentPublishedHeadlineCount": 56,
     "websitePricingPolicy": "internal-only-do-not-publish",
     "pricingSource": "Maintained outside the public website repository",
-    "note": "The 46-active-program catalog restores ten Workday programs in Dev for review. Retired records remain excluded."
+    "note": "The 56-active-program catalogue includes ten SAP platform programmes and ten restored Workday programmes in Dev for review. Retired records remain excluded."
   },
   "countingPolicy": {
-    "approvedProgramCount": 46,
-    "approvedPublicLabel": "46 programs",
-    "totalActiveOfferingCount": 46,
+    "approvedProgramCount": 56,
+    "approvedPublicLabel": "56 programs",
+    "totalActiveOfferingCount": 56,
     "rule": "Every active entry in this catalog is an approved Edify Nuva program. Paused and retired entries are retained for history but excluded from public counts, navigation, directory, sitemap and AI-discovery surfaces."
   },
   "categories": [
@@ -39,6 +39,11 @@
     {
       "id": "workday",
       "name": "Workday",
+      "approvedCount": 10
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
       "approvedCount": 10
     }
   ],
@@ -425,6 +430,86 @@
       "route": "/programs/quality-engineering-course",
       "category": "application-stack",
       "pageStatus": "existing-update-required",
+      "status": "active"
+    },
+    {
+      "id": "sap-s4hana-finance",
+      "name": "SAP S/4HANA Finance (FICO)",
+      "route": "/programs/sap-s4hana-finance-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-s4hana-sourcing-procurement",
+      "name": "SAP S/4HANA Sourcing & Procurement (MM)",
+      "route": "/programs/sap-s4hana-sourcing-procurement-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-s4hana-sales",
+      "name": "SAP S/4HANA Sales (SD)",
+      "route": "/programs/sap-s4hana-sales-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-abap-cloud-btp",
+      "name": "SAP ABAP Cloud & BTP Development",
+      "route": "/programs/sap-abap-cloud-btp-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-successfactors-employee-central",
+      "name": "SAP SuccessFactors Employee Central",
+      "route": "/programs/sap-successfactors-employee-central-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-ewm-transportation-management",
+      "name": "SAP EWM & Transportation Management",
+      "route": "/programs/sap-ewm-transportation-management-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-analytics-cloud-datasphere",
+      "name": "SAP Analytics Cloud & Datasphere",
+      "route": "/programs/sap-analytics-cloud-datasphere-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-ariba-ibp",
+      "name": "SAP Ariba & Integrated Business Planning",
+      "route": "/programs/sap-ariba-ibp-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-business-ai-joule",
+      "name": "SAP Business AI — Joule, AI Core & Agents",
+      "route": "/programs/sap-business-ai-joule-course",
+      "category": "sap",
+      "pageStatus": "published",
+      "status": "active"
+    },
+    {
+      "id": "sap-ecc-s4hana-migration",
+      "name": "SAP ECC to S/4HANA Migration Essentials",
+      "route": "/programs/sap-ecc-s4hana-migration-course",
+      "category": "sap",
+      "pageStatus": "published",
       "status": "active"
     }
   ]

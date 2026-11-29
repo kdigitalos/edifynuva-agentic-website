@@ -15,7 +15,7 @@ test('SEO regeneration retains all approved program URLs, visible order and curr
   try {
     fs.mkdirSync(path.join(temp, 'data'));
     fs.writeFileSync(path.join(temp, 'data/program-catalog.json'), JSON.stringify(catalog));
-    fs.writeFileSync(path.join(temp, 'programs.html'), html.replaceAll('Compare all 46', 'Compare all 39'));
+    fs.writeFileSync(path.join(temp, 'programs.html'), html.replaceAll('Compare all 56', 'Compare all 39'));
     fs.writeFileSync(path.join(temp, 'sitemap.xml'), '<urlset></urlset>');
     execFileSync(process.execPath, [path.join(root, 'scripts/enhance-seo.mjs')], { cwd: temp });
     const output = fs.readFileSync(path.join(temp, 'programs.html'), 'utf8');
@@ -23,7 +23,7 @@ test('SEO regeneration retains all approved program URLs, visible order and curr
       .flatMap(match => JSON.parse(match[1])['@graph'] || []);
     const list = graph.find(node => node['@type'] === 'ItemList');
     const expected = programDirectorySchema(catalog, html);
-    assert.equal(list.numberOfItems, 46);
+    assert.equal(list.numberOfItems, 56);
     assert.deepEqual(list.itemListElement, expected.itemListElement);
     assert.equal(list.description, expected.description);
     assert.equal(graph.find(node => node['@type'] === 'WebPage').description, expected.description);

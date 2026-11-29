@@ -1,0 +1,568 @@
+{
+  "slug": "sap-s4hana-finance",
+  "name": "SAP S/4HANA Finance (FICO)",
+  "brochureProgram": "SAP S/4HANA Finance (FICO)",
+  "hero": {
+    "eyebrow": "SAP Finance · FI and CO foundations · Process integration",
+    "titlePre": "Build skills in",
+    "titleA": "SAP S/4HANA",
+    "titleB": "Finance (FICO).",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Configure financial accounting and controlling in SAP S/4HANA, from company-code design and the Universal Journal to payments, assets and period-end close.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "14",
+        "l": "practical modules"
+      },
+      {
+        "n": "14",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "G/L · AP · AR · Assets · Controlling",
+        "m": "Configure financial accounting and controlling in SAP S/4HANA, from company-code design and the Universal Journal to payments, assets and period-end close.",
+        "hot": ""
+      },
+      {
+        "t": "14 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Finance implementation for a trading company",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "None. Module 2 covers accounting basics for non-finance learners. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP S/4HANA Finance (FICO)?",
+    "lead": "Configure financial accounting and controlling in SAP S/4HANA, from company-code design and the Universal Journal to payments, assets and period-end close.",
+    "body": "Designed for commerce, finance and MBA graduates; accountants and finance staff switching to SAP. Finance configuration follows the chosen private-edition or on-premise training release. Public-edition implementation settings are distinguished rather than treated as interchangeable.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP S/4HANA Finance (FICO) Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Finance foundations",
+        "d": "G/L · AP · AR · Assets · Controlling. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "SAP and S/4HANA foundations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ERP concepts",
+              "S/4HANA architecture",
+              "deployment options",
+              "Fiori launchpad",
+              "SAP Activate",
+              "Practical lab: Navigate Fiori apps and SAP GUI; personalise the launchpad.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "2",
+            "t": "Accounting basics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Double entry",
+              "chart of accounts",
+              "balance sheet and P&L",
+              "fiscal year",
+              "GST overview",
+              "Practical lab: Post manual entries on paper, then in the system.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Enterprise setup and accounting operations",
+        "d": "G/L · AP · AR · Assets · Controlling. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "3",
+            "t": "Enterprise structure and global settings",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Company",
+              "company code",
+              "business area",
+              "fiscal year variant",
+              "posting periods",
+              "document types",
+              "number ranges",
+              "tolerance groups",
+              "Practical lab: Build a company code from scratch.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "4",
+            "t": "General Ledger and the Universal Journal",
+            "tag": "HANDS-ON",
+            "topics": [
+              "G/L master data",
+              "ACDOCA",
+              "ledgers and parallel accounting",
+              "document splitting",
+              "currencies",
+              "tax setup",
+              "Practical lab: Configure a ledger, activate document splitting, post and analyse documents.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "5",
+            "t": "Accounts Payable",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Business Partner as supplier",
+              "invoices and credit memos",
+              "down payments",
+              "payment terms",
+              "automatic payment program",
+              "Practical lab: Run a full payment run from invoice to bank file.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "6",
+            "t": "Accounts Receivable",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Business Partner as customer",
+              "incoming payments",
+              "dunning",
+              "credit management overview",
+              "correspondence",
+              "Practical lab: Configure and run dunning for overdue customers.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "7",
+            "t": "Bank accounting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "House banks",
+              "bank account management",
+              "electronic bank statement",
+              "cash journal",
+              "Practical lab: Upload and reconcile a bank statement.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Assets, controlling and close",
+        "d": "G/L · AP · AR · Assets · Controlling. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "8",
+            "t": "Asset Accounting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Chart of depreciation",
+              "asset classes",
+              "acquisition",
+              "transfer",
+              "retirement",
+              "depreciation run",
+              "Practical lab: Capitalise an asset and run month-end depreciation.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "9",
+            "t": "Controlling essentials",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Controlling area",
+              "cost elements as G/L accounts",
+              "cost centers",
+              "internal orders",
+              "profit centers",
+              "allocations",
+              "Practical lab: Set up cost centers and run an assessment cycle.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "10",
+            "t": "Product costing and margin analysis",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Cost estimates",
+              "cost object controlling overview",
+              "margin analysis (CO-PA)",
+              "Practical lab: Create a standard cost estimate and read a margin report.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "11",
+            "t": "Integration with logistics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Procure-to-pay and order-to-cash postings",
+              "automatic account determination",
+              "GR/IR clearing",
+              "Practical lab: Trace a purchase order and a sales order through to FI documents.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "12",
+            "t": "Period-end close and reporting",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Foreign currency valuation",
+              "accruals",
+              "GR/IR",
+              "balance carry-forward",
+              "financial statement versions",
+              "Fiori analytical apps",
+              "Practical lab: Close a month and produce a balance sheet and P&L.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "AI awareness and capstone",
+        "d": "G/L · AP · AR · Assets · Controlling. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "13",
+            "t": "AI and clean core in finance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Joule in finance processes",
+              "AI-assisted reconciliation and close",
+              "clean core principles",
+              "Practical lab: Use Joule prompts to answer finance questions (demo if no licence).",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "14",
+            "t": "Capstone, exam and interview preparation",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Capstone review",
+              "practical mock exam",
+              "CV and interview practice",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "SAP S/4HANA",
+      "Fiori Launchpad",
+      "SAP GUI",
+      "Universal Journal",
+      "Business Partner",
+      "Asset Accounting",
+      "Automatic Payment Program",
+      "Electronic Bank Statement",
+      "Cost Centers",
+      "Margin Analysis",
+      "SAP Activate",
+      "Joule awareness"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "Finance implementation for a trading company",
+        "d": "Learners implement finance for a fictional Indian trading company, working in teams of three or four. Reconcile journal totals, subledgers and the period-end statements. Explain the company code, currency and posting-period controls; include an invalid-period or missing-master-data test.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Design the enterprise structure and chart of accounts from a written business brief.",
+          "Configure G/L, AP, AR, bank and asset accounting.",
+          "Run one month of transactions, including a payment run and a depreciation run.",
+          "Close the period and present the financial statements with a configuration document."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 14 module labs, including configure a ledger, activate document splitting, post and analyse documents.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Reconcile journal totals, subledgers and the period-end statements. Explain the company code, currency and posting-period controls; include an invalid-period or missing-master-data test.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP S/4HANA Finance (FICO) Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "30% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly quizzes",
+        "d": "15% of the proposed course assessment."
+      },
+      {
+        "n": "04",
+        "t": "Practical mock exam",
+        "d": "15% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "Junior FICO consultant",
+        "d": "Develop the relevant g/l · ap · ar · assets · controlling skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "SAP finance support analyst",
+        "d": "Develop the relevant g/l · ap · ar · assets · controlling skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Finance key user",
+        "d": "Develop the relevant g/l · ap · ar · assets · controlling skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Commerce, finance and MBA graduates; accountants and finance staff switching to SAP. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "None. Module 2 covers accounting basics for non-finance learners. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "A licensed S/4HANA practice system with Financial Accounting, Controlling, Fiori and configuration permissions. AI activities require their own entitlements; otherwise they are explicitly labelled demonstrations. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 30%; Weekly quizzes: 15%; Practical mock exam: 15%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. The finance modules support preparation for SAP Financial Accounting. Controlling here is a foundation and does not by itself cover the full Management Accounting certification. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Learners implement finance for a fictional Indian trading company, working in teams of three or four. Design the enterprise structure and chart of accounts from a written business brief. Configure G/L, AP, AR, bank and asset accounting. Run one month of transactions, including a payment run and a depreciation run. Close the period and present the financial statements with a configuration document."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "14",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting"
+    }
+  ]
+}

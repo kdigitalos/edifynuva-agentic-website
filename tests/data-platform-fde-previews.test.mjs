@@ -39,7 +39,7 @@ for(const platform of platforms){
 }
 test('all four previews are registered separately from the approved public catalogue',()=>{
  assert.deepEqual(registry.map(x=>x.slug),['workday-fde','snowflake-fde','databricks-fde','sap-fde']);assert.equal(new Set(registry.map(x=>x.slug)).size,4);
- const c=JSON.parse(read('data/program-catalog.json'));assert.equal(c.programs.filter(x=>x.status==='active').length,46);assert.ok(!read('dev-home/course-routes.json').includes('snowflake-fde'));assert.ok(!read('dev-home/course-routes.json').includes('databricks-fde'));assert.ok(!read('sitemap.xml').includes('/previews/'));
+ const c=JSON.parse(read('data/program-catalog.json'));assert.equal(c.programs.filter(x=>x.status==='active').length,56);assert.ok(!read('dev-home/course-routes.json').includes('snowflake-fde'));assert.ok(!read('dev-home/course-routes.json').includes('databricks-fde'));assert.ok(!read('sitemap.xml').includes('/previews/'));
  const build=read('scripts/lib/build-reviewed-site.mjs');assert.match(build,/if\(production\)await rm\(resolve\(root,'dist\/previews'\)/);assert.match(build,/if\(!production\)\{[\s\S]*course-previews\.json/);
 });
 test('shared renderer preserves the catalogue programme context when a display name differs',()=>{

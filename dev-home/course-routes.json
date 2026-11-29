@@ -2,7 +2,7 @@
   {
     "slug": "ai-agentic-engineer",
     "route": "/programs/ai-agentic-engineer-course",
-    "programName": "AI Engineer \u00b7 GenAI & Agentic"
+    "programName": "AI Engineer · GenAI & Agentic"
   },
   {
     "slug": "ai-data-engineering",
@@ -178,5 +178,55 @@
     "slug": "servicenow-spm",
     "route": "/programs/servicenow-spm-course",
     "programName": "ServiceNow Strategic Portfolio Management (SPM)"
+  },
+  {
+    "slug": "sap-s4hana-finance",
+    "route": "/programs/sap-s4hana-finance-course",
+    "programName": "SAP S/4HANA Finance (FICO)"
+  },
+  {
+    "slug": "sap-s4hana-sourcing-procurement",
+    "route": "/programs/sap-s4hana-sourcing-procurement-course",
+    "programName": "SAP S/4HANA Sourcing & Procurement (MM)"
+  },
+  {
+    "slug": "sap-s4hana-sales",
+    "route": "/programs/sap-s4hana-sales-course",
+    "programName": "SAP S/4HANA Sales (SD)"
+  },
+  {
+    "slug": "sap-abap-cloud-btp",
+    "route": "/programs/sap-abap-cloud-btp-course",
+    "programName": "SAP ABAP Cloud & BTP Development"
+  },
+  {
+    "slug": "sap-successfactors-employee-central",
+    "route": "/programs/sap-successfactors-employee-central-course",
+    "programName": "SAP SuccessFactors Employee Central"
+  },
+  {
+    "slug": "sap-ewm-transportation-management",
+    "route": "/programs/sap-ewm-transportation-management-course",
+    "programName": "SAP EWM & Transportation Management"
+  },
+  {
+    "slug": "sap-analytics-cloud-datasphere",
+    "route": "/programs/sap-analytics-cloud-datasphere-course",
+    "programName": "SAP Analytics Cloud & Datasphere"
+  },
+  {
+    "slug": "sap-ariba-ibp",
+    "route": "/programs/sap-ariba-ibp-course",
+    "programName": "SAP Ariba & Integrated Business Planning"
+  },
+  {
+    "slug": "sap-business-ai-joule",
+    "route": "/programs/sap-business-ai-joule-course",
+    "programName": "SAP Business AI — Joule, AI Core & Agents"
+  },
+  {
+    "slug": "sap-ecc-s4hana-migration",
+    "route": "/programs/sap-ecc-s4hana-migration-course",
+    "programName": "SAP ECC to S/4HANA Migration Essentials"
   }
 ]

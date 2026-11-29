@@ -1,0 +1,542 @@
+{
+  "slug": "sap-s4hana-sourcing-procurement",
+  "name": "SAP S/4HANA Sourcing & Procurement (MM)",
+  "brochureProgram": "SAP S/4HANA Sourcing & Procurement (MM)",
+  "hero": {
+    "eyebrow": "SAP Procurement · Inventory · Invoice verification",
+    "titlePre": "Build skills in",
+    "titleA": "SAP S/4HANA",
+    "titleB": "Procurement (MM).",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Configure sourcing, purchasing, inventory and invoice verification in SAP S/4HANA, with end-to-end procure-to-pay labs and traceable financial postings.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "12",
+        "l": "practical modules"
+      },
+      {
+        "n": "12",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Purchasing · Inventory · Valuation · Invoices",
+        "m": "Configure sourcing, purchasing, inventory and invoice verification in SAP S/4HANA, with end-to-end procure-to-pay labs and traceable financial postings.",
+        "hot": ""
+      },
+      {
+        "t": "12 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Procurement implementation for a manufacturing plant",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "None. Module 2 covers procurement basics. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP S/4HANA Sourcing & Procurement (MM)?",
+    "lead": "Configure sourcing, purchasing, inventory and invoice verification in SAP S/4HANA, with end-to-end procure-to-pay labs and traceable financial postings.",
+    "body": "Designed for engineering, commerce and supply chain graduates; purchase, stores and inventory staff switching to SAP. Teach configuration and system execution together. Use release strategy versus flexible workflow only where the selected training release and business scenario support them.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP S/4HANA Sourcing & Procurement (MM) Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Procurement foundations and master data",
+        "d": "Purchasing · Inventory · Valuation · Invoices. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "SAP and S/4HANA foundations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ERP concepts",
+              "S/4HANA architecture",
+              "deployment options",
+              "Fiori launchpad",
+              "SAP Activate",
+              "Practical lab: Navigate Fiori apps and SAP GUI.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "2",
+            "t": "Procurement basics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Purchasing cycle",
+              "stock and non-stock items",
+              "incoterms",
+              "GST on purchases",
+              "Practical lab: Map a real company's purchasing cycle.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "3",
+            "t": "Enterprise structure and master data",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Plant",
+              "storage location",
+              "purchasing organisation and group",
+              "Business Partner as supplier",
+              "material master",
+              "info records",
+              "source lists",
+              "Practical lab: Create the org structure, suppliers and materials.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Purchasing and special procurement",
+        "d": "Purchasing · Inventory · Valuation · Invoices. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "4",
+            "t": "Procure-to-pay process",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Purchase requisition",
+              "request for quotation",
+              "purchase order",
+              "goods receipt",
+              "invoice",
+              "payment",
+              "Practical lab: Run a full procure-to-pay cycle end to end.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "5",
+            "t": "Purchasing configuration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Document types",
+              "number ranges",
+              "screen layout",
+              "flexible workflow and release strategy",
+              "pricing procedure",
+              "outline agreements",
+              "Practical lab: Configure a PO approval workflow and a pricing procedure.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "6",
+            "t": "Special procurement processes",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Subcontracting",
+              "consignment",
+              "stock transport orders",
+              "third-party",
+              "service procurement",
+              "Practical lab: Execute subcontracting and a stock transport order.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Inventory, valuation and invoice control",
+        "d": "Purchasing · Inventory · Valuation · Invoices. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "7",
+            "t": "Inventory management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Goods movements and movement types",
+              "reservations",
+              "stock types",
+              "transfer postings",
+              "physical inventory",
+              "MATDOC",
+              "Practical lab: Post receipts, issues, transfers and a physical count.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "8",
+            "t": "Valuation and account determination",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Valuation area and class",
+              "price control",
+              "automatic account determination",
+              "split valuation overview",
+              "Practical lab: Configure account determination and trace the FI postings.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "9",
+            "t": "Logistics invoice verification",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Three-way match",
+              "tolerances",
+              "blocking and release",
+              "GR/IR clearing",
+              "credit memos",
+              "evaluated receipt settlement",
+              "Practical lab: Post invoices with variances and release blocked ones.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "10",
+            "t": "Material planning basics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "MRP Live",
+              "reorder point planning",
+              "lot sizing",
+              "planning run results",
+              "Practical lab: Run MRP for a reorder-point material.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Analytics and capstone",
+        "d": "Purchasing · Inventory · Valuation · Invoices. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "11",
+            "t": "Analytics, Ariba and AI awareness",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Fiori procurement analytics",
+              "Ariba and Business Network overview",
+              "Joule in procurement",
+              "clean core",
+              "Practical lab: Build a spend overview with Fiori analytical apps.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "12",
+            "t": "Capstone, exam and interview preparation",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Capstone review",
+              "practical mock exam",
+              "CV and interview practice",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "SAP S/4HANA",
+      "Fiori Launchpad",
+      "SAP GUI",
+      "Business Partner",
+      "Material Master",
+      "Flexible Workflow",
+      "Inventory Management",
+      "MATDOC",
+      "MRP Live",
+      "GR/IR",
+      "Procurement Analytics",
+      "SAP Business Network awareness"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "Procurement implementation for a manufacturing plant",
+        "d": "Learners set up procurement for a fictional manufacturing plant, working in teams of three or four. Trace requisition, purchase order, receipt and invoice documents. Reconcile quantities and account determination; include a blocked invoice or price-variance case with a documented resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Design the purchasing organisation, plants and storage locations from a written brief.",
+          "Create master data for 10 materials and 5 suppliers.",
+          "Configure a PO approval workflow, pricing and account determination.",
+          "Run standard, subcontracting and consignment purchases through to invoice, then present the stock and spend reports."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 12 module labs, including run a full procure-to-pay cycle end to end.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Trace requisition, purchase order, receipt and invoice documents. Reconcile quantities and account determination; include a blocked invoice or price-variance case with a documented resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP S/4HANA Sourcing & Procurement (MM) Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "30% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly quizzes",
+        "d": "15% of the proposed course assessment."
+      },
+      {
+        "n": "04",
+        "t": "Practical mock exam",
+        "d": "15% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "Junior MM consultant",
+        "d": "Develop the relevant purchasing · inventory · valuation · invoices skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "SAP procurement support analyst",
+        "d": "Develop the relevant purchasing · inventory · valuation · invoices skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Purchasing key user",
+        "d": "Develop the relevant purchasing · inventory · valuation · invoices skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Engineering, commerce and supply chain graduates; purchase, stores and inventory staff switching to SAP. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "None. Module 2 covers procurement basics. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "A licensed S/4HANA practice system with purchasing, inventory, invoice-verification and configuration permissions. Ariba and Joule are separate capabilities, not assumed to be included. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 30%; Weekly quizzes: 15%; Practical mock exam: 15%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. The scope is mapped to SAP S/4HANA Cloud Private Edition Sourcing and Procurement, which SAP also describes as relevant to on-premise systems. Public-edition certification has separate scope. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Learners set up procurement for a fictional manufacturing plant, working in teams of three or four. Design the purchasing organisation, plants and storage locations from a written brief. Create master data for 10 materials and 5 suppliers. Configure a PO approval workflow, pricing and account determination. Run standard, subcontracting and consignment purchases through to invoice, then present the stock and spend reports."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "12",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement"
+    }
+  ]
+}

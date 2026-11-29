@@ -1,0 +1,481 @@
+{
+  "slug": "sap-ecc-s4hana-migration",
+  "name": "SAP ECC to S/4HANA Migration Essentials",
+  "brochureProgram": "SAP ECC to S/4HANA Migration Essentials",
+  "hero": {
+    "eyebrow": "SAP Transformation · Readiness · Data · Testing & cutover",
+    "titlePre": "Build skills in",
+    "titleA": "SAP ECC to S/4HANA",
+    "titleB": "Migration Essentials.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Assess ECC-to-S/4HANA transition options, functional changes, readiness, custom code and data migration, then prepare a tested cutover and handover plan.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "8",
+        "l": "practical modules"
+      },
+      {
+        "n": "8",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Readiness · Functional changes · Data · Cutover",
+        "m": "Assess ECC-to-S/4HANA transition options, functional changes, readiness, custom code and data migration, then prepare a tested cutover and handover plan.",
+        "hot": ""
+      },
+      {
+        "t": "8 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Migration assessment for a fictional manufacturer",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "One core SAP course or working experience with SAP ECC. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP ECC to S/4HANA Migration Essentials?",
+    "lead": "Assess ECC-to-S/4HANA transition options, functional changes, readiness, custom code and data migration, then prepare a tested cutover and handover plan.",
+    "body": "Designed for graduates of Edify's FICO, MM, SD or ABAP courses; career switchers who used SAP ECC as business users. Teach maintenance timelines as a scoped planning input. SAP's 2027/2030 dates apply to specified Business Suite 7 scope; conditional transition options do not create a blanket extension or forced shutdown date.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP ECC to S/4HANA Migration Essentials Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Transition strategy and SAP Activate",
+        "d": "Readiness · Functional changes · Data · Cutover. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "Why companies migrate",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ECC mainstream maintenance ending 31 December 2027",
+              "extended maintenance to 2030",
+              "ECC and S/4HANA compared",
+              "private and public cloud editions",
+              "Read current SAP maintenance scope and conditional transition terms; avoid treating 2027 as a universal shutdown date.",
+              "Practical lab: Write a one-page migration case for a sample company.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "2",
+            "t": "Transition paths and SAP Activate",
+            "tag": "HANDS-ON",
+            "topics": [
+              "New implementation",
+              "system conversion",
+              "selective data transition",
+              "Activate phases",
+              "fit-to-standard workshops",
+              "Practical lab: Choose a path for three company profiles and justify it.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Readiness, functional change and custom code",
+        "d": "Readiness · Functional changes · Data · Cutover. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "3",
+            "t": "Readiness Check and simplification items",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SAP Readiness Check",
+              "Simplification Item Catalog",
+              "add-on and business function compatibility",
+              "sizing",
+              "Practical lab: Read a sample Readiness Check report and rank the top ten items.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "4",
+            "t": "Functional changes by area",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Universal Journal and new Asset Accounting",
+              "Business Partner and customer-vendor integration",
+              "MATDOC",
+              "credit management",
+              "output management",
+              "MRP Live",
+              "Practical lab: Compare the same process in ECC screenshots and in S/4HANA.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "5",
+            "t": "Custom code and clean core",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Custom code analysis with ABAP Test Cockpit",
+              "custom code migration app",
+              "clean core levels",
+              "extensibility options",
+              "Practical lab: Interpret a custom code check result and propose fixes.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Data, testing and cutover",
+        "d": "Readiness · Functional changes · Data · Cutover. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "6",
+            "t": "Data migration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Migration Cockpit",
+              "migration objects",
+              "staging tables and files",
+              "data cleansing",
+              "validation",
+              "Practical lab: Load customers and materials with the Migration Cockpit.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "7",
+            "t": "Toolchain, testing and cutover",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SAP Cloud ALM",
+              "SAP Signavio",
+              "SAP LeanIX",
+              "test planning",
+              "cutover plan",
+              "hypercare",
+              "Practical lab: Draft a cutover checklist for a weekend go-live.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Migration assessment capstone",
+        "d": "Readiness · Functional changes · Data · Cutover. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "8",
+            "t": "Capstone",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Migration assessment presentation",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "SAP Readiness Check",
+      "Simplification Item Catalog",
+      "SAP Activate",
+      "Migration Cockpit",
+      "Business Partner / CVI",
+      "ABAP Test Cockpit",
+      "Custom Code Migration",
+      "SAP Cloud ALM",
+      "SAP Signavio awareness",
+      "SAP LeanIX awareness",
+      "Reconciliation Workbooks",
+      "Cutover Runbooks"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "Migration assessment for a fictional manufacturer",
+        "d": "Learners produce a migration assessment for a fictional mid-sized manufacturer still running ECC, working in teams of three or four. Justify the transition path and edition, prioritise readiness findings, reconcile a synthetic data load and define test gates, cutover owners and fallback criteria. Present this as an assessment, not as a completed production conversion.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Read the company brief and a sample Readiness Check output.",
+          "Recommend a transition path and a timeline.",
+          "List the ten most important functional changes for finance and logistics.",
+          "Present a data migration plan and a cutover checklist to a mock steering committee."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 8 module labs, including compare the same process in ECC screenshots and in S/4HANA.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Justify the transition path and edition, prioritise readiness findings, reconcile a synthetic data load and define test gates, cutover owners and fallback criteria. Present this as an assessment, not as a completed production conversion.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP ECC to S/4HANA Migration Essentials Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly quizzes",
+        "d": "20% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "Migration project team member",
+        "d": "Develop the relevant readiness · functional changes · data · cutover skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Data migration analyst",
+        "d": "Develop the relevant readiness · functional changes · data · cutover skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Testing and cutover support",
+        "d": "Develop the relevant readiness · functional changes · data · cutover skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Graduates of Edify's FICO, MM, SD or ABAP courses; career switchers who used SAP ECC as business users. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "One core SAP course or working experience with SAP ECC. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "A licensed S/4HANA practice system for migration-object exercises and supplied synthetic readiness/custom-code samples. A real ECC conversion needs an authorised source landscape, tooling, compatible add-ons and technical specialists; it is outside this course's execution scope. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 40%; Weekly quizzes: 20%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. There is no single dedicated SAP exam mapped to this add-on. The scope supports project readiness and SAP's system-conversion learning material, alongside a core functional or development specialism. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Learners produce a migration assessment for a fictional mid-sized manufacturer still running ECC, working in teams of three or four. Read the company brief and a sample Readiness Check output. Recommend a transition path and a timeline. List the ten most important functional changes for finance and logistics. Present a data migration plan and a cutover checklist to a mock steering committee."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "8",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/courses/key-functional-topics-in-a-system-conversion-to-sap-s-4hana"
+    },
+    {
+      "title": "Additional SAP product and learning reference",
+      "url": "https://news.sap.com/2026/10/beyond-2030-sap-business-suite-7-sap-netweaver-customers-third-party-databases-java/"
+    }
+  ]
+}

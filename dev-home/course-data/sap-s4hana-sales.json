@@ -1,0 +1,547 @@
+{
+  "slug": "sap-s4hana-sales",
+  "name": "SAP S/4HANA Sales (SD)",
+  "brochureProgram": "SAP S/4HANA Sales (SD)",
+  "hero": {
+    "eyebrow": "SAP Sales · Order to cash · Pricing and billing",
+    "titlePre": "Build skills in",
+    "titleA": "SAP S/4HANA",
+    "titleB": "Sales (SD).",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Build order-to-cash skills in SAP S/4HANA, including sales documents, pricing, availability checks, delivery, billing and financial integration.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "12",
+        "l": "practical modules"
+      },
+      {
+        "n": "12",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Sales orders · Pricing · Delivery · Billing",
+        "m": "Build order-to-cash skills in SAP S/4HANA, including sales documents, pricing, availability checks, delivery, billing and financial integration.",
+        "hot": ""
+      },
+      {
+        "t": "12 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Sales implementation for a consumer-goods distributor",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "None. Module 2 covers sales process basics. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP S/4HANA Sales (SD)?",
+    "lead": "Build order-to-cash skills in SAP S/4HANA, including sales documents, pricing, availability checks, delivery, billing and financial integration.",
+    "body": "Designed for commerce, MBA and engineering graduates; sales operations, billing and customer service staff switching to SAP. Include edition-aware output management and ATP choices. An introductory module does not imply full advanced ATP or specialised tax-consulting coverage.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP S/4HANA Sales (SD) Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Sales foundations and master data",
+        "d": "Sales orders · Pricing · Delivery · Billing. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "SAP and S/4HANA foundations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "ERP concepts",
+              "S/4HANA architecture",
+              "deployment options",
+              "Fiori launchpad",
+              "SAP Activate",
+              "Practical lab: Navigate Fiori apps and SAP GUI.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "2",
+            "t": "Sales process basics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Inquiry to cash",
+              "pricing and discounts",
+              "delivery terms",
+              "GST on sales",
+              "Practical lab: Map a real company's order-to-cash cycle.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "3",
+            "t": "Enterprise structure and master data",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Sales organisation",
+              "distribution channel",
+              "division",
+              "sales area",
+              "shipping point",
+              "Business Partner as customer",
+              "material master",
+              "customer-material info",
+              "condition records",
+              "Practical lab: Create the sales structure, customers and materials.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Order configuration and pricing",
+        "d": "Sales orders · Pricing · Delivery · Billing. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "4",
+            "t": "Order-to-cash process",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Inquiry",
+              "quotation",
+              "sales order",
+              "delivery",
+              "goods issue",
+              "billing",
+              "incoming payment",
+              "document flow",
+              "Practical lab: Run a full order-to-cash cycle end to end.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "5",
+            "t": "Sales document configuration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Document types",
+              "item categories",
+              "schedule line categories",
+              "copy control",
+              "partner determination",
+              "text determination",
+              "incompletion",
+              "Practical lab: Configure a new order type with its own item category.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "6",
+            "t": "Pricing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Condition technique",
+              "condition tables",
+              "access sequences",
+              "condition types",
+              "pricing procedure determination",
+              "taxes",
+              "Practical lab: Build a pricing procedure with discounts, freight and tax.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Delivery, billing and exceptions",
+        "d": "Sales orders · Pricing · Delivery · Billing. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "7",
+            "t": "Availability check and shipping",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Available-to-promise",
+              "delivery scheduling",
+              "route determination",
+              "picking",
+              "packing",
+              "goods issue",
+              "Practical lab: Configure the availability check and ship a partial delivery.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "8",
+            "t": "Billing and account determination",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Billing types",
+              "billing plans",
+              "invoice lists",
+              "revenue account determination",
+              "India GST basics",
+              "Practical lab: Configure revenue account determination and trace FI postings.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "9",
+            "t": "Special sales processes",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Returns",
+              "credit and debit memos",
+              "consignment",
+              "third-party sales",
+              "intercompany sales",
+              "make-to-order overview",
+              "Practical lab: Execute a return and a third-party order.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "10",
+            "t": "Credit and output management",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Credit management",
+              "BRF+ output management",
+              "basic functions review",
+              "Practical lab: Block and release an order on credit.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Analytics and capstone",
+        "d": "Sales orders · Pricing · Delivery · Billing. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "11",
+            "t": "Analytics and AI awareness",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Fiori sales analytics",
+              "Joule in sales",
+              "clean core",
+              "Practical lab: Build a sales overview with Fiori analytical apps.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "12",
+            "t": "Capstone, exam and interview preparation",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Capstone review",
+              "practical mock exam",
+              "CV and interview practice",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "SAP S/4HANA",
+      "Fiori Launchpad",
+      "SAP GUI",
+      "Business Partner",
+      "Condition Technique",
+      "ATP",
+      "Delivery Processing",
+      "Billing",
+      "Credit Management",
+      "BRF+ awareness",
+      "Sales Analytics",
+      "Document Flow"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "Sales implementation for a consumer-goods distributor",
+        "d": "Learners set up sales for a fictional consumer goods distributor, working in teams of three or four. Trace the order, delivery, goods issue, billing and finance documents. Validate pricing and quantities; include a partial delivery, return or credit block and its resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Design the sales areas and shipping points from a written brief.",
+          "Create master data for 10 products and 8 customers.",
+          "Configure a custom order type, a pricing procedure and revenue account determination.",
+          "Run standard, return and third-party orders through to billing, then present the document flow and sales reports."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 12 module labs, including run a full order-to-cash cycle end to end.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Trace the order, delivery, goods issue, billing and finance documents. Validate pricing and quantities; include a partial delivery, return or credit block and its resolution.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP S/4HANA Sales (SD) Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "30% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly quizzes",
+        "d": "15% of the proposed course assessment."
+      },
+      {
+        "n": "04",
+        "t": "Practical mock exam",
+        "d": "15% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "Junior SD consultant",
+        "d": "Develop the relevant sales orders · pricing · delivery · billing skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "SAP order-to-cash support analyst",
+        "d": "Develop the relevant sales orders · pricing · delivery · billing skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Sales key user",
+        "d": "Develop the relevant sales orders · pricing · delivery · billing skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Commerce, MBA and engineering graduates; sales operations, billing and customer service staff switching to SAP. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "None. Module 2 covers sales process basics. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "A licensed S/4HANA practice system with Sales, delivery, billing, credit and the required configuration roles. Output and availability features depend on the chosen release and scope. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 30%; Weekly quizzes: 15%; Practical mock exam: 15%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. The course follows private-edition sales-process and configuration learning topics. Learners check the current SAP Sales certification page for the applicable assessment and edition. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Learners set up sales for a fictional consumer goods distributor, working in teams of three or four. Design the sales areas and shipping points from a written brief. Create master data for 10 products and 8 customers. Configure a custom order type, a pricing procedure and revenue account determination. Run standard, return and third-party orders through to billing, then present the document flow and sales reports."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "12",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition"
+    }
+  ]
+}

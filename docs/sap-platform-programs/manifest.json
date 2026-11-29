@@ -1,0 +1,187 @@
+{
+  "reviewedAt": "2026-11-29",
+  "sourceArchive": "Edify-SAP-Course-Syllabi.zip",
+  "sourceSha256": "ccf197745c97a52c702baa1a1c0c5cb47ed2fbe1555be8373260c60fa38a662f",
+  "programmes": [
+    {
+      "slug": "sap-s4hana-finance",
+      "name": "SAP S/4HANA Finance (FICO)",
+      "route": "/programs/sap-s4hana-finance-course",
+      "source": "Edify SAP 01 - S4HANA Finance (FICO) Syllabus.docx",
+      "modules": 14,
+      "sourceHours": 120,
+      "focus": "G/L · AP · AR · Assets · Controlling",
+      "description": "Configure financial accounting and controlling in SAP S/4HANA, from company-code design and the Universal Journal to payments, assets and period-end close.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting"
+        }
+      ]
+    },
+    {
+      "slug": "sap-s4hana-sourcing-procurement",
+      "name": "SAP S/4HANA Sourcing & Procurement (MM)",
+      "route": "/programs/sap-s4hana-sourcing-procurement-course",
+      "source": "Edify SAP 02 - S4HANA Sourcing and Procurement (MM) Syllabus.docx",
+      "modules": 12,
+      "sourceHours": 100,
+      "focus": "Purchasing · Inventory · Valuation · Invoices",
+      "description": "Configure sourcing, purchasing, inventory and invoice verification in SAP S/4HANA, with end-to-end procure-to-pay labs and traceable financial postings.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement"
+        }
+      ]
+    },
+    {
+      "slug": "sap-s4hana-sales",
+      "name": "SAP S/4HANA Sales (SD)",
+      "route": "/programs/sap-s4hana-sales-course",
+      "source": "Edify SAP 03 - S4HANA Sales (SD) Syllabus.docx",
+      "modules": 12,
+      "sourceHours": 100,
+      "focus": "Sales orders · Pricing · Delivery · Billing",
+      "description": "Build order-to-cash skills in SAP S/4HANA, including sales documents, pricing, availability checks, delivery, billing and financial integration.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition"
+        }
+      ]
+    },
+    {
+      "slug": "sap-abap-cloud-btp",
+      "name": "SAP ABAP Cloud & BTP Development",
+      "route": "/programs/sap-abap-cloud-btp-course",
+      "source": "Edify SAP 04 - ABAP Cloud and BTP Development Syllabus.docx",
+      "modules": 12,
+      "sourceHours": 160,
+      "focus": "ABAP · CDS · RAP · Fiori elements · BTP",
+      "description": "Build tested ABAP Cloud applications with CDS, RAP, OData V4 and Fiori elements, using released APIs and clean-core extension patterns on SAP BTP.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud"
+        }
+      ]
+    },
+    {
+      "slug": "sap-successfactors-employee-central",
+      "name": "SAP SuccessFactors Employee Central",
+      "route": "/programs/sap-successfactors-employee-central-course",
+      "source": "Edify SAP 05 - SuccessFactors Employee Central Syllabus.docx",
+      "modules": 11,
+      "sourceHours": 80,
+      "focus": "HR data · Permissions · Workflows · Positions",
+      "description": "Configure Employee Central foundations, permissions, employee transactions, business rules, position management and reporting using a practical HR implementation case.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core"
+        }
+      ]
+    },
+    {
+      "slug": "sap-ewm-transportation-management",
+      "name": "SAP EWM & Transportation Management",
+      "route": "/programs/sap-ewm-transportation-management-course",
+      "source": "Edify SAP 06 - Extended Warehouse and Transportation Management Syllabus.docx",
+      "modules": 12,
+      "sourceHours": 100,
+      "focus": "Warehouse execution · Freight planning · Settlement",
+      "description": "Connect warehouse and transport execution in SAP S/4HANA through EWM inbound, outbound and internal-process labs, followed by TM planning, charges and settlement.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud"
+        },
+        {
+          "title": "Additional SAP product and learning reference",
+          "url": "https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud"
+        }
+      ]
+    },
+    {
+      "slug": "sap-analytics-cloud-datasphere",
+      "name": "SAP Analytics Cloud & Datasphere",
+      "route": "/programs/sap-analytics-cloud-datasphere-course",
+      "source": "Edify SAP 07 - SAP Analytics Cloud and Datasphere Syllabus.docx",
+      "modules": 10,
+      "sourceHours": 80,
+      "focus": "Data modelling · Stories · Planning · Governance",
+      "description": "Model governed business data in SAP Datasphere and turn it into SAP Analytics Cloud stories, planning views and explainable management insights.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1"
+        },
+        {
+          "title": "Additional SAP product and learning reference",
+          "url": "https://learning.sap.com/courses/introducing-sap-business-data-cloud"
+        }
+      ]
+    },
+    {
+      "slug": "sap-ariba-ibp",
+      "name": "SAP Ariba & Integrated Business Planning",
+      "route": "/programs/sap-ariba-ibp-course",
+      "source": "Edify SAP 08 - SAP Ariba and Integrated Business Planning Syllabus.docx",
+      "modules": 11,
+      "sourceHours": 80,
+      "focus": "Sourcing · Buying · Demand · Supply planning",
+      "description": "Study two connected supply-chain specialisms: Ariba sourcing and buying, followed by IBP demand, supply and scenario planning with a shared manufacturing case.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement"
+        },
+        {
+          "title": "Additional SAP product and learning reference",
+          "url": "https://learning.sap.com/learning-journeys/implementing-sap-integrated-business-planning"
+        }
+      ]
+    },
+    {
+      "slug": "sap-business-ai-joule",
+      "name": "SAP Business AI — Joule, AI Core & Agents",
+      "route": "/programs/sap-business-ai-joule-course",
+      "source": "Edify SAP 09 - SAP Business AI (Joule, AI Core and Agents) Syllabus.docx",
+      "modules": 9,
+      "sourceHours": 60,
+      "focus": "Joule · AI Core · Retrieval · Agent evaluation",
+      "description": "Build grounded SAP AI applications and bounded Joule Studio agents, with model orchestration, retrieval, evaluation, human review and operational controls.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://architecture.learning.sap.com/docs/golden-path/ai-golden-path/build-and-deliver/build-ai-agents"
+        },
+        {
+          "title": "Additional SAP product and learning reference",
+          "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
+        }
+      ]
+    },
+    {
+      "slug": "sap-ecc-s4hana-migration",
+      "name": "SAP ECC to S/4HANA Migration Essentials",
+      "route": "/programs/sap-ecc-s4hana-migration-course",
+      "source": "Edify SAP 10 - ECC to S4HANA Migration Essentials Syllabus.docx",
+      "modules": 8,
+      "sourceHours": 40,
+      "focus": "Readiness · Functional changes · Data · Cutover",
+      "description": "Assess ECC-to-S/4HANA transition options, functional changes, readiness, custom code and data migration, then prepare a tested cutover and handover plan.",
+      "officialSources": [
+        {
+          "title": "SAP learning and certification reference",
+          "url": "https://learning.sap.com/courses/key-functional-topics-in-a-system-conversion-to-sap-s-4hana"
+        },
+        {
+          "title": "Additional SAP product and learning reference",
+          "url": "https://news.sap.com/2026/10/beyond-2030-sap-business-suite-7-sap-netweaver-customers-third-party-databases-java/"
+        }
+      ]
+    }
+  ]
+}

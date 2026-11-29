@@ -1,0 +1,552 @@
+{
+  "slug": "sap-ewm-transportation-management",
+  "name": "SAP EWM & Transportation Management",
+  "brochureProgram": "SAP EWM & Transportation Management",
+  "hero": {
+    "eyebrow": "SAP Logistics · EWM specialism · TM specialism",
+    "titlePre": "Build skills in",
+    "titleA": "SAP EWM",
+    "titleB": "& Transportation.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Connect warehouse and transport execution in SAP S/4HANA through EWM inbound, outbound and internal-process labs, followed by TM planning, charges and settlement.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "12",
+        "l": "practical modules"
+      },
+      {
+        "n": "12",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Warehouse execution · Freight planning · Settlement",
+        "m": "Connect warehouse and transport execution in SAP S/4HANA through EWM inbound, outbound and internal-process labs, followed by TM planning, charges and settlement.",
+        "hot": ""
+      },
+      {
+        "t": "12 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Distribution-centre and outbound-transport implementation",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "Edify's MM or SD course, or equivalent knowledge of deliveries and goods movements. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP EWM & Transportation Management?",
+    "lead": "Connect warehouse and transport execution in SAP S/4HANA through EWM inbound, outbound and internal-process labs, followed by TM planning, charges and settlement.",
+    "body": "Designed for engineering and logistics graduates; warehouse, dispatch and transport staff switching to SAP. EWM is the deeper warehouse track and TM develops planning-to-settlement foundations. Advanced optimisation, labour management and yard processes remain overview topics unless separately practised.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP EWM & Transportation Management Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Logistics context and document flow",
+        "d": "Warehouse execution · Freight planning · Settlement. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "Logistics basics and S/4HANA overview",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Warehouse and transport operations",
+              "delivery documents",
+              "embedded and decentralised deployment",
+              "Fiori",
+              "Practical lab: Walk an inbound and an outbound delivery through the system.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "EWM warehouse specialism",
+        "d": "Warehouse execution · Freight planning · Settlement. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "2",
+            "t": "EWM warehouse structure",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Warehouse number",
+              "storage types",
+              "sections",
+              "bins",
+              "activity areas",
+              "work centers",
+              "doors and staging areas",
+              "Practical lab: Build a warehouse layout with racks, bulk and a staging area.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "3",
+            "t": "EWM master data and integration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Warehouse product",
+              "packaging specifications",
+              "handling units",
+              "delivery integration",
+              "stock types",
+              "Practical lab: Extend products to the warehouse and create packaging specs.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "4",
+            "t": "Inbound processing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Inbound delivery",
+              "goods receipt",
+              "putaway strategies",
+              "quality inspection overview",
+              "warehouse tasks and orders",
+              "Practical lab: Receive goods and configure two putaway strategies.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "5",
+            "t": "Outbound processing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Outbound delivery orders",
+              "stock removal strategies",
+              "waves",
+              "picking",
+              "packing",
+              "goods issue",
+              "warehouse order creation rules",
+              "Practical lab: Pick, pack and ship a wave of orders.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "6",
+            "t": "Internal processes and mobile execution",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Replenishment",
+              "physical inventory",
+              "process-oriented and layout-oriented storage control",
+              "RF framework",
+              "resource management",
+              "Practical lab: Run replenishment and a cycle count using RF transactions.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "7",
+            "t": "Shipping, yard and monitoring",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Shipping and receiving",
+              "yard management",
+              "dock appointment overview",
+              "labour management overview",
+              "warehouse monitor",
+              "Practical lab: Track open work in the warehouse monitor.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "TM transportation specialism",
+        "d": "Warehouse execution · Freight planning · Settlement. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "8",
+            "t": "TM fundamentals and master data",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Transportation network",
+              "locations",
+              "lanes",
+              "zones",
+              "resources",
+              "carriers",
+              "integration with sales and purchase orders",
+              "Practical lab: Build a network of plants, customers and carriers.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "9",
+            "t": "Order management and planning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Freight units",
+              "building rules",
+              "transportation cockpit",
+              "manual planning",
+              "optimiser overview",
+              "freight orders",
+              "Practical lab: Plan freight units into freight orders in the cockpit.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "10",
+            "t": "Carrier selection, charges and settlement",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Carrier selection",
+              "tendering",
+              "freight agreements",
+              "charge calculation",
+              "freight settlement",
+              "cost distribution",
+              "Practical lab: Calculate charges and settle a freight order.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Integration and capstone",
+        "d": "Warehouse execution · Freight planning · Settlement. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "11",
+            "t": "Integration, analytics and AI",
+            "tag": "HANDS-ON",
+            "topics": [
+              "EWM and TM integration",
+              "advanced shipping and receiving overview",
+              "logistics analytics",
+              "Joule in logistics",
+              "clean core",
+              "Practical lab: Follow one delivery from freight order to goods issue.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "12",
+            "t": "Capstone, exam and interview preparation",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Capstone review",
+              "practical mock exams",
+              "CV and interview practice",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "SAP S/4HANA",
+      "Embedded EWM",
+      "Warehouse Monitor",
+      "RF Framework",
+      "Handling Units",
+      "Warehouse Tasks",
+      "Wave Management",
+      "SAP TM",
+      "Transportation Cockpit",
+      "Freight Units",
+      "Freight Orders",
+      "Charge Calculation",
+      "Freight Settlement"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "Distribution-centre and outbound-transport implementation",
+        "d": "Learners set up a distribution centre and its outbound transport for a fictional retailer, working in teams of three or four. Reconcile warehouse stock and delivery quantities, demonstrate putaway and picking, then trace freight units to freight orders and settlement. Include a stock shortage or capacity/charge exception.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Design the warehouse layout and transportation network from a written brief.",
+          "Configure putaway and picking strategies and warehouse order creation rules.",
+          "Receive 5 purchase orders and ship 10 sales orders in two waves.",
+          "Plan the shipments into freight orders, calculate charges, settle them and present the process flow."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 12 module labs, including receive goods and configure two putaway strategies.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Reconcile warehouse stock and delivery quantities, demonstrate putaway and picking, then trace freight units to freight orders and settlement. Include a stock shortage or capacity/charge exception.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP EWM & Transportation Management Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "30% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly quizzes",
+        "d": "15% of the proposed course assessment."
+      },
+      {
+        "n": "04",
+        "t": "Practical mock exam",
+        "d": "15% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "Junior EWM consultant",
+        "d": "Develop the relevant warehouse execution · freight planning · settlement skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Junior TM consultant",
+        "d": "Develop the relevant warehouse execution · freight planning · settlement skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Logistics support analyst",
+        "d": "Develop the relevant warehouse execution · freight planning · settlement skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Engineering and logistics graduates; warehouse, dispatch and transport staff switching to SAP. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "Edify's MM or SD course, or equivalent knowledge of deliveries and goods movements. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "A licensed training landscape with the selected EWM and TM capabilities and integration configured. Embedded versus decentralised and basic versus advanced scope must be identified before native labs. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 30%; Weekly quizzes: 15%; Practical mock exam: 15%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. EWM and TM are separate SAP certifications. Their current assessment formats differ; this combined course provides two labelled learning tracks and does not promise mastery or exam eligibility for both. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Learners set up a distribution centre and its outbound transport for a fictional retailer, working in teams of three or four. Design the warehouse layout and transportation network from a written brief. Configure putaway and picking strategies and warehouse order creation rules. Receive 5 purchase orders and ship 10 sales orders in two waves. Plan the shipments into freight orders, calculate charges, settle them and present the process flow."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "12",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud"
+    },
+    {
+      "title": "Additional SAP product and learning reference",
+      "url": "https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud"
+    }
+  ]
+}

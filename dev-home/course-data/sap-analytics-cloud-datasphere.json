@@ -1,0 +1,520 @@
+{
+  "slug": "sap-analytics-cloud-datasphere",
+  "name": "SAP Analytics Cloud & Datasphere",
+  "brochureProgram": "SAP Analytics Cloud & Datasphere",
+  "hero": {
+    "eyebrow": "SAP Data & Analytics · Datasphere · SAC · BDC context",
+    "titlePre": "Build skills in",
+    "titleA": "SAP Analytics Cloud",
+    "titleB": "& Datasphere.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Model governed business data in SAP Datasphere and turn it into SAP Analytics Cloud stories, planning views and explainable management insights.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "10",
+        "l": "practical modules"
+      },
+      {
+        "n": "10",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Data modelling · Stories · Planning · Governance",
+        "m": "Model governed business data in SAP Datasphere and turn it into SAP Analytics Cloud stories, planning views and explainable management insights.",
+        "hot": ""
+      },
+      {
+        "t": "10 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "An individual retail management dashboard and planning story",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "Comfort with spreadsheets. Module 1 covers SQL and data modelling basics. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP Analytics Cloud & Datasphere?",
+    "lead": "Model governed business data in SAP Datasphere and turn it into SAP Analytics Cloud stories, planning views and explainable management insights.",
+    "body": "Designed for graduates with an interest in data; MIS, Excel and Power BI or Tableau users switching to SAP. Explain Datasphere and SAC within Business Data Cloud without treating the portfolio as a single application. Verify AI features and connection support in the training tenant.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP Analytics Cloud & Datasphere Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Data fundamentals and SAP landscape",
+        "d": "Data modelling · Stories · Planning · Governance. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "Data and BI fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Tables and keys",
+              "SQL queries",
+              "facts and dimensions",
+              "star schema",
+              "measures and KPIs",
+              "Practical lab: Write SQL against a sales dataset and sketch a star schema.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "2",
+            "t": "SAP data landscape",
+            "tag": "HANDS-ON",
+            "topics": [
+              "SAP Business Data Cloud",
+              "Datasphere",
+              "SAP Analytics Cloud",
+              "BW and HANA in context",
+              "S/4HANA embedded analytics",
+              "Place Datasphere and SAC within Business Data Cloud; check actual tenant features and validate AI answers against the model.",
+              "Practical lab: Map which tool answers which business question.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Datasphere integration and modelling",
+        "d": "Data modelling · Stories · Planning · Governance. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "3",
+            "t": "Datasphere: spaces and integration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Spaces",
+              "connections",
+              "remote tables",
+              "replication and federation",
+              "data flows",
+              "task scheduling",
+              "Practical lab: Connect a source and load sales and master data.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "4",
+            "t": "Datasphere: modelling",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Graphical and SQL views",
+              "dimensions",
+              "hierarchies",
+              "analytic models",
+              "semantic layer",
+              "data access controls",
+              "Practical lab: Build an analytic model for sales with a product hierarchy.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "SAC analytics, planning and access",
+        "d": "Data modelling · Stories · Planning · Governance. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "5",
+            "t": "SAC connections and models",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Live and import connections",
+              "datasets and models",
+              "data wrangling",
+              "calculated measures",
+              "Practical lab: Connect SAC to the Datasphere model and to a flat file.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "6",
+            "t": "SAC stories",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Charts",
+              "tables",
+              "geo maps",
+              "filters and input controls",
+              "calculations",
+              "linked analysis",
+              "responsive layout",
+              "Practical lab: Build a three-page sales performance story.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "7",
+            "t": "SAC planning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Planning models",
+              "versions",
+              "data entry",
+              "allocations",
+              "data actions",
+              "forecast",
+              "Practical lab: Create a simple sales budget with a top-down allocation.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "8",
+            "t": "Security, sharing and performance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Roles and teams",
+              "folder security",
+              "publishing",
+              "scheduling",
+              "performance good practice",
+              "Practical lab: Share a story with row-level restrictions.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "AI validation and capstone",
+        "d": "Data modelling · Stories · Planning · Governance. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "9",
+            "t": "AI in analytics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Natural language queries with Joule",
+              "smart insights",
+              "predictive forecast",
+              "Place Datasphere and SAC within Business Data Cloud; check actual tenant features and validate AI answers against the model.",
+              "Practical lab: Answer five business questions by prompt and check each answer.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "10",
+            "t": "Capstone, exam and interview preparation",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Capstone review",
+              "scenario-based mock exam",
+              "portfolio and interview practice",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "SAP Datasphere",
+      "SAP Analytics Cloud",
+      "SAP Business Data Cloud context",
+      "SQL",
+      "Graphical Views",
+      "Analytic Models",
+      "Data Access Controls",
+      "Live Connections",
+      "Optimized Stories",
+      "Planning Models",
+      "Data Actions",
+      "Just Ask awareness"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "An individual retail management dashboard and planning story",
+        "d": "Each learner builds a management dashboard alone, so it can go into a personal portfolio. Reconcile source and model totals, verify grain and measures, test row-level restrictions, and explain forecast assumptions. Compare prompted answers with trusted calculations and report discrepancies.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Receive raw sales, product and customer files for a fictional retailer.",
+          "Load and model the data in Datasphere as an analytic model.",
+          "Build an SAC story with KPIs, trends, a regional view and filters.",
+          "Add a simple budget and variance page, then present three findings to a mock management team."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 10 module labs, including build an analytic model for sales with a product hierarchy.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Reconcile source and model totals, verify grain and measures, test row-level restrictions, and explain forecast assumptions. Compare prompted answers with trusted calculations and report discrepancies.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP Analytics Cloud & Datasphere Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "30% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly quizzes",
+        "d": "15% of the proposed course assessment."
+      },
+      {
+        "n": "04",
+        "t": "Scenario-based mock exam",
+        "d": "15% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "SAP analytics consultant",
+        "d": "Develop the relevant data modelling · stories · planning · governance skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "SAC report developer",
+        "d": "Develop the relevant data modelling · stories · planning · governance skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Junior data modeller",
+        "d": "Develop the relevant data modelling · stories · planning · governance skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Graduates with an interest in data; MIS, Excel and Power BI or Tableau users switching to SAP. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "Comfort with spreadsheets. Module 1 covers SQL and data modelling basics. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "SAP Datasphere and SAP Analytics Cloud tenants with connections, modelling, reporting and any required planning entitlements. Basic trials may restrict configuration; do not assume all Business Data Cloud services are included. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 30%; Weekly quizzes: 15%; Scenario-based mock exam: 15%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. SAC Data Analyst and SAP Business Data Cloud are distinct certifications. The course develops SAC delivery skills and BDC/Datasphere foundations; it does not claim coverage of the entire BDC portfolio. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Each learner builds a management dashboard alone, so it can go into a personal portfolio. Receive raw sales, product and customer files for a fictional retailer. Load and model the data in Datasphere as an analytic model. Build an SAC story with KPIs, trends, a regional view and filters. Add a simple budget and variance page, then present three findings to a mock management team."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "10",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1"
+    },
+    {
+      "title": "Additional SAP product and learning reference",
+      "url": "https://learning.sap.com/courses/introducing-sap-business-data-cloud"
+    }
+  ]
+}

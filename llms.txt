@@ -8,7 +8,7 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 
 - [Home](https://www.edifynuva.com/): Institute overview, programs, projects and learner support.
 - [About](https://www.edifynuva.com/about): Organization, learning model and institute background.
-- [Programs](https://www.edifynuva.com/programs): Compare all 46 active programs across ServiceNow, Salesforce, Workday, AI and data, and the application stack.
+- [Programs](https://www.edifynuva.com/programs): Compare all 56 active programs across ServiceNow, Salesforce, Workday, SAP, AI and data, and the application stack.
 - [Learning Experience](https://www.edifynuva.com/learning-experience): Guided view of project-led learning, mentor review, practical evidence and learner support.
 - [For Organizations](https://www.edifynuva.com/for-organizations): Corporate training, talent and AI capability partnership pathways.
 - [ServiceNow Strategic Portfolio Management](https://www.edifynuva.com/programs/servicenow-spm-course): Strategy, demand, portfolio, project, resource, financial, agile, analytics and governed AI-assisted implementation capability.
@@ -89,6 +89,19 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 - [Workday Payroll](https://www.edifynuva.com/programs/workday-payroll-course)
 - [Workday Time Tracking & Absence](https://www.edifynuva.com/programs/workday-time-absence-course)
 - [Workday AI Masters](https://www.edifynuva.com/programs/workday-ai-masters-course)
+
+### SAP (10)
+
+- [SAP S/4HANA Finance (FICO)](https://www.edifynuva.com/programs/sap-s4hana-finance-course)
+- [SAP S/4HANA Sourcing & Procurement (MM)](https://www.edifynuva.com/programs/sap-s4hana-sourcing-procurement-course)
+- [SAP S/4HANA Sales (SD)](https://www.edifynuva.com/programs/sap-s4hana-sales-course)
+- [SAP ABAP Cloud & BTP Development](https://www.edifynuva.com/programs/sap-abap-cloud-btp-course)
+- [SAP SuccessFactors Employee Central](https://www.edifynuva.com/programs/sap-successfactors-employee-central-course)
+- [SAP EWM & Transportation Management](https://www.edifynuva.com/programs/sap-ewm-transportation-management-course)
+- [SAP Analytics Cloud & Datasphere](https://www.edifynuva.com/programs/sap-analytics-cloud-datasphere-course)
+- [SAP Ariba & Integrated Business Planning](https://www.edifynuva.com/programs/sap-ariba-ibp-course)
+- [SAP Business AI — Joule, AI Core & Agents](https://www.edifynuva.com/programs/sap-business-ai-joule-course)
+- [SAP ECC to S/4HANA Migration Essentials](https://www.edifynuva.com/programs/sap-ecc-s4hana-migration-course)
 
 ## Citation guidance
 

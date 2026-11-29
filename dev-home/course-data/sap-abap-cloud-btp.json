@@ -1,0 +1,549 @@
+{
+  "slug": "sap-abap-cloud-btp",
+  "name": "SAP ABAP Cloud & BTP Development",
+  "brochureProgram": "SAP ABAP Cloud & BTP Development",
+  "hero": {
+    "eyebrow": "SAP Development · ABAP Cloud · RAP · Clean core",
+    "titlePre": "Build skills in",
+    "titleA": "SAP ABAP Cloud",
+    "titleB": "& BTP Development.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Build tested ABAP Cloud applications with CDS, RAP, OData V4 and Fiori elements, using released APIs and clean-core extension patterns on SAP BTP.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "12",
+        "l": "practical modules"
+      },
+      {
+        "n": "12",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "ABAP · CDS · RAP · Fiori elements · BTP",
+        "m": "Build tested ABAP Cloud applications with CDS, RAP, OData V4 and Fiori elements, using released APIs and clean-core extension patterns on SAP BTP.",
+        "hot": ""
+      },
+      {
+        "t": "12 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "An individual RAP business application",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "Basic computer skills. Module 1 covers programming and SQL fundamentals. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP ABAP Cloud & BTP Development?",
+    "lead": "Build tested ABAP Cloud applications with CDS, RAP, OData V4 and Fiori elements, using released APIs and clean-core extension patterns on SAP BTP.",
+    "body": "Designed for computer science and engineering graduates; developers from Java, .NET or classic ABAP switching to modern SAP development. Prioritise ABAP Cloud, CDS, RAP and automated testing. BTP administration, CAP and Integration Suite are context topics; this is not three additional full developer certifications.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP ABAP Cloud & BTP Development Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Programming and ABAP foundations",
+        "d": "ABAP · CDS · RAP · Fiori elements · BTP. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "Programming fundamentals",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Variables",
+              "conditions",
+              "loops",
+              "functions",
+              "relational databases",
+              "basic SQL",
+              "Practical lab: Solve 20 logic and SQL exercises.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "2",
+            "t": "SAP landscape and tools",
+            "tag": "HANDS-ON",
+            "topics": [
+              "S/4HANA and BTP overview",
+              "ABAP environment",
+              "ABAP Development Tools",
+              "packages",
+              "transports",
+              "abapGit",
+              "Practical lab: Set up Eclipse, connect to the system, create a first class.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "3",
+            "t": "Core ABAP",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Data types",
+              "structures",
+              "internal tables",
+              "modern expressions",
+              "string handling",
+              "loops",
+              "debugging",
+              "Practical lab: Build a console app that processes flight booking data.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Data modelling and object-oriented design",
+        "d": "ABAP · CDS · RAP · Fiori elements · BTP. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "4",
+            "t": "Dictionary and ABAP SQL",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Database tables",
+              "data elements",
+              "SELECT",
+              "joins",
+              "aggregates",
+              "modifying data",
+              "code pushdown",
+              "Practical lab: Create tables and write analytical queries.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "5",
+            "t": "Object-oriented ABAP",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Classes",
+              "interfaces",
+              "inheritance",
+              "polymorphism",
+              "exceptions",
+              "factory pattern",
+              "ABAP Unit tests",
+              "Practical lab: Refactor the console app into tested classes.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "6",
+            "t": "Core Data Services",
+            "tag": "HANDS-ON",
+            "topics": [
+              "CDS view entities",
+              "associations",
+              "parameters",
+              "annotations",
+              "access control",
+              "analytical views",
+              "Practical lab: Model a data layer with CDS and secure it.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "RAP applications and clean-core extensions",
+        "d": "ABAP · CDS · RAP · Fiori elements · BTP. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "7",
+            "t": "RESTful Application Programming Model",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Managed business objects",
+              "behaviour definitions",
+              "validations",
+              "determinations",
+              "actions",
+              "draft handling",
+              "authorisations",
+              "Use only supported released objects and APIs; capture authorisation-negative tests and ATC findings.",
+              "Practical lab: Build a managed transactional app with draft.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "8",
+            "t": "Services and Fiori elements",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Service definition and binding",
+              "OData V4",
+              "Fiori elements list report and object page",
+              "UI annotations",
+              "Practical lab: Publish the app and preview it in Fiori.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "9",
+            "t": "Clean core and extensibility",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Released APIs",
+              "key-user and developer extensibility",
+              "ABAP Test Cockpit",
+              "moving custom code to ABAP Cloud",
+              "Use only supported released objects and APIs; capture authorisation-negative tests and ATC findings.",
+              "Practical lab: Extend a standard object without modifying it.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "10",
+            "t": "BTP essentials",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Global accounts and subaccounts",
+              "Business Application Studio",
+              "CAP overview",
+              "Integration Suite overview",
+              "Practical lab: Deploy a simple app to a BTP subaccount.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "AI-assisted development and capstone",
+        "d": "ABAP · CDS · RAP · Fiori elements · BTP. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "11",
+            "t": "AI-assisted development",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Joule for developers",
+              "prompt practices",
+              "reviewing and testing generated code",
+              "Practical lab: Generate a RAP object with AI help, then review and fix it.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "12",
+            "t": "Capstone, exam and interview preparation",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Capstone review",
+              "practical mock exam",
+              "CV and interview practice",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "ABAP Development Tools",
+      "Eclipse",
+      "SAP BTP ABAP Environment",
+      "ABAP SQL",
+      "ABAP Unit",
+      "CDS View Entities",
+      "RAP",
+      "OData V4",
+      "Fiori Elements",
+      "ABAP Test Cockpit",
+      "Released APIs",
+      "Git",
+      "Joule for Developers awareness"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "An individual RAP business application",
+        "d": "Each learner builds a complete business application alone, because employers ask to see individual code. Run unit tests and authorisation-negative tests, show validation and draft behaviour, and explain the released-API boundary. Retain reviewed code and ATC findings with the app demo.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Choose a scenario such as leave requests, travel bookings or equipment loans.",
+          "Model the tables and CDS views with access control.",
+          "Build a managed RAP business object with validations, an action and draft.",
+          "Expose it as a Fiori elements app, add unit tests, publish the code to a Git repository and demo it."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 12 module labs, including create tables and write analytical queries.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Run unit tests and authorisation-negative tests, show validation and draft behaviour, and explain the released-API boundary. Retain reviewed code and ATC findings with the app demo.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP ABAP Cloud & BTP Development Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "30% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly coding quizzes",
+        "d": "15% of the proposed course assessment."
+      },
+      {
+        "n": "04",
+        "t": "Practical mock exam",
+        "d": "15% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "Junior ABAP developer",
+        "d": "Develop the relevant abap · cds · rap · fiori elements · btp skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "RAP and Fiori developer",
+        "d": "Develop the relevant abap · cds · rap · fiori elements · btp skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "BTP extension developer",
+        "d": "Develop the relevant abap · cds · rap · fiori elements · btp skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Computer science and engineering graduates; developers from Java, .NET or classic ABAP switching to modern SAP development. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "Basic computer skills. Module 1 covers programming and SQL fundamentals. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "An entitled SAP BTP ABAP environment and ADT access, plus the relevant UI and deployment services. Trial availability and teaching-use rights must be checked; a personal trial is not a guaranteed classroom tenant. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 30%; Weekly coding quizzes: 15%; Practical mock exam: 15%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. SAP currently lists Backend Developer - ABAP Cloud as a beta practical exam. Review the current page and learning journey before choosing an exam attempt; no stable exam version is promised. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Each learner builds a complete business application alone, because employers ask to see individual code. Choose a scenario such as leave requests, travel bookings or equipment loans. Model the tables and CDS views with access control. Build a managed RAP business object with validations, an action and draft. Expose it as a Fiori elements app, add unit tests, publish the code to a Git repository and demo it."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "12",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud"
+    }
+  ]
+}

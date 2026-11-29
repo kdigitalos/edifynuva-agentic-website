@@ -83,6 +83,18 @@
       ['Workday Payroll','Pay groups · calculations · settlement · audits','programs/workday-payroll-course.html','grid',''],
       ['Workday Time Tracking & Absence','Time entry · schedules · absence plans','programs/workday-time-absence-course.html','grid',''],
       ['Workday AI Masters','HCM · Finance · integrations · analytics · AI','programs/workday-ai-masters-course.html','ai','']
+    ]],
+    ['sap','SAP',[
+      ['SAP S/4HANA Finance (FICO)','G/L · AP · AR · Assets · Controlling','programs/sap-s4hana-finance-course.html','grid',''],
+      ['SAP S/4HANA Sourcing & Procurement (MM)','Purchasing · Inventory · Valuation · Invoices','programs/sap-s4hana-sourcing-procurement-course.html','grid',''],
+      ['SAP S/4HANA Sales (SD)','Sales orders · Pricing · Delivery · Billing','programs/sap-s4hana-sales-course.html','grid',''],
+      ['SAP ABAP Cloud & BTP Development','ABAP · CDS · RAP · Fiori elements · BTP','programs/sap-abap-cloud-btp-course.html','grid',''],
+      ['SAP SuccessFactors Employee Central','HR data · Permissions · Workflows · Positions','programs/sap-successfactors-employee-central-course.html','grid',''],
+      ['SAP EWM & Transportation Management','Warehouse execution · Freight planning · Settlement','programs/sap-ewm-transportation-management-course.html','grid',''],
+      ['SAP Analytics Cloud & Datasphere','Data modelling · Stories · Planning · Governance','programs/sap-analytics-cloud-datasphere-course.html','grid',''],
+      ['SAP Ariba & Integrated Business Planning','Sourcing · Buying · Demand · Supply planning','programs/sap-ariba-ibp-course.html','grid',''],
+      ['SAP Business AI — Joule, AI Core & Agents','Joule · AI Core · Retrieval · Agent evaluation','programs/sap-business-ai-joule-course.html','ai',''],
+      ['SAP ECC to S/4HANA Migration Essentials','Readiness · Functional changes · Data · Cutover','programs/sap-ecc-s4hana-migration-course.html','grid','']
     ]]
   ];
   var specializationGroups=[
@@ -412,8 +424,8 @@
       }
       this.innerHTML='<footer class="r-site-footer r-home-footer"><div class="r-wrap">'+
         '<div class="r-home-footer-grid">'+
-          '<div class="r-footer-brand"><a class="r-footer-logo" href="'+url('index.html')+'"><img src="'+url('images/logo.webp')+'" alt="" width="140" height="128" loading="lazy" decoding="async"><span>Edify Nuva</span></a><p>AI-native, mentor-led training from Hyderabad, built around practical projects and evidence learners can explain.</p><div class="r-footer-proof" aria-label="Edify Nuva highlights"><span>Established 2016</span><span>46 programs</span><span>Hyderabad · India</span></div></div>'+
-          '<nav class="r-footer-col" aria-label="Program categories"><h3>Programs</h3><a href="'+url('programs.html?category=servicenow')+'">ServiceNow</a><a href="'+url('programs.html?category=salesforce')+'">Salesforce</a><a href="'+url('programs.html?category=ai')+'">AI &amp; Data</a><a href="'+url('programs.html?category=application')+'">Application Stack</a><a href="'+url('programs.html?category=workday')+'">Workday</a><a class="r-footer-feature-link" href="'+url('programs.html')+'">Explore all 46 →</a></nav>'+
+          '<div class="r-footer-brand"><a class="r-footer-logo" href="'+url('index.html')+'"><img src="'+url('images/logo.webp')+'" alt="" width="140" height="128" loading="lazy" decoding="async"><span>Edify Nuva</span></a><p>AI-native, mentor-led training from Hyderabad, built around practical projects and evidence learners can explain.</p><div class="r-footer-proof" aria-label="Edify Nuva highlights"><span>Established 2016</span><span>56 programs</span><span>Hyderabad · India</span></div></div>'+
+          '<nav class="r-footer-col" aria-label="Program categories"><h3>Programs</h3><a href="'+url('programs.html?category=servicenow')+'">ServiceNow</a><a href="'+url('programs.html?category=salesforce')+'">Salesforce</a><a href="'+url('programs.html?category=ai')+'">AI &amp; Data</a><a href="'+url('programs.html?category=application')+'">Application Stack</a><a href="'+url('programs.html?category=workday')+'">Workday</a><a href="'+url('programs.html?category=sap')+'">SAP</a><a class="r-footer-feature-link" href="'+url('programs.html')+'">Explore all 56 →</a></nav>'+
           '<nav class="r-footer-col" aria-label="Learning links"><h3>Learn</h3><a href="'+url('learning-experience.html')+'">Learning Experience</a><a href="'+url('projects.html')+'">Project Gallery</a><a href="'+url('demos.html')+'">Free Demos</a><a href="'+url('events.html')+'">Events</a><a href="'+url('placement.html')+'">Placement Support</a></nav>'+
           '<nav class="r-footer-col" aria-label="Resource links"><h3>Resources</h3><a href="'+url('fde-hub.html')+'">FDE Hub</a><a href="'+url('blog.html')+'">Journal</a><a href="'+url('job-roles.html')+'">Job Roles</a><a href="'+url('interview-guides.html')+'">Interview Guides</a><a href="'+url('ebooks.html')+'">Ebooks</a></nav>'+
           '<nav class="r-footer-col" aria-label="Organization and company links"><h3>Organizations &amp; Company</h3><a href="'+url('for-organizations.html')+'">For Organizations</a><a href="'+url('agentic-coe.html')+'">Agentic COE</a><a href="'+url('about.html')+'">About</a><a href="'+url('alumni.html')+'">Alumni</a><a href="'+url('contact.html')+'">Contact</a></nav>'+

@@ -30,10 +30,10 @@ test('fetch accepts both IDs and full production URLs', () => {
 });
 
 test('program tools use only the active approved catalog and exclude pricing', () => {
-  const programs = listPrograms();
+  const programs = listPrograms({ limit: 100 });
   const serviceNow = listPrograms({ category: 'ServiceNow' });
   const program = getProgram('servicenow-ai-platform-admin-itsm');
-  assert.equal(programs.length, 46);
+  assert.equal(programs.length, 56);
   assert.equal(serviceNow.length, 11);
   assert.equal(program?.name, 'ServiceNow AI Platform Admin (ITSM)');
   assert.equal(JSON.stringify(programs).toLowerCase().includes('price'), false);
@@ -41,7 +41,7 @@ test('program tools use only the active approved catalog and exclude pricing', (
 
 test('site facts derive current counts from the catalog', () => {
   const facts = getSiteFacts();
-  assert.equal(facts.activeProgramCount, 46);
-  assert.equal(facts.categories.reduce((sum, category) => sum + category.activeProgramCount, 0), 46);
+  assert.equal(facts.activeProgramCount, 56);
+  assert.equal(facts.categories.reduce((sum, category) => sum + category.activeProgramCount, 0), 56);
   assert.equal(facts.establishedYear, 2016);
 });

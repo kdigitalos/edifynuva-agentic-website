@@ -13,7 +13,7 @@
   function installProgramExplorer(){
     var explorer=document.querySelector('[data-program-explorer]');
     if(!explorer)return;
-    var categories=['servicenow','salesforce','ai','application','workday'];
+    var categories=['servicenow','salesforce','ai','application','workday','sap'];
     var sections=categories.map(function(key){return document.querySelector('.r-section-head#'+key)?.closest('section');}).filter(Boolean);
     var records=[];
     sections.forEach(function(section){
@@ -81,7 +81,7 @@
     openButton.addEventListener('click',function(){
       if(selected.length<2)return;
       track('program_compare_open',{selection_count:selected.length,program_ids:selected.map(function(record){return record.link;}).join('|')});
-      var labels={servicenow:'ServiceNow',salesforce:'Salesforce',ai:'AI & Data',application:'Application Stack',workday:'Workday'};
+      var labels={servicenow:'ServiceNow',salesforce:'Salesforce',ai:'AI & Data',application:'Application Stack',workday:'Workday',sap:'SAP'};
       dialogBody.innerHTML='<table class="r-comparison-table"><thead><tr><th scope="col">Compare</th>'+selected.map(function(record){return '<th scope="col">'+record.title+'</th>';}).join('')+'</tr></thead><tbody>'+
         '<tr><th scope="row">Category</th>'+selected.map(function(record){return '<td>'+labels[record.category]+'</td>';}).join('')+'</tr>'+
         '<tr><th scope="row">Primary focus</th>'+selected.map(function(record){return '<td>'+record.focus+'</td>';}).join('')+'</tr>'+

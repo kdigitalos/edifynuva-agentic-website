@@ -1,0 +1,532 @@
+{
+  "slug": "sap-ariba-ibp",
+  "name": "SAP Ariba & Integrated Business Planning",
+  "brochureProgram": "SAP Ariba & Integrated Business Planning",
+  "hero": {
+    "eyebrow": "SAP Supply Chain · Ariba track · IBP track",
+    "titlePre": "Build skills in",
+    "titleA": "SAP Ariba",
+    "titleB": "& Business Planning.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Study two connected supply-chain specialisms: Ariba sourcing and buying, followed by IBP demand, supply and scenario planning with a shared manufacturing case.",
+    "primaryCta": "Talk to an advisor →",
+    "secondaryCta": "Request programme details",
+    "proof": [
+      {
+        "n": "11",
+        "l": "practical modules"
+      },
+      {
+        "n": "11",
+        "l": "module labs"
+      },
+      {
+        "n": "1",
+        "l": "business capstone"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Sourcing · Buying · Demand · Supply planning",
+        "m": "Study two connected supply-chain specialisms: Ariba sourcing and buying, followed by IBP demand, supply and scenario planning with a shared manufacturing case.",
+        "hot": ""
+      },
+      {
+        "t": "11 modules with practical labs",
+        "m": "A concrete exercise and review evidence for every module.",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "A connected planning-and-procurement manufacturing case",
+        "m": "Synthetic business case, documented implementation and individual explanation.",
+        "hot": ""
+      },
+      {
+        "t": "Prerequisites and system readiness",
+        "m": "Edify's MM course is recommended. Module 1 covers the business basics. Confirm the native practice environment before enrolment.",
+        "hot": ""
+      },
+      {
+        "t": "Evidence-led assessment",
+        "m": "Module labs, capstone and practical review; SAP exams are separate.",
+        "hot": ""
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What will you learn in SAP Ariba & Integrated Business Planning?",
+    "lead": "Study two connected supply-chain specialisms: Ariba sourcing and buying, followed by IBP demand, supply and scenario planning with a shared manufacturing case.",
+    "body": "Designed for supply chain and MBA graduates; procurement, sourcing and demand planning staff switching to SAP. Maintain distinct Ariba and IBP tracks with a joined business case. This introductory combined scope is not a substitute for deep specialist implementation experience in either product.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Learn the business process, practise the implementation and defend your results.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "UNDERSTAND",
+        "items": [
+          "Check prerequisite knowledge and the training landscape",
+          "Map the business process and ownership",
+          "Prepare synthetic data and acceptance criteria"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "CONFIGURE AND PRACTISE",
+        "items": [
+          "Complete the specialist modules and their labs",
+          "Trace configuration to observed results",
+          "Test exceptions, access and data quality"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DEMONSTRATE AND HAND OVER",
+        "items": [
+          "Present the capstone and explain individual work",
+          "Retain configuration, code or analysis evidence",
+          "Complete practical review and an operational handover"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "SAP Ariba & Integrated Business Planning Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Procurement and planning readiness",
+        "d": "Sourcing · Buying · Demand · Supply planning. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "1",
+            "t": "Procurement and planning basics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Source to pay",
+              "category management",
+              "demand and supply planning",
+              "sales and operations planning",
+              "forecasting concepts",
+              "Practical lab: Forecast demand for five products in a spreadsheet.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Ariba procurement specialism",
+        "d": "Sourcing · Buying · Demand · Supply planning. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "2",
+            "t": "Ariba overview and Business Network",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Ariba solution map",
+              "SAP Business Network",
+              "buyer and supplier views",
+              "realms and administration",
+              "Practical lab: Tour a realm as buyer and as supplier.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "3",
+            "t": "Sourcing and contracts",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Sourcing projects",
+              "RFI",
+              "RFP and auctions",
+              "templates",
+              "contract workspaces",
+              "clause library",
+              "Practical lab: Run an RFP with three suppliers and award it.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "4",
+            "t": "Buying and invoicing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Guided buying",
+              "catalogs",
+              "requisitions",
+              "approval rules",
+              "purchase orders",
+              "receiving",
+              "invoice reconciliation",
+              "Practical lab: Raise a catalog requisition and reconcile its invoice.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "5",
+            "t": "Suppliers and integration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Supplier lifecycle and performance",
+              "supplier risk overview",
+              "integration with S/4HANA and master data",
+              "Practical lab: Onboard and qualify a new supplier.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "IBP planning specialism",
+        "d": "Sourcing · Buying · Demand · Supply planning. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "6",
+            "t": "IBP overview and user interface",
+            "tag": "HANDS-ON",
+            "topics": [
+              "IBP applications",
+              "architecture",
+              "Fiori launchpad",
+              "Excel add-in",
+              "planning views",
+              "alerts",
+              "Practical lab: Create planning views and favourites in Excel.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "7",
+            "t": "IBP configuration",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Master data types",
+              "time profiles",
+              "planning areas",
+              "planning levels",
+              "key figures",
+              "versions and scenarios",
+              "data integration",
+              "Practical lab: Build a small planning area and load data.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "8",
+            "t": "Demand planning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Statistical forecast models",
+              "forecast error measures",
+              "demand sensing overview",
+              "consensus demand",
+              "Practical lab: Run and compare three forecast models.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "9",
+            "t": "Sales and operations and supply planning",
+            "tag": "HANDS-ON",
+            "topics": [
+              "S&OP process",
+              "time-series supply heuristic",
+              "capacity checks",
+              "lot sizing",
+              "scenario comparison",
+              "Practical lab: Run the supply heuristic and resolve a capacity overload.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          },
+          {
+            "n": "10",
+            "t": "Inventory and control tower",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Inventory optimisation concepts",
+              "safety stock",
+              "supply chain control tower",
+              "AI-assisted planning",
+              "Practical lab: Calculate safety stock and review alerts.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Connected business capstone",
+        "d": "Sourcing · Buying · Demand · Supply planning. Complete the listed labs and keep a reviewable record of the result.",
+        "modules": [
+          {
+            "n": "11",
+            "t": "Capstone, exam and interview preparation",
+            "tag": "CAPSTONE",
+            "topics": [
+              "Capstone review",
+              "practical mock exams",
+              "CV and interview practice",
+              "Practical lab: Present the capstone.",
+              "Evidence: Preserve the scenario inputs, configuration or implementation, expected and observed results, and an individual explanation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "Tools and platform concepts",
+    "h2a": "The SAP tools for",
+    "h2b": "your specialism.",
+    "items": [
+      "SAP Ariba",
+      "SAP Business Network",
+      "Guided Buying",
+      "Sourcing Projects",
+      "Contract Workspaces",
+      "Invoice Reconciliation",
+      "SAP IBP",
+      "Excel Add-In",
+      "Planning Areas",
+      "Key Figures",
+      "Forecast Models",
+      "Supply Heuristics",
+      "S&OP"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects and assessment",
+    "h2a": "Work through the process.",
+    "h2b": "Show what you built.",
+    "items": [
+      {
+        "tag": "Business capstone",
+        "t": "A connected planning-and-procurement manufacturing case",
+        "d": "Learners plan and buy for a fictional electronics manufacturer in one connected scenario, working in teams of three or four. Keep planning time buckets, units, versions and key figures explicit. Compare forecasts and capacity scenarios, then trace a sourcing award through purchasing and invoice reconciliation; record an exception in each track.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Forecast demand for 10 products in IBP and agree a consensus plan.",
+          "Run supply planning and identify the components to buy.",
+          "Source one component through an Ariba RFP and create the contract.",
+          "Raise the requisition, receive, reconcile the invoice and present the plan against actuals."
+        ]
+      },
+      {
+        "tag": "Module labs",
+        "t": "Configuration, code and process evidence",
+        "d": "Complete all 11 module labs, including raise a catalog requisition and reconcile its invoice.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Scenario and data assumptions",
+          "Expected versus observed results",
+          "Trainer review and individual explanation"
+        ]
+      },
+      {
+        "tag": "Practical review",
+        "t": "Exception tests and handover",
+        "d": "Keep planning time buckets, units, versions and key figures explicit. Compare forecasts and capacity scenarios, then trace a sourcing award through purchasing and invoice reconciliation; record an exception in each track.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Permissions and failure cases",
+          "Reconciliation or evaluation pack",
+          "Demonstration and handover notes"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "The Edify team",
+    "h2": "Meet the Edify team",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Part of the Edify Nuva leadership team. SAP course teaching assignments and trainer biographies will be confirmed for the cohort.",
+        "focus": [
+          "Learning design",
+          "Practical evidence",
+          "Team guidance"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Meet the team behind",
+    "h2b": "Edify Nuva.",
+    "journey": [
+      "Understand the process.",
+      "Practise in the system.",
+      "Explain the evidence."
+    ],
+    "steps": [
+      "Understand",
+      "Configure",
+      "Test",
+      "Review",
+      "Hand over"
+    ]
+  },
+  "placement": {
+    "kicker": "Career preparation",
+    "h2a": "Turn SAP learning into",
+    "h2b": "workplace evidence.",
+    "sub": "Prepare project explanations, configuration workbooks and a reviewed professional profile. Career-service details are confirmed with the advisor.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Course assessment",
+    "h2a": "Earn your progress through",
+    "h2b": "practical",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Course assessment",
+      "title": "SAP Ariba & Integrated Business Planning Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Illustrative record of reviewed module labs, a synthetic business capstone and an individual practical explanation. This specimen is not an issued certificate or an official SAP certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Assessment panel",
+      "code": "SPECIMEN · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Module labs signed off by the trainer",
+        "d": "40% of the proposed course assessment."
+      },
+      {
+        "n": "02",
+        "t": "Capstone project",
+        "d": "30% of the proposed course assessment."
+      },
+      {
+        "n": "03",
+        "t": "Weekly quizzes",
+        "d": "15% of the proposed course assessment."
+      },
+      {
+        "n": "04",
+        "t": "Practical mock exam",
+        "d": "15% of the proposed course assessment."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Apply these skills in",
+    "h2b": "SAP project teams.",
+    "items": [
+      {
+        "t": "Junior Ariba consultant",
+        "d": "Develop the relevant sourcing · buying · demand · supply planning skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "IBP planning analyst",
+        "d": "Develop the relevant sourcing · buying · demand · supply planning skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      },
+      {
+        "t": "Procurement or planning key user",
+        "d": "Develop the relevant sourcing · buying · demand · supply planning skills, supported by the course labs and capstone. Entry requirements vary by employer."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear process model, configuration or code evidence, valid data, exception tests and a practical explanation of your contribution. Course completion does not guarantee a role or independent implementation readiness."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Entry skills, system access, assessment and SAP certification.",
+    "items": [
+      {
+        "q": "Who is this programme for?",
+        "a": "Supply chain and MBA graduates; procurement, sourcing and demand planning staff switching to SAP. The advisor will help assess your current knowledge and intended role."
+      },
+      {
+        "q": "What should I know before starting?",
+        "a": "Edify's MM course is recommended. Module 1 covers the business basics. Complete a readiness discussion covering business-process vocabulary, basic computer skills and the exercises you need before the specialist modules."
+      },
+      {
+        "q": "Which SAP system or licences will I need?",
+        "a": "Both an SAP Ariba test realm and an SAP IBP practice landscape, with the appropriate roles and integration arrangements. Access to one product does not provide the other; verify the IBP Excel add-in and supported desktop setup. The exact system, access period, permissions and included services must be confirmed before enrolment."
+      },
+      {
+        "q": "What happens if a feature is not available in the training system?",
+        "a": "Use the confirmed native system for assessed execution. A trainer demonstration, sample export or local simulation is labelled as such and is not presented as your own SAP tenant implementation."
+      },
+      {
+        "q": "How is my work assessed?",
+        "a": "Module labs signed off by the trainer: 40%; Capstone project: 30%; Weekly quizzes: 15%; Practical mock exam: 15%. Retain your own evidence and explain your individual contribution to team work."
+      },
+      {
+        "q": "Does this course award an official SAP certification?",
+        "a": "Edify course assessment and official SAP certification are separate. Ariba Procurement and SAP IBP have separate learning journeys and assessments. The course prepares foundations in each; no third-party Ariba exam code, fixed pass mark or dual-certification guarantee is advertised. Exam fees, attempts, subscriptions and eligibility are confirmed directly with SAP."
+      },
+      {
+        "q": "What will I deliver in the capstone?",
+        "a": "Learners plan and buy for a fictional electronics manufacturer in one connected scenario, working in teams of three or four. Forecast demand for 10 products in IBP and agree a consensus plan. Run supply planning and identify the components to buy. Source one component through an Ariba RFP and create the contract. Raise the requisition, receive, reconcile the invoice and present the plan against actuals."
+      },
+      {
+        "q": "How does this relate to the SAP FDE programme?",
+        "a": "This is a platform specialism. The separate SAP FDE pathway combines customer discovery, integrations, extensions, agents, evaluation and handover. A specialist course can supply domain depth; it is not the same qualification."
+      },
+      {
+        "q": "Are faculty, schedules and training access confirmed?",
+        "a": "Ask the advisor for the named trainer, current course outline, delivery format, practice-system scope and schedule for your cohort. The programme page does not promise a particular trainer, licence, exam attempt or job outcome."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Build process knowledge.",
+    "h2b": "Practise the delivery.",
+    "stats": [
+      {
+        "n": "11",
+        "d": "Modules with a practical lab in each."
+      },
+      {
+        "n": "1",
+        "d": "Business capstone with an individual explanation."
+      },
+      {
+        "n": "3",
+        "d": "Role directions to discuss with your advisor."
+      }
+    ],
+    "sources": "Curriculum reviewed 29 November 2026 against the supplied Edify syllabus and current SAP references. Native system access and release-specific features must be confirmed."
+  },
+  "platform": "SAP",
+  "officialSources": [
+    {
+      "title": "SAP learning and certification reference",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement"
+    },
+    {
+      "title": "Additional SAP product and learning reference",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-integrated-business-planning"
+    }
+  ]
+}

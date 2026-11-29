@@ -230,7 +230,7 @@ if (/<x-dc>/i.test(home)) {
   } catch { failures.push('index.html: featured program data is invalid'); }
 } else if ((home.match(/class="enroll-item[^"\n]*"[^>]*data-platform=/g) || []).length !== 5) failures.push('index.html: expected five enriched featured-program rows');
 const guidedJourneys = fs.readFileSync(path.join(root, 'js', 'guided-journeys.js'), 'utf8');
-if (!/categories=\['servicenow','salesforce','ai','application','workday'\]/.test(guidedJourneys)) failures.push('guided-journeys.js: Programs explorer must include all five active families');
+if (!/categories=\['servicenow','salesforce','ai','application','workday','sap'\]/.test(guidedJourneys)) failures.push('guided-journeys.js: Programs explorer must include all six active families');
 if (!/workday:'Workday'/.test(guidedJourneys)) failures.push('guided-journeys.js: restored Workday comparison label is missing');
 if (/business:'Business Stack'/.test(guidedJourneys)) failures.push('guided-journeys.js: retired Business Stack comparison label must be removed');
 for (const file of pages) {

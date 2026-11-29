@@ -460,7 +460,7 @@ a:hover{color:#C7197A}
     <aside class="de-home-featured" style="min-width:0;max-width:520px;width:100%;justify-self:end;background:#fff;border:1px solid #E7E1DA;border-radius:22px;padding:16px;box-shadow:0 30px 60px -40px rgba(42,16,84,.35)">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:2px 4px 10px">
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B5E74">Featured programs</div>
-        <a href="programs.html" style="font-size:14px;font-weight:600">Explore all 46 →</a>
+        <a href="programs.html" style="font-size:14px;font-weight:600">Explore all 56 →</a>
       </div>
       <div style="display:grid;gap:6px">
         <sc-for list="{{ featured }}" as="p" hint-placeholder-count="5">
@@ -811,6 +811,7 @@ class Component extends DCLogic {
     const marquee = React.createElement('div', { style: { display: 'grid', gap: 12 } }, track(rowA, 'en-marquee', 55), track(rowB, 'en-marquee-r', 60));
     const L = (name, href) => ({ name, href: '/programs/' + href + '.html' });
     const families = [
+      { name: 'SAP', count: '10', color: '#1672B8', items: [L('SAP S/4HANA Finance (FICO)','sap-s4hana-finance-course'), L('SAP S/4HANA Sourcing & Procurement (MM)','sap-s4hana-sourcing-procurement-course'), L('SAP S/4HANA Sales (SD)','sap-s4hana-sales-course'), L('SAP ABAP Cloud & BTP Development','sap-abap-cloud-btp-course'), L('SAP SuccessFactors Employee Central','sap-successfactors-employee-central-course')] },
       { name: 'Workday', count: '10', color: '#C69A3A', items: [L('Workday Techno-Functional HCM','workday-hcm-course'), L('Workday Finance','workday-finance-course'), L('Workday Integrations','workday-integrations-course'), L('Workday Analytics','workday-analytics-course'), L('Workday Adaptive Planning','workday-adaptive-planning-course')] },
       { name: 'AI & Data', count: '8', color: '#6B1FB8', items: [L('AI Engineer · GenAI & Agentic','ai-agentic-engineer-course'), L('AI & Data Science','datascience-ai-course'), L('Data Engineering & AI','ai-data-engineering-course'), L('AI Product Manager','ai-product-manager-course'), L('AI Product Owner','ai-product-owner-course')] },
       { name: 'Applications', count: '7', color: '#C69A3A', items: [L('Python & AI Agents','python-ai-agents-course'), L('FullStack & AI Agents','fullstack-ai-agents-course'), L('Multi Cloud DevOps & AI','multicloud-devops-ai-agents-course'), L('Cyber Security & AI Agents','ai-cybersecurity-course'), L('Modern Business Analyst with GenAI','business-analyst-course')] },

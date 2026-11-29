@@ -4,9 +4,9 @@
 
 - **Catalog status:** approved
 - **Effective date:** 2026-11-29
-- **Approved catalog count:** 46 programs
+- **Approved catalog count:** 56 programs
 - **Website migration:** complete
-- **Current published website headline:** 46 programs in Dev
+- **Current published website headline:** 56 programs in Dev
 
 ## Approved totals
 
@@ -17,7 +17,8 @@
 | AI & Data | 8 |
 | Application Stack | 7 |
 | Workday | 10 |
-| **Complete catalog** | **46** |
+| SAP | 10 |
+| **Complete catalog** | **56** |
 
 ## Public pricing policy
 
@@ -99,6 +100,21 @@
 | 45 | Workday Time Tracking & Absence | [/programs/workday-time-absence-course](https://www.edifynuva.com/programs/workday-time-absence-course) | published |
 | 46 | Workday AI Masters | [/programs/workday-ai-masters-course](https://www.edifynuva.com/programs/workday-ai-masters-course) | published |
 
+### SAP (10)
+
+| No. | Program | Canonical route | Page action |
+| ---: | --- | --- | --- |
+| 47 | SAP S/4HANA Finance (FICO) | [/programs/sap-s4hana-finance-course](https://www.edifynuva.com/programs/sap-s4hana-finance-course) | published |
+| 48 | SAP S/4HANA Sourcing & Procurement (MM) | [/programs/sap-s4hana-sourcing-procurement-course](https://www.edifynuva.com/programs/sap-s4hana-sourcing-procurement-course) | published |
+| 49 | SAP S/4HANA Sales (SD) | [/programs/sap-s4hana-sales-course](https://www.edifynuva.com/programs/sap-s4hana-sales-course) | published |
+| 50 | SAP ABAP Cloud & BTP Development | [/programs/sap-abap-cloud-btp-course](https://www.edifynuva.com/programs/sap-abap-cloud-btp-course) | published |
+| 51 | SAP SuccessFactors Employee Central | [/programs/sap-successfactors-employee-central-course](https://www.edifynuva.com/programs/sap-successfactors-employee-central-course) | published |
+| 52 | SAP EWM & Transportation Management | [/programs/sap-ewm-transportation-management-course](https://www.edifynuva.com/programs/sap-ewm-transportation-management-course) | published |
+| 53 | SAP Analytics Cloud & Datasphere | [/programs/sap-analytics-cloud-datasphere-course](https://www.edifynuva.com/programs/sap-analytics-cloud-datasphere-course) | published |
+| 54 | SAP Ariba & Integrated Business Planning | [/programs/sap-ariba-ibp-course](https://www.edifynuva.com/programs/sap-ariba-ibp-course) | published |
+| 55 | SAP Business AI — Joule, AI Core & Agents | [/programs/sap-business-ai-joule-course](https://www.edifynuva.com/programs/sap-business-ai-joule-course) | published |
+| 56 | SAP ECC to S/4HANA Migration Essentials | [/programs/sap-ecc-s4hana-migration-course](https://www.edifynuva.com/programs/sap-ecc-s4hana-migration-course) | published |
+
 ## Website implementation impact
 
 - **Existing pages requiring catalog and naming alignment:** 24
@@ -107,8 +123,8 @@
 
 ## Publication rules
 
-1. The approved catalog contains **46 programs**.
-2. Dev must use 46 consistently across the homepage, Programs directory, navigation, footer, SEO, structured data, sitemap, CMS and AI-discovery files.
+1. The approved catalog contains **56 programs**.
+2. Dev must use 56 consistently across the homepage, Programs directory, navigation, footer, SEO, structured data, sitemap, CMS and AI-discovery files.
 3. Production must remain unchanged until the complete Dev catalog is reviewed and approved for promotion.
 4. Withdrawn offerings must remain excluded from public discovery and enquiry flows.
 5. Program fees are internal-only and must not appear in any public website asset, metadata or generated document.
