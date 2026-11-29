@@ -201,13 +201,12 @@
     return ['localhost','127.0.0.1','[::1]','edifynuva-admissions-website-dev.vercel.app','edifynuva-admissions-website-dev-kd-igital-os.vercel.app'].indexOf(location.hostname)>-1;
   }
   function fdeMenu(){
-    function links(items,preview){return items.map(function(item){
+    function links(items){return items.map(function(item){
       var current=routeKey(item[2])===currentFdeRoute;
-      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+'><span class="r-fde-program-title">'+item[0]+(preview?'<em>Dev preview</em>':'')+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
+      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+'><span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
     }).join('');}
-    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Choose a delivery pathway, or explore a new programme curriculum.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a></div>'+
-      '<section class="r-fde-group"><h3>Core pathways</h3><div class="r-fde-programs">'+links(fdePrograms,false)+'</div></section>'+
-      (showFdePreviews()?'<section class="r-fde-group r-fde-preview-group"><h3>New programme previews</h3><p>Curriculum designs for Dev review.</p><div class="r-fde-programs">'+links(fdePreviews,true)+'</div></section>':'');
+    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Choose your platform and build practical AI delivery skills.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a></div>'+
+      '<section class="r-fde-group"><h3>FDE Programs</h3><div class="r-fde-programs">'+links(fdePrograms.concat(showFdePreviews()?fdePreviews:[]))+'</div></section>';
   }
   function openAdvisor(){
     if(!body.dataset.intakeThankyou)body.dataset.intakeThankyou=url('thankyou.html');

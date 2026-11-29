@@ -9,10 +9,10 @@ function header({url='https://edifynuva-admissions-website-dev.vercel.app/',mark
  dom.window.matchMedia=()=>({matches:mobile});dom.window.addEventListener('error',e=>{errors.push(e.error);e.preventDefault();});dom.window.eval(source);assert.deepEqual(errors,[]);
  return dom;
 }
-test('Dev FDE navigation links all published pathways and distinctly labelled registered previews',()=>{
+test('Dev FDE navigation presents all seven pathways equally',()=>{
  const dom=header(),d=dom.window.document,menu=d.querySelector('.r-fde-menu');
  const names=[...d.querySelectorAll('.r-links>.r-nav-area>button')].map(x=>x.textContent.trim());assert.ok(names[0].startsWith('FDE Programs'));assert.ok(names[1].startsWith('Programs'));
- assert.equal(menu.querySelectorAll('.r-fde-programs a').length,7);assert.equal(menu.querySelectorAll('em').length,4);
+ assert.equal(menu.querySelectorAll('.r-fde-programs a').length,7);assert.equal(menu.querySelectorAll('em').length,0);assert.equal(menu.querySelectorAll('.r-fde-group').length,1);assert.doesNotMatch(menu.textContent,/New programme|Dev preview|Core pathways|Dev review/);
  for(const {slug} of registry)assert.ok(menu.querySelector(`a[href="previews/${slug}"]`));
  for(const a of menu.querySelectorAll('.r-fde-programs a[href^="programs/"]'))assert.ok(existsSync(new URL('../'+a.getAttribute('href'),import.meta.url)));
  assert.ok(menu.querySelector('a[href="fde-hub.html"]'));assert.equal(d.querySelectorAll('.r-links>a.r-nav-fde').length,0);dom.window.close();
@@ -21,7 +21,7 @@ test('Production and unknown deployment hosts do not advertise Dev previews',()=
  for(const options of [{url:'https://www.edifynuva.com/'},{url:'https://edifynuva-admissions-website-unknown.vercel.app/'},{marker:'data-fde-previews="false"'}]){
   const dom=header(options),menu=dom.window.document.querySelector('.r-fde-menu');assert.equal(menu.querySelectorAll('.r-fde-programs a').length,3);assert.equal(menu.querySelectorAll('a[href^="previews/"]').length,0);assert.doesNotMatch(menu.textContent,/Workday|Snowflake|Databricks|Dev preview/);dom.window.close();
  }
- const dom=header({url:'https://reviewed-dev-release.vercel.app/',marker:'data-fde-previews="true"'});assert.equal(dom.window.document.querySelectorAll('.r-fde-menu em').length,4);dom.window.close();
+ const dom=header({url:'https://reviewed-dev-release.vercel.app/',marker:'data-fde-previews="true"'});assert.equal(dom.window.document.querySelectorAll('.r-fde-programs a').length,7);dom.window.close();
  assert.match(readFileSync(new URL('../scripts/lib/build-reviewed-site.mjs',import.meta.url),'utf8'),/d\.body\.dataset\.fdePreviews=String\(!production\)/);
 });
 test('FDE routes highlight the dedicated menu and exactly the current programme',()=>{
