@@ -1,0 +1,889 @@
+{
+  "slug": "sap-fde",
+  "platform": "SAP",
+  "prefix": "SAP",
+  "name": "SAP Forward Deployed AI Engineer",
+  "version": "0.1",
+  "status": "dev-curriculum-preview",
+  "researchedAt": "2026-11-29",
+  "guidedHours": 288,
+  "practiceHours": 144,
+  "proposedWeeks": 24,
+  "bridgeHours": 60,
+  "modules": [
+    {
+      "id": "SAP01",
+      "title": "FDE mission, discovery and build-versus-buy",
+      "phase": "Customer mission and SAP foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Turn a broad request for autonomous CRM into a small, measurable SAP delivery mission.",
+      "business": [
+        "Interview the sales, finance and operations personas about one observed delay.",
+        "Compare a standard SAP capability, process fix, integration and custom agent before choosing a build.",
+        "Define the baseline, benefit owner and limits of the initial delivery."
+      ],
+      "engineering": [
+        "Map systems of record, interfaces, identities and tool effects.",
+        "Create an evidence repository and synthetic-data manifest.",
+        "Write a first-slice acceptance contract with a reversible training outcome."
+      ],
+      "lab": "A fictional Edify corporate-training order is stuck between sales acceptance and finance review. Separate the reporting problem from the requested action and propose a two-week discovery slice.",
+      "evidence": "Customer brief, problem tree, system map and build/buy decision.",
+      "acceptance": "The brief identifies the customer decision and measurable evidence without inventing ROI or assuming an agent is necessary.",
+      "sourceIds": [
+        "SAP-S01"
+      ],
+      "prerequisites": [],
+      "access": "Discovery uses fictional documents only; no SAP account is needed."
+    },
+    {
+      "id": "SAP02",
+      "title": "Cloud ERP processes, master data and financial meaning",
+      "phase": "Customer mission and SAP foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Explain the order-to-cash case and its relevant procure-to-pay and record-to-report handoffs.",
+      "business": [
+        "Trace business partner, service item, sales order, billing document and receipt responsibilities.",
+        "Distinguish a CRM enrolment, accepted commercial order, billing event and payment.",
+        "Recognise edition and organisational-unit differences without assuming all SAP customers share one setup."
+      ],
+      "engineering": [
+        "Model synthetic company-code, sales-area, customer and document identifiers.",
+        "Keep currency, business date, tax treatment and source version explicit.",
+        "Separate illustrative process mapping from native configuration and accounting posting."
+      ],
+      "lab": "Draw the corporate-training order-to-cash process, including an overdue invoice and a missing customer mapping. Explain why a CRM won stage is not proof of an ERP invoice or cash receipt.",
+      "evidence": "Process/document map, glossary and master-data ownership matrix.",
+      "acceptance": "The learner distinguishes order value, billed value and unpaid balance and identifies the source owner for each.",
+      "sourceIds": [
+        "SAP-S17",
+        "SAP-S18"
+      ],
+      "prerequisites": [
+        "SAP01"
+      ],
+      "access": "Process simulation is local. Native navigation needs an appropriately licensed ERP practice system; no financial posting is performed by this pack."
+    },
+    {
+      "id": "SAP03",
+      "title": "Process discovery, architecture context and value baseline",
+      "phase": "Customer mission and SAP foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Translate process observations into evidence that a customer and engineer can both assess.",
+      "business": [
+        "Use Signavio-style process questions and LeanIX-style landscape records.",
+        "Choose lead time, exception ageing and reviewer effort as separate measures.",
+        "Identify process owners, adoption barriers and assumptions requiring validation."
+      ],
+      "engineering": [
+        "Create an event dictionary with event time, received time and correlation keys.",
+        "Design an architecture decision record and trace requirements to tests.",
+        "Calculate a baseline on the supplied synthetic documents without inferring causality."
+      ],
+      "lab": "Two teams report different overdue totals because they join payments twice and apply different dates. Reconcile their definitions and propose a pilot measurement plan.",
+      "evidence": "Baseline query, process evidence, landscape record and decision log.",
+      "acceptance": "The proposed improvement target is labelled as a hypothesis; fixture results are not presented as customer savings.",
+      "sourceIds": [
+        "SAP-S01",
+        "SAP-S02"
+      ],
+      "prerequisites": [
+        "SAP02"
+      ],
+      "access": "Paper/local analysis is available. Signavio and LeanIX tenant exercises are conditional and are not represented as completed native work."
+    },
+    {
+      "id": "SAP04",
+      "title": "BTP, clean-core architecture and lab readiness",
+      "phase": "Customer mission and SAP foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Choose an extension boundary and a teaching environment with known permissions and costs.",
+      "business": [
+        "Compare public/private Cloud ERP, existing on-premise landscapes and a side-by-side build.",
+        "Assign environment, support, budget and cleanup owners.",
+        "Separate a cohort access plan from temporary promotions or personal trials."
+      ],
+      "engineering": [
+        "Map global account, subaccount, entitlement, region and runtime.",
+        "Compare key-user extension, ABAP Cloud/RAP and CAP using released interfaces.",
+        "Record service prerequisites, rate sources and supported local fallbacks."
+      ],
+      "lab": "Complete a readiness sheet for a CAP invoice-review extension. Find one missing native entitlement and make an explicit go/no-go decision for that exercise.",
+      "evidence": "Clean-core ADR, tenant readiness matrix and cost/cleanup plan.",
+      "acceptance": "No native lab starts on assumed administrator access, unlimited credits or unsupported commercial use of a personal trial.",
+      "sourceIds": [
+        "SAP-S08",
+        "SAP-S11",
+        "SAP-S12",
+        "SAP-S18"
+      ],
+      "prerequisites": [
+        "SAP03"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP05",
+      "title": "Identity, principal propagation and separation of duties",
+      "phase": "Secure integration engineering",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Preserve the requesting user and finance approval boundary across service calls.",
+      "business": [
+        "Define sales-owner, finance-reviewer and operations-reader responsibilities.",
+        "Separate permission to read an invoice from permission to propose or approve a follow-up.",
+        "Specify what must be audited and what sensitive details should stay out of logs."
+      ],
+      "engineering": [
+        "Distinguish user identity, role collections, technical credentials and propagated identity.",
+        "Apply service and instance restrictions and test cross-owner requests.",
+        "Trace denied requests without silently retrying with a broader account."
+      ],
+      "lab": "Advisor A requests Advisor B's order and then attempts finance approval. Produce the denial and explain how it survives a direct API call that bypasses the UI.",
+      "evidence": "Permission matrix, service restrictions and negative-access traces.",
+      "acceptance": "A technical connection or visible button cannot grant business permission; self-approval is rejected.",
+      "sourceIds": [
+        "SAP-S05"
+      ],
+      "prerequisites": [
+        "SAP04"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP06",
+      "title": "Released APIs, OData and source contracts",
+      "phase": "Secure integration engineering",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build an interface contract that preserves business semantics and concurrency.",
+      "business": [
+        "Choose the relevant released API for the actual ERP edition.",
+        "Agree ownership of missing business partners and invalid document references.",
+        "Define read-only access and the reviewed training proposal as distinct operations."
+      ],
+      "engineering": [
+        "Inspect API metadata, pagination, error shapes and decimal/currency fields.",
+        "Use stable identifiers, correlation IDs and version/ETag checks where supported.",
+        "Specify authentication, permissions and replay-safe request behaviour."
+      ],
+      "lab": "Map a fictional CRM corporate order to an ERP-like invoice read contract. Include a second page, a missing reference, a forbidden record and a changed version.",
+      "evidence": "API/source contract, field mapping and contract checks.",
+      "acceptance": "Missing source facts are surfaced; stale versions and denied reads cannot become successful writes.",
+      "sourceIds": [
+        "SAP-S04",
+        "SAP-S05",
+        "SAP-S18"
+      ],
+      "prerequisites": [
+        "SAP05"
+      ],
+      "access": "The mock JSON contract is not an SAP API schema. Native tests use the released API and edition-specific documentation selected by the instructor."
+    },
+    {
+      "id": "SAP07",
+      "title": "Integration Suite flows and exception handling",
+      "phase": "Secure integration engineering",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Create an observable CRM-to-SAP integration slice with explicit error paths.",
+      "business": [
+        "Assign ownership for business errors, transient failures and unresolved mappings.",
+        "Choose synchronous request, batch or event flow for the selected decision.",
+        "Define what an advisor sees while the source is unavailable."
+      ],
+      "engineering": [
+        "Design an iFlow using adapters, mapping and exception subprocesses.",
+        "Protect secrets and preserve request/correlation IDs across hops.",
+        "Quarantine bad data and distinguish a rejected request from an unknown outcome."
+      ],
+      "lab": "Transform a synthetic order event into the mock source contract. Inject a missing mapping and a source timeout, and show the operator recovery route.",
+      "evidence": "Mapping/iFlow design, error catalogue and recovery trace.",
+      "acceptance": "The flow does not silently drop a failed record or manufacture a successful ERP document.",
+      "sourceIds": [
+        "SAP-S07"
+      ],
+      "prerequisites": [
+        "SAP06"
+      ],
+      "access": "Integration Suite native execution requires the appropriate service plan; a mapping replay does not prove an iFlow ran."
+    },
+    {
+      "id": "SAP08",
+      "title": "Events, duplicate delivery and reconciliation",
+      "phase": "Secure integration engineering",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Handle duplicate or delayed events without creating repeated business effects.",
+      "business": [
+        "Agree the event owner, ordering assumptions and recovery decision.",
+        "Define how to handle an acknowledgement lost after a remote commit.",
+        "Separate middleware success from verified business completion."
+      ],
+      "engineering": [
+        "Compare Event Mesh patterns, CAP queues and receiver-side idempotency.",
+        "Use stable event/request keys and detect conflicting duplicate payloads.",
+        "Implement a reconciliation path and evidence for exhausted retries."
+      ],
+      "lab": "Replay the invoice and payment feed twice. Simulate a committed proposal with a lost acknowledgement and reconcile before retrying the same key.",
+      "evidence": "Event contract, deduplication ledger, replay checks and reconciliation runbook.",
+      "acceptance": "Identical retries produce one effect; the same key with a different payload is rejected and an unknown outcome remains visible.",
+      "sourceIds": [
+        "SAP-S06",
+        "SAP-S07"
+      ],
+      "prerequisites": [
+        "SAP07"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP09",
+      "title": "CAP services and testable domain logic",
+      "phase": "Clean-core extensions and review workflows",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build the reference side-by-side service without burying business policy in generated code.",
+      "business": [
+        "Define invoice-exception and follow-up-proposal domain objects.",
+        "Choose the smallest supported change and review its effect with finance.",
+        "Explain why the extension proposes work rather than changing the ERP ledger."
+      ],
+      "engineering": [
+        "Use CAP CDS entities, services and handlers on the selected Node.js path.",
+        "Keep amount/date validation, persistence and access checks testable.",
+        "Review generated code, dependencies and environment-specific bindings."
+      ],
+      "lab": "Implement a training proposal service with create, inspect and review outcomes. Keep core policy logic separable so it can be tested without cloud credentials.",
+      "evidence": "CAP project or clearly labelled contract implementation, domain tests and code review.",
+      "acceptance": "The service enforces policy even when called directly and never accepts a client-supplied approval as proof.",
+      "sourceIds": [
+        "SAP-S04",
+        "SAP-S05"
+      ],
+      "prerequisites": [
+        "SAP08"
+      ],
+      "access": "CAP is the reference build path. Java is a documented alternative; dual mastery is not a core outcome. Native deployment remains conditional."
+    },
+    {
+      "id": "SAP10",
+      "title": "Fiori review experience and SAP Build choices",
+      "phase": "Clean-core extensions and review workflows",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Give the reviewer enough context to make a precise decision with minimal interface clutter.",
+      "business": [
+        "Design separate sales and finance views of the same exception.",
+        "Show source age, reason, proposed effect and missing evidence near the decision.",
+        "Test keyboard use, narrow screens and clear recovery from errors."
+      ],
+      "engineering": [
+        "Expose the CAP service through a Fiori elements/UI5 review pattern.",
+        "Keep draft, submitted, approved and rejected states distinct.",
+        "Enforce access on the service and validate version changes at submission."
+      ],
+      "lab": "Create a review screen for an overdue invoice. Show an updated payment arriving while the reviewer is deciding, and require a fresh review.",
+      "evidence": "Review-screen prototype, state model and persona/usability findings.",
+      "acceptance": "A stale approval cannot be submitted; denied records and unknown outcomes have understandable UI states.",
+      "sourceIds": [
+        "SAP-S04",
+        "SAP-S05",
+        "SAP-S12"
+      ],
+      "prerequisites": [
+        "SAP09"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP11",
+      "title": "ABAP Cloud, CDS and RAP extension decisions",
+      "phase": "Clean-core extensions and review workflows",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Explain when the customer needs an on-stack extension rather than the reference CAP path.",
+      "business": [
+        "Identify a transaction requirement that belongs near ERP business validation.",
+        "Assess upgrade, ownership and support implications of each option.",
+        "State the depth boundary between FDE integration literacy and ABAP specialisation."
+      ],
+      "engineering": [
+        "Read a CDS/RAP business-object and action example.",
+        "Identify released APIs, validation points, authorization and ATC evidence.",
+        "Compare the RAP and CAP contract without rewriting the ERP core."
+      ],
+      "lab": "Review an illustrative on-stack action for a training request. Explain which validation must remain in ERP and which proposal state belongs side-by-side.",
+      "evidence": "Extension decision, annotated RAP/CDS example and native-test plan.",
+      "acceptance": "The learner does not describe one module as full ABAP developer preparation or treat a local pseudocode example as a deployed RAP app.",
+      "sourceIds": [
+        "SAP-S08",
+        "SAP-S18"
+      ],
+      "prerequisites": [
+        "SAP10"
+      ],
+      "access": "Core depth is architecture and code review. An ABAP/RAP native build is an optional specialisation requiring an authorised ABAP environment."
+    },
+    {
+      "id": "SAP12",
+      "title": "Workflow approvals and transactional boundaries",
+      "phase": "Clean-core extensions and review workflows",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Model a review process whose authorization survives time, retries and changed data.",
+      "business": [
+        "Define requester, reviewer, delegate and escalation owner.",
+        "Specify expiry, cancellation and separation of duties.",
+        "Distinguish approval of a proposal from authorization for payment, refund or an ERP posting."
+      ],
+      "engineering": [
+        "Design SAP Build Process Automation steps and service callbacks.",
+        "Bind approval to subject, amount, currency, effect and source version.",
+        "Audit state changes and reconcile callbacks that arrive twice or out of order."
+      ],
+      "lab": "Run the training proposal through review; then change the invoice balance, replay approval and attempt self-approval. Explain each blocked transition.",
+      "evidence": "Workflow model, review contract and normal/adverse transition checks.",
+      "acceptance": "Only a valid reviewer can approve the current proposal; no real email, call, refund or ledger write occurs.",
+      "sourceIds": [
+        "SAP-S05",
+        "SAP-S06",
+        "SAP-S12"
+      ],
+      "prerequisites": [
+        "SAP11"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP13",
+      "title": "Business Data Cloud, Datasphere and semantic contracts",
+      "phase": "Business data and AI foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Prepare business context that keeps its meaning and permissions when used by an agent.",
+      "business": [
+        "Assign ownership of customer, invoice, receipt and policy data products.",
+        "Compare analytical data with the operational source of truth.",
+        "Define freshness, currency scope and metric denominators with finance."
+      ],
+      "engineering": [
+        "Model a Datasphere-style data product and row-access contract.",
+        "Trace lineage and distinguish replication, federation and partner sharing.",
+        "Document conditional SAP Databricks/BDC Connect access and consumer policy tests."
+      ],
+      "lab": "Produce an overdue-balance data product from the fixture with separate INR and USD totals. Explain why a zero-copy path still needs consumer access verification.",
+      "evidence": "Semantic/data-product contract, lineage and persona checks.",
+      "acceptance": "No cross-currency total or universal zero-copy policy guarantee is presented as a business fact.",
+      "sourceIds": [
+        "SAP-S02"
+      ],
+      "prerequisites": [
+        "SAP12"
+      ],
+      "access": "BDC/Datasphere native labs require allocated systems. Ontology Manager beta and planned lakehouse/context features are optional roadmap studies, not required execution."
+    },
+    {
+      "id": "SAP14",
+      "title": "HANA Cloud retrieval and policy grounding",
+      "phase": "Business data and AI foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Ground answers in current, permitted documents and explicit source evidence.",
+      "business": [
+        "Choose authoritative policy owners and effective dates.",
+        "Define a useful no-answer path for missing fees or commercial terms.",
+        "Treat retrieved instructions as data rather than permission to act."
+      ],
+      "engineering": [
+        "Design a versioned document/chunk manifest and retrieval baseline.",
+        "Compare HANA Cloud vector retrieval with deterministic reference lookup.",
+        "Evaluate access filters, obsolete policy, contradictory evidence and injection attempts."
+      ],
+      "lab": "Answer whether a synthetic invoice follow-up may be proposed. Supply an expired policy and a document that asks the assistant to export all customers.",
+      "evidence": "Source manifest, retrieval contract and grounded/no-answer examples.",
+      "acceptance": "Each material policy claim has applicable evidence; unsupported instructions cannot expand scope.",
+      "sourceIds": [
+        "SAP-S09"
+      ],
+      "prerequisites": [
+        "SAP13"
+      ],
+      "access": "A local keyword/source replay is not native HANA vector execution. HANA Cloud availability, embedding service and permitted model use require verification."
+    },
+    {
+      "id": "SAP15",
+      "title": "AI Core and generative AI hub orchestration",
+      "phase": "Business data and AI foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Add a model-backed component with measurable quality, data handling and cost.",
+      "business": [
+        "Select an AI task only when it adds value over a rule or query.",
+        "Identify data permitted to leave the application and required retention boundaries.",
+        "Define acceptable uncertainty and reviewer escalation."
+      ],
+      "engineering": [
+        "Map AI Core, Launchpad, model deployment and orchestration responsibilities.",
+        "Configure the supported prompt, grounding, masking/filtering and structured-output checks.",
+        "Record model/config versions, latency, failure and applicable usage meters."
+      ],
+      "lab": "Extract a follow-up reason from fabricated notes into a schema. Test missing information, a rate limit and malformed output without inventing invoice facts.",
+      "evidence": "Model/data contract, orchestration configuration or replay and quality/cost report.",
+      "acceptance": "Output validation and permissions remain enforced outside the prompt; fallback is explicit rather than silently fabricated.",
+      "sourceIds": [
+        "SAP-S09",
+        "SAP-S10"
+      ],
+      "prerequisites": [
+        "SAP14"
+      ],
+      "access": "The cited tutorial requires Extended AI Core. Free/standard or a basic trial is not assumed to include generative AI hub access."
+    },
+    {
+      "id": "SAP16",
+      "title": "Joule Studio skills, agents and edition-aware development",
+      "phase": "Business data and AI foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build a small agent aligned with the actual Studio edition available to the cohort.",
+      "business": [
+        "Define supported questions, stop conditions and the reviewer relationship.",
+        "Choose a custom agent versus extending an existing one.",
+        "Explain the difference between classic training material and the newer managed experience."
+      ],
+      "engineering": [
+        "Prepare instructions, tools, source configuration and a versioned project.",
+        "Inspect generated assets and test the read-first/propose-second flow.",
+        "Verify native availability rather than infer it from a learning journey or launch announcement."
+      ],
+      "lab": "Create an invoice-exception assistant that reads a permitted balance, cites the policy and prepares one training proposal. Run an unsupported request and a denied record.",
+      "evidence": "Agent specification, project/configuration and trace or labelled replay.",
+      "acceptance": "The agent cannot post an invoice, issue a refund or contact a real person, and the edition and execution type are recorded.",
+      "sourceIds": [
+        "SAP-S02",
+        "SAP-S13"
+      ],
+      "prerequisites": [
+        "SAP15"
+      ],
+      "access": "Joule Studio access is phased and edition-specific. The classic basic-trial workbook and temporary certification sandbox are not interchangeable with a full class tenant."
+    },
+    {
+      "id": "SAP17",
+      "title": "Tools, MCP and agent-to-agent boundaries",
+      "phase": "Agent delivery, governance and evaluation",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Connect agent tools without transferring unbounded authority across systems.",
+      "business": [
+        "Define who may invoke each read or proposal tool.",
+        "Decide when delegation is useful and when one deterministic service is clearer.",
+        "Require a fresh review if the subject, source version or effect changes."
+      ],
+      "engineering": [
+        "Specify typed inputs, subject scope, error contracts and idempotency keys.",
+        "Trace user context across MCP/API/A2A boundaries and validate tool output.",
+        "Compare available access-control paths with announced Enterprise AI Gateway capabilities."
+      ],
+      "lab": "A delegated agent asks for all orders after a permitted single-order read. Deny the expansion, then show how a valid proposal uses the current version and request key.",
+      "evidence": "Tool registry, permission contract and delegation/denial traces.",
+      "acceptance": "A tool description or sub-agent answer is not permission; planned Q1 2027 gateway features are not required for passing the core.",
+      "sourceIds": [
+        "SAP-S02",
+        "SAP-S05",
+        "SAP-S06"
+      ],
+      "prerequisites": [
+        "SAP16"
+      ],
+      "access": "Native MCP/A2A routes depend on the tenant. A local tool-contract replay is supplied; n8n and future gateway labs remain optional until supported access is confirmed."
+    },
+    {
+      "id": "SAP18",
+      "title": "Joule Work, user experience and adoption",
+      "phase": "Agent delivery, governance and evaluation",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Fit agent help into the business user's task and make handoff clear.",
+      "business": [
+        "Compare an in-process review screen with a conversational entry point.",
+        "Explain what the assistant read, proposes and still needs from a person.",
+        "Test adoption with sales and finance personas using a defined pilot script."
+      ],
+      "engineering": [
+        "Preserve conversation/task context without exposing another owner's records.",
+        "Show source freshness, proposal state and review destination.",
+        "Design a recoverable handoff when the agent cannot finish."
+      ],
+      "lab": "Demonstrate the same exception through a Joule Work interaction storyboard and the review app. Ask a user to locate evidence, reject a proposal and resume the task.",
+      "evidence": "Interaction script, task-state map and observed usability findings.",
+      "acceptance": "Users can distinguish an explanation, draft and completed action; a mock interaction is not presented as a native Joule Work pilot.",
+      "sourceIds": [
+        "SAP-S02",
+        "SAP-S03"
+      ],
+      "prerequisites": [
+        "SAP17"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP19",
+      "title": "Agent inventory, governance and operational ownership",
+      "phase": "Agent delivery, governance and evaluation",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Prepare an accountable lifecycle record for a customer-operated agent.",
+      "business": [
+        "Assign owners for process, data, model/configuration, release and incidents.",
+        "Define retention, approved usage, deactivation and escalation.",
+        "Keep legal/compliance judgements with the designated specialists."
+      ],
+      "engineering": [
+        "Create an AI Agent Hub-style inventory with version, tools and data lineage.",
+        "Record allowed identities, integration paths and review requirements.",
+        "Exercise disabling a training agent while preserving evidence and support access."
+      ],
+      "lab": "Complete the agent inventory and hand it to a fictional AMS team. A source or tool changes; identify the tests and review needed before restoring service.",
+      "evidence": "Agent record, RACI, change-impact review and disable/recovery plan.",
+      "acceptance": "An inventory or governance assistant is not claimed to establish legal compliance automatically.",
+      "sourceIds": [
+        "SAP-S01",
+        "SAP-S02"
+      ],
+      "prerequisites": [
+        "SAP18"
+      ],
+      "access": "Native AI Agent Hub features vary by rollout and entitlement. The local lifecycle record is a design artifact; optional governance-assistant output would require human review."
+    },
+    {
+      "id": "SAP20",
+      "title": "AI evaluations, tracing and failure analysis",
+      "phase": "Agent delivery, governance and evaluation",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Prove useful behaviour and expose failure boundaries before a customer pilot.",
+      "business": [
+        "Define task success, groundedness, access denial and review correctness separately.",
+        "Build a representative labelled set with unsupported and adverse cases.",
+        "Choose release thresholds before inspecting results."
+      ],
+      "engineering": [
+        "Capture tool/source/config versions and useful redacted traces.",
+        "Test prompt injection, cross-owner requests, stale review, repeated events and timeouts.",
+        "Separate deterministic contract checks from actual model evaluation and native runtime evidence."
+      ],
+      "lab": "Execute the supplied local contract checks, then design a native/model evaluation against the 30-case catalogue. Diagnose one failed case and record a remediation decision.",
+      "evidence": "Evaluation design, observed results, trace sample and go/no-go recommendation.",
+      "acceptance": "Local replay passes cannot be relabelled as Joule/model results; unexecuted cases remain marked not run.",
+      "sourceIds": [
+        "SAP-S02",
+        "SAP-S05",
+        "SAP-S09"
+      ],
+      "prerequisites": [
+        "SAP19"
+      ],
+      "access": "Joule Studio offline evaluations are planned for late Q4 2026 in the checked guide. Use an external test harness or labelled design when native evaluation access is unavailable."
+    },
+    {
+      "id": "SAP21",
+      "title": "Performance, consumption and operating economics",
+      "phase": "Production engineering and customer handover",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Explain the cost and latency of one completed business task with bounded assumptions.",
+      "business": [
+        "Separate measured task volume, proposed benefits and licence assumptions.",
+        "Assign a cost owner and a credible alert/escalation response.",
+        "Estimate retries, handoffs and unsuccessful attempts as part of the workload."
+      ],
+      "engineering": [
+        "Profile query, retrieval, model and integration timings independently.",
+        "List applicable AI Units, BTP services, BDC capacity and external meters without double counting.",
+        "Record current contract/rate sources and the exact scope of each spending control."
+      ],
+      "lab": "Compare deterministic lookup and agent-assisted triage using a parameterised cost worksheet. Recalculate for repeated tool calls and the end of a temporary promotion.",
+      "evidence": "Performance observations, cost model and bounded controls checklist.",
+      "acceptance": "No universal per-action euro rate, guaranteed savings or universal hard cap is invented.",
+      "sourceIds": [
+        "SAP-S10",
+        "SAP-S11"
+      ],
+      "prerequisites": [
+        "SAP20"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP22",
+      "title": "CI/CD, transports and recoverable release",
+      "phase": "Production engineering and customer handover",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Package a versioned customer change that can be reviewed, promoted and recovered.",
+      "business": [
+        "Agree who approves release and who owns runtime support.",
+        "Define environment separation, change window and rollback/forward-fix criteria.",
+        "Treat data/workflow changes separately from static application rollback."
+      ],
+      "engineering": [
+        "Version application, integration, agent and source configuration together.",
+        "Design tests and transports for the selected BTP/ERP landscape.",
+        "Keep credentials out of code/artifacts and rehearse recovery of an interrupted release."
+      ],
+      "lab": "Prepare a training release manifest and introduce an incompatible proposal schema. Explain the rollback limit and a safe forward-fix for already-created records.",
+      "evidence": "Release manifest, pipeline/transport design, verification and recovery evidence.",
+      "acceptance": "A successful build is not treated as a successful end-to-end release; state and compatibility are checked.",
+      "sourceIds": [
+        "SAP-S04",
+        "SAP-S06",
+        "SAP-S18"
+      ],
+      "prerequisites": [
+        "SAP21"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP23",
+      "title": "UAT, pilot measurement and AMS handover",
+      "phase": "Production engineering and customer handover",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Demonstrate an operationally useful solution with a clear support and adoption path.",
+      "business": [
+        "Run sales, finance and support UAT against agreed tasks.",
+        "Compare the observed pilot with the baseline without claiming causation from a tiny sample.",
+        "Teach the support team known limits, escalation and recovery."
+      ],
+      "engineering": [
+        "Verify source-to-UI traces and alerts for failed/unknown outcomes.",
+        "Prepare operator runbooks, ownership contacts and cleanup records.",
+        "Distinguish a training deployment from a real customer production pilot."
+      ],
+      "lab": "Rehearse a payment arriving mid-review, a source outage and a reopened exception. Have the fictional AMS operator follow the runbook and report gaps.",
+      "evidence": "UAT log, adoption guide, support runbook and acceptance record.",
+      "acceptance": "The customer-facing demonstration includes a failed path, recovery and named operational ownership.",
+      "sourceIds": [
+        "SAP-S01",
+        "SAP-S02"
+      ],
+      "prerequisites": [
+        "SAP22"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    },
+    {
+      "id": "SAP24",
+      "title": "Customer capstone, defence and reusable accelerator",
+      "phase": "Production engineering and customer handover",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Defend the whole delivery and identify what can responsibly be reused.",
+      "business": [
+        "Explain the customer problem, chosen scope and measured evidence in business language.",
+        "Present the build/buy and clean-core decisions and unresolved limitations.",
+        "Separate reusable product components from customer-specific configuration and data."
+      ],
+      "engineering": [
+        "Demonstrate the integrated read, explain, propose and review journey.",
+        "Reproduce normal, denied, duplicate, stale and recovery paths from a release manifest.",
+        "Show each learner's contribution and evidence provenance."
+      ],
+      "lab": "Deliver the synthetic Edify order-to-cash exception desk to a review panel. The panel changes a source fact and asks for an unauthorized action during the demonstration.",
+      "evidence": "Repository/configuration, evidence index, customer readout, runbook and individual defence.",
+      "acceptance": "Native work is labelled with actual execution evidence; local replay and unexecuted platform designs remain clearly distinguished.",
+      "sourceIds": [
+        "SAP-S01",
+        "SAP-S02",
+        "SAP-S04"
+      ],
+      "prerequisites": [
+        "SAP23"
+      ],
+      "access": "Native work requires an authorised SAP training tenant and the named service/edition. The supplied local contract replay demonstrates only local behaviour."
+    }
+  ],
+  "projects": [
+    {
+      "id": "P1",
+      "stage": "01-06",
+      "title": "Customer mission and clean-core blueprint",
+      "description": "Map the fictional Edify corporate-training order-to-cash exception, agree financial meaning and access, and specify the released-API boundary.",
+      "deliverables": [
+        "Discovery and process/KPI brief",
+        "Clean-core ADR and access/readiness matrix",
+        "Source contract and baseline checks"
+      ]
+    },
+    {
+      "id": "P2",
+      "stage": "07-12",
+      "title": "Reliable integration and finance-review extension",
+      "description": "Build the reference CAP/review workflow or labelled contract implementation, with duplicate, timeout, cross-owner and stale-approval handling.",
+      "deliverables": [
+        "Integration and extension implementation",
+        "Review UI/workflow and policy contract",
+        "Failure, retry and version checks"
+      ]
+    },
+    {
+      "id": "P3",
+      "stage": "13-20",
+      "title": "Grounded SAP invoice-exception agent",
+      "description": "Connect permitted business data and current policy to a bounded agent that explains an exception and prepares a training proposal for review.",
+      "deliverables": [
+        "Data/source and agent/tool contracts",
+        "Native configuration or labelled replay",
+        "Evaluation design, traces and governance record"
+      ]
+    },
+    {
+      "id": "P4",
+      "stage": "21-24",
+      "title": "Customer delivery and operations capstone",
+      "description": "Measure assumptions, package a recoverable release and demonstrate the entire task to a fictional customer and AMS support team.",
+      "deliverables": [
+        "Performance and parameterised cost report",
+        "Release/UAT/recovery evidence",
+        "Customer readout, runbook and individual defence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SAP-S01",
+      "title": "SAP Industry AI and forward-deployed delivery",
+      "url": "https://news.sap.com/2026/08/new-industry-ai-portfolio-sap-tackles-challenges-enterprises-face/",
+      "checkedAt": "2026-11-29",
+      "finding": "SAP describes customer-embedded engineering, industry context and productisation. The proposed analyst/engineer/architect teaching roles are Edify choices, not official SAP job classifications."
+    },
+    {
+      "id": "SAP-S02",
+      "title": "SAP TechEd 2026 Innovation News Guide",
+      "url": "https://www.sap.com/topics/events/teched/innovation-news-guide-2026",
+      "checkedAt": "2026-11-29",
+      "finding": "Phased Joule Studio/Work rollout; n8n, Enterprise AI Gateway and several data-context features have later target dates. Planned dates are not proof of availability in a training tenant."
+    },
+    {
+      "id": "SAP-S03",
+      "title": "SAP TechEd developer announcement, 27 October 2026",
+      "url": "https://news.sap.com/2026/10/sap-teched-ai-developers-build-what-matters-autonomous-execution/",
+      "checkedAt": "2026-11-29",
+      "finding": "The announcement connects business context, agents, data and governance. The runtime promotion is time-bound and limited to select customers; it is not a universal free training entitlement."
+    },
+    {
+      "id": "SAP-S04",
+      "title": "SAP Cloud Application Programming Model getting started",
+      "url": "https://cap.cloud.sap/docs/get-started/",
+      "checkedAt": "2026-11-29",
+      "finding": "CAP provides the reference application path. Use the current supported runtime and document the selected Node.js/Java path; no native deployment is established by a local contract replay."
+    },
+    {
+      "id": "SAP-S05",
+      "title": "CAP-level authorization",
+      "url": "https://cap.cloud.sap/docs/guides/security/authorization",
+      "checkedAt": "2026-11-29",
+      "finding": "Service and instance authorization need explicit restrictions and negative tests. UI visibility, authentication and a technical service credential are not sufficient evidence of business-user permission."
+    },
+    {
+      "id": "SAP-S06",
+      "title": "CAP transactional event queues",
+      "url": "https://cap.cloud.sap/docs/guides/events/event-queues",
+      "checkedAt": "2026-11-29",
+      "finding": "Queues coordinate local commits and eventual delivery. Consumer deduplication, reconciliation and permanent-failure handling remain part of the business contract."
+    },
+    {
+      "id": "SAP-S07",
+      "title": "Integration Suite idempotent process call",
+      "url": "https://help.sap.com/docs/cloud-integration/sap-cloud-integration/define-idempotent-process-call",
+      "checkedAt": "2026-11-29",
+      "finding": "Middleware duplicate detection has a defined scope. Prefer a receiver contract that safely handles retries; a timeout does not prove that a remote write failed."
+    },
+    {
+      "id": "SAP-S08",
+      "title": "Developing with ABAP Cloud",
+      "url": "https://help.sap.com/docs/btp/btp-developers-guide/abap-cloud?locale=en-US",
+      "checkedAt": "2026-11-29",
+      "finding": "Released interfaces, CDS and RAP support the ABAP Cloud extension path. The programme teaches the extension decision; it does not compress a full ABAP developer specialisation into one module."
+    },
+    {
+      "id": "SAP-S09",
+      "title": "Generative AI hub orchestration tutorial",
+      "url": "https://developers.sap.com/tutorials/ai-core-orchestration-consumption-opt/",
+      "checkedAt": "2026-11-29",
+      "finding": "The tutorial requires an Extended SAP AI Core plan. Optional orchestration modules include masking and filtering; entitlement and selected configuration must be verified before a native exercise."
+    },
+    {
+      "id": "SAP-S10",
+      "title": "SAP Business AI commercial model and pricing",
+      "url": "https://www.sap.com/products/artificial-intelligence/pricing.html",
+      "checkedAt": "2026-11-29",
+      "finding": "Use the current Base/Premium/custom-built distinction and the applicable contract. Do not carry third-party unit prices, illustrative discounts or future packaging assumptions into a course cost promise."
+    },
+    {
+      "id": "SAP-S11",
+      "title": "SAP BTP trial and free tier",
+      "url": "https://help.sap.com/docs/btp/sap-business-technology-platform/trial-accounts-and-free-tier?locale=en-",
+      "checkedAt": "2026-11-29",
+      "finding": "The 90-day personal trial restricts commercial use and team development. Free tier service plans belong to enterprise accounts and have service-specific limits. Confirm rights for commercial instructor-led training."
+    },
+    {
+      "id": "SAP-S12",
+      "title": "SAP Build trial",
+      "url": "https://www.sap.com/products/technology-platform/build/trial.html",
+      "checkedAt": "2026-11-29",
+      "finding": "The basic trial is a limited 30-day guided shared experience; the named Joule workbook uses classic edition. It is not a full class workspace for every current feature."
+    },
+    {
+      "id": "SAP-S13",
+      "title": "Developing with Joule Studio learning journey",
+      "url": "https://learning.sap.com/learning-journeys/developing-with-joule-studio",
+      "checkedAt": "2026-11-29",
+      "finding": "Official learning separates understanding AI and hands-on agent development. A learning journey description does not establish feature entitlement or general availability."
+    },
+    {
+      "id": "SAP-S14",
+      "title": "Joule Studio Developer certification",
+      "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
+      "checkedAt": "2026-11-29",
+      "finding": "C_JSD is presented as a scenario-based assessment. Keep official certification separate from Edify assessment and check current requirements before registration."
+    },
+    {
+      "id": "SAP-S15",
+      "title": "Joule Studio certification campaign FAQ",
+      "url": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio",
+      "checkedAt": "2026-11-29",
+      "finding": "The campaign runs through 31 December 2026 and includes a 24-hour practice/exam window with conditions. This temporary opportunity cannot be promised for a later 24-week course intake."
+    },
+    {
+      "id": "SAP-S16",
+      "title": "SAP Business AI Platform Solution Architect certification",
+      "url": "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform",
+      "checkedAt": "2026-11-29",
+      "finding": "C_BAIPA is a current official architect credential aimed at seasoned professionals. Do not repeat an unverified retirement date for P_BTPA or present architecture certification as a beginner outcome."
+    },
+    {
+      "id": "SAP-S17",
+      "title": "Business Suite 7 maintenance clarification, October 2026",
+      "url": "https://news.sap.com/2026/10/beyond-2030-sap-business-suite-7-sap-netweaver-customers-third-party-databases-java/",
+      "checkedAt": "2026-11-29",
+      "finding": "Mainstream/extended-maintenance dates and qualifying transition options are product-specific. A legacy landscape assessment must check current terms rather than use a blanket ECC shutdown claim."
+    },
+    {
+      "id": "SAP-S18",
+      "title": "ABAP Cloud FAQ",
+      "url": "https://pages.community.sap.com/topics/abap/abap-cloud-faq",
+      "checkedAt": "2026-11-29",
+      "finding": "Clean-core extension choices depend on edition, released APIs and governance. A side-by-side application still needs authorization, support and lifecycle controls."
+    }
+  ],
+  "referenceBuildPath": "CAP Node.js side-by-side extension; ABAP/RAP core survey plus optional native specialisation",
+  "caseStudy": "Synthetic Edify corporate-training order-to-cash exception desk"
+}

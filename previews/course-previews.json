@@ -1,5 +1,18 @@
 [
-  {"slug":"workday-fde","platform":"Workday"},
-  {"slug":"snowflake-fde","platform":"Snowflake"},
-  {"slug":"databricks-fde","platform":"Databricks"}
+  {
+    "slug": "workday-fde",
+    "platform": "Workday"
+  },
+  {
+    "slug": "snowflake-fde",
+    "platform": "Snowflake"
+  },
+  {
+    "slug": "databricks-fde",
+    "platform": "Databricks"
+  },
+  {
+    "slug": "sap-fde",
+    "platform": "SAP"
+  }
 ]

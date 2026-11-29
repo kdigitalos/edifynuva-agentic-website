@@ -37,8 +37,8 @@ for(const platform of platforms){
   assert.ok(!c.salary);assert.match(c.faq.items.find(x=>x.q.includes('all platform')).a,platform==='snowflake'?/excluded from trial accounts/:/non-commercial restrictions/);dom.window.close();
  });
 }
-test('all three previews are registered separately from the approved public catalogue',()=>{
- assert.deepEqual(registry.map(x=>x.slug),['workday-fde','snowflake-fde','databricks-fde']);assert.equal(new Set(registry.map(x=>x.slug)).size,3);
+test('all four previews are registered separately from the approved public catalogue',()=>{
+ assert.deepEqual(registry.map(x=>x.slug),['workday-fde','snowflake-fde','databricks-fde','sap-fde']);assert.equal(new Set(registry.map(x=>x.slug)).size,4);
  const c=JSON.parse(read('data/program-catalog.json'));assert.equal(c.programs.filter(x=>x.status==='active').length,36);assert.ok(!read('dev-home/course-routes.json').includes('snowflake-fde'));assert.ok(!read('dev-home/course-routes.json').includes('databricks-fde'));assert.ok(!read('sitemap.xml').includes('/previews/'));
  const build=read('scripts/lib/build-reviewed-site.mjs');assert.match(build,/if\(production\)await rm\(resolve\(root,'dist\/previews'\)/);assert.match(build,/if\(!production\)\{[\s\S]*course-previews\.json/);
 });
