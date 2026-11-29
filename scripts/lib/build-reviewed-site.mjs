@@ -1,11 +1,15 @@
-import {cp,readFile,writeFile,mkdir} from 'node:fs/promises';
+import {cp,readFile,writeFile,mkdir,rm} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {JSDOM} from 'jsdom';
 import {assetVersion,versionAssetUrls} from './public-asset-version.mjs';
 import {hydrationRuntime,prepareDesign,renderDesign} from './prerender-design.mjs';
+import {renderReviewedCourse} from './render-reviewed-course.mjs';
 
 export async function buildReviewedSite(root,{production=false}={}){
 const origin=production?'https://www.edifynuva.com':'https://edifynuva-admissions-website-dev.vercel.app';
+// Programme-design previews are review artifacts and are never part of a Production build.
+if(production)await rm(resolve(root,'dist/previews'),{recursive:true,force:true});
+else await cp(resolve(root,'previews'),resolve(root,'dist/previews'),{recursive:true});
 await cp(resolve(root,'dev-home'),resolve(root,'dist/dev-home'),{recursive:true});
 const page=await readFile(resolve(root,'dev-home/home.dc.html'),'utf8');
 const courseTemplate=await readFile(resolve(root,'dev-home/course.dc.html'),'utf8');
@@ -65,27 +69,23 @@ await writeFile(resolve(root,'dist/data/shared.json'),json(shared));
 for(const [item,bytes]of records){
  const c=JSON.parse(bytes),file=item.route.slice(1)+'.html';
  const source=await readFile(resolve(root,file),'utf8');
- let html=courseTemplate.replace(/<head>[\s\S]*?<\/head>/,'<head>'+bootstrap+'</head>')
-  .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-de-course-layout data-dev-course-program="'+escape(item.programName)+'">');
- // Root asset resolution must not send course fragment links to the homepage.
- const linkDoc=new JSDOM(html).window.document;
- for(const a of linkDoc.querySelectorAll('a[href^="#"]'))a.setAttribute('href',item.route+a.getAttribute('href'));
- html='<!DOCTYPE html>'+linkDoc.documentElement.outerHTML;linkDoc.defaultView.close();
- const first=prepareDesign(html,{c,s:shared,openSecs:[0]});
- first.imports=[{name:'Site Lower',...lowerParsed}];
- const rendered=await renderDesign(html,first,runtime);
- const d=new JSDOM(rendered).window.document;
- d.querySelectorAll('#curriculum [data-de-disclosure]:not([data-de-disclosure=all])').forEach((button,i)=>{
-  const panel=button.nextElementSibling;panel.id='de-curriculum-panel-'+i;button.setAttribute('aria-controls',panel.id);
- });
- const curriculumHTML=d.querySelector('#curriculum').innerHTML;d.defaultView.close();
- const parsed=prepareDesign(html,{c,s:shared,openSecs:[0],curriculumHTML});
- parsed.imports=[{name:'Site Lower',...lowerParsed}];
- html=await renderDesign(html,parsed,runtime);
+ let html=await renderReviewedCourse({template:courseTemplate,bootstrap,c,shared,lowerParsed,runtime,route:item.route});
  const summary=c.hero.summaryText;
  const description=summary.length>170?summary.slice(0,166).replace(/\s+\S*$/,'')+'…':summary;
  html=metadata(html,{title:item.programName+' | Edify Nuva',description,path:item.route,programId:source.match(/<meta name="de-program-id"[^>]*>/)?.[0],course:{name:item.programName,description:summary}});
  await publish(file,html);
+}
+if(!production){
+ const c=JSON.parse(await readFile(resolve(root,'previews/workday-fde-page.json'),'utf8'));
+ const route='/previews/workday-fde';
+ let html=await renderReviewedCourse({template:courseTemplate,bootstrap,c,shared,lowerParsed,runtime,route,preview:true});
+ html=metadata(html,{title:c.name+' | Edify Nuva',description:c.hero.summaryText,path:route});
+ const d=new JSDOM(html).window.document;
+ const notice=d.getElementById('de-dev-notice');
+ notice.textContent='Edify Nuva · Workday programme design preview · Training access, fees, faculty and batch timetable are to be confirmed.';
+ html='<!DOCTYPE html>\n'+versionAssetUrls(d.documentElement.outerHTML,assetVersion([['site',Buffer.from(version)],['course',Buffer.from(JSON.stringify(c))]]));
+ d.defaultView.close();
+ await writeFile(resolve(root,'dist/previews/workday-fde.html'),html);
 }
 await mkdir(resolve(root,'mcp/generated'),{recursive:true});
 await writeFile(resolve(root,'mcp/generated/public-preview.json'),json(corpus));

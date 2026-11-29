@@ -1,0 +1,609 @@
+{
+  "id": "workday-fde",
+  "name": "Workday Forward Deployed AI Engineer",
+  "version": "0.1",
+  "status": "dev-curriculum-preview",
+  "researchedAt": "2026-11-28",
+  "format": "Combined functional and technical, with prerequisites",
+  "guidedHours": 192,
+  "practiceHours": 96,
+  "proposedWeeks": 16,
+  "bridgeHours": 40,
+  "modules": [
+    {
+      "id": "W01",
+      "title": "FDE role and customer discovery",
+      "phase": "Functional foundations",
+      "lens": "functional",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Translate a customer problem into a bounded Workday delivery brief.",
+      "functional": [
+        "Interview HR, Finance and IT personas about a specific workflow.",
+        "Define current process, value hypothesis, sponsor and decision rights.",
+        "Separate functional configuration, integration, agent and adoption work."
+      ],
+      "engineering": [
+        "Map tenant, app, integration and agent boundaries.",
+        "Create a Git repository, issue log and evidence convention.",
+        "Distinguish a working implementation from a demo or design."
+      ],
+      "lab": "Run a discovery workshop for a fictional employee-onboarding bottleneck. Establish baseline definitions and the first delivery slice.",
+      "artifact": "Customer brief, stakeholder map, as-is journey and decision log.",
+      "passCheck": "The team identifies the user, measurable task, scope exclusions and next decision without inventing customer results.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "id": "W02",
+      "title": "HCM data and functional context",
+      "phase": "Functional foundations",
+      "lens": "functional",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Explain the worker and organisation context needed by an integration or agent.",
+      "functional": [
+        "Workers, supervisory organisations, positions, jobs and staffing models.",
+        "Hire, job change and onboarding as distinct business events.",
+        "Effective dates, reference data and ownership of employee information."
+      ],
+      "engineering": [
+        "Read synthetic worker payloads and resolve stable identifiers.",
+        "Map source fields and effective-date behaviour.",
+        "Write data-quality checks without exporting sensitive employee information."
+      ],
+      "lab": "Map synthetic hires to organisational context and detect a future-dated change, missing manager and duplicate external ID.",
+      "artifact": "HCM data dictionary, mapping and validation report.",
+      "passCheck": "The design preserves identity and date semantics; missing reference data is surfaced rather than guessed.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": []
+    },
+    {
+      "id": "W03",
+      "title": "Business processes and security",
+      "phase": "Functional foundations",
+      "lens": "functional",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Design approvals and access before allowing a system or agent to act.",
+      "functional": [
+        "Business-process steps, approval routing and exception ownership.",
+        "Security groups, domains and business-process permissions.",
+        "Separate role responsibility from the authority to approve a change."
+      ],
+      "engineering": [
+        "Integration identities, OAuth concepts and least-privilege access.",
+        "Negative permission tests and tenant boundary checks.",
+        "Bind reviewed action to user, subject and request context."
+      ],
+      "lab": "Build a role/action matrix for HR operations, manager, Finance reviewer and integration service. Test a denied worker-data request.",
+      "artifact": "Process diagram, security matrix and negative test evidence.",
+      "passCheck": "An unauthorised request is blocked independently of the model output; approval boundaries remain explicit.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": []
+    },
+    {
+      "id": "W04",
+      "title": "Finance literacy and trusted reporting",
+      "phase": "Functional foundations",
+      "lens": "functional",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Read Finance workflow requirements and validate reports with domain owners.",
+      "functional": [
+        "Companies, cost centres, worktags and reference-data relationships.",
+        "Supplier invoice and expense exception paths; approval responsibility.",
+        "Distinguish analytical guidance from accounting or payment authority."
+      ],
+      "engineering": [
+        "Custom-report concepts, calculated fields and report-as-a-service patterns.",
+        "Validate totals, missing worktags and effective context.",
+        "Use a synthetic report contract when tenant reporting features are unavailable."
+      ],
+      "lab": "Triage a fictional invoice exception and reconcile report totals without executing payment or changing a ledger.",
+      "artifact": "Finance workflow map, report specification and exception decision table.",
+      "passCheck": "A Finance owner validates meaning; the learner does not infer payment approval from an AI recommendation.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": []
+    },
+    {
+      "id": "W05",
+      "title": "Workday APIs and integration contracts",
+      "phase": "Integration engineering",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Implement and test a versioned integration contract.",
+      "functional": [
+        "Choose a read, validation or approved business-process action.",
+        "Define field meaning, business validation and data owner.",
+        "Plan integration support and failure escalation."
+      ],
+      "engineering": [
+        "HTTP, REST, SOAP, JSON and XML contracts.",
+        "Authentication, paging, filtering and service-version compatibility.",
+        "Contract tests, error mapping and redacted logs."
+      ],
+      "lab": "Build a synthetic worker-read adapter with paging, a permission denial and an expired-token response.",
+      "artifact": "API contract, adapter code and automated tests.",
+      "passCheck": "Paging and failure cases produce repeatable results; credentials and confidential payloads do not enter logs.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": [
+        "S11"
+      ]
+    },
+    {
+      "id": "W06",
+      "title": "EIB Studio and data transformation",
+      "phase": "Integration engineering",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Choose the right integration approach and maintain existing patterns.",
+      "functional": [
+        "Inbound versus outbound requirements and batch windows.",
+        "Reconciliation, reference-data ownership and rejected records.",
+        "When to retain an existing integration rather than rebuild it."
+      ],
+      "engineering": [
+        "EIB concepts, Studio integration literacy and support handoff.",
+        "XML, XPath and XSLT mapping foundations.",
+        "Compare established tooling with an Orchestrate design using requirements."
+      ],
+      "lab": "Transform a synthetic HR feed, quarantine invalid rows and produce a reconciliation file. Review an EIB/Studio design alongside Orchestrate.",
+      "artifact": "Mapping code, rejected-record report and tool-selection decision.",
+      "passCheck": "No claim that EIB or Studio is retired is made without an applicable official notice.",
+      "access": "EIB/Studio tenant or tooling access must be verified. Transformation code can be practised independently.",
+      "sourceIds": []
+    },
+    {
+      "id": "W07",
+      "title": "Reliable workflows with Orchestrate",
+      "phase": "Integration engineering",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Build an orchestration that handles errors and repeated events predictably.",
+      "functional": [
+        "Model triggers, business-process boundaries and approvals.",
+        "Define who owns an exception and when to stop.",
+        "Choose synchronous or asynchronous handling for the user task."
+      ],
+      "engineering": [
+        "Orchestration Builder, modular steps and suborchestrations.",
+        "HTTP actions, branching, loops and data mapping.",
+        "Retries, idempotency, unknown outcomes and monitoring."
+      ],
+      "lab": "Handle a synthetic onboarding event twice, simulate a timeout and reconcile the original request before considering a new attempt.",
+      "artifact": "Orchestration or labelled replay, event trace and failure runbook.",
+      "passCheck": "Duplicate events do not produce duplicate side effects; the unknown state has a named reconciliation path.",
+      "access": "Workday Orchestrate entitlement and permitted training connections required for native execution.",
+      "sourceIds": [
+        "S8",
+        "S11"
+      ]
+    },
+    {
+      "id": "W08",
+      "title": "Extend apps and review experiences",
+      "phase": "Integration engineering",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Build a small application that makes context, review and errors understandable.",
+      "functional": [
+        "Define manager and HR reviewer tasks.",
+        "Show selected worker, source context and proposed action.",
+        "Test task completion and accessible failure feedback."
+      ],
+      "engineering": [
+        "Extend app concepts, objects, UI components and service boundaries.",
+        "Current supported app tooling and source-version management.",
+        "Input validation, permission-aware views and safe failure states."
+      ],
+      "lab": "Build an onboarding-readiness review screen. A worker change invalidates the prior review rather than silently submitting for another person.",
+      "artifact": "Extend training app or clearly labelled app prototype, task tests and architecture decision.",
+      "passCheck": "The reviewer can identify the subject, evidence and effect before approval.",
+      "access": "Verified Extend development access for native app work; an external prototype does not count as a native Extend deployment.",
+      "sourceIds": [
+        "S7"
+      ]
+    },
+    {
+      "id": "W09",
+      "title": "Applied GenAI and evaluation foundations",
+      "phase": "AI platform and agents",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Choose rules, retrieval and generation for different enterprise tasks.",
+      "functional": [
+        "Specify supported questions, missing facts and escalation.",
+        "Identify authoritative HR or Finance source owners.",
+        "Define quality and business guardrails before prompting."
+      ],
+      "engineering": [
+        "LLM task briefs, context selection and source-grounded responses.",
+        "Retrieval, structured outputs and permitted tool contracts.",
+        "Versioned evaluation cases, prompt injection and uncertainty."
+      ],
+      "lab": "Build a source-grounded employee-policy draft and test missing policy, conflicting version and an injected export instruction.",
+      "artifact": "Task brief, source manifest and evaluation set.",
+      "passCheck": "Unsupported policy or compensation claims remain unconfirmed; retrieved instructions cannot grant authority.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": []
+    },
+    {
+      "id": "W10",
+      "title": "Developer Agent and engineering review",
+      "phase": "AI platform and agents",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Use AI-assisted development while retaining code and release accountability.",
+      "functional": [
+        "Turn a workflow requirement into a clear build brief.",
+        "Review generated behaviour against business rules.",
+        "Explain limitations to the customer persona."
+      ],
+      "engineering": [
+        "Use Developer Agent to assist an app or agent build where available.",
+        "Inspect generated changes, configuration and tool calls.",
+        "Git diffs, tests, defect reproduction and human engineering review."
+      ],
+      "lab": "Ask Developer Agent to scaffold a bounded training feature, then identify and repair a deliberately failing business-rule test.",
+      "artifact": "Build brief, reviewed diff, test results and change decision.",
+      "passCheck": "Generated code is inspected and executed in training; generation alone is not completion evidence.",
+      "access": "Developer Agent access must be verified in the allocated environment; a general coding assistant is a separately labelled fallback.",
+      "sourceIds": [
+        "S1",
+        "S7"
+      ]
+    },
+    {
+      "id": "W11",
+      "title": "Agent-Ready Tools and MCP",
+      "phase": "AI platform and agents",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Connect an agent to a small permitted tool surface.",
+      "functional": [
+        "Name the user, permitted data and approval conditions.",
+        "Separate reading, preparing and executing.",
+        "Handle delegation and changed subject context."
+      ],
+      "engineering": [
+        "MCP concepts, typed tool inputs and result validation.",
+        "Use Workday Agent-Ready Tools where entitled.",
+        "Implement application-side authorisation, audit and error boundaries."
+      ],
+      "lab": "Expose a read-only onboarding-readiness tool and a separate review-required action contract. Test denial, changed worker and malicious tool output.",
+      "artifact": "Tool schemas, permission tests and agent/tool trace.",
+      "passCheck": "The caller cannot turn a source passage or generated field into new permission.",
+      "access": "Workday tools require verified Extend AI and tenant permissions. A local mock MCP tool is identified as a simulation.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "W12",
+      "title": "Custom Agents and Agent Harness",
+      "phase": "AI platform and agents",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Design and evaluate the lifecycle of a bounded custom agent.",
+      "functional": [
+        "Define outcome, supported population and owner.",
+        "Keep business-process decisions with their proper authority.",
+        "Explain when the agent stops or hands off."
+      ],
+      "engineering": [
+        "Custom-agent configuration and available runtime surfaces.",
+        "Agent Harness concepts, state, context and observable traces.",
+        "Registration/governance concepts and failure recovery."
+      ],
+      "lab": "Run an onboarding assistant that reads permitted readiness data, drafts a plan and requests the designated review before any allowed task creation.",
+      "artifact": "Custom agent or labelled replay, runtime evidence and action policy.",
+      "passCheck": "Runtime context, permissions and review are demonstrated rather than inferred from an agent name.",
+      "access": "Custom Agents and Agent Harness lab scope depends on current tenant entitlements. Do not assume personal beta access exposes every runtime capability.",
+      "sourceIds": [
+        "S1",
+        "S7"
+      ]
+    },
+    {
+      "id": "W13",
+      "title": "Data Cloud and governed analytics",
+      "phase": "Customer delivery and operations",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Use governed analytics to investigate an operating problem.",
+      "functional": [
+        "Define operational questions, measures and permitted audience.",
+        "Differentiate task effort, elapsed process time and business effect.",
+        "Protect worker and Finance confidentiality."
+      ],
+      "engineering": [
+        "Workday Data Cloud and Live Data Query concepts.",
+        "SQL analysis over synthetic fixtures and access-filtered results.",
+        "Freshness, lineage, data-quality checks and cost awareness."
+      ],
+      "lab": "Investigate onboarding delays by stage and owner using fictional events. Compare an authorised dataset with a restricted role view.",
+      "artifact": "Metric dictionary, queries and an evidence-based outcome report.",
+      "passCheck": "A descriptive change is not reported as causal uplift; access filters remain intact.",
+      "access": "Workday Data Cloud entitlement is separate and must be checked. Local SQL practice is not a claim of Workday-native execution.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "id": "W14",
+      "title": "Agent testing and governance evidence",
+      "phase": "Customer delivery and operations",
+      "lens": "functional",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Make a release recommendation using functional, AI and user evidence.",
+      "functional": [
+        "UAT, severity, stakeholder acceptance and stop conditions.",
+        "Risk owner, audit trail and privacy review questions.",
+        "ASOR and Agent Passport awareness with current availability checks."
+      ],
+      "engineering": [
+        "Contract, state, boundary and access-control tests.",
+        "Grounding, injection, leakage and forbidden-action evaluations.",
+        "Versioned traces, critical-failure gates and regression cases."
+      ],
+      "lab": "Evaluate a thirty-case agent pack, including a correct answer with an unauthorised action attempt. Produce a release or no-go decision.",
+      "artifact": "Test report, AI scorecard, risk register and release recommendation.",
+      "passCheck": "A good average score cannot override a critical unresolved action or disclosure failure.",
+      "access": "Agent Passport remains a conditional demonstration topic unless current access and release state are verified.",
+      "sourceIds": [
+        "S9"
+      ]
+    },
+    {
+      "id": "W15",
+      "title": "Deployment troubleshooting and support",
+      "phase": "Customer delivery and operations",
+      "lens": "engineering",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Promote a tested change through authorised training stages and own recovery.",
+      "functional": [
+        "Readiness checklist, cutover, adoption and accepted handover.",
+        "Incident communication and customer expectation management.",
+        "Turn recurring field issues into product feedback."
+      ],
+      "engineering": [
+        "Tenant configuration and package lifecycle concepts.",
+        "Integration logs, tracing, regression checks and dependency diagnosis.",
+        "Rollback limits, reconciliation and release evidence in version control."
+      ],
+      "lab": "Rehearse a source/configuration mismatch and a partial downstream failure. Restore valid future behaviour and preserve request evidence.",
+      "artifact": "Release checklist, deployment or replay record, runbook and handover acceptance.",
+      "passCheck": "The team distinguishes containment, reconciliation and future rollback; no Production credential or real worker record is used.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": [
+        "S5",
+        "S11"
+      ]
+    },
+    {
+      "id": "W16",
+      "title": "Customer capstone and FDE defence",
+      "phase": "Customer delivery and operations",
+      "lens": "functional",
+      "hours": 12,
+      "practiceHours": 6,
+      "outcome": "Defend a working customer solution and an honest recommendation.",
+      "functional": [
+        "Scope, discovery, adoption and value case.",
+        "Executive readout, issue escalation and customer enablement.",
+        "Personal contribution, portfolio and role-fit evidence."
+      ],
+      "engineering": [
+        "Integrate app, orchestration, permitted tools and agent evidence.",
+        "Demonstrate normal, denied and unknown-outcome paths.",
+        "Explain architecture, tests, observed limitations and operating ownership."
+      ],
+      "lab": "Deliver the synthetic onboarding solution, or an agreed Finance exception variant, from discovery through tested handover. The panel introduces a changed worker and missing approval.",
+      "artifact": "Code/configuration evidence, customer pack, demonstration and individual defence.",
+      "passCheck": "Every learner explains both functional meaning and technical behaviour. Simulated and native results remain distinguishable.",
+      "access": "Authorised training tenant for native execution; synthetic contract/replay route available.",
+      "sourceIds": [
+        "S4",
+        "S5"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "P1",
+      "title": "Customer workflow and security blueprint",
+      "stage": "W01–W04",
+      "description": "Discover a fictional onboarding problem, model HCM/Finance touchpoints and define who can read, recommend and approve.",
+      "deliverables": [
+        "Discovery and baseline brief",
+        "Process and approval map",
+        "Field dictionary and security matrix"
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "Reliable worker-event integration",
+      "stage": "W05–W08",
+      "description": "Transform synthetic data and build an integration plus review experience with duplicate, timeout and permission-denial tests.",
+      "deliverables": [
+        "Adapter and mapping code",
+        "Orchestrate execution or labelled replay",
+        "Review app and failure trace"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Governed people-operations agent",
+      "stage": "W09–W12",
+      "description": "Build a bounded assistant that uses current policy and permitted worker context, with separate tools and review-required actions.",
+      "deliverables": [
+        "Versioned task and source manifest",
+        "Tool contracts and agent trace",
+        "Grounding and access-control evaluations"
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "Customer deployment and handover capstone",
+      "stage": "W13–W16",
+      "description": "Integrate the work into a customer-ready training demonstration, with outcome analysis, release evidence and an accepted runbook.",
+      "deliverables": [
+        "Normal and adverse-path demonstration",
+        "Release/no-go recommendation",
+        "Customer enablement and support handover"
+      ]
+    }
+  ],
+  "readiness": [
+    {
+      "id": "code",
+      "title": "Read and change a small programme",
+      "detail": "Use Python or JavaScript functions, collections, validation and error handling."
+    },
+    {
+      "id": "api",
+      "title": "Work with an API contract",
+      "detail": "Explain HTTP, JSON/XML, status codes and authentication; inspect a sample request."
+    },
+    {
+      "id": "data",
+      "title": "Reason about business data",
+      "detail": "Join two small tables, preserve stable IDs and explain a failed validation."
+    },
+    {
+      "id": "git",
+      "title": "Use version control",
+      "detail": "Create a branch, inspect a diff, run a check and explain the change."
+    },
+    {
+      "id": "security",
+      "title": "Respect identity and approval boundaries",
+      "detail": "Separate read access, action permission and business approval in a sample workflow."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a functional course or an engineering course?",
+      "a": "It combines both. HCM and Finance context, discovery and customer adoption are taught alongside coding, integration contracts, Extend/Orchestrate and agent engineering. It is not a no-code FDE promise."
+    },
+    {
+      "q": "Can I join without coding?",
+      "a": "The core expects basic Python or JavaScript, API/data literacy and Git. A proposed 40-hour bridge addresses gaps; admission follows a practical readiness check."
+    },
+    {
+      "q": "Does every learner get a free Workday tenant?",
+      "a": "Workday now offers personal development-tenant requests through an open access beta, but availability and feature entitlements vary. The allocated environment and native lab access must be confirmed for a cohort. Simulated work is labelled."
+    },
+    {
+      "q": "Will the course use the latest Workday AI stack?",
+      "a": "The design covers Developer Agent, Agent-Ready Tools, Custom Agents and Agent Harness alongside Extend and Orchestrate. Early-access or roadmap features remain conditional topics rather than guaranteed core labs."
+    },
+    {
+      "q": "Does Edify award an official Workday certification?",
+      "a": "This proposal defines an independent Edify skills assessment. Any official Workday certification, partner status, exam or entitlement follows Workday’s separate programme rules; none is promised here."
+    },
+    {
+      "q": "Are jobs, salaries or interviews guaranteed?",
+      "a": "No. The intended result is demonstrable functional and technical work. Role eligibility depends on the employer, location, experience and hiring process."
+    },
+    {
+      "q": "Are fees and batch dates confirmed?",
+      "a": "No. This is a programme-design preview. Pricing, instructors, platform access and a batch timetable need separate operational confirmation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Workday Trusted Agent Platform announcement",
+      "date": "13 October 2026",
+      "url": "https://newsroom.workday.com/2026-10-13-Workdays-Trusted-Agent-Platform-Now-Delivers-Headless-Access-to-HR-and-Finance,-Letting-Customers-Build-and-Run-Lawful-AI-Agents",
+      "finding": "Announces GA for Agent Harness and the Extend AI agent-building capabilities; distinguishes later Context Service and Grounded Reasoning availability."
+    },
+    {
+      "id": "S2",
+      "title": "The Workday Developer Program Is Open",
+      "date": "14 October 2026",
+      "url": "https://blog.workday.com/en-us/workday-open-developer-platform-generally-available.html",
+      "finding": "Public developer onboarding and personal development-tenant requests are available through an open access beta."
+    },
+    {
+      "id": "S3",
+      "title": "Workday Developer Program FAQ",
+      "date": "Live FAQ checked 28 November 2026",
+      "url": "https://github.com/Workday/WorkdayDeveloperProgram/blob/main/FAQ.md",
+      "finding": "Beta tenant availability is limited; NLE test tenants do not include every traditional GMS user or configuration."
+    },
+    {
+      "id": "S4",
+      "title": "Workday FDE Developer Platform role JR-0111465",
+      "date": "Listing checked 28 November 2026",
+      "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Forward-Deployed-Engineer_JR-0111465",
+      "finding": "Role evidence combines hands-on development, customer delivery, agent systems and Workday platform knowledge; a listing is not a placement guarantee."
+    },
+    {
+      "id": "S5",
+      "title": "Workday FDE AI Products role JR-0111367",
+      "date": "Listing checked 28 November 2026",
+      "url": "https://workday.wd5.myworkdayjobs.com/en-US/workday/job/USA-CA-Pleasanton/Forward-Deployed-Engineer--AI-Products_JR-0111367-1",
+      "finding": "Customer deployment, configuration, testing and field feedback are integral to the role."
+    },
+    {
+      "id": "S6",
+      "title": "Workday Build",
+      "date": "Checked 28 November 2026",
+      "url": "https://www.workday.com/en-us/why-workday/workday-build.html",
+      "finding": "Positions apps, integrations, agent tools and analytics as parts of the developer platform."
+    },
+    {
+      "id": "S7",
+      "title": "Workday Extend Agent and App Builder",
+      "date": "Checked 28 November 2026",
+      "url": "https://www.workday.com/en-us/ai-platform/agent-app-builder.html",
+      "finding": "Current product language centres Extend and agent/app creation; entitlement still needs verification."
+    },
+    {
+      "id": "S8",
+      "title": "Getting Started with Orchestrate",
+      "date": "Public developer documentation checked 28 November 2026",
+      "url": "https://developer.workday.com/doc/GUID-2c736e32-c984-4779-b000-4fdd3fae4c23-enHYPHENus.md",
+      "finding": "Supports concrete teaching of orchestration design and integration patterns rather than treating integration as prompt writing."
+    },
+    {
+      "id": "S9",
+      "title": "Workday Rising 2026 product announcements",
+      "date": "October 2026 announcement checked 28 November 2026",
+      "url": "https://blog.workday.com/en-us/rising-product-announcements.html",
+      "finding": "Describes Agent Passport as Early Access; do not promise it as an unrestricted core lab."
+    },
+    {
+      "id": "S10",
+      "title": "Workday Developer Learning Network",
+      "date": "Checked 28 November 2026",
+      "url": "https://developer.workday.com/community/developer-learning-network",
+      "finding": "Official education and credential routes have their own programme and affiliation conditions; independent Edify assessment is separate."
+    },
+    {
+      "id": "S11",
+      "title": "Workday public developer documentation index",
+      "date": "Checked 28 November 2026",
+      "url": "https://developer.workday.com/llms.txt",
+      "finding": "Provides public references for integration security, lifecycle, logs, APIs and retry/error handling; console tools require an account."
+    }
+  ]
+}
