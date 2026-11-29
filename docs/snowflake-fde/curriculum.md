@@ -714,7 +714,7 @@ Preview features are evaluation topics; current agent-router and other previews 
 
 [Snowflake Service Consumption Table](https://www.snowflake.com/legal/creditconsumptiontable/) | Checked 29 November 2026
 
-Primary rate and metering source, effective 12 November 2026 when checked. Costs have distinct platform/AI/service components.
+Primary rate and metering source, effective 20 November 2026 when checked. Costs have distinct platform/AI/service components.
 
 ### SF-S10 - Trial accounts
 
