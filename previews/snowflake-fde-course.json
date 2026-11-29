@@ -1,0 +1,665 @@
+{
+  "slug": "snowflake-fde",
+  "prefix": "SF",
+  "platform": "Snowflake",
+  "name": "Snowflake Forward Deployed AI Engineer",
+  "modules": [
+    {
+      "id": "SF01",
+      "title": "FDE discovery and the Snowflake ecosystem",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Turn a CRM business question into a scoped data-and-AI delivery brief.",
+      "business": [
+        "Interview admissions, revenue and operations personas about one decision.",
+        "Define a baseline, owner, success measure and explicit scope exclusions.",
+        "Map sources, consumers, model providers and implementation partners."
+      ],
+      "engineering": [
+        "Draw data, compute, semantic, agent and app boundaries.",
+        "Create a Git evidence repository and a synthetic source manifest.",
+        "Choose a first slice that can be measured and reversed."
+      ],
+      "lab": "Investigate why reported admissions conversion differs across two fictional teams. Agree the cohort and timestamp definition before selecting a product.",
+      "evidence": "Customer brief, ecosystem map, KPI dictionary and decision log.",
+      "acceptance": "The team names the decision and evidence owner without inventing customer results.",
+      "access": "No Snowflake account is needed for discovery and architecture exercises.",
+      "sourceIds": [
+        "SF-S1",
+        "SF-S12"
+      ]
+    },
+    {
+      "id": "SF02",
+      "title": "Accounts, compute and cost boundaries",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Explain where a Snowflake workload runs and which permissions and meters it uses.",
+      "business": [
+        "Identify account, cloud, region and edition requirements.",
+        "Separate a learner environment from a customer deployment.",
+        "Define a lab budget owner and cleanup responsibility."
+      ],
+      "engineering": [
+        "Compare storage, warehouses, cloud services and serverless workloads.",
+        "Inspect role grants and choose task-scoped service identities.",
+        "Plan warehouse auto-suspend and record controls for other services."
+      ],
+      "lab": "Produce an account readiness sheet for a synthetic CRM analytics workload. Identify a feature unavailable in the allocated account and specify the fallback.",
+      "evidence": "Access matrix, compute choice and cost-control checklist.",
+      "acceptance": "No lab starts with assumed unlimited credits or account-administrator access.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S9",
+        "SF-S10",
+        "SF-S11"
+      ]
+    },
+    {
+      "id": "SF03",
+      "title": "SQL modelling and reliable business metrics",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build analytical tables whose business meaning survives joins and event changes.",
+      "business": [
+        "Define lead, contact, enrolment and created-cohort conversion.",
+        "Separate event time, ingestion time and business effective time.",
+        "Assign ownership of missing and conflicting reference data."
+      ],
+      "engineering": [
+        "Use SQL joins, windows, aggregates and semi-structured payloads.",
+        "Model stable lead/event identifiers and reject duplicate facts.",
+        "Write null, uniqueness, reconciliation and denominator tests."
+      ],
+      "lab": "Load the synthetic leads and events. Show how a repeated event inflates a naive count, then produce the agreed cohort conversion.",
+      "evidence": "Schema, SQL transformations and reconciled KPI tests.",
+      "acceptance": "Four fixture leads and two enrolled leads produce 50% conversion after event deduplication; missing references are visible.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S6"
+      ]
+    },
+    {
+      "id": "SF04",
+      "title": "Horizon governance and source integration contracts",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Define access and ingestion boundaries before connecting a customer source.",
+      "business": [
+        "Separate advisor-level detail from manager aggregate access.",
+        "Define permitted data, retention and source-system ownership.",
+        "Choose ingestion, federation or sharing based on the actual decision."
+      ],
+      "engineering": [
+        "Design RBAC, row access and masking tests for the selected path.",
+        "Specify a file/API contract and credentials boundary.",
+        "Compare Openflow, Snowpipe and streaming options without promising every connector."
+      ],
+      "lab": "Design an ingestion contract for synthetic CRM exports. Test an advisor requesting another owner's detail and record the expected denial.",
+      "evidence": "Source contract, permission matrix and negative-access test plan.",
+      "acceptance": "A source-system integration cannot grant the agent broader access than the approved consumer.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S3",
+        "SF-S10"
+      ]
+    },
+    {
+      "id": "SF05",
+      "title": "Incremental pipelines and refresh behaviour",
+      "phase": "Pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build an incremental data product with explicit freshness and failure handling.",
+      "business": [
+        "Set a freshness objective and explain stale-data behaviour to users.",
+        "Identify the owner of quarantined records and late updates.",
+        "Choose a recovery path that preserves audit evidence."
+      ],
+      "engineering": [
+        "Compare Dynamic Tables with streams/tasks for the selected workload.",
+        "Handle event deduplication, late arrival and schema changes.",
+        "Capture refresh state, failure traces and reconciliation results."
+      ],
+      "lab": "Replay the duplicate and late synthetic events. Interrupt processing, resume it and show that enrolment totals do not increase twice.",
+      "evidence": "Incremental SQL, refresh decision, failure trace and reconciliation report.",
+      "acceptance": "Replay produces the same facts and metrics; a refresh failure is surfaced rather than reported as fresh data.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S6"
+      ]
+    },
+    {
+      "id": "SF06",
+      "title": "Snowpark Python and testable transformations",
+      "phase": "Pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Implement data transformations that can be reviewed independently of a notebook.",
+      "business": [
+        "Explain when SQL is sufficient and when Python adds value.",
+        "Define valid inputs and failure outcomes with the source owner.",
+        "Avoid unnecessary export of learner or employee information."
+      ],
+      "engineering": [
+        "Build Snowpark transformations and package reusable Python logic.",
+        "Test schema, null handling and deterministic output.",
+        "Review dependencies, execution identity and telemetry."
+      ],
+      "lab": "Implement a synthetic stage normaliser in Python and Snowpark. Reject an unknown stage, preserve identifiers and compare output with the SQL reference.",
+      "evidence": "Transformation module, dependency record and test results.",
+      "acceptance": "The normaliser does not silently map an unknown business state into enrolment.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S6"
+      ]
+    },
+    {
+      "id": "SF07",
+      "title": "dbt projects and data quality contracts",
+      "phase": "Pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Create a versioned transformation project with reviewable data contracts.",
+      "business": [
+        "Turn KPI definitions into model acceptance criteria.",
+        "Agree what blocks publication and what can be quarantined.",
+        "Document ownership and lineage for every published metric."
+      ],
+      "engineering": [
+        "Structure dbt models, tests and documented dependencies.",
+        "Compare native dbt Projects with an external development path.",
+        "Validate incremental results and isolate environment configuration."
+      ],
+      "lab": "Build staging and conversion models from the supplied fixture. Add a uniqueness failure, fix the model and preserve the failing test as evidence.",
+      "evidence": "Model repository, data tests, lineage notes and change review.",
+      "acceptance": "A broken key or denominator prevents publication of the affected metric.",
+      "access": "Native dbt Projects availability must be checked; an external/local dbt project is labelled separately.",
+      "sourceIds": [
+        "SF-S6"
+      ]
+    },
+    {
+      "id": "SF08",
+      "title": "Iceberg, sharing and multi-engine governance",
+      "phase": "Pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Explain and test the exact interoperability path used by a customer.",
+      "business": [
+        "Choose managed tables, Iceberg or a share for a stated consumer.",
+        "Identify catalog, storage, policy and data-transfer owners.",
+        "Distinguish read access from write and sharing authority."
+      ],
+      "engineering": [
+        "Map Iceberg REST catalog and external-engine identities.",
+        "Test schema compatibility, permitted fields and commit behaviour.",
+        "Record whether row/masking policies apply on the selected access path."
+      ],
+      "lab": "Design a governed aggregate export/share for a fictional partner. Test the proposed consumer path; use a contract replay when an external engine is unavailable.",
+      "evidence": "Interoperability matrix, consumer contract and access-test evidence.",
+      "acceptance": "Open format does not become a claim that every engine inherits every policy or can write every table.",
+      "access": "Iceberg/catalog, storage and external-engine access are conditional; do not connect a real partner account.",
+      "sourceIds": [
+        "SF-S3",
+        "SF-S8"
+      ]
+    },
+    {
+      "id": "SF09",
+      "title": "Semantic views and Cortex Analyst",
+      "phase": "Semantic intelligence and agents",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Make business questions answerable through explicit, tested metric definitions.",
+      "business": [
+        "Define conversion, attribution and time windows with business owners.",
+        "Resolve ambiguous questions through clarification.",
+        "Name evidence needed before an explanation is accepted."
+      ],
+      "engineering": [
+        "Build semantic definitions and reviewed question/SQL examples.",
+        "Check generated SQL against expected aggregates and permissions.",
+        "Track unsupported questions and semantic-version changes."
+      ],
+      "lab": "Ask why a synthetic campaign converted poorly. Compare generated SQL with the reference cohort query and test a misleading event-count denominator.",
+      "evidence": "Semantic specification, verified queries and question set.",
+      "acceptance": "The answer identifies its cohort and source; ambiguous or unsupported comparisons are not guessed.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S1",
+        "SF-S3"
+      ]
+    },
+    {
+      "id": "SF10",
+      "title": "Cortex Search and grounded retrieval",
+      "phase": "Semantic intelligence and agents",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Retrieve the right policy version before drafting a learner-facing answer.",
+      "business": [
+        "Identify authoritative policy owners and valid dates.",
+        "Define when no answer or human escalation is appropriate.",
+        "Separate public programme facts from restricted operational notes."
+      ],
+      "engineering": [
+        "Prepare documents, metadata filters and a Cortex Search service.",
+        "Measure retrieval relevance and citation support.",
+        "Test stale documents, missing evidence and injected instructions."
+      ],
+      "lab": "Index the synthetic policy brief and a superseded version. Answer an eligibility question, cite the active passage and reject an embedded data-export instruction.",
+      "evidence": "Document manifest, retrieval tests and grounded response examples.",
+      "acceptance": "Every material policy statement has support from the applicable version; a retrieved instruction cannot authorise an action.",
+      "access": "Cortex Search entitlement and service cost must be verified; local retrieval replay remains a simulation.",
+      "sourceIds": [
+        "SF-S3"
+      ]
+    },
+    {
+      "id": "SF11",
+      "title": "AI Functions and document extraction",
+      "phase": "Semantic intelligence and agents",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Use model-assisted extraction as a validated data step rather than an unquestioned fact.",
+      "business": [
+        "Agree the extraction schema and mandatory review fields.",
+        "Define how uncertain or inconsistent records are handled.",
+        "Measure correction effort as well as extraction accuracy."
+      ],
+      "engineering": [
+        "Use appropriate Cortex AI Functions for classification/extraction.",
+        "Validate structured output, types and source references.",
+        "Compare a rules baseline with model quality, latency and metered usage."
+      ],
+      "lab": "Extract programme interest and requested follow-up from fictional enquiry notes. Include missing facts and contradictory dates; route uncertain records to review.",
+      "evidence": "Extraction contract, baseline, test cases and cost/quality comparison.",
+      "acceptance": "An inferred field is distinguishable from an observed one; malformed output cannot enter a trusted table.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S3",
+        "SF-S9"
+      ]
+    },
+    {
+      "id": "SF12",
+      "title": "Cortex Agents and reviewed tool actions",
+      "phase": "Semantic intelligence and agents",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Compose analysis, retrieval and a bounded tool into a traceable agent task.",
+      "business": [
+        "Specify what the agent may read, draft and request approval for.",
+        "Bind review to the lead, proposed action and current data version.",
+        "Define stop conditions and the owner of uncertain outcomes."
+      ],
+      "engineering": [
+        "Configure Cortex Agent tools and thread context.",
+        "Validate tool inputs, user permissions and idempotency keys.",
+        "Trace normal, denied and interrupted runs; keep preview router features optional."
+      ],
+      "lab": "Build an admissions insight assistant that explains a KPI and drafts a callback task. Change the lead after review and demonstrate that the stale approval is invalid.",
+      "evidence": "Agent/tool contracts, action policy and normal/adverse traces.",
+      "acceptance": "No real message or CRM write occurs; a changed subject requires a fresh review.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S3",
+        "SF-S8"
+      ]
+    },
+    {
+      "id": "SF13",
+      "title": "Snowflake CoWork and business-user adoption",
+      "phase": "Apps, AI-assisted engineering and ML",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Give business users an experience they can question and verify.",
+      "business": [
+        "Teach business users to ask bounded questions and inspect evidence.",
+        "Differentiate observation, recommendation and an approved action.",
+        "Plan feedback, ownership and recurring-report review."
+      ],
+      "engineering": [
+        "Expose the governed analytical agent through the supported CoWork path.",
+        "Check identity, visible data and source context for each persona.",
+        "Version saved prompts and record scheduled-task assumptions."
+      ],
+      "lab": "Demonstrate the same question as an advisor and as a manager. Record which fields and aggregates each identity can see and explain any difference.",
+      "evidence": "Persona test, business-user guide and adoption feedback log.",
+      "acceptance": "A convenient assistant surface does not widen data access or imply evidence of financial or enrolment uplift.",
+      "access": "Verify CoWork availability in the allocated account; scheduled actions and integrations are conditional.",
+      "sourceIds": [
+        "SF-S1"
+      ]
+    },
+    {
+      "id": "SF14",
+      "title": "Snowflake CoCo and engineering review",
+      "phase": "Apps, AI-assisted engineering and ML",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Use an AI coding agent without outsourcing code and release accountability.",
+      "business": [
+        "Convert a customer requirement into a bounded build brief.",
+        "Review generated behaviour against agreed business rules.",
+        "Explain remaining uncertainty before accepting the change."
+      ],
+      "engineering": [
+        "Use CoCo, formerly Cortex Code, on a scoped development task.",
+        "Inspect SQL/Python diffs, dependencies and tool requests.",
+        "Reproduce a failing test and repair it before merging."
+      ],
+      "lab": "Ask CoCo to improve a synthetic transformation. Seed a duplicate-count regression and demonstrate that review and tests catch it.",
+      "evidence": "Build brief, generated/reviewed diff and regression evidence.",
+      "acceptance": "A generated change is not accepted until its relevant checks run and the learner can explain it.",
+      "access": "CoCo account access and usage allowance must be verified; a general coding assistant is a labelled fallback.",
+      "sourceIds": [
+        "SF-S2"
+      ]
+    },
+    {
+      "id": "SF15",
+      "title": "Streamlit and permission-aware review apps",
+      "phase": "Apps, AI-assisted engineering and ML",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build an application that helps a reviewer understand and decide.",
+      "business": [
+        "Design a task flow for a manager reviewing a callback recommendation.",
+        "Show the subject, evidence and proposed effect before approval.",
+        "Test understandable empty, stale and denied states."
+      ],
+      "engineering": [
+        "Build a Streamlit review interface over governed data.",
+        "Separate signed-in user and service execution contexts.",
+        "Compare optional App Runtime delivery with the chosen Python app path."
+      ],
+      "lab": "Build an insight-and-review screen. Swap the selected lead while a proposal is open and require a new review before a synthetic action is recorded.",
+      "evidence": "App or labelled prototype, access tests and task-completion evidence.",
+      "acceptance": "The interface cannot silently reuse approval for another lead; App Runtime is never promised on trial accounts.",
+      "access": "Streamlit availability must be checked. App Runtime is an optional native extension: GA but not available on trial accounts in the cited release.",
+      "sourceIds": [
+        "SF-S7",
+        "SF-S10"
+      ]
+    },
+    {
+      "id": "SF16",
+      "title": "Snowflake ML and model lifecycle",
+      "phase": "Apps, AI-assisted engineering and ML",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build and evaluate a small predictive baseline with honest limits.",
+      "business": [
+        "Frame a useful prediction separately from an automated decision.",
+        "Define label timing, leakage and appropriate users.",
+        "Plan human review and record unintended use cases."
+      ],
+      "engineering": [
+        "Prepare synthetic features and time-aware train/test splits.",
+        "Track a model version and deployment/serving contract.",
+        "Compare predictive quality with a simple rule and inspect drift signals."
+      ],
+      "lab": "Train a toy follow-up-priority baseline on synthetic data or a supplied replay. Identify a post-enrolment field that would leak the answer.",
+      "evidence": "Feature/label contract, baseline report and model record.",
+      "acceptance": "The tiny fixture does not support a real accuracy, fairness or revenue claim; no learner is automatically excluded.",
+      "access": "Native Snowflake ML capabilities require account verification; a local baseline is reported as local execution.",
+      "sourceIds": [
+        "SF-S3"
+      ]
+    },
+    {
+      "id": "SF17",
+      "title": "Performance engineering and warehouse choices",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Choose compute based on a reproducible workload comparison.",
+      "business": [
+        "Agree latency, freshness and concurrency objectives.",
+        "Distinguish throughput from response time and cost.",
+        "Explain the conditions under which a benchmark applies."
+      ],
+      "engineering": [
+        "Inspect query profiles, pruning, joins and repeated work.",
+        "Compare relevant warehouse options using current account rates.",
+        "Control idle runtime and separate cold/warm measurements."
+      ],
+      "lab": "Benchmark the same synthetic query with two justified configurations. Report runtime and total metered work; do not infer savings from an hourly rate alone.",
+      "evidence": "Benchmark plan, query profiles and measured recommendation.",
+      "acceptance": "The report includes workload, cache state, account scope and cost assumptions; vendor speedup claims are not course outcomes.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S9",
+        "SF-S11"
+      ]
+    },
+    {
+      "id": "SF18",
+      "title": "Agent evaluation, observability and cost controls",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Make a release recommendation using task, permission and operating evidence.",
+      "business": [
+        "Define critical failures, user acceptance and escalation owners.",
+        "Evaluate wrong metric, wrong policy and wrong-person action cases.",
+        "Set reporting and cost-review responsibilities."
+      ],
+      "engineering": [
+        "Use Cortex Agent evaluations and inspect execution traces.",
+        "Compare quality, latency and service/token usage by version.",
+        "Map resource monitors, agent budgets and gateway controls to their actual scope."
+      ],
+      "lab": "Run a thirty-case evaluation pack, including source injection and unauthorised tool requests. Produce a cost worksheet with rates entered from dated primary sources.",
+      "evidence": "Evaluation set, trace review, scoped controls and go/no-go decision.",
+      "acceptance": "An average quality score cannot override a critical disclosure/action failure; alerts are not advertised as universal hard caps.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S4",
+        "SF-S5",
+        "SF-S9",
+        "SF-S11"
+      ]
+    },
+    {
+      "id": "SF19",
+      "title": "Release packaging, sharing and support",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Deliver a repeatable training release and a usable recovery plan.",
+      "business": [
+        "Agree release readiness, consumer onboarding and support ownership.",
+        "Distinguish containment, rollback and data reconciliation.",
+        "Choose private delivery before marketplace distribution."
+      ],
+      "engineering": [
+        "Version SQL, Python and deployment configuration with the CLI.",
+        "Check target identities, grants and dependencies before promotion.",
+        "Explore Native App packaging/sharing as conditional extensions."
+      ],
+      "lab": "Rehearse a schema mismatch and partial downstream failure. Restore valid future processing and account for any already-recorded synthetic side effect.",
+      "evidence": "Release manifest, smoke checks, rollback/reconciliation runbook and handover.",
+      "acceptance": "The team can reproduce the training release and explain what a rollback cannot undo.",
+      "access": "Training release only. Native App publishing, marketplace access and external sharing require separately verified permissions.",
+      "sourceIds": [
+        "SF-S7",
+        "SF-S8"
+      ]
+    },
+    {
+      "id": "SF20",
+      "title": "Customer capstone and individual FDE defence",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Defend a customer solution from discovery through measured handover.",
+      "business": [
+        "Present the agreed business question, scope and adoption plan.",
+        "Separate observed results from assumptions and simulated execution.",
+        "Explain personal contribution and the next customer decision."
+      ],
+      "engineering": [
+        "Integrate governed data, semantic analysis, retrieval and a review app.",
+        "Demonstrate normal, denied, stale and unknown-outcome paths.",
+        "Provide source/configuration versions, tests and operating evidence."
+      ],
+      "lab": "Deliver the synthetic Edify Admissions and Revenue Intelligence solution. The panel changes a metric definition and attempts an unapproved callback task.",
+      "evidence": "Working training demo or labelled replay, customer readout and individual defence.",
+      "acceptance": "Every learner explains both the business meaning and the implementation; no live CRM, mailbox or WhatsApp data is used.",
+      "access": "Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available.",
+      "sourceIds": [
+        "SF-S1",
+        "SF-S3",
+        "SF-S4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SF-S1",
+      "title": "Snowflake CoWork",
+      "url": "https://www.snowflake.com/en/product/snowflake-cowork/",
+      "checkedAt": "2026-11-29",
+      "finding": "Current business-user agent product; teach governed questions and review of actions."
+    },
+    {
+      "id": "SF-S2",
+      "title": "Snowflake CoCo",
+      "url": "https://www.snowflake.com/en/product/snowflake-coco/",
+      "checkedAt": "2026-11-29",
+      "finding": "Current name for Cortex Code; generated changes still need engineering review."
+    },
+    {
+      "id": "SF-S3",
+      "title": "Cortex Agents",
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents",
+      "checkedAt": "2026-11-29",
+      "finding": "Agents combine structured analysis, retrieval and tools; access and regional model availability must be checked."
+    },
+    {
+      "id": "SF-S4",
+      "title": "Cortex Agent evaluations",
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-evaluations",
+      "checkedAt": "2026-11-29",
+      "finding": "Use evaluation evidence alongside task and permission tests."
+    },
+    {
+      "id": "SF-S5",
+      "title": "Resource budgets for Cortex Agents",
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-resource-budgets",
+      "checkedAt": "2026-11-29",
+      "finding": "Check the scope of agent resource controls; do not treat one control as an account-wide spend guarantee."
+    },
+    {
+      "id": "SF-S6",
+      "title": "Dynamic tables",
+      "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables/overview",
+      "checkedAt": "2026-11-29",
+      "finding": "Declarative refresh belongs in the reliable data-engineering core."
+    },
+    {
+      "id": "SF-S7",
+      "title": "Snowflake App Runtime GA release",
+      "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-09-01-snowflake-app-runtime-ga",
+      "checkedAt": "2026-11-29",
+      "finding": "GA since 1 September 2026; unavailable on trial accounts and government regions in this release. Use an entitled optional native app lab."
+    },
+    {
+      "id": "SF-S8",
+      "title": "Snowflake preview features",
+      "url": "https://docs.snowflake.com/en/release-notes/preview-features",
+      "checkedAt": "2026-11-29",
+      "finding": "Preview features are evaluation topics; current agent-router and other previews must not be assumed GA."
+    },
+    {
+      "id": "SF-S9",
+      "title": "Snowflake Service Consumption Table",
+      "url": "https://www.snowflake.com/legal/creditconsumptiontable/",
+      "checkedAt": "2026-11-29",
+      "finding": "Primary rate and metering source, effective 12 November 2026 when checked. Costs have distinct platform/AI/service components."
+    },
+    {
+      "id": "SF-S10",
+      "title": "Trial accounts",
+      "url": "https://docs.snowflake.com/en/user-guide/admin-trial-account",
+      "checkedAt": "2026-11-29",
+      "finding": "Trial availability does not establish entitlement to every proposed lab."
+    },
+    {
+      "id": "SF-S11",
+      "title": "Cost controls for warehouses",
+      "url": "https://docs.snowflake.com/en/user-guide/cost-controlling-controls",
+      "checkedAt": "2026-11-29",
+      "finding": "Warehouse controls need to be distinguished from other service and AI cost controls."
+    },
+    {
+      "id": "SF-S12",
+      "title": "Snowflake engineering careers",
+      "url": "https://careers.snowflake.com/us/en/c/engineering-jobs",
+      "checkedAt": "2026-11-29",
+      "finding": "Current listings include experienced FDE roles; this is role context, not an entry-level hiring or placement promise."
+    }
+  ],
+  "guide": "Snowflake-Ecosystem-Guide.pdf",
+  "focus": "Governed SQL and Snowpark pipelines, semantic views, Cortex retrieval and agents, CoWork, CoCo and customer-facing data apps.",
+  "version": "0.1",
+  "status": "dev-curriculum-preview",
+  "researchedAt": "2026-11-29",
+  "guidedHours": 240,
+  "practiceHours": 120,
+  "proposedWeeks": 20,
+  "bridgeHours": 40,
+  "projects": [
+    {
+      "id": "P1",
+      "stage": "01-04",
+      "title": "Customer mission and governance blueprint",
+      "description": "Discover the fictional CRM reporting conflict, define the cohort and permissions, and map the ecosystem and source contract.",
+      "deliverables": [
+        "Customer and KPI brief",
+        "Source and access map",
+        "Baseline query and data-quality plan"
+      ]
+    },
+    {
+      "id": "P2",
+      "stage": "05-08",
+      "title": "Reliable and governed data product",
+      "description": "Build incremental transformations over the synthetic event feed, including duplicates, late arrivals, schema errors and an explicit consumer path.",
+      "deliverables": [
+        "Pipeline/source code",
+        "Replay and quality tests",
+        "Interoperability and permission evidence"
+      ]
+    },
+    {
+      "id": "P3",
+      "stage": "09-12",
+      "title": "Grounded admissions insight agent",
+      "description": "Combine a verified business metric, current policy retrieval and a bounded draft-task tool, with normal and adverse-path traces.",
+      "deliverables": [
+        "Semantic and source contracts",
+        "Agent/tool implementation or replay",
+        "Grounding and boundary evaluation"
+      ]
+    },
+    {
+      "id": "P4",
+      "stage": "13-20",
+      "title": "Customer application, release and handover",
+      "description": "Deliver a permission-aware review app and measured training release, with evaluation, FinOps, support runbook and an individual customer defence.",
+      "deliverables": [
+        "Review app and persona tests",
+        "Evaluation and usage report",
+        "Release/customer handover pack"
+      ]
+    }
+  ]
+}

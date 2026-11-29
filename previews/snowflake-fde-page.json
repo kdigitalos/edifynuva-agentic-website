@@ -1,0 +1,756 @@
+{
+  "slug": "snowflake-fde",
+  "name": "Snowflake Forward Deployed AI Engineer",
+  "brochureProgram": "Snowflake Forward Deployed AI Engineer",
+  "hero": {
+    "eyebrow": "Horizon · Snowpark · Cortex Agents · Customer delivery",
+    "titlePre": "Become a",
+    "titleA": "Snowflake AI",
+    "titleB": "Forward Deployed Engineer.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "Governed SQL and Snowpark pipelines, semantic views, Cortex retrieval and agents, CoWork, CoCo and customer-facing data apps. Build customer-ready evidence through twenty modules and four synthetic projects.",
+    "primaryCta": "Explore the curriculum →",
+    "secondaryCta": "Review prerequisites",
+    "proof": [
+      {
+        "n": "240h",
+        "l": "guided learning"
+      },
+      {
+        "n": "120h",
+        "l": "independent practice"
+      },
+      {
+        "n": "4",
+        "l": "portfolio projects"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Prerequisites & optional bridge",
+        "m": "Python · SQL · APIs · Git",
+        "hot": "Up to 40h"
+      },
+      {
+        "t": "Data platform & governance",
+        "m": "Accounts · roles · Horizon · cost boundaries",
+        "hot": "Foundation"
+      },
+      {
+        "t": "Reliable pipelines & open data",
+        "m": "Dynamic Tables · Snowpark · dbt · Iceberg",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Semantic intelligence & Cortex Agents",
+        "m": "Analyst · Search · tools · evaluation",
+        "hot": "AI"
+      },
+      {
+        "t": "CoWork, CoCo & review apps",
+        "m": "Business experience · engineering review · Streamlit",
+        "hot": ""
+      },
+      {
+        "t": "Customer delivery & FinOps",
+        "m": "Benchmarks · scoped controls · release · defence",
+        "hot": "Capstone"
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What does a Snowflake Forward Deployed AI Engineer do?",
+    "lead": "They work with customer teams to turn a business question into governed data products, analytical definitions, agents and applications. The role combines discovery and adoption with hands-on engineering, evaluation, performance analysis and supportable delivery.",
+    "body": "This proposed programme requires Python, SQL, API/JSON, Git and permission awareness. An optional bridge of up to 40 hours prepares identified gaps. The synthetic Edify Nuva CRM case connects all four projects. Native labs require verified training access; local replays are labelled.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Customer understanding and engineering, from a metric definition to handover.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DISCOVER & GOVERN",
+        "items": [
+          "Practical prerequisite diagnostic and optional bridge",
+          "Customer problem, KPI and source contracts",
+          "Platform, compute and permission boundaries",
+          "Synthetic data and a measurable first slice"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD & VERIFY",
+        "items": [
+          "Reliable pipelines and open-data choices",
+          "Governed metrics, retrieval and agent tools",
+          "Permission-aware review application",
+          "Quality, recovery and adverse-path evidence"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DELIVER & SUPPORT",
+        "items": [
+          "Customer UAT and adoption practice",
+          "Performance and parameterised cost analysis",
+          "Reviewed training release and recovery plan",
+          "Handover and individual technical defence"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "Snowflake Forward Deployed AI Engineer Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Discovery, platform and governance",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "FDE discovery and the Snowflake ecosystem",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Interview admissions, revenue and operations personas about one decision.",
+              "Customer: Define a baseline, owner, success measure and explicit scope exclusions.",
+              "Customer: Map sources, consumers, model providers and implementation partners.",
+              "Engineering: Draw data, compute, semantic, agent and app boundaries.",
+              "Engineering: Create a Git evidence repository and a synthetic source manifest.",
+              "Engineering: Choose a first slice that can be measured and reversed.",
+              "Practical lab: Investigate why reported admissions conversion differs across two fictional teams. Agree the cohort and timestamp definition before selecting a product.",
+              "Evidence: Customer brief, ecosystem map, KPI dictionary and decision log.",
+              "Acceptance: The team names the decision and evidence owner without inventing customer results.",
+              "Lab access: No Snowflake account is needed for discovery and architecture exercises."
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "Accounts, compute and cost boundaries",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Identify account, cloud, region and edition requirements.",
+              "Customer: Separate a learner environment from a customer deployment.",
+              "Customer: Define a lab budget owner and cleanup responsibility.",
+              "Engineering: Compare storage, warehouses, cloud services and serverless workloads.",
+              "Engineering: Inspect role grants and choose task-scoped service identities.",
+              "Engineering: Plan warehouse auto-suspend and record controls for other services.",
+              "Practical lab: Produce an account readiness sheet for a synthetic CRM analytics workload. Identify a feature unavailable in the allocated account and specify the fallback.",
+              "Evidence: Access matrix, compute choice and cost-control checklist.",
+              "Acceptance: No lab starts with assumed unlimited credits or account-administrator access.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "SQL modelling and reliable business metrics",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define lead, contact, enrolment and created-cohort conversion.",
+              "Customer: Separate event time, ingestion time and business effective time.",
+              "Customer: Assign ownership of missing and conflicting reference data.",
+              "Engineering: Use SQL joins, windows, aggregates and semi-structured payloads.",
+              "Engineering: Model stable lead/event identifiers and reject duplicate facts.",
+              "Engineering: Write null, uniqueness, reconciliation and denominator tests.",
+              "Practical lab: Load the synthetic leads and events. Show how a repeated event inflates a naive count, then produce the agreed cohort conversion.",
+              "Evidence: Schema, SQL transformations and reconciled KPI tests.",
+              "Acceptance: Four fixture leads and two enrolled leads produce 50% conversion after event deduplication; missing references are visible.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Horizon governance and source integration contracts",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Separate advisor-level detail from manager aggregate access.",
+              "Customer: Define permitted data, retention and source-system ownership.",
+              "Customer: Choose ingestion, federation or sharing based on the actual decision.",
+              "Engineering: Design RBAC, row access and masking tests for the selected path.",
+              "Engineering: Specify a file/API contract and credentials boundary.",
+              "Engineering: Compare Openflow, Snowpipe and streaming options without promising every connector.",
+              "Practical lab: Design an ingestion contract for synthetic CRM exports. Test an advisor requesting another owner's detail and record the expected denial.",
+              "Evidence: Source contract, permission matrix and negative-access test plan.",
+              "Acceptance: A source-system integration cannot grant the agent broader access than the approved consumer.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Pipelines and open data",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Incremental pipelines and refresh behaviour",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Set a freshness objective and explain stale-data behaviour to users.",
+              "Customer: Identify the owner of quarantined records and late updates.",
+              "Customer: Choose a recovery path that preserves audit evidence.",
+              "Engineering: Compare Dynamic Tables with streams/tasks for the selected workload.",
+              "Engineering: Handle event deduplication, late arrival and schema changes.",
+              "Engineering: Capture refresh state, failure traces and reconciliation results.",
+              "Practical lab: Replay the duplicate and late synthetic events. Interrupt processing, resume it and show that enrolment totals do not increase twice.",
+              "Evidence: Incremental SQL, refresh decision, failure trace and reconciliation report.",
+              "Acceptance: Replay produces the same facts and metrics; a refresh failure is surfaced rather than reported as fresh data.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Snowpark Python and testable transformations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Explain when SQL is sufficient and when Python adds value.",
+              "Customer: Define valid inputs and failure outcomes with the source owner.",
+              "Customer: Avoid unnecessary export of learner or employee information.",
+              "Engineering: Build Snowpark transformations and package reusable Python logic.",
+              "Engineering: Test schema, null handling and deterministic output.",
+              "Engineering: Review dependencies, execution identity and telemetry.",
+              "Practical lab: Implement a synthetic stage normaliser in Python and Snowpark. Reject an unknown stage, preserve identifiers and compare output with the SQL reference.",
+              "Evidence: Transformation module, dependency record and test results.",
+              "Acceptance: The normaliser does not silently map an unknown business state into enrolment.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "dbt projects and data quality contracts",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Turn KPI definitions into model acceptance criteria.",
+              "Customer: Agree what blocks publication and what can be quarantined.",
+              "Customer: Document ownership and lineage for every published metric.",
+              "Engineering: Structure dbt models, tests and documented dependencies.",
+              "Engineering: Compare native dbt Projects with an external development path.",
+              "Engineering: Validate incremental results and isolate environment configuration.",
+              "Practical lab: Build staging and conversion models from the supplied fixture. Add a uniqueness failure, fix the model and preserve the failing test as evidence.",
+              "Evidence: Model repository, data tests, lineage notes and change review.",
+              "Acceptance: A broken key or denominator prevents publication of the affected metric.",
+              "Lab access: Native dbt Projects availability must be checked; an external/local dbt project is labelled separately."
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Iceberg, sharing and multi-engine governance",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Choose managed tables, Iceberg or a share for a stated consumer.",
+              "Customer: Identify catalog, storage, policy and data-transfer owners.",
+              "Customer: Distinguish read access from write and sharing authority.",
+              "Engineering: Map Iceberg REST catalog and external-engine identities.",
+              "Engineering: Test schema compatibility, permitted fields and commit behaviour.",
+              "Engineering: Record whether row/masking policies apply on the selected access path.",
+              "Practical lab: Design a governed aggregate export/share for a fictional partner. Test the proposed consumer path; use a contract replay when an external engine is unavailable.",
+              "Evidence: Interoperability matrix, consumer contract and access-test evidence.",
+              "Acceptance: Open format does not become a claim that every engine inherits every policy or can write every table.",
+              "Lab access: Iceberg/catalog, storage and external-engine access are conditional; do not connect a real partner account."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Semantic intelligence and agents",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Semantic views and Cortex Analyst",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define conversion, attribution and time windows with business owners.",
+              "Customer: Resolve ambiguous questions through clarification.",
+              "Customer: Name evidence needed before an explanation is accepted.",
+              "Engineering: Build semantic definitions and reviewed question/SQL examples.",
+              "Engineering: Check generated SQL against expected aggregates and permissions.",
+              "Engineering: Track unsupported questions and semantic-version changes.",
+              "Practical lab: Ask why a synthetic campaign converted poorly. Compare generated SQL with the reference cohort query and test a misleading event-count denominator.",
+              "Evidence: Semantic specification, verified queries and question set.",
+              "Acceptance: The answer identifies its cohort and source; ambiguous or unsupported comparisons are not guessed.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "Cortex Search and grounded retrieval",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Identify authoritative policy owners and valid dates.",
+              "Customer: Define when no answer or human escalation is appropriate.",
+              "Customer: Separate public programme facts from restricted operational notes.",
+              "Engineering: Prepare documents, metadata filters and a Cortex Search service.",
+              "Engineering: Measure retrieval relevance and citation support.",
+              "Engineering: Test stale documents, missing evidence and injected instructions.",
+              "Practical lab: Index the synthetic policy brief and a superseded version. Answer an eligibility question, cite the active passage and reject an embedded data-export instruction.",
+              "Evidence: Document manifest, retrieval tests and grounded response examples.",
+              "Acceptance: Every material policy statement has support from the applicable version; a retrieved instruction cannot authorise an action.",
+              "Lab access: Cortex Search entitlement and service cost must be verified; local retrieval replay remains a simulation."
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "AI Functions and document extraction",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Agree the extraction schema and mandatory review fields.",
+              "Customer: Define how uncertain or inconsistent records are handled.",
+              "Customer: Measure correction effort as well as extraction accuracy.",
+              "Engineering: Use appropriate Cortex AI Functions for classification/extraction.",
+              "Engineering: Validate structured output, types and source references.",
+              "Engineering: Compare a rules baseline with model quality, latency and metered usage.",
+              "Practical lab: Extract programme interest and requested follow-up from fictional enquiry notes. Include missing facts and contradictory dates; route uncertain records to review.",
+              "Evidence: Extraction contract, baseline, test cases and cost/quality comparison.",
+              "Acceptance: An inferred field is distinguishable from an observed one; malformed output cannot enter a trusted table.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Cortex Agents and reviewed tool actions",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Specify what the agent may read, draft and request approval for.",
+              "Customer: Bind review to the lead, proposed action and current data version.",
+              "Customer: Define stop conditions and the owner of uncertain outcomes.",
+              "Engineering: Configure Cortex Agent tools and thread context.",
+              "Engineering: Validate tool inputs, user permissions and idempotency keys.",
+              "Engineering: Trace normal, denied and interrupted runs; keep preview router features optional.",
+              "Practical lab: Build an admissions insight assistant that explains a KPI and drafts a callback task. Change the lead after review and demonstrate that the stale approval is invalid.",
+              "Evidence: Agent/tool contracts, action policy and normal/adverse traces.",
+              "Acceptance: No real message or CRM write occurs; a changed subject requires a fresh review.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Apps, AI-assisted engineering and ML",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Snowflake CoWork and business-user adoption",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Teach business users to ask bounded questions and inspect evidence.",
+              "Customer: Differentiate observation, recommendation and an approved action.",
+              "Customer: Plan feedback, ownership and recurring-report review.",
+              "Engineering: Expose the governed analytical agent through the supported CoWork path.",
+              "Engineering: Check identity, visible data and source context for each persona.",
+              "Engineering: Version saved prompts and record scheduled-task assumptions.",
+              "Practical lab: Demonstrate the same question as an advisor and as a manager. Record which fields and aggregates each identity can see and explain any difference.",
+              "Evidence: Persona test, business-user guide and adoption feedback log.",
+              "Acceptance: A convenient assistant surface does not widen data access or imply evidence of financial or enrolment uplift.",
+              "Lab access: Verify CoWork availability in the allocated account; scheduled actions and integrations are conditional."
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Snowflake CoCo and engineering review",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Convert a customer requirement into a bounded build brief.",
+              "Customer: Review generated behaviour against agreed business rules.",
+              "Customer: Explain remaining uncertainty before accepting the change.",
+              "Engineering: Use CoCo, formerly Cortex Code, on a scoped development task.",
+              "Engineering: Inspect SQL/Python diffs, dependencies and tool requests.",
+              "Engineering: Reproduce a failing test and repair it before merging.",
+              "Practical lab: Ask CoCo to improve a synthetic transformation. Seed a duplicate-count regression and demonstrate that review and tests catch it.",
+              "Evidence: Build brief, generated/reviewed diff and regression evidence.",
+              "Acceptance: A generated change is not accepted until its relevant checks run and the learner can explain it.",
+              "Lab access: CoCo account access and usage allowance must be verified; a general coding assistant is a labelled fallback."
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Streamlit and permission-aware review apps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Design a task flow for a manager reviewing a callback recommendation.",
+              "Customer: Show the subject, evidence and proposed effect before approval.",
+              "Customer: Test understandable empty, stale and denied states.",
+              "Engineering: Build a Streamlit review interface over governed data.",
+              "Engineering: Separate signed-in user and service execution contexts.",
+              "Engineering: Compare optional App Runtime delivery with the chosen Python app path.",
+              "Practical lab: Build an insight-and-review screen. Swap the selected lead while a proposal is open and require a new review before a synthetic action is recorded.",
+              "Evidence: App or labelled prototype, access tests and task-completion evidence.",
+              "Acceptance: The interface cannot silently reuse approval for another lead; App Runtime is never promised on trial accounts.",
+              "Lab access: Streamlit availability must be checked. App Runtime is an optional native extension: GA but not available on trial accounts in the cited release."
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Snowflake ML and model lifecycle",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Frame a useful prediction separately from an automated decision.",
+              "Customer: Define label timing, leakage and appropriate users.",
+              "Customer: Plan human review and record unintended use cases.",
+              "Engineering: Prepare synthetic features and time-aware train/test splits.",
+              "Engineering: Track a model version and deployment/serving contract.",
+              "Engineering: Compare predictive quality with a simple rule and inspect drift signals.",
+              "Practical lab: Train a toy follow-up-priority baseline on synthetic data or a supplied replay. Identify a post-enrolment field that would leak the answer.",
+              "Evidence: Feature/label contract, baseline report and model record.",
+              "Acceptance: The tiny fixture does not support a real accuracy, fairness or revenue claim; no learner is automatically excluded.",
+              "Lab access: Native Snowflake ML capabilities require account verification; a local baseline is reported as local execution."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Evaluation, FinOps and customer delivery",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "Performance engineering and warehouse choices",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Agree latency, freshness and concurrency objectives.",
+              "Customer: Distinguish throughput from response time and cost.",
+              "Customer: Explain the conditions under which a benchmark applies.",
+              "Engineering: Inspect query profiles, pruning, joins and repeated work.",
+              "Engineering: Compare relevant warehouse options using current account rates.",
+              "Engineering: Control idle runtime and separate cold/warm measurements.",
+              "Practical lab: Benchmark the same synthetic query with two justified configurations. Report runtime and total metered work; do not infer savings from an hourly rate alone.",
+              "Evidence: Benchmark plan, query profiles and measured recommendation.",
+              "Acceptance: The report includes workload, cache state, account scope and cost assumptions; vendor speedup claims are not course outcomes.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Agent evaluation, observability and cost controls",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define critical failures, user acceptance and escalation owners.",
+              "Customer: Evaluate wrong metric, wrong policy and wrong-person action cases.",
+              "Customer: Set reporting and cost-review responsibilities.",
+              "Engineering: Use Cortex Agent evaluations and inspect execution traces.",
+              "Engineering: Compare quality, latency and service/token usage by version.",
+              "Engineering: Map resource monitors, agent budgets and gateway controls to their actual scope.",
+              "Practical lab: Run a thirty-case evaluation pack, including source injection and unauthorised tool requests. Produce a cost worksheet with rates entered from dated primary sources.",
+              "Evidence: Evaluation set, trace review, scoped controls and go/no-go decision.",
+              "Acceptance: An average quality score cannot override a critical disclosure/action failure; alerts are not advertised as universal hard caps.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Release packaging, sharing and support",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Agree release readiness, consumer onboarding and support ownership.",
+              "Customer: Distinguish containment, rollback and data reconciliation.",
+              "Customer: Choose private delivery before marketplace distribution.",
+              "Engineering: Version SQL, Python and deployment configuration with the CLI.",
+              "Engineering: Check target identities, grants and dependencies before promotion.",
+              "Engineering: Explore Native App packaging/sharing as conditional extensions.",
+              "Practical lab: Rehearse a schema mismatch and partial downstream failure. Restore valid future processing and account for any already-recorded synthetic side effect.",
+              "Evidence: Release manifest, smoke checks, rollback/reconciliation runbook and handover.",
+              "Acceptance: The team can reproduce the training release and explain what a rollback cannot undo.",
+              "Lab access: Training release only. Native App publishing, marketplace access and external sharing require separately verified permissions."
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Customer capstone and individual FDE defence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Present the agreed business question, scope and adoption plan.",
+              "Customer: Separate observed results from assumptions and simulated execution.",
+              "Customer: Explain personal contribution and the next customer decision.",
+              "Engineering: Integrate governed data, semantic analysis, retrieval and a review app.",
+              "Engineering: Demonstrate normal, denied, stale and unknown-outcome paths.",
+              "Engineering: Provide source/configuration versions, tests and operating evidence.",
+              "Practical lab: Deliver the synthetic Edify Admissions and Revenue Intelligence solution. The panel changes a metric definition and attempts an unapproved callback task.",
+              "Evidence: Working training demo or labelled replay, customer readout and individual defence.",
+              "Acceptance: Every learner explains both the business meaning and the implementation; no live CRM, mailbox or WhatsApp data is used.",
+              "Lab access: Authorised Snowflake training account and required privileges for native work; a labelled local contract replay is available."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "The proposed toolkit",
+    "h2a": "Business context.",
+    "h2b": "Engineering depth.",
+    "items": [
+      "Snowflake",
+      "SQL",
+      "Python",
+      "Horizon Catalog",
+      "Snowpark",
+      "Dynamic Tables",
+      "Streams & Tasks",
+      "Snowpipe",
+      "Openflow",
+      "dbt Projects",
+      "Apache Iceberg",
+      "Semantic Views",
+      "Cortex Analyst",
+      "Cortex Search",
+      "Cortex AI Functions",
+      "Cortex Agents",
+      "Snowflake CoWork",
+      "Snowflake CoCo",
+      "Streamlit",
+      "Snowflake ML",
+      "Snowflake CLI",
+      "Query Profiles"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects",
+    "h2a": "Understand the workflow.",
+    "h2b": "Build the evidence.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Customer mission and governance blueprint",
+        "d": "Discover the fictional CRM reporting conflict, define the cohort and permissions, and map the ecosystem and source contract.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Customer and KPI brief",
+          "Source and access map",
+          "Baseline query and data-quality plan"
+        ]
+      },
+      {
+        "tag": "SF05-08",
+        "t": "Reliable and governed data product",
+        "d": "Build incremental transformations over the synthetic event feed, including duplicates, late arrivals, schema errors and an explicit consumer path.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Pipeline/source code",
+          "Replay and quality tests",
+          "Interoperability and permission evidence"
+        ]
+      },
+      {
+        "tag": "SF09-12",
+        "t": "Grounded admissions insight agent",
+        "d": "Combine a verified business metric, current policy retrieval and a bounded draft-task tool, with normal and adverse-path traces.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Semantic and source contracts",
+          "Agent/tool implementation or replay",
+          "Grounding and boundary evaluation"
+        ]
+      },
+      {
+        "tag": "SF13-20",
+        "t": "Customer application, release and handover",
+        "d": "Deliver a permission-aware review app and measured training release, with evaluation, FinOps, support runbook and an individual customer defence.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Review app and persona tests",
+          "Evaluation and usage report",
+          "Release/customer handover pack"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Meet the Edify team",
+    "h2": "Meet the Edify team; Snowflake teaching assignments are to be confirmed.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning. Snowflake course teaching assignments are to be confirmed.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions. Snowflake course teaching assignments are to be confirmed.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Evidence-led customer delivery."
+    ],
+    "steps": [
+      "Discover",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Portfolio preparation",
+    "h2a": "Build reviewable",
+    "h2b": "evidence.",
+    "sub": "Proposed portfolio preparation; career-service details are to be confirmed.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Proposed assessment",
+    "h2a": "A portfolio with",
+    "h2b": "reviewable",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Assessment concept",
+      "title": "Snowflake FDE Project Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Proposed assessment of a synthetic customer workflow: discovery, reliable data, a bounded agent, evaluation and handover. Native and simulated execution are identified. This specimen is not an issued credential or official Snowflake certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Proposed assessment panel",
+      "code": "DRAFT · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Functional and technical review",
+        "d": "Assess business meaning and implementation behaviour together; every learner explains their own contribution."
+      },
+      {
+        "n": "02",
+        "t": "Project evidence",
+        "d": "Keep source, configuration, test results and a customer handover pack. Label replay and native execution accurately."
+      },
+      {
+        "n": "03",
+        "t": "Practical defence",
+        "d": "Use the proposed scoring rubric and resolve critical permission or action failures before assessment sign-off."
+      },
+      {
+        "n": "04",
+        "t": "Independent Edify assessment",
+        "d": "Official vendor learning and certification follow separate programme rules. No endorsement, exam access or vendor credential is promised."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Skills for enterprise",
+    "h2b": "customer delivery.",
+    "items": [
+      {
+        "t": "Snowflake Data Engineer",
+        "d": "Build reliable transformations, pipelines and operational evidence."
+      },
+      {
+        "t": "Snowflake Analytics Engineer",
+        "d": "Translate business questions into tested models and metrics."
+      },
+      {
+        "t": "Forward Deployed AI Engineer",
+        "d": "Combine customer discovery, data/AI building and delivery; vacancy experience requirements vary."
+      },
+      {
+        "t": "Data and AI Solutions Engineer",
+        "d": "Connect governed data, model services, tools and applications."
+      },
+      {
+        "t": "Technical Implementation Consultant",
+        "d": "Explain tradeoffs and support customer adoption and handover."
+      },
+      {
+        "t": "Agent/Application Engineer",
+        "d": "Build grounded, permission-aware tools and review experiences."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear customer question, correct data semantics, working code/configuration, failure and denied paths, measured assumptions and a supportable handover. Course completion alone does not establish vacancy eligibility or guarantee employment."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Prerequisites, workload, training access and assessment.",
+    "items": [
+      {
+        "q": "What prerequisites do I need?",
+        "a": "Demonstrate Python, SQL joins/aggregates, HTTP/JSON, Git and permission awareness. The proposed five-task diagnostic targets 8/10 with no zero in Python, SQL or security. An optional bridge of up to 40 hours prepares gaps; complete beginners may need longer."
+      },
+      {
+        "q": "How is the proposed workload structured?",
+        "a": "Twenty modules provide 240 guided hours and 120 independent practice hours, with four connected portfolio projects. Twenty weeks is a planning option, not a confirmed timetable. The optional prerequisite bridge is additional."
+      },
+      {
+        "q": "Is this a technical course or a business course?",
+        "a": "Both disciplines appear throughout, but it is a hands-on engineering programme. Learners explain the customer decision and build/test the technical behaviour. A functional-only background requires the Python and SQL preparation first."
+      },
+      {
+        "q": "Does every learner get all platform features for free?",
+        "a": "Snowflake trials do not guarantee all native lab features. App Runtime is generally available but excluded from trial accounts in the cited release. Verify Cortex, region, compute, sharing and app permissions before a cohort; local alternatives remain simulations."
+      },
+      {
+        "q": "Which current AI tools are included?",
+        "a": "Governed SQL and Snowpark pipelines, semantic views, Cortex retrieval and agents, CoWork, CoCo and customer-facing data apps. Every native feature requires verified access. Individual preview/Beta capabilities are optional and their status is checked before teaching."
+      },
+      {
+        "q": "Does the course connect to the real Edify CRM?",
+        "a": "The continuous case uses synthetic leads, events and policies only. It does not access the live CRM, personal inboxes or WhatsApp and does not send messages or change real records."
+      },
+      {
+        "q": "Does Edify award an official vendor certification?",
+        "a": "This is an independent Edify programme proposal. Official vendor certifications have separate eligibility, exam and programme rules. The displayed assessment card is a specimen only."
+      },
+      {
+        "q": "Are jobs, salaries or interviews guaranteed?",
+        "a": "No. Role fit depends on prior experience, demonstrated skills, employer decisions and available opportunities. No interview, offer, salary or employment timeline is promised."
+      },
+      {
+        "q": "Are fees, faculty and batch dates confirmed?",
+        "a": "No. This is a Dev programme-design preview. Training access, instructors, fees and the teaching timetable must be established before enrolment is announced."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Customer understanding.",
+    "h2b": "Data and AI engineering.",
+    "stats": [
+      {
+        "n": "20",
+        "d": "Modules across five phases, combining business and engineering work."
+      },
+      {
+        "n": "360h",
+        "d": "240 guided plus 120 independent practice hours. A twenty-week format is proposed."
+      },
+      {
+        "n": "4",
+        "d": "Connected synthetic projects, with native execution and replay evidence distinguished."
+      }
+    ],
+    "sources": "Edify programme proposal. Research checked 29 November 2026; training access, fees, faculty and batch timetable remain unconfirmed."
+  }
+}

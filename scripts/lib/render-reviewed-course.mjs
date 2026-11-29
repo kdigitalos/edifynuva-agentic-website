@@ -5,12 +5,12 @@ const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;
 
 // Every course, including design previews, uses the same template, runtime,
 // lower sections and accordion render. Preview changes below alter copy/links only.
-export async function renderReviewedCourse({template,bootstrap,c,shared,lowerParsed,runtime,route,preview=false}){
+export async function renderReviewedCourse({template,bootstrap,c,shared,lowerParsed,runtime,route,programName=c.name,preview=false}){
  let html=template.replace(/<head>[\s\S]*?<\/head>/,'<head>'+bootstrap+'</head>')
-  .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-de-course-layout data-dev-course-program="'+escape(c.name)+'">');
+  .replace('<body data-page="programs" data-no-breadcrumbs>','<body data-page="programs" data-no-breadcrumbs data-de-course-layout data-dev-course-program="'+escape(programName)+'">');
  const doc=new JSDOM(html).window.document;
  if(preview){
-  doc.body.setAttribute('data-course-preview','workday-fde');
+  doc.body.setAttribute('data-course-preview',c.slug);
   // Keep the existing CTA layout without advertising an unconfirmed batch/brochure.
   for(const a of doc.querySelectorAll('a[data-home-enquiry]')){
    a.removeAttribute('data-home-enquiry');a.removeAttribute('data-home-program');

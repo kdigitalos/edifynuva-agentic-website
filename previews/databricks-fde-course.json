@@ -1,0 +1,687 @@
+{
+  "slug": "databricks-fde",
+  "prefix": "DB",
+  "platform": "Databricks",
+  "name": "Databricks Forward Deployed AI Engineer",
+  "modules": [
+    {
+      "id": "DB01",
+      "title": "FDE discovery and the customer mission",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Scope a customer outcome and the smallest testable delivery slice.",
+      "business": [
+        "Interview admissions, sales and operations personas.",
+        "Define a business baseline, decision owner and acceptance criteria.",
+        "Distinguish migration, analytics, agent and adoption work."
+      ],
+      "engineering": [
+        "Draw source, lakehouse, serving, agent and app boundaries.",
+        "Create a source-controlled evidence repository.",
+        "Map dependencies and the first reversible demonstration."
+      ],
+      "lab": "Reconcile conflicting synthetic CRM conversion reports and agree a cohort definition before proposing a lakehouse solution.",
+      "evidence": "Customer brief, stakeholder map, metric contract and decision log.",
+      "acceptance": "The mission names a decision and evidence owner without claiming guaranteed customer uplift.",
+      "access": "No Databricks workspace is required for discovery exercises.",
+      "sourceIds": [
+        "DB-S1"
+      ]
+    },
+    {
+      "id": "DB02",
+      "title": "Lakehouse, workspaces and compute",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Explain execution, storage and charging boundaries in a proposed workspace.",
+      "business": [
+        "Identify the selected cloud, region and training account.",
+        "Choose a learning path suited to actual permissions and terms.",
+        "Define environment ownership and cleanup responsibilities."
+      ],
+      "engineering": [
+        "Compare Spark, Photon, SQL warehouses, classic and serverless compute.",
+        "Separate workspace resources from account-level administration.",
+        "Inspect availability and consumption assumptions before starting workloads."
+      ],
+      "lab": "Produce an environment-readiness sheet. Identify which tasks cannot be demonstrated in the allocated Free Edition or training workspace.",
+      "evidence": "Environment map, entitlement checklist and cost assumptions.",
+      "acceptance": "No learner is promised custom clusters, enterprise controls or unlimited free compute.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S5",
+        "DB-S13"
+      ]
+    },
+    {
+      "id": "DB03",
+      "title": "Python, SQL and analytical modelling",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build a tested transformation whose counts and time semantics are explicit.",
+      "business": [
+        "Define lead, event, contact and enrolment facts.",
+        "Agree cohort dates, event time and ingestion time.",
+        "Assign missing-reference and data-quality ownership."
+      ],
+      "engineering": [
+        "Use Python, SQL joins, windows and aggregations.",
+        "Preserve stable identifiers and validate schema/types.",
+        "Compare a reference SQL result with a DataFrame transformation."
+      ],
+      "lab": "Use the supplied synthetic fixture to calculate created-cohort conversion. Demonstrate why duplicate events and an inner join can mislead.",
+      "evidence": "Schema, SQL/DataFrame implementation and reconciliation tests.",
+      "acceptance": "Four fixture leads and two enrolled leads yield 50% after deduplication; unmatched reference data remains visible.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S10"
+      ]
+    },
+    {
+      "id": "DB04",
+      "title": "Unity Catalog and permission boundaries",
+      "phase": "Discovery, platform and governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Design governance around the actual data and application access paths.",
+      "business": [
+        "Separate advisor detail, manager aggregate and finance access.",
+        "Define permitted fields, retention and data ownership.",
+        "Distinguish reading, preparing, approving and executing."
+      ],
+      "engineering": [
+        "Map catalogs, schemas, tables, volumes and service identities.",
+        "Design grants, filters/masks and negative permission tests.",
+        "Record storage credentials, external access and audit boundaries."
+      ],
+      "lab": "Test a manager aggregate query and an advisor request for another owner's lead detail. Record where each enforcement check belongs.",
+      "evidence": "Governance matrix, access-path diagram and denied-request evidence.",
+      "acceptance": "A model output or source document cannot grant a new privilege.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S3",
+        "DB-S5"
+      ]
+    },
+    {
+      "id": "DB05",
+      "title": "Lakeflow Connect and ingestion contracts",
+      "phase": "Reliable pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Ingest source data with clear replay, schema and credential boundaries.",
+      "business": [
+        "Choose batch, CDC or push ingestion for the business need.",
+        "Define freshness, data ownership and rejected-record handling.",
+        "Identify which connectors require infrastructure unavailable to learners."
+      ],
+      "engineering": [
+        "Compare Lakeflow Connect, file ingestion and Zerobus Ingest.",
+        "Validate source schemas, event IDs and input error handling.",
+        "Plan backfill, source changes and credential isolation."
+      ],
+      "lab": "Ingest synthetic exports and replay a duplicate batch. Design a database-CDC path as a contract when the native connector is unavailable.",
+      "evidence": "Ingestion contract, replay trace and connector availability record.",
+      "acceptance": "The source cannot produce duplicate accepted facts; Free Edition is not claimed to support classic-compute CDC gateways.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S5",
+        "DB-S10"
+      ]
+    },
+    {
+      "id": "DB06",
+      "title": "Spark Declarative Pipelines on Lakeflow",
+      "phase": "Reliable pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build an incremental pipeline with enforceable data-quality expectations.",
+      "business": [
+        "Define bronze/silver/gold meaning and consumers.",
+        "Agree publication rules and quarantine responsibility.",
+        "Set a freshness objective and explain stale results."
+      ],
+      "engineering": [
+        "Build SQL/Python declarative transformations and dependencies.",
+        "Use expectations and inspect a pipeline event log.",
+        "Compare normal refresh, bad input and failed publication."
+      ],
+      "lab": "Create cleaned event and lead-state tables. Introduce an invalid stage, quarantine it and preserve the quality failure in the evidence.",
+      "evidence": "Pipeline source, quality checks, dependency map and event-log review.",
+      "acceptance": "Bad input does not silently become trusted enrolment data.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S10"
+      ]
+    },
+    {
+      "id": "DB07",
+      "title": "Streaming, late data and recoverable state",
+      "phase": "Reliable pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Process event-time data without hiding replay and lateness tradeoffs.",
+      "business": [
+        "Agree acceptable lateness and correction policy.",
+        "Identify when a metric can be final versus provisional.",
+        "Assign ownership of failed and out-of-order events."
+      ],
+      "engineering": [
+        "Use Structured Streaming concepts, checkpoints and watermarks.",
+        "Test deduplication, state growth and restart behaviour.",
+        "Explain source/sink guarantees and where idempotency is still required."
+      ],
+      "lab": "Replay the late synthetic stage event before and after the allowed window. Restart processing and compare reconciled totals with the batch reference.",
+      "evidence": "Streaming design, replay results and state/recovery notes.",
+      "acceptance": "Exactly-once is not claimed for every external side effect; late-data treatment is explicit.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S10"
+      ]
+    },
+    {
+      "id": "DB08",
+      "title": "Delta, Iceberg and governed sharing",
+      "phase": "Reliable pipelines and open data",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Choose an open-data access path and verify its compatibility and controls.",
+      "business": [
+        "Choose a format and sharing mechanism for a stated consumer.",
+        "Define schema, read/write ownership and disclosure boundaries.",
+        "Identify downstream compatibility and data-transfer assumptions."
+      ],
+      "engineering": [
+        "Inspect Delta/Iceberg versions and catalog interfaces.",
+        "Test the exact engine, identity and policy combination.",
+        "Compare OpenSharing, formerly Delta Sharing, with file exports and federation."
+      ],
+      "lab": "Prepare a synthetic aggregate for a partner. Demonstrate an allowed read and a denied detail request, or provide an explicitly labelled contract replay.",
+      "evidence": "Interoperability matrix, data contract and consumer test results.",
+      "acceptance": "Shared files or open formats do not establish universal transaction or policy equivalence across all engines.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S4",
+        "DB-S5"
+      ]
+    },
+    {
+      "id": "DB09",
+      "title": "Databricks SQL, metrics and business dashboards",
+      "phase": "Analytics, ML and agent foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Publish a governed metric that an analyst can reproduce and challenge.",
+      "business": [
+        "Agree conversion and campaign attribution definitions.",
+        "Separate a descriptive trend from a causal business claim.",
+        "Define who may view aggregate and drill-through data."
+      ],
+      "engineering": [
+        "Build a SQL query and AI/BI dashboard over curated tables.",
+        "Use the supported metric/semantic surface in the allocated workspace.",
+        "Validate filters, time windows and row-count reconciliation."
+      ],
+      "lab": "Build a synthetic funnel dashboard and test two date windows. Compare every KPI with the reference query before a customer readout.",
+      "evidence": "Metric dictionary, dashboard, verified SQL and access tests.",
+      "acceptance": "A dashboard filter cannot silently change the denominator or reveal another owner's detail.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S4",
+        "DB-S13"
+      ]
+    },
+    {
+      "id": "DB10",
+      "title": "AI Search and document intelligence",
+      "phase": "Analytics, ML and agent foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Retrieve and extract evidence without treating generated text as source truth.",
+      "business": [
+        "Choose authoritative policy versions and escalation conditions.",
+        "Define required extraction fields and uncertain outcomes.",
+        "Separate public facts from restricted operational notes."
+      ],
+      "engineering": [
+        "Build the supported AI Search index and metadata filters.",
+        "Compare retrieval relevance with a simple baseline.",
+        "Validate document extraction output and test injected instructions."
+      ],
+      "lab": "Use the fictional policy brief to answer a programme question with a source reference. Include an outdated policy and an unsupported question.",
+      "evidence": "Document manifest, extraction schema and retrieval/evidence tests.",
+      "acceptance": "Every material answer is supported; missing or conflicting evidence is surfaced rather than invented.",
+      "access": "AI Search endpoint/index type and document-function access must be checked; Free Edition has endpoint and index limitations.",
+      "sourceIds": [
+        "DB-S9",
+        "DB-S5"
+      ]
+    },
+    {
+      "id": "DB11",
+      "title": "MLflow and a predictive-model baseline",
+      "phase": "Analytics, ML and agent foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Evaluate a predictive model separately from an autonomous business decision.",
+      "business": [
+        "Define a useful prioritisation task and its label timing.",
+        "Identify leakage and unintended exclusion risks.",
+        "Plan a reviewer and a reasonable baseline."
+      ],
+      "engineering": [
+        "Prepare synthetic features and time-aware test data.",
+        "Track experiments, model versions and serving inputs.",
+        "Compare a model with a simple rule and report limitations."
+      ],
+      "lab": "Create a toy follow-up-priority model or supplied replay. Identify fields recorded after enrolment that would leak the result.",
+      "evidence": "Feature/label contract, experiment record and baseline comparison.",
+      "acceptance": "The tiny fixture does not justify real accuracy, fairness or revenue claims, and no learner is automatically excluded.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S11",
+        "DB-S12"
+      ]
+    },
+    {
+      "id": "DB12",
+      "title": "Agent Bricks runtime, tools and state",
+      "phase": "Analytics, ML and agent foundations",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build a bounded agent whose execution and state can be inspected.",
+      "business": [
+        "Specify supported questions and permitted tool effects.",
+        "Define where the agent stops for review.",
+        "Separate interaction history, durable memory and deletion obligations."
+      ],
+      "engineering": [
+        "Use the current Agent Bricks development path and runtime.",
+        "Connect typed tools/MCP and inspect execution traces.",
+        "Demonstrate durable execution/state only where entitlement and release status are verified."
+      ],
+      "lab": "Build an insight assistant that answers a KPI question and drafts a callback task. Interrupt its run and show a safe recovery or a labelled state-machine replay.",
+      "evidence": "Agent/tool contracts, state diagram and normal/adverse traces.",
+      "acceptance": "Unknown execution outcomes are reconciled; replay and native runtime evidence are distinguished.",
+      "access": "Verify Agent Runtime, AgentKit, tool and memory/session availability separately. A feature overview or old Beta announcement is not proof of current cohort access.",
+      "sourceIds": [
+        "DB-S2",
+        "DB-S8"
+      ]
+    },
+    {
+      "id": "DB13",
+      "title": "Genie One and business-user experiences",
+      "phase": "Business apps and AI governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Help business users ask useful questions and inspect the result.",
+      "business": [
+        "Design questions around the approved metric vocabulary.",
+        "Teach evidence review, clarification and escalation.",
+        "Collect user feedback without claiming measured uplift prematurely."
+      ],
+      "engineering": [
+        "Configure the supported Genie experience and governed data context.",
+        "Test two personas and their accessible sources.",
+        "Treat ontology and external-channel features as individually conditional."
+      ],
+      "lab": "Demonstrate the same synthetic funnel question as an advisor and as a manager. Document differences in visible context and permitted actions.",
+      "evidence": "Persona tests, example questions and business-user enablement guide.",
+      "acceptance": "A business assistant does not widen the underlying data or tool permissions.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S2",
+        "DB-S3",
+        "DB-S15"
+      ]
+    },
+    {
+      "id": "DB14",
+      "title": "Genie Code and reviewed engineering",
+      "phase": "Business apps and AI governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Use AI-assisted development with reproducible human engineering review.",
+      "business": [
+        "Turn a customer change into a bounded coding brief.",
+        "Review the effect on business meaning and existing users.",
+        "Explain unresolved limitations before accepting the change."
+      ],
+      "engineering": [
+        "Use Genie Code on a scoped pipeline or app task.",
+        "Inspect generated source, dependencies and tool requests.",
+        "Run a regression check and repair a seeded defect."
+      ],
+      "lab": "Ask Genie Code to improve the stage transformation. Introduce a duplicate-count regression and demonstrate that the tests catch it.",
+      "evidence": "Build brief, reviewed diff and regression results.",
+      "acceptance": "The learner explains the code and tests; generated output alone is not completion.",
+      "access": "Verify Genie Code access and billing/allowance; no unlimited-free-use claim is made.",
+      "sourceIds": [
+        "DB-S14"
+      ]
+    },
+    {
+      "id": "DB15",
+      "title": "Lakebase and Databricks Apps",
+      "phase": "Business apps and AI governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Build a permission-aware review application with explicit operational state.",
+      "business": [
+        "Design a manager's review task and stale-state feedback.",
+        "Separate analytical insight from operational transaction authority.",
+        "Define state retention and support ownership."
+      ],
+      "engineering": [
+        "Use Databricks Apps with a verified Lakebase Postgres path.",
+        "Separate lakehouse-to-Postgres sync from reverse data capture.",
+        "Bind approval to subject, proposal and version; use safe retry keys."
+      ],
+      "lab": "Build a synthetic callback-proposal review screen. Change the selected lead before approval and reject stale context. Record the operational write only in the training fixture.",
+      "evidence": "App/prototype, schema, access tests and stale-review demonstration.",
+      "acceptance": "No real CRM write or message occurs; a sync path is not described as universal zero-copy transactional access.",
+      "access": "Check Apps/Lakebase quotas and current sync status. A reverse storage path may be Public Preview and is an optional demonstration.",
+      "sourceIds": [
+        "DB-S7",
+        "DB-S5"
+      ]
+    },
+    {
+      "id": "DB16",
+      "title": "Unity Gateway and AI access controls",
+      "phase": "Business apps and AI governance",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Map model and tool traffic to identity-aware controls and auditable usage.",
+      "business": [
+        "Define who may use a model, tool or skill.",
+        "Assign budget ownership, disclosure boundaries and escalation.",
+        "Distinguish a permission decision from a business approval."
+      ],
+      "engineering": [
+        "Route supported model/tool requests through Unity Gateway.",
+        "Inspect logs, budgets and scoped controls in the training account.",
+        "Test denied model/tool requests; keep Beta policy surfaces conditional."
+      ],
+      "lab": "Create a control design for the synthetic insight assistant. Demonstrate that a tool outside the allowed set is denied and identify any traffic not covered by the chosen gateway path.",
+      "evidence": "Control map, denied-request trace and scoped spend plan.",
+      "acceptance": "A gateway is not claimed to monitor requests that bypass it or replace application approval checks.",
+      "access": "Account-level administration may be unavailable in Free Edition; use a configuration/trace replay and label it.",
+      "sourceIds": [
+        "DB-S3",
+        "DB-S5",
+        "DB-S15"
+      ]
+    },
+    {
+      "id": "DB17",
+      "title": "MLflow tracing and agent evaluation",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Judge a release using task correctness and critical-boundary evidence.",
+      "business": [
+        "Define acceptance cases, severity and the human reviewer.",
+        "Evaluate wrong metric, stale policy and wrong-person actions.",
+        "Separate task quality from permission and disclosure failures."
+      ],
+      "engineering": [
+        "Capture relevant spans and redact unnecessary sensitive content.",
+        "Run code-based checks and reviewed judge feedback.",
+        "Compare agent versions using a reproducible evaluation set."
+      ],
+      "lab": "Run a thirty-case evaluation pack with source injection, unavailable tools and an interrupted action. Produce a release or no-go decision.",
+      "evidence": "Evaluation set, trace review, scorecard and release recommendation.",
+      "acceptance": "A good average score cannot override a critical unauthorised action or disclosure failure.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S11",
+        "DB-S12"
+      ]
+    },
+    {
+      "id": "DB18",
+      "title": "Performance, usage and FinOps",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Recommend a workload configuration from measured total cost and service needs.",
+      "business": [
+        "Agree latency, freshness and concurrency objectives.",
+        "Identify cloud, storage, networking, model and app cost owners.",
+        "State what a cost estimate excludes and how current rates were obtained."
+      ],
+      "engineering": [
+        "Inspect Spark/SQL execution and avoid repeated or idle work.",
+        "Compare appropriate job/serverless/warehouse configurations.",
+        "Join usage to dated account/product rates and track model/tool spend."
+      ],
+      "lab": "Benchmark a synthetic pipeline and dashboard workload. Build a parameterised cost worksheet from the relevant primary price list; show a changed-rate sensitivity.",
+      "evidence": "Benchmark, usage ledger, assumptions and cost/quality recommendation.",
+      "acceptance": "DBUs alone are not called the whole bill, and temporary promotions are not presented as permanent economics.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S13",
+        "DB-S3"
+      ]
+    },
+    {
+      "id": "DB19",
+      "title": "Declarative Automation Bundles and release operations",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Make a reviewed training release repeatable and supportable.",
+      "business": [
+        "Agree release readiness, owner handover and incident communication.",
+        "Differentiate containment, rollback and reconciliation.",
+        "Record user enablement and support expectations."
+      ],
+      "engineering": [
+        "Version source and resource definitions in Declarative Automation Bundles.",
+        "Validate targets, credentials boundaries and environment configuration.",
+        "Run smoke tests and rehearse a failed job or dependency mismatch."
+      ],
+      "lab": "Package the training pipeline/app or a validated release definition. Introduce a wrong-target configuration and demonstrate that a release check prevents promotion.",
+      "evidence": "Bundle/configuration, release checks and recovery runbook.",
+      "acceptance": "The learner can reproduce the release and explain what rollback does not reverse.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S6"
+      ]
+    },
+    {
+      "id": "DB20",
+      "title": "Customer capstone and individual FDE defence",
+      "phase": "Evaluation, FinOps and customer delivery",
+      "guidedHours": 12,
+      "practiceHours": 6,
+      "outcome": "Defend a working customer solution and the evidence needed for its next stage.",
+      "business": [
+        "Present the customer problem, scope and adoption plan.",
+        "Separate measured results from assumptions and replay.",
+        "Explain individual contribution and operating ownership."
+      ],
+      "engineering": [
+        "Integrate curated data, analytics, retrieval, tools and a review app.",
+        "Demonstrate normal, denied, stale and unknown-outcome paths.",
+        "Provide source versions, evaluation and a reconciled usage report."
+      ],
+      "lab": "Deliver synthetic Edify Admissions and Revenue Intelligence. The panel changes a KPI definition, sends a late event and attempts an unapproved callback task.",
+      "evidence": "Training demo or labelled replay, customer readout and individual defence.",
+      "acceptance": "Every learner explains the business definition and implementation; no live CRM or personal communications are accessed.",
+      "access": "Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification.",
+      "sourceIds": [
+        "DB-S1",
+        "DB-S2",
+        "DB-S12"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "DB-S1",
+      "title": "Databricks FDE organisation announcement",
+      "url": "https://www.databricks.com/blog/forward-deployed-engineering-delivering-business-outcomes-ai",
+      "checkedAt": "2026-11-29",
+      "finding": "Customer problem solving, hands-on engineering and outcomes justify a combined delivery programme."
+    },
+    {
+      "id": "DB-S2",
+      "title": "Develop agents on Databricks",
+      "url": "https://docs.databricks.com/aws/en/agents",
+      "checkedAt": "2026-11-29",
+      "finding": "Current Agent Bricks scope includes deployment, runtime, tools, state and tracing; it is broader than a list of task-specific agents."
+    },
+    {
+      "id": "DB-S3",
+      "title": "Unity Gateway",
+      "url": "https://docs.databricks.com/aws/en/unity-gateway/",
+      "checkedAt": "2026-11-29",
+      "finding": "Current documentation uses Unity Gateway for model, tool and skill access and cost/security controls."
+    },
+    {
+      "id": "DB-S4",
+      "title": "Product name changes",
+      "url": "https://docs.databricks.com/gcp/en/resources/product-name-changes",
+      "checkedAt": "2026-11-29",
+      "finding": "Use AI Search and Declarative Automation Bundles; retain former names as cross-references where APIs still use them."
+    },
+    {
+      "id": "DB-S5",
+      "title": "Databricks Free Edition limitations",
+      "url": "https://docs.databricks.com/aws/en/getting-started/free-edition-limitations",
+      "checkedAt": "2026-11-29",
+      "finding": "Serverless quotas and non-commercial restrictions apply; classic-compute CDC connectors and enterprise admin features are unavailable. Training-use eligibility must be verified."
+    },
+    {
+      "id": "DB-S6",
+      "title": "Declarative Automation Bundles",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/bundles/",
+      "checkedAt": "2026-11-29",
+      "finding": "Current source-controlled project/deployment tooling, formerly Databricks Asset Bundles."
+    },
+    {
+      "id": "DB-S7",
+      "title": "Lakebase Postgres",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/",
+      "checkedAt": "2026-11-29",
+      "finding": "Transactional applications and lakehouse sync are distinct paths. The documented reverse storage path is Public Preview."
+    },
+    {
+      "id": "DB-S8",
+      "title": "Agent memory and sessions",
+      "url": "https://docs.databricks.com/aws/en/agents/custom-agents/stateful-agents",
+      "checkedAt": "2026-11-29",
+      "finding": "Separate session history from durable memories; deletion of sessions does not imply deletion of extracted memories. Check current entitlement and release state."
+    },
+    {
+      "id": "DB-S9",
+      "title": "Databricks AI Search",
+      "url": "https://docs.databricks.com/aws/en/ai-search/ai-search",
+      "checkedAt": "2026-11-29",
+      "finding": "Current name for Vector Search; some APIs retain old names. Individual search modes and logging features have their own preview status."
+    },
+    {
+      "id": "DB-S10",
+      "title": "Spark Declarative Pipelines",
+      "url": "https://docs.databricks.com/aws/en/ldp/concepts/spark-declarative-pipelines",
+      "checkedAt": "2026-11-29",
+      "finding": "Core SQL/Python pipeline model, with managed Lakeflow production capabilities."
+    },
+    {
+      "id": "DB-S11",
+      "title": "MLflow tracing",
+      "url": "https://docs.databricks.com/aws/en/mlflow3/genai/tracing/overview",
+      "checkedAt": "2026-11-29",
+      "finding": "Trace and debug the agent path, with sensitive fields handled deliberately."
+    },
+    {
+      "id": "DB-S12",
+      "title": "MLflow evaluation",
+      "url": "https://docs.databricks.com/aws/en/mlflow3/genai/eval-monitor/",
+      "checkedAt": "2026-11-29",
+      "finding": "Use evaluation datasets and code/judge feedback; keep critical permission failures separate from average quality."
+    },
+    {
+      "id": "DB-S13",
+      "title": "Databricks pricing",
+      "url": "https://www.databricks.com/product/pricing",
+      "checkedAt": "2026-11-29",
+      "finding": "Use current per-product/cloud rates and account terms. Include applicable cloud, storage, networking and product meters."
+    },
+    {
+      "id": "DB-S14",
+      "title": "Genie Code",
+      "url": "https://docs.databricks.com/aws/en/genie-code",
+      "checkedAt": "2026-11-29",
+      "finding": "Current engineering assistant; verify billing and allowance rather than promising unlimited free use."
+    },
+    {
+      "id": "DB-S15",
+      "title": "November 2026 release notes",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+      "checkedAt": "2026-11-29",
+      "finding": "Feature status is granular: AI securable DENY policies and some budget integrations are Beta; release-aware teaching is required."
+    }
+  ],
+  "guide": "Databricks-Ecosystem-Guide.pdf",
+  "focus": "SQL and PySpark engineering on Lakeflow, Unity Catalog, AI Search, MLflow, Agent Bricks, Genie, Lakebase and governed applications.",
+  "version": "0.1",
+  "status": "dev-curriculum-preview",
+  "researchedAt": "2026-11-29",
+  "guidedHours": 240,
+  "practiceHours": 120,
+  "proposedWeeks": 20,
+  "bridgeHours": 40,
+  "projects": [
+    {
+      "id": "P1",
+      "stage": "01-04",
+      "title": "Customer mission and governance blueprint",
+      "description": "Discover the fictional CRM reporting conflict, define the cohort and permissions, and map the ecosystem and source contract.",
+      "deliverables": [
+        "Customer and KPI brief",
+        "Source and access map",
+        "Baseline query and data-quality plan"
+      ]
+    },
+    {
+      "id": "P2",
+      "stage": "05-08",
+      "title": "Reliable and governed data product",
+      "description": "Build incremental transformations over the synthetic event feed, including duplicates, late arrivals, schema errors and an explicit consumer path.",
+      "deliverables": [
+        "Pipeline/source code",
+        "Replay and quality tests",
+        "Interoperability and permission evidence"
+      ]
+    },
+    {
+      "id": "P3",
+      "stage": "09-12",
+      "title": "Grounded admissions insight agent",
+      "description": "Combine a verified business metric, current policy retrieval and a bounded draft-task tool, with normal and adverse-path traces.",
+      "deliverables": [
+        "Semantic and source contracts",
+        "Agent/tool implementation or replay",
+        "Grounding and boundary evaluation"
+      ]
+    },
+    {
+      "id": "P4",
+      "stage": "13-20",
+      "title": "Customer application, release and handover",
+      "description": "Deliver a permission-aware review app and measured training release, with evaluation, FinOps, support runbook and an individual customer defence.",
+      "deliverables": [
+        "Review app and persona tests",
+        "Evaluation and usage report",
+        "Release/customer handover pack"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "slug": "databricks-fde",
+  "name": "Databricks Forward Deployed AI Engineer",
+  "brochureProgram": "Databricks Forward Deployed AI Engineer",
+  "hero": {
+    "eyebrow": "Lakeflow · Unity Catalog · Agent Bricks · Customer delivery",
+    "titlePre": "Become a",
+    "titleA": "Databricks AI",
+    "titleB": "Forward Deployed Engineer.",
+    "titleBreak": true,
+    "titleSingleLine": true,
+    "summaryText": "SQL and PySpark engineering on Lakeflow, Unity Catalog, AI Search, MLflow, Agent Bricks, Genie, Lakebase and governed applications. Build customer-ready evidence through twenty modules and four synthetic projects.",
+    "primaryCta": "Explore the curriculum →",
+    "secondaryCta": "Review prerequisites",
+    "proof": [
+      {
+        "n": "240h",
+        "l": "guided learning"
+      },
+      {
+        "n": "120h",
+        "l": "independent practice"
+      },
+      {
+        "n": "4",
+        "l": "portfolio projects"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Prerequisites & optional bridge",
+        "m": "Python · SQL · APIs · Git",
+        "hot": "Up to 40h"
+      },
+      {
+        "t": "Lakehouse & Unity Catalog",
+        "m": "Workspaces · compute · identities · governance",
+        "hot": "Foundation"
+      },
+      {
+        "t": "Reliable pipelines & open data",
+        "m": "Lakeflow · Spark · Delta · Iceberg",
+        "hot": "Hands-on"
+      },
+      {
+        "t": "Analytics, ML & Agent Bricks",
+        "m": "SQL · AI Search · MLflow · runtime · tools",
+        "hot": "AI"
+      },
+      {
+        "t": "Genie, Lakebase & review apps",
+        "m": "Business context · app state · Unity Gateway",
+        "hot": ""
+      },
+      {
+        "t": "Customer delivery & FinOps",
+        "m": "Evaluation · usage · bundles · handover",
+        "hot": "Capstone"
+      }
+    ]
+  },
+  "partnersLabel": "Where Edify Nuva alumni work across programmes",
+  "direct": {
+    "kicker": "Direct answer",
+    "q": "What does a Databricks Forward Deployed AI Engineer do?",
+    "lead": "They work with customer teams to turn a business question into governed data products, analytical definitions, agents and applications. The role combines discovery and adoption with hands-on engineering, evaluation, performance analysis and supportable delivery.",
+    "body": "This proposed programme requires Python, SQL, API/JSON, Git and permission awareness. An optional bridge of up to 40 hours prepares identified gaps. The synthetic Edify Nuva CRM case connects all four projects. Native labs require verified training access; local replays are labelled.",
+    "chainTitle": "How the program builds",
+    "chainSub": "Customer understanding and engineering, from a metric definition to handover.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "DISCOVER & GOVERN",
+        "items": [
+          "Practical prerequisite diagnostic and optional bridge",
+          "Customer problem, KPI and source contracts",
+          "Platform, compute and permission boundaries",
+          "Synthetic data and a measurable first slice"
+        ]
+      },
+      {
+        "n": "02",
+        "t": "BUILD & VERIFY",
+        "items": [
+          "Reliable pipelines and open-data choices",
+          "Governed metrics, retrieval and agent tools",
+          "Permission-aware review application",
+          "Quality, recovery and adverse-path evidence"
+        ]
+      },
+      {
+        "n": "03",
+        "t": "DELIVER & SUPPORT",
+        "items": [
+          "Customer UAT and adoption practice",
+          "Performance and parameterised cost analysis",
+          "Reviewed training release and recovery plan",
+          "Handover and individual technical defence"
+        ]
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "Course curriculum",
+    "h2": "Databricks Forward Deployed AI Engineer Course Curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Discovery, platform and governance",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "1.1",
+            "t": "FDE discovery and the customer mission",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Interview admissions, sales and operations personas.",
+              "Customer: Define a business baseline, decision owner and acceptance criteria.",
+              "Customer: Distinguish migration, analytics, agent and adoption work.",
+              "Engineering: Draw source, lakehouse, serving, agent and app boundaries.",
+              "Engineering: Create a source-controlled evidence repository.",
+              "Engineering: Map dependencies and the first reversible demonstration.",
+              "Practical lab: Reconcile conflicting synthetic CRM conversion reports and agree a cohort definition before proposing a lakehouse solution.",
+              "Evidence: Customer brief, stakeholder map, metric contract and decision log.",
+              "Acceptance: The mission names a decision and evidence owner without claiming guaranteed customer uplift.",
+              "Lab access: No Databricks workspace is required for discovery exercises."
+            ]
+          },
+          {
+            "n": "1.2",
+            "t": "Lakehouse, workspaces and compute",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Identify the selected cloud, region and training account.",
+              "Customer: Choose a learning path suited to actual permissions and terms.",
+              "Customer: Define environment ownership and cleanup responsibilities.",
+              "Engineering: Compare Spark, Photon, SQL warehouses, classic and serverless compute.",
+              "Engineering: Separate workspace resources from account-level administration.",
+              "Engineering: Inspect availability and consumption assumptions before starting workloads.",
+              "Practical lab: Produce an environment-readiness sheet. Identify which tasks cannot be demonstrated in the allocated Free Edition or training workspace.",
+              "Evidence: Environment map, entitlement checklist and cost assumptions.",
+              "Acceptance: No learner is promised custom clusters, enterprise controls or unlimited free compute.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "1.3",
+            "t": "Python, SQL and analytical modelling",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define lead, event, contact and enrolment facts.",
+              "Customer: Agree cohort dates, event time and ingestion time.",
+              "Customer: Assign missing-reference and data-quality ownership.",
+              "Engineering: Use Python, SQL joins, windows and aggregations.",
+              "Engineering: Preserve stable identifiers and validate schema/types.",
+              "Engineering: Compare a reference SQL result with a DataFrame transformation.",
+              "Practical lab: Use the supplied synthetic fixture to calculate created-cohort conversion. Demonstrate why duplicate events and an inner join can mislead.",
+              "Evidence: Schema, SQL/DataFrame implementation and reconciliation tests.",
+              "Acceptance: Four fixture leads and two enrolled leads yield 50% after deduplication; unmatched reference data remains visible.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "1.4",
+            "t": "Unity Catalog and permission boundaries",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Separate advisor detail, manager aggregate and finance access.",
+              "Customer: Define permitted fields, retention and data ownership.",
+              "Customer: Distinguish reading, preparing, approving and executing.",
+              "Engineering: Map catalogs, schemas, tables, volumes and service identities.",
+              "Engineering: Design grants, filters/masks and negative permission tests.",
+              "Engineering: Record storage credentials, external access and audit boundaries.",
+              "Practical lab: Test a manager aggregate query and an advisor request for another owner's lead detail. Record where each enforcement check belongs.",
+              "Evidence: Governance matrix, access-path diagram and denied-request evidence.",
+              "Acceptance: A model output or source document cannot grant a new privilege.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Reliable pipelines and open data",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "2.1",
+            "t": "Lakeflow Connect and ingestion contracts",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Choose batch, CDC or push ingestion for the business need.",
+              "Customer: Define freshness, data ownership and rejected-record handling.",
+              "Customer: Identify which connectors require infrastructure unavailable to learners.",
+              "Engineering: Compare Lakeflow Connect, file ingestion and Zerobus Ingest.",
+              "Engineering: Validate source schemas, event IDs and input error handling.",
+              "Engineering: Plan backfill, source changes and credential isolation.",
+              "Practical lab: Ingest synthetic exports and replay a duplicate batch. Design a database-CDC path as a contract when the native connector is unavailable.",
+              "Evidence: Ingestion contract, replay trace and connector availability record.",
+              "Acceptance: The source cannot produce duplicate accepted facts; Free Edition is not claimed to support classic-compute CDC gateways.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "2.2",
+            "t": "Spark Declarative Pipelines on Lakeflow",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define bronze/silver/gold meaning and consumers.",
+              "Customer: Agree publication rules and quarantine responsibility.",
+              "Customer: Set a freshness objective and explain stale results.",
+              "Engineering: Build SQL/Python declarative transformations and dependencies.",
+              "Engineering: Use expectations and inspect a pipeline event log.",
+              "Engineering: Compare normal refresh, bad input and failed publication.",
+              "Practical lab: Create cleaned event and lead-state tables. Introduce an invalid stage, quarantine it and preserve the quality failure in the evidence.",
+              "Evidence: Pipeline source, quality checks, dependency map and event-log review.",
+              "Acceptance: Bad input does not silently become trusted enrolment data.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "2.3",
+            "t": "Streaming, late data and recoverable state",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Agree acceptable lateness and correction policy.",
+              "Customer: Identify when a metric can be final versus provisional.",
+              "Customer: Assign ownership of failed and out-of-order events.",
+              "Engineering: Use Structured Streaming concepts, checkpoints and watermarks.",
+              "Engineering: Test deduplication, state growth and restart behaviour.",
+              "Engineering: Explain source/sink guarantees and where idempotency is still required.",
+              "Practical lab: Replay the late synthetic stage event before and after the allowed window. Restart processing and compare reconciled totals with the batch reference.",
+              "Evidence: Streaming design, replay results and state/recovery notes.",
+              "Acceptance: Exactly-once is not claimed for every external side effect; late-data treatment is explicit.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "2.4",
+            "t": "Delta, Iceberg and governed sharing",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Choose a format and sharing mechanism for a stated consumer.",
+              "Customer: Define schema, read/write ownership and disclosure boundaries.",
+              "Customer: Identify downstream compatibility and data-transfer assumptions.",
+              "Engineering: Inspect Delta/Iceberg versions and catalog interfaces.",
+              "Engineering: Test the exact engine, identity and policy combination.",
+              "Engineering: Compare OpenSharing, formerly Delta Sharing, with file exports and federation.",
+              "Practical lab: Prepare a synthetic aggregate for a partner. Demonstrate an allowed read and a denied detail request, or provide an explicitly labelled contract replay.",
+              "Evidence: Interoperability matrix, data contract and consumer test results.",
+              "Acceptance: Shared files or open formats do not establish universal transaction or policy equivalence across all engines.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Analytics, ML and agent foundations",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "3.1",
+            "t": "Databricks SQL, metrics and business dashboards",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Agree conversion and campaign attribution definitions.",
+              "Customer: Separate a descriptive trend from a causal business claim.",
+              "Customer: Define who may view aggregate and drill-through data.",
+              "Engineering: Build a SQL query and AI/BI dashboard over curated tables.",
+              "Engineering: Use the supported metric/semantic surface in the allocated workspace.",
+              "Engineering: Validate filters, time windows and row-count reconciliation.",
+              "Practical lab: Build a synthetic funnel dashboard and test two date windows. Compare every KPI with the reference query before a customer readout.",
+              "Evidence: Metric dictionary, dashboard, verified SQL and access tests.",
+              "Acceptance: A dashboard filter cannot silently change the denominator or reveal another owner's detail.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "3.2",
+            "t": "AI Search and document intelligence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Choose authoritative policy versions and escalation conditions.",
+              "Customer: Define required extraction fields and uncertain outcomes.",
+              "Customer: Separate public facts from restricted operational notes.",
+              "Engineering: Build the supported AI Search index and metadata filters.",
+              "Engineering: Compare retrieval relevance with a simple baseline.",
+              "Engineering: Validate document extraction output and test injected instructions.",
+              "Practical lab: Use the fictional policy brief to answer a programme question with a source reference. Include an outdated policy and an unsupported question.",
+              "Evidence: Document manifest, extraction schema and retrieval/evidence tests.",
+              "Acceptance: Every material answer is supported; missing or conflicting evidence is surfaced rather than invented.",
+              "Lab access: AI Search endpoint/index type and document-function access must be checked; Free Edition has endpoint and index limitations."
+            ]
+          },
+          {
+            "n": "3.3",
+            "t": "MLflow and a predictive-model baseline",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define a useful prioritisation task and its label timing.",
+              "Customer: Identify leakage and unintended exclusion risks.",
+              "Customer: Plan a reviewer and a reasonable baseline.",
+              "Engineering: Prepare synthetic features and time-aware test data.",
+              "Engineering: Track experiments, model versions and serving inputs.",
+              "Engineering: Compare a model with a simple rule and report limitations.",
+              "Practical lab: Create a toy follow-up-priority model or supplied replay. Identify fields recorded after enrolment that would leak the result.",
+              "Evidence: Feature/label contract, experiment record and baseline comparison.",
+              "Acceptance: The tiny fixture does not justify real accuracy, fairness or revenue claims, and no learner is automatically excluded.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "3.4",
+            "t": "Agent Bricks runtime, tools and state",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Specify supported questions and permitted tool effects.",
+              "Customer: Define where the agent stops for review.",
+              "Customer: Separate interaction history, durable memory and deletion obligations.",
+              "Engineering: Use the current Agent Bricks development path and runtime.",
+              "Engineering: Connect typed tools/MCP and inspect execution traces.",
+              "Engineering: Demonstrate durable execution/state only where entitlement and release status are verified.",
+              "Practical lab: Build an insight assistant that answers a KPI question and drafts a callback task. Interrupt its run and show a safe recovery or a labelled state-machine replay.",
+              "Evidence: Agent/tool contracts, state diagram and normal/adverse traces.",
+              "Acceptance: Unknown execution outcomes are reconciled; replay and native runtime evidence are distinguished.",
+              "Lab access: Verify Agent Runtime, AgentKit, tool and memory/session availability separately. A feature overview or old Beta announcement is not proof of current cohort access."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Business apps and AI governance",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "4.1",
+            "t": "Genie One and business-user experiences",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Design questions around the approved metric vocabulary.",
+              "Customer: Teach evidence review, clarification and escalation.",
+              "Customer: Collect user feedback without claiming measured uplift prematurely.",
+              "Engineering: Configure the supported Genie experience and governed data context.",
+              "Engineering: Test two personas and their accessible sources.",
+              "Engineering: Treat ontology and external-channel features as individually conditional.",
+              "Practical lab: Demonstrate the same synthetic funnel question as an advisor and as a manager. Document differences in visible context and permitted actions.",
+              "Evidence: Persona tests, example questions and business-user enablement guide.",
+              "Acceptance: A business assistant does not widen the underlying data or tool permissions.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "4.2",
+            "t": "Genie Code and reviewed engineering",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Turn a customer change into a bounded coding brief.",
+              "Customer: Review the effect on business meaning and existing users.",
+              "Customer: Explain unresolved limitations before accepting the change.",
+              "Engineering: Use Genie Code on a scoped pipeline or app task.",
+              "Engineering: Inspect generated source, dependencies and tool requests.",
+              "Engineering: Run a regression check and repair a seeded defect.",
+              "Practical lab: Ask Genie Code to improve the stage transformation. Introduce a duplicate-count regression and demonstrate that the tests catch it.",
+              "Evidence: Build brief, reviewed diff and regression results.",
+              "Acceptance: The learner explains the code and tests; generated output alone is not completion.",
+              "Lab access: Verify Genie Code access and billing/allowance; no unlimited-free-use claim is made."
+            ]
+          },
+          {
+            "n": "4.3",
+            "t": "Lakebase and Databricks Apps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Design a manager's review task and stale-state feedback.",
+              "Customer: Separate analytical insight from operational transaction authority.",
+              "Customer: Define state retention and support ownership.",
+              "Engineering: Use Databricks Apps with a verified Lakebase Postgres path.",
+              "Engineering: Separate lakehouse-to-Postgres sync from reverse data capture.",
+              "Engineering: Bind approval to subject, proposal and version; use safe retry keys.",
+              "Practical lab: Build a synthetic callback-proposal review screen. Change the selected lead before approval and reject stale context. Record the operational write only in the training fixture.",
+              "Evidence: App/prototype, schema, access tests and stale-review demonstration.",
+              "Acceptance: No real CRM write or message occurs; a sync path is not described as universal zero-copy transactional access.",
+              "Lab access: Check Apps/Lakebase quotas and current sync status. A reverse storage path may be Public Preview and is an optional demonstration."
+            ]
+          },
+          {
+            "n": "4.4",
+            "t": "Unity Gateway and AI access controls",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define who may use a model, tool or skill.",
+              "Customer: Assign budget ownership, disclosure boundaries and escalation.",
+              "Customer: Distinguish a permission decision from a business approval.",
+              "Engineering: Route supported model/tool requests through Unity Gateway.",
+              "Engineering: Inspect logs, budgets and scoped controls in the training account.",
+              "Engineering: Test denied model/tool requests; keep Beta policy surfaces conditional.",
+              "Practical lab: Create a control design for the synthetic insight assistant. Demonstrate that a tool outside the allowed set is denied and identify any traffic not covered by the chosen gateway path.",
+              "Evidence: Control map, denied-request trace and scoped spend plan.",
+              "Acceptance: A gateway is not claimed to monitor requests that bypass it or replace application approval checks.",
+              "Lab access: Account-level administration may be unavailable in Free Edition; use a configuration/trace replay and label it."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Evaluation, FinOps and customer delivery",
+        "d": "Four modules combining customer decisions, hands-on engineering and reviewable evidence.",
+        "modules": [
+          {
+            "n": "5.1",
+            "t": "MLflow tracing and agent evaluation",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Define acceptance cases, severity and the human reviewer.",
+              "Customer: Evaluate wrong metric, stale policy and wrong-person actions.",
+              "Customer: Separate task quality from permission and disclosure failures.",
+              "Engineering: Capture relevant spans and redact unnecessary sensitive content.",
+              "Engineering: Run code-based checks and reviewed judge feedback.",
+              "Engineering: Compare agent versions using a reproducible evaluation set.",
+              "Practical lab: Run a thirty-case evaluation pack with source injection, unavailable tools and an interrupted action. Produce a release or no-go decision.",
+              "Evidence: Evaluation set, trace review, scorecard and release recommendation.",
+              "Acceptance: A good average score cannot override a critical unauthorised action or disclosure failure.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "5.2",
+            "t": "Performance, usage and FinOps",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Agree latency, freshness and concurrency objectives.",
+              "Customer: Identify cloud, storage, networking, model and app cost owners.",
+              "Customer: State what a cost estimate excludes and how current rates were obtained.",
+              "Engineering: Inspect Spark/SQL execution and avoid repeated or idle work.",
+              "Engineering: Compare appropriate job/serverless/warehouse configurations.",
+              "Engineering: Join usage to dated account/product rates and track model/tool spend.",
+              "Practical lab: Benchmark a synthetic pipeline and dashboard workload. Build a parameterised cost worksheet from the relevant primary price list; show a changed-rate sensitivity.",
+              "Evidence: Benchmark, usage ledger, assumptions and cost/quality recommendation.",
+              "Acceptance: DBUs alone are not called the whole bill, and temporary promotions are not presented as permanent economics.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "5.3",
+            "t": "Declarative Automation Bundles and release operations",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Agree release readiness, owner handover and incident communication.",
+              "Customer: Differentiate containment, rollback and reconciliation.",
+              "Customer: Record user enablement and support expectations.",
+              "Engineering: Version source and resource definitions in Declarative Automation Bundles.",
+              "Engineering: Validate targets, credentials boundaries and environment configuration.",
+              "Engineering: Run smoke tests and rehearse a failed job or dependency mismatch.",
+              "Practical lab: Package the training pipeline/app or a validated release definition. Introduce a wrong-target configuration and demonstrate that a release check prevents promotion.",
+              "Evidence: Bundle/configuration, release checks and recovery runbook.",
+              "Acceptance: The learner can reproduce the release and explain what rollback does not reverse.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          },
+          {
+            "n": "5.4",
+            "t": "Customer capstone and individual FDE defence",
+            "tag": "HANDS-ON",
+            "topics": [
+              "Customer: Present the customer problem, scope and adoption plan.",
+              "Customer: Separate measured results from assumptions and replay.",
+              "Customer: Explain individual contribution and operating ownership.",
+              "Engineering: Integrate curated data, analytics, retrieval, tools and a review app.",
+              "Engineering: Demonstrate normal, denied, stale and unknown-outcome paths.",
+              "Engineering: Provide source versions, evaluation and a reconciled usage report.",
+              "Practical lab: Deliver synthetic Edify Admissions and Revenue Intelligence. The panel changes a KPI definition, sends a late event and attempts an unapproved callback task.",
+              "Evidence: Training demo or labelled replay, customer readout and individual defence.",
+              "Acceptance: Every learner explains the business definition and implementation; no live CRM or personal communications are accessed.",
+              "Lab access: Authorised Databricks training workspace with relevant feature access; a labelled local replay is available. Free Edition eligibility and limits require separate verification."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "kicker": "The proposed toolkit",
+    "h2a": "Business context.",
+    "h2b": "Engineering depth.",
+    "items": [
+      "Databricks",
+      "SQL",
+      "Python",
+      "PySpark",
+      "Unity Catalog",
+      "Delta Lake",
+      "Apache Iceberg",
+      "Lakeflow Connect",
+      "Lakeflow Pipelines",
+      "Lakeflow Jobs",
+      "Structured Streaming",
+      "Databricks SQL",
+      "AI/BI Dashboards",
+      "AI Search",
+      "MLflow",
+      "Agent Bricks",
+      "Genie One",
+      "Genie Code",
+      "Unity Gateway",
+      "Lakebase Postgres",
+      "Databricks Apps",
+      "Declarative Automation Bundles"
+    ]
+  },
+  "projects": {
+    "kicker": "Practical projects",
+    "h2a": "Understand the workflow.",
+    "h2b": "Build the evidence.",
+    "items": [
+      {
+        "tag": "Hero project",
+        "t": "Customer mission and governance blueprint",
+        "d": "Discover the fictional CRM reporting conflict, define the cohort and permissions, and map the ecosystem and source contract.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Customer and KPI brief",
+          "Source and access map",
+          "Baseline query and data-quality plan"
+        ]
+      },
+      {
+        "tag": "DB05-08",
+        "t": "Reliable and governed data product",
+        "d": "Build incremental transformations over the synthetic event feed, including duplicates, late arrivals, schema errors and an explicit consumer path.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Pipeline/source code",
+          "Replay and quality tests",
+          "Interoperability and permission evidence"
+        ]
+      },
+      {
+        "tag": "DB09-12",
+        "t": "Grounded admissions insight agent",
+        "d": "Combine a verified business metric, current policy retrieval and a bounded draft-task tool, with normal and adverse-path traces.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Semantic and source contracts",
+          "Agent/tool implementation or replay",
+          "Grounding and boundary evaluation"
+        ]
+      },
+      {
+        "tag": "DB13-20",
+        "t": "Customer application, release and handover",
+        "d": "Deliver a permission-aware review app and measured training release, with evaluation, FinOps, support runbook and an individual customer defence.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Review app and persona tests",
+          "Evaluation and usage report",
+          "Release/customer handover pack"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Meet the Edify team",
+    "h2": "Meet the Edify team; Databricks teaching assignments are to be confirmed.",
+    "items": [
+      {
+        "photo": "dev-home/images/instructors/manikanta-kona.png",
+        "eyebrow": "Founder & Educator",
+        "name": "Manikanta Kona",
+        "title": "Founder, Edify",
+        "blurb": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning. Databricks course teaching assignments are to be confirmed.",
+        "focus": [
+          "AI solution design",
+          "Enterprise platforms",
+          "Business outcomes"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Manikanta%20Kona%20Edify"
+      },
+      {
+        "photo": "dev-home/images/instructors/ravi-krishna.png",
+        "eyebrow": "Technology Leadership",
+        "name": "Ravi Krishna",
+        "title": "Chief Technologist, Edify",
+        "blurb": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions. Databricks course teaching assignments are to be confirmed.",
+        "focus": [
+          "Applied AI Engineering",
+          "Cloud & DevOps",
+          "Deployment",
+          "Operations"
+        ],
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ravi%20Krishna%20Edify"
+      }
+    ],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Evidence-led customer delivery."
+    ],
+    "steps": [
+      "Discover",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "placement": {
+    "kicker": "Portfolio preparation",
+    "h2a": "Build reviewable",
+    "h2b": "evidence.",
+    "sub": "Proposed portfolio preparation; career-service details are to be confirmed.",
+    "items": []
+  },
+  "cert": {
+    "kicker": "Proposed assessment",
+    "h2a": "A portfolio with",
+    "h2b": "reviewable",
+    "h2c": "evidence.",
+    "card": {
+      "org": "Edify Nuva · Assessment concept",
+      "title": "Databricks FDE Project Assessment",
+      "to": "Sample Learner · Specimen only",
+      "body": "Proposed assessment of a synthetic customer workflow: discovery, reliable data, a bounded agent, evaluation and handover. Native and simulated execution are identified. This specimen is not an issued credential or official Databricks certification.",
+      "signer": "Edify Nuva",
+      "signerRole": "Proposed assessment panel",
+      "code": "DRAFT · NOT ISSUED"
+    },
+    "points": [
+      {
+        "n": "01",
+        "t": "Functional and technical review",
+        "d": "Assess business meaning and implementation behaviour together; every learner explains their own contribution."
+      },
+      {
+        "n": "02",
+        "t": "Project evidence",
+        "d": "Keep source, configuration, test results and a customer handover pack. Label replay and native execution accurately."
+      },
+      {
+        "n": "03",
+        "t": "Practical defence",
+        "d": "Use the proposed scoring rubric and resolve critical permission or action failures before assessment sign-off."
+      },
+      {
+        "n": "04",
+        "t": "Independent Edify assessment",
+        "d": "Official vendor learning and certification follow separate programme rules. No endorsement, exam access or vendor credential is promised."
+      }
+    ]
+  },
+  "careers": {
+    "kicker": "Role directions",
+    "h2a": "Skills for enterprise",
+    "h2b": "customer delivery.",
+    "items": [
+      {
+        "t": "Databricks Data Engineer",
+        "d": "Build reliable transformations, pipelines and operational evidence."
+      },
+      {
+        "t": "Databricks Analytics Engineer",
+        "d": "Translate business questions into tested models and metrics."
+      },
+      {
+        "t": "Forward Deployed AI Engineer",
+        "d": "Combine customer discovery, data/AI building and delivery; vacancy experience requirements vary."
+      },
+      {
+        "t": "Data and AI Solutions Engineer",
+        "d": "Connect governed data, model services, tools and applications."
+      },
+      {
+        "t": "Technical Implementation Consultant",
+        "d": "Explain tradeoffs and support customer adoption and handover."
+      },
+      {
+        "t": "Agent/Application Engineer",
+        "d": "Build grounded, permission-aware tools and review experiences."
+      }
+    ],
+    "noteLead": "What your portfolio should demonstrate:",
+    "note": "A clear customer question, correct data semantics, working code/configuration, failure and denied paths, measured assumptions and a supportable handover. Course completion alone does not establish vacancy eligibility or guarantee employment."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h2a": "Questions about the programme —",
+    "h2b": "answered clearly.",
+    "sub": "Prerequisites, workload, training access and assessment.",
+    "items": [
+      {
+        "q": "What prerequisites do I need?",
+        "a": "Demonstrate Python, SQL joins/aggregates, HTTP/JSON, Git and permission awareness. The proposed five-task diagnostic targets 8/10 with no zero in Python, SQL or security. An optional bridge of up to 40 hours prepares gaps; complete beginners may need longer."
+      },
+      {
+        "q": "How is the proposed workload structured?",
+        "a": "Twenty modules provide 240 guided hours and 120 independent practice hours, with four connected portfolio projects. Twenty weeks is a planning option, not a confirmed timetable. The optional prerequisite bridge is additional."
+      },
+      {
+        "q": "Is this a technical course or a business course?",
+        "a": "Both disciplines appear throughout, but it is a hands-on engineering programme. Learners explain the customer decision and build/test the technical behaviour. A functional-only background requires the Python and SQL preparation first."
+      },
+      {
+        "q": "Does every learner get all platform features for free?",
+        "a": "Databricks Free Edition is serverless and quota-limited, with non-commercial restrictions and no enterprise account administration. CDC connectors requiring classic compute are unavailable. Edify must verify training-use eligibility and provide authorised training access or labelled replays for unsupported labs."
+      },
+      {
+        "q": "Which current AI tools are included?",
+        "a": "SQL and PySpark engineering on Lakeflow, Unity Catalog, AI Search, MLflow, Agent Bricks, Genie, Lakebase and governed applications. Every native feature requires verified access. Individual preview/Beta capabilities are optional and their status is checked before teaching."
+      },
+      {
+        "q": "Does the course connect to the real Edify CRM?",
+        "a": "The continuous case uses synthetic leads, events and policies only. It does not access the live CRM, personal inboxes or WhatsApp and does not send messages or change real records."
+      },
+      {
+        "q": "Does Edify award an official vendor certification?",
+        "a": "This is an independent Edify programme proposal. Official vendor certifications have separate eligibility, exam and programme rules. The displayed assessment card is a specimen only."
+      },
+      {
+        "q": "Are jobs, salaries or interviews guaranteed?",
+        "a": "No. Role fit depends on prior experience, demonstrated skills, employer decisions and available opportunities. No interview, offer, salary or employment timeline is promised."
+      },
+      {
+        "q": "Are fees, faculty and batch dates confirmed?",
+        "a": "No. This is a Dev programme-design preview. Training access, instructors, fees and the teaching timetable must be established before enrolment is announced."
+      }
+    ]
+  },
+  "whyNow": {
+    "kicker": "Programme at a glance",
+    "h2a": "Customer understanding.",
+    "h2b": "Data and AI engineering.",
+    "stats": [
+      {
+        "n": "20",
+        "d": "Modules across five phases, combining business and engineering work."
+      },
+      {
+        "n": "360h",
+        "d": "240 guided plus 120 independent practice hours. A twenty-week format is proposed."
+      },
+      {
+        "n": "4",
+        "d": "Connected synthetic projects, with native execution and replay evidence distinguished."
+      }
+    ],
+    "sources": "Edify programme proposal. Research checked 29 November 2026; training access, fees, faculty and batch timetable remain unconfirmed."
+  }
+}

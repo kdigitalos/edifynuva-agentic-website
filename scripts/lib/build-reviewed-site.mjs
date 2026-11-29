@@ -69,23 +69,30 @@ await writeFile(resolve(root,'dist/data/shared.json'),json(shared));
 for(const [item,bytes]of records){
  const c=JSON.parse(bytes),file=item.route.slice(1)+'.html';
  const source=await readFile(resolve(root,file),'utf8');
- let html=await renderReviewedCourse({template:courseTemplate,bootstrap,c,shared,lowerParsed,runtime,route:item.route});
+ let html=await renderReviewedCourse({template:courseTemplate,bootstrap,c,shared,lowerParsed,runtime,route:item.route,programName:item.programName});
  const summary=c.hero.summaryText;
  const description=summary.length>170?summary.slice(0,166).replace(/\s+\S*$/,'')+'…':summary;
  html=metadata(html,{title:item.programName+' | Edify Nuva',description,path:item.route,programId:source.match(/<meta name="de-program-id"[^>]*>/)?.[0],course:{name:item.programName,description:summary}});
  await publish(file,html);
 }
 if(!production){
- const c=JSON.parse(await readFile(resolve(root,'previews/workday-fde-page.json'),'utf8'));
- const route='/previews/workday-fde';
+ const previews=JSON.parse(await readFile(resolve(root,'previews/course-previews.json'),'utf8'));
+ for(const {slug,platform} of previews){
+ if(!/^[a-z]+-fde$/.test(slug))throw new Error('Invalid course preview slug');
+ const c=JSON.parse(await readFile(resolve(root,'previews',slug+'-page.json'),'utf8'));
+ if(c.slug!==slug)throw new Error('Course preview identity mismatch');
+ const route='/previews/'+slug;
  let html=await renderReviewedCourse({template:courseTemplate,bootstrap,c,shared,lowerParsed,runtime,route,preview:true});
- html=metadata(html,{title:c.name+' | Edify Nuva',description:c.hero.summaryText,path:route});
+ const summary=c.hero.summaryText;
+ const description=summary.length>170?summary.slice(0,166).replace(/\s+\S*$/,'')+'…':summary;
+ html=metadata(html,{title:c.name+' | Edify Nuva',description,path:route});
  const d=new JSDOM(html).window.document;
  const notice=d.getElementById('de-dev-notice');
- notice.textContent='Edify Nuva · Workday programme design preview · Training access, fees, faculty and batch timetable are to be confirmed.';
+ notice.textContent='Edify Nuva · '+platform+' programme design preview · Training access, fees, faculty and batch timetable are to be confirmed.';
  html='<!DOCTYPE html>\n'+versionAssetUrls(d.documentElement.outerHTML,assetVersion([['site',Buffer.from(version)],['course',Buffer.from(JSON.stringify(c))]]));
  d.defaultView.close();
- await writeFile(resolve(root,'dist/previews/workday-fde.html'),html);
+ await writeFile(resolve(root,'dist/previews',slug+'.html'),html);
+ }
 }
 await mkdir(resolve(root,'mcp/generated'),{recursive:true});
 await writeFile(resolve(root,'mcp/generated/public-preview.json'),json(corpus));

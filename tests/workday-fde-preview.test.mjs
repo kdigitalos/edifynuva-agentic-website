@@ -51,7 +51,8 @@ test('preview copy and CTAs do not imply a confirmed batch or official qualifica
  for(const a of d.querySelectorAll('main a[href^="/previews/workday-fde#"]'))assert.ok(d.querySelector(new URL(a.href,'http://localhost').hash));
  assert.match(d.body.textContent,/Specimen only/);assert.match(d.body.textContent,/not an issued credential or official Workday certification/);
  assert.doesNotMatch(d.querySelector('[data-screen-label="Certificate"]').textContent,/ServiceNow|Co.bran|Industry.recognized/);
- assert.match(read('scripts/lib/build-reviewed-site.mjs'),/if\(!production\)\{[\s\S]*workday-fde-page/);
+ assert.match(read('scripts/lib/build-reviewed-site.mjs'),/if\(!production\)\{[\s\S]*course-previews\.json/);
+ assert.ok(JSON.parse(read('previews/course-previews.json')).some(x=>x.slug==='workday-fde'));
  dom.window.close();
 });
 
