@@ -180,6 +180,35 @@
       }).join('')+'</div></section>';
     }).join('');
   }
+  var fdePrograms=[
+    ['Forward Deployed AI Engineer','Cross-platform discovery, building and delivery','programs/forward-deployed-ai-engineer-course.html'],
+    ['ServiceNow FDE','Customer workflows and enterprise AI delivery','programs/servicenow-forward-deployed-ai-engineer-course.html'],
+    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','programs/salesforce-forward-deployed-ai-engineer-course.html']
+  ];
+  var fdePreviews=[
+    ['Workday FDE','HCM, Finance, integrations and governed agents','previews/workday-fde'],
+    ['SAP FDE','Business processes, clean-core apps and Joule','previews/sap-fde'],
+    ['Snowflake FDE','Governed data, Cortex agents and applications','previews/snowflake-fde'],
+    ['Databricks FDE','Lakehouse, data engineering and agent delivery','previews/databricks-fde']
+  ];
+  var currentFdeRoute=routeKey(location.pathname);
+  var isFdeProgramPage=fdePrograms.concat(fdePreviews).some(function(item){return routeKey(item[2])===currentFdeRoute;});
+  // Preview navigation follows the built environment, with explicit local/Dev
+  // fallbacks for static pages. A generic Vercel hostname is not proof of Dev.
+  function showFdePreviews(){
+    if(body.dataset.fdePreviews==='false')return false;
+    if(body.dataset.fdePreviews==='true')return true;
+    return ['localhost','127.0.0.1','[::1]','edifynuva-admissions-website-dev.vercel.app','edifynuva-admissions-website-dev-kd-igital-os.vercel.app'].indexOf(location.hostname)>-1;
+  }
+  function fdeMenu(){
+    function links(items,preview){return items.map(function(item){
+      var current=routeKey(item[2])===currentFdeRoute;
+      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+'><span class="r-fde-program-title">'+item[0]+(preview?'<em>Dev preview</em>':'')+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
+    }).join('');}
+    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Choose a delivery pathway, or explore a new programme curriculum.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a></div>'+
+      '<section class="r-fde-group"><h3>Core pathways</h3><div class="r-fde-programs">'+links(fdePrograms,false)+'</div></section>'+
+      (showFdePreviews()?'<section class="r-fde-group r-fde-preview-group"><h3>New programme previews</h3><p>Curriculum designs for Dev review.</p><div class="r-fde-programs">'+links(fdePreviews,true)+'</div></section>':'');
+  }
   function openAdvisor(){
     if(!body.dataset.intakeThankyou)body.dataset.intakeThankyou=url('thankyou.html');
     if(!body.dataset.intakeSource)body.dataset.intakeSource='Resources · '+(active||'general');
@@ -194,7 +223,8 @@
   }
   function areaIsActive(key){
     var route=location.pathname.replace(/^\//,'').replace(/\.html$/,'');
-    if(key==='programs')return isProgramPage;
+    if(key==='programs')return isProgramPage&&!isFdeProgramPage;
+    if(key==='fde')return isFdeProgramPage||currentFdeRoute==='fde-hub';
     if(key==='learning')return ['learning-experience','projects','demos','events','placement','alumni','job-roles','interview-guides'].indexOf(activePage)>-1||/^resources\/(demos|events|job-roles|interview-guides)\//.test(route);
     if(key==='resources')return activePage!=='fde-hub'&&(active==='blog'||active==='ebooks'||/^resources\/(blog|ebooks)\//.test(route)||/^(what-is|how-to-become|fde-)/.test(path));
     if(key==='organizations')return ['for-organizations','agentic-coe'].indexOf(activePage)>-1;
@@ -207,8 +237,7 @@
   }
   class ResourceHeader extends HTMLElement{
     connectedCallback(){
-      var primaryNavigation=navArea('programs','Programs',programMenu(),'r-programs-menu')+navAreas.map(function(area){return navArea(area[0],area[1],navAreaMenu(area[2]),'r-secondary-menu');}).join('');
-      primaryNavigation+='<a class="r-nav-link r-nav-fde"'+(/(^|\/)fde-hub(\.html)?$/.test(location.pathname)?' aria-current="page"':'')+' href="'+url('fde-hub.html')+'"><span class="r-nav-fde-icon" aria-hidden="true">✦</span><span>FDE Hub</span></a>';
+      var primaryNavigation=navArea('programs','Programs',programMenu(),'r-programs-menu')+navArea('fde','FDE Programs',fdeMenu(),'r-secondary-menu r-fde-menu')+navAreas.map(function(area){return navArea(area[0],area[1],navAreaMenu(area[2]),'r-secondary-menu');}).join('');
       this.innerHTML='<header class="r-site-header"><div class="r-wrap r-nav">'+
         '<a class="r-brand" href="'+url('index.html')+'"><img src="'+url('images/logo.webp')+'" width="140" height="128" alt="" aria-hidden="true"><span><strong>Edify Nuva</strong><small>FDE AI Institute</small></span></a>'+
         '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book Demo</button></div></nav>'+
@@ -216,7 +245,13 @@
       var nav=this.querySelector('.r-links');
       var toggle=this.querySelector('.r-menu-toggle');
       var header=this.querySelector('.r-site-header');
+      var fdeArea=this.querySelector('.r-fde-menu');
+      var fdeHoverOpen=false;
+      function positionFdeMenu(){
+        if(!matchMedia('(max-width:1100px)').matches)fdeArea.style.setProperty('--r-fde-menu-top',Math.max(0,header.getBoundingClientRect().bottom)+'px');
+      }
       function closeAreaMenus(){
+        fdeHoverOpen=false;
         nav.querySelectorAll('.r-nav-area.open').forEach(function(item){item.classList.remove('open');item.querySelector('button').setAttribute('aria-expanded','false');});
       }
       function setMobileNav(open){
@@ -230,11 +265,30 @@
       this.querySelectorAll('.r-nav-area>button').forEach(function(button){
         button.addEventListener('click',function(){
           var menu=button.parentElement;
-          var open=!menu.classList.contains('open');
+          var open=menu===fdeArea&&fdeHoverOpen?true:!menu.classList.contains('open');
+          fdeHoverOpen=false;
+          if(menu===fdeArea&&open)positionFdeMenu();
           menu.parentElement.querySelectorAll('.r-nav-area.open').forEach(function(item){item.classList.remove('open');item.querySelector('button').setAttribute('aria-expanded','false');});
           menu.classList.toggle('open',open);
           button.setAttribute('aria-expanded',String(open));
           if(open&&matchMedia('(max-width:1100px)').matches){menu.querySelectorAll('.r-program-group').forEach(function(group){group.removeAttribute('open');});}
+        });
+      });
+      fdeArea.addEventListener('mouseenter',function(){
+        if(matchMedia('(max-width:1100px)').matches)return;
+        closeAreaMenus();positionFdeMenu();fdeHoverOpen=true;fdeArea.classList.add('open');fdeArea.querySelector('button').setAttribute('aria-expanded','true');
+      });
+      fdeArea.addEventListener('mouseleave',function(){
+        fdeHoverOpen=false;
+        if(matchMedia('(max-width:1100px)').matches||fdeArea.contains(document.activeElement))return;
+        fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      fdeArea.addEventListener('focusout',function(event){
+        if(!fdeArea.contains(event.relatedTarget)){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
+      });
+      this.querySelectorAll('.r-nav-area:not(.r-fde-menu)').forEach(function(area){
+        area.addEventListener('mouseenter',function(){
+          if(!matchMedia('(max-width:1100px)').matches){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
         });
       });
       this.querySelectorAll('.r-rail-item').forEach(function(item){
@@ -253,11 +307,15 @@
       });
       nav.addEventListener('click',function(event){if(event.target.closest('a')){closeAreaMenus();if(matchMedia('(max-width:1100px)').matches)setMobileNav(false);}});
       document.addEventListener('pointerdown',function(event){if(!header.contains(event.target)){closeAreaMenus();if(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('.r-site-header'))document.activeElement.blur();}});
-      this.addEventListener('keydown',function(event){if(event.key==='Escape'){closeAreaMenus();setMobileNav(false);if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();}});
-      function updateHeaderElevation(){header.classList.toggle('is-scrolled',scrollY>8);}
+      this.addEventListener('keydown',function(event){if(event.key==='Escape'){
+        var openMenu=nav.querySelector('.r-nav-area.open');
+        var returnFocus=nav.classList.contains('is-open')?toggle:openMenu&&openMenu.querySelector('button');
+        closeAreaMenus();setMobileNav(false);if(returnFocus)returnFocus.focus();
+      }});
+      function updateHeaderElevation(){header.classList.toggle('is-scrolled',scrollY>8);if(fdeArea.classList.contains('open'))positionFdeMenu();}
       updateHeaderElevation();
       window.addEventListener('scroll',updateHeaderElevation,{passive:true});
-      window.addEventListener('resize',function(){if(innerWidth>1100&&nav.classList.contains('is-open'))setMobileNav(false);});
+      window.addEventListener('resize',function(){if(innerWidth>1100&&nav.classList.contains('is-open'))setMobileNav(false);if(fdeArea.classList.contains('open'))positionFdeMenu();});
     }
   }
   function routeKey(route){return String(route||'').replace(/^https?:\/\/[^/]+\//,'').replace(/^\//,'').replace(/\.html(?=($|[?#]))/,'').split(/[?#]/)[0].replace(/\/$/,'');}

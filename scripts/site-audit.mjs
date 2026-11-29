@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {JSDOM} from 'jsdom';
 
 const root = process.cwd();
 const ignored = new Set(['.git', '.vercel', 'node_modules', 'dist', 'outputs', 'spreadsheet-work']);
@@ -203,7 +204,14 @@ for (const file of pages) {
 const sharedHeaderStyles = fs.readFileSync(path.join(root, 'css', 'site-header.css'), 'utf8');
 if (!/class="r-program-rail" role="tablist"/.test(sharedNavigation) || !/aria-selected=/.test(sharedNavigation)) failures.push('resources.js: accessible Programs platform rail is missing');
 if (!/\.r-program-rail/.test(sharedHeaderStyles) || !/\.r-program-group\.is-active/.test(sharedHeaderStyles)) failures.push('site-header.css: Programs platform rail styles are missing');
-if (/workday/i.test(sharedNavigation)) failures.push('resources.js: paused Workday programs must not appear in navigation');
+// Inspect the rendered Production menu: Dev previews may be defined in shared
+// code, but paused programmes and preview links must not be advertised publicly.
+const productionNavigation=new JSDOM('<body data-no-breadcrumbs data-fde-previews="false"><de-resource-header></de-resource-header></body>',{url:'https://www.edifynuva.com/',runScripts:'outside-only'});
+productionNavigation.window.matchMedia=()=>({matches:false});
+productionNavigation.window.eval(sharedNavigation);
+const productionHeader=productionNavigation.window.document.querySelector('de-resource-header');
+if (/workday/i.test(productionHeader.textContent)||[...productionHeader.querySelectorAll('a')].some(a=>/\/(previews\/|programs\/workday-|courses\/workday-)/.test(a.href))) failures.push('resources.js: paused Workday or design previews appear in Production navigation');
+productionNavigation.window.close();
 if (!sharedNavigation.includes('programs/servicenow-spm-course.html')) failures.push('resources.js: ServiceNow navigation is missing servicenow-spm-course');
 for (const selector of ['.r-standard-breadcrumbs', '.r-crumb', '.crumb', '.crumbs', '.f-crumb', '.pm-breadcrumb', '.wd-crumb', '[aria-label="Breadcrumb"]']) {
   if (!sharedNavigation.includes(selector)) failures.push(`resources.js: single-breadcrumb cleanup is missing ${selector}`);
