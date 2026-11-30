@@ -84,5 +84,6 @@
 @media(max-height:650px){.de-agent-intro{padding:10px 14px}.de-agent-intro-kicker{display:none}.de-agent-intro-title{font-size:18px}.de-agent-intro-copy{display:none}.de-agent-starters{gap:5px}}
 
 .de-agent-email-form textarea{display:block;width:100%;min-height:130px;resize:vertical;padding:11px;border:1px solid #d8d1df;border-radius:10px;font-size:16px;line-height:1.5;color:var(--de-agent-ink);background:#fff}.de-agent-email-form input[readonly]{background:#f6f3f8;color:#766d81}.de-agent-email-actions{display:grid;grid-template-columns:100px minmax(0,1fr);gap:10px;margin-top:14px}.de-agent-email-cancel{border:1px solid #d8d1df;border-radius:11px;background:#fff;color:var(--de-agent-ink);cursor:pointer}.de-agent-email-status:empty{display:none}.de-agent-email-status{margin:12px 0 0;font-size:12px;line-height:1.5;color:#963434}
-/* Reserve room for the standalone Call Us control and its label. */
-@media(min-width:769px){.de-agent-root{right:260px;width:min(420px,calc(100vw - 292px))}.de-agent-root.is-open{width:min(760px,calc(100vw - 292px))}}
+/* Center the advisor and keep narrower desktop layouts above the Call control. */
+@media(min-width:769px){.de-agent-root{left:50%;right:auto;transform:translateX(-50%);width:min(420px,calc(100vw - 48px))}.de-agent-root.is-open{width:min(760px,calc(100vw - 48px))}}
+@media(min-width:769px) and (max-width:1279px){.de-agent-root{bottom:calc(104px + env(safe-area-inset-bottom,0px) + var(--de-agent-keyboard,0px))}}
