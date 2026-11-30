@@ -16,6 +16,18 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  if(d.documentElement.lang!=='en'||d.querySelector('meta[name=robots]')?.content!==(production?'index,follow':'noindex,nofollow,noarchive'))fail(path+': Dev language/indexing mismatch');
  if(production&&(d.querySelector('#de-dev-notice')||d.title.endsWith(' · Dev')||d.querySelector('script[src^="/dev-home/bridge.js"]')))fail(path+': Dev controls leaked into Production');
  if(d.querySelectorAll('h1').length!==1||d.querySelector('h1').textContent.includes('{{'))fail(path+': unresolved heading');
+ if(item.route==='/'){
+  const cards=[...d.querySelectorAll('.de-home-featured [data-de-feature]')];
+  if(cards.length!==(production?5:7))fail(path+': incorrect featured programme count');
+  const links=[...d.querySelectorAll('.de-home-featured [data-de-accordion-panel] a')].map(a=>a.getAttribute('href'));
+  if(production&&links.some(href=>href.startsWith('/previews/')))fail(path+': Dev featured programmes leaked into Production');
+  if(!production){
+   const previews=JSON.parse(readFileSync('previews/course-previews.json','utf8'));
+   for(const {slug} of previews)if(!links.includes('/previews/'+slug))fail(path+': missing featured FDE '+slug);
+   if(cards.some(card=>!card.textContent.includes('Forward Deployed AI Engineer')))fail(path+': Dev featured panel contains a non-FDE programme');
+  }
+ }
+
  if(d.querySelector('.sc-placeholder,.sc-has-error,x-dc'))fail(path+': missing static content');
  if(d.querySelectorAll('meta[name=viewport]').length!==1)fail(path+': duplicate viewport');
  for(const el of d.querySelectorAll('[data-de-background]')){

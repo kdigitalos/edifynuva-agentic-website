@@ -224,8 +224,11 @@ if (!/"dayOfWeek":\s*\[\s*"Monday",\s*"Tuesday",\s*"Wednesday",\s*"Thursday",\s*
 if (/<x-dc>/i.test(home)) {
   try {
     const featured = JSON.parse(home.match(/const FEAT = (\[[\s\S]*?\]);/)?.[1] || 'null');
-    if (!Array.isArray(featured) || featured.length !== 5 || featured.some(p => !activePrograms.some(program => program.name === p.name && program.route === '/' + p.href.replace(/\.html$/, '')))) {
-      failures.push('index.html: expected five featured programs from the approved catalogue');
+    const previews=JSON.parse(fs.readFileSync(path.join(root,'previews/course-previews.json'),'utf8'));
+    const approved=p=>activePrograms.some(program=>program.name===p.name&&program.route==='/' + p.href.replace(/^\//,'').replace(/\.html$/,''));
+    const preview=p=>p.devOnly===true&&p.fde===true&&previews.some(row=>p.href==='/previews/'+row.slug);
+    if (!Array.isArray(featured) || featured.filter(p=>!p.devOnly).length!==5 || featured.filter(p=>p.fde).length!==7 || new Set(featured.map(p=>p.href)).size!==featured.length || featured.some(p=>p.devOnly?!preview(p):!approved(p))) {
+      failures.push('index.html: featured programmes must preserve the five approved Production entries and seven registered FDE entries in Dev');
     }
   } catch { failures.push('index.html: featured program data is invalid'); }
 } else if ((home.match(/class="enroll-item[^"\n]*"[^>]*data-platform=/g) || []).length !== 5) failures.push('index.html: expected five enriched featured-program rows');

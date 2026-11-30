@@ -59,12 +59,12 @@ async function publish(file,html){
  await writeFile(resolve(root,'dist',file),'<!DOCTYPE html>\n'+versionAssetUrls(html,version));
 }
 const lowerParsed=prepareDesign(lower);
-const initialHome=prepareDesign(page);initialHome.imports=[{name:'Site Lower',...lowerParsed}];
+const initialHome=prepareDesign(page,{fdeFeaturedOnly:!production});initialHome.imports=[{name:'Site Lower',...lowerParsed}];
 const renderedHome=await renderDesign(page,initialHome,runtime);
 const homeDoc=new JSDOM(renderedHome).window.document;
 homeDoc.querySelectorAll('[data-de-feature]').forEach((button,i)=>{const panel=button.nextElementSibling;panel.id='de-feature-panel-'+i;button.setAttribute('aria-controls',panel.id);});
 const mainHTML=homeDoc.querySelector('main').innerHTML;homeDoc.defaultView.close();
-const homeParsed=prepareDesign(page,{mainHTML});homeParsed.imports=[{name:'Site Lower',...lowerParsed}];
+const homeParsed=prepareDesign(page,{mainHTML,fdeFeaturedOnly:!production});homeParsed.imports=[{name:'Site Lower',...lowerParsed}];
 let home=await renderDesign(page,homeParsed,runtime);
 home=metadata(home,{title:'AI & Enterprise Training in Hyderabad | Edify Nuva',description:'Build practical skills in AI engineering, ServiceNow, Salesforce, data and full-stack development with mentor-led campus and live online programs.',path:'/'});
 await publish('index.html',home);
