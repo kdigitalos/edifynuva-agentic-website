@@ -1,0 +1,763 @@
+[
+  {
+    "name": "AI Engineer · GenAI & Agentic",
+    "route": "/programs/ai-agentic-engineer-course",
+    "sections": [
+      "Fundamentals of IT & AI",
+      "Python for AI & Data",
+      "SQL & Data for AI",
+      "FastAPI & Production Services",
+      "LLM Engineering",
+      "RAG & Knowledge Systems",
+      "Agentic AI Foundations",
+      "MCP & Tool Engineering",
+      "Multi-Agent Systems & Orchestration",
+      "Evals, Guardrails & Observability",
+      "Coding Agents & AI-Native Development",
+      "Capstone, Portfolio & Career"
+    ]
+  },
+  {
+    "name": "Data Engineering & AI",
+    "route": "/programs/ai-data-engineering-course",
+    "sections": [
+      "Fundamentals of Data Engineering & AI",
+      "SQL & Relational Databases",
+      "Python for Data Engineering",
+      "Batch Processing with Spark & Databricks",
+      "Lakehouse & Open Table Formats",
+      "Streaming & Real-Time Data",
+      "Data Modelling, dbt & Semantic Layers",
+      "Orchestration, DataOps & Microsoft Fabric",
+      "Data Quality, Governance & Security",
+      "Data for AI — Vector, Feature & Agent Data Services",
+      "AI-Assisted Data Engineering",
+      "Capstone, Portfolio & Career"
+    ]
+  },
+  {
+    "name": "AI Product Manager",
+    "route": "/programs/ai-product-manager-course",
+    "sections": [
+      "AI Product Management in the AI Era",
+      "AI, ML, GenAI and Agentic AI Foundations",
+      "Market Intelligence, Customer and Workflow Discovery",
+      "Opportunity, Wedge and Product Strategy",
+      "Human-Centred AI Experience and Prototyping",
+      "Data, Architecture, Platforms and Interoperability",
+      "Agentic Products and Human-Agent Operating Models",
+      "AI Evaluation, Experimentation and Product Analytics",
+      "Responsible AI, Security, Privacy and Regulation",
+      "AI Economics, Pricing, Packaging and Go-to-Market",
+      "Roadmaps, Delivery, Launch, Growth and Product Operations",
+      "Capstone, Portfolio, Interview and Board Defence"
+    ]
+  },
+  {
+    "name": "AI Product Owner",
+    "route": "/programs/ai-product-owner-course",
+    "sections": [
+      "AI Product Ownership, Product Goal and Decision Rights",
+      "AI, GenAI, RAG and Agentic Product Foundations",
+      "From BA Evidence to Product Opportunity",
+      "Outcomes, Metrics and Increment Strategy",
+      "AI Product Requirements, Behaviour and Human Control",
+      "AI Backlog Architecture, Story Mapping and Prioritisation",
+      "Data, RAG, Agents and Technical Feasibility for Product Owners",
+      "AI Evaluation, Acceptance Evidence and Release Gates",
+      "Responsible AI, Security, Privacy and Governed Delivery",
+      "Cross-Functional Delivery and Controlled Rollout",
+      "Adoption, Product Operations and Continuous Improvement",
+      "Capstone Product Review, Portfolio and Career Readiness"
+    ]
+  },
+  {
+    "name": "Modern Business Analyst with GenAI",
+    "route": "/programs/business-analyst-course",
+    "sections": [
+      "The Modern Business Analyst in an AI-Native Enterprise",
+      "GenAI, Agentic AI & Enterprise AI Foundations for BAs",
+      "Enterprise Discovery & Stakeholder Intelligence",
+      "Problem Framing, Outcomes & AI Opportunity Prioritization",
+      "Process Analysis & Human–AI Workflow Design",
+      "Agile Requirements, Backlogs & Agent Specifications",
+      "Data, Integration & Solution Literacy for BA–FDE Collaboration",
+      "Prototyping, Conversational UX & Walking Skeletons",
+      "Testing, UAT, Evaluations & AI Safety",
+      "Change, Trust, Training & Adoption",
+      "Go-Live, Observability, AgentOps & Production Support",
+      "Value Realization, Governance & Continuous Improvement"
+    ]
+  },
+  {
+    "name": "Cyber Security & AI Agents",
+    "route": "/programs/ai-cybersecurity-course",
+    "sections": [
+      "Fundamentals of IT & AI",
+      "Python for Security",
+      "Networking, OS & Security Fundamentals",
+      "Cryptography, PKI & Identity",
+      "Network Defence, Firewalls & Endpoint Security",
+      "Ethical Hacking & Penetration Testing",
+      "SIEM, SOC Operations & Threat Hunting",
+      "Cloud Security (AWS, Azure, GCP)",
+      "Application Security & Secure Coding",
+      "Governance, Risk & Compliance + Indian Regulations",
+      "AI Security & Agentic AI Defence",
+      "Digital Forensics, Incident Response & Final Project",
+      "Generative AI & Agentic AI"
+    ]
+  },
+  {
+    "name": "Data Analyst & AI",
+    "route": "/programs/data-analyst-course",
+    "sections": [
+      "Fundamentals of Data & Analytics",
+      "SQL for Analysts",
+      "Excel & Spreadsheet Analytics",
+      "Statistics & Experimentation for Analysts",
+      "Python for Data Analysts",
+      "Power BI",
+      "Tableau & Visual Analytics",
+      "Modern Data Stack, dbt & Semantic Layers",
+      "AI Copilots & Agentic Analytics",
+      "Product, Marketing & Business Analytics",
+      "Storytelling, Communication & Governance",
+      "Capstone, Portfolio & Career"
+    ]
+  },
+  {
+    "name": "AI & Data Science",
+    "route": "/programs/datascience-ai-course",
+    "sections": [
+      "Fundamentals of Data & AI",
+      "Python for Data Science",
+      "SQL & Data Engineering Essentials",
+      "Statistics & Experimentation",
+      "Machine Learning",
+      "Deep Learning & Computer Vision",
+      "NLP & Large Language Models",
+      "Agentic Analytics & Data Agents",
+      "MLOps & Model Deployment",
+      "Analytics, BI & Data Storytelling",
+      "Responsible AI, Governance & Privacy",
+      "Capstone, Portfolio & Career"
+    ]
+  },
+  {
+    "name": "Forward Deployed AI Engineer",
+    "route": "/programs/forward-deployed-ai-engineer-course",
+    "sections": [
+      "Foundations of Enterprise AI & the FDE Role",
+      "Python, APIs & Cloud Refresher",
+      "Discovery, Scoping & Vision-Lock",
+      "LLM Engineering & Context Engineering",
+      "RAG & Enterprise Knowledge",
+      "Agent Engineering",
+      "MCP & Enterprise Integration",
+      "Evals, Guardrails & Security",
+      "Governance, Risk & Compliance",
+      "Delivery — Sprints, UAT, Launch & Adoption",
+      "Consulting & Communication Skills",
+      "Live Deployment Practicum & Career"
+    ]
+  },
+  {
+    "name": "Full Stack Java",
+    "route": "/programs/full-stack-java-course",
+    "sections": [
+      "Fundamentals of IT & AI",
+      "Core Java",
+      "Advanced Java & Concurrency",
+      "Databases & SQL",
+      "Foundations of Web & TypeScript",
+      "React & Next.js",
+      "Spring Boot & REST APIs",
+      "Microservices & Spring Cloud",
+      "Spring AI & LLM Engineering in Java",
+      "AI Agents & MCP in Java",
+      "Cloud, DevOps & AI-Native Development",
+      "Capstone, Portfolio & Career"
+    ]
+  },
+  {
+    "name": "FullStack & AI Agents",
+    "route": "/programs/fullstack-ai-agents-course",
+    "sections": [
+      "Fundamentals of IT & AI",
+      "Foundations of Web — HTML, CSS & JavaScript",
+      "Modern Frontend with React & Next.js",
+      "Backend with Node.js & TypeScript",
+      "Python & FastAPI for AI Services",
+      "LLM Engineering",
+      "RAG & Knowledge Features",
+      "Agentic AI — Frameworks & Patterns",
+      "MCP & Tool Engineering",
+      "Evals, Guardrails & Observability",
+      "DevOps, Deployment & AI-Native Development",
+      "Capstone, Portfolio & Career"
+    ]
+  },
+  {
+    "name": "Multi Cloud DevOps & AI",
+    "route": "/programs/multicloud-devops-ai-agents-course",
+    "sections": [
+      "Fundamentals of IT, Cloud & AI",
+      "Linux & Scripting",
+      "Git, GitHub & Collaboration",
+      "Containers & Kubernetes",
+      "CI/CD Pipelines",
+      "Azure DevOps (ALM)",
+      "AWS Cloud",
+      "Azure Cloud",
+      "Infrastructure as Code & Configuration",
+      "Observability, SRE & Security (DevSecOps)",
+      "AI for DevOps — AIOps, Agents & MCP",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Power BI & AI Agents",
+    "route": "/programs/power-bi-course",
+    "sections": [
+      "Fundamentals of BI, Power BI & Fabric",
+      "Data Sources & Power Query",
+      "Data Modelling",
+      "DAX",
+      "Report Design & Visualisation",
+      "Power BI Service, Security & Deployment",
+      "SQL for BI Developers",
+      "Microsoft Fabric for Power BI Professionals",
+      "Power BI Copilot & Conversational Analytics",
+      "AI Agents — Fabric Data Agents, Copilot Studio & MCP",
+      "Governance, Data Culture & Analytics Storytelling",
+      "Capstone, PL-300 & Career"
+    ]
+  },
+  {
+    "name": "Python & AI Agents",
+    "route": "/programs/python-ai-agents-course",
+    "sections": [
+      "Fundamentals of IT & AI",
+      "Python Fundamentals",
+      "Intermediate & Advanced Python",
+      "SQL & Data Access",
+      "FastAPI & Backend Engineering",
+      "Automation & Scripting with Python",
+      "LLM Engineering",
+      "RAG & Knowledge Systems",
+      "Agentic AI — Frameworks & Patterns",
+      "MCP & Tool Engineering",
+      "Evals, Guardrails, Observability & Deployment",
+      "Capstone, Portfolio & Career"
+    ]
+  },
+  {
+    "name": "Quality Engineering & AI Evaluation",
+    "route": "/programs/quality-engineering-course",
+    "sections": [
+      "Quality Engineering Foundations & Technical Readiness",
+      "Quality Discovery, Risk Strategy & Test Architecture",
+      "Manual, Exploratory, Accessibility & AI-Assisted Testing",
+      "Modern UI Automation with Playwright",
+      "API, Schema & Contract Testing",
+      "Integration, Event, Data & Environment Quality",
+      "GenAI, LLM & RAG Evaluation",
+      "Agentic AI Testing, Safety & Red Teaming",
+      "Performance, Reliability, Resilience & Cost Testing",
+      "Security, Privacy & AI Governance Testing",
+      "Continuous Quality, Observability, UAT & Release Evidence",
+      "Independent Verification Capstone & Release Defence"
+    ]
+  },
+  {
+    "name": "Salesforce Admin & Agentforce",
+    "route": "/programs/salesforce-agentforce-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Stack",
+      "Org Setup, Security & Access",
+      "Data Modeling & Data Management",
+      "Lightning Apps & User Experience",
+      "Flow Builder & Automation",
+      "Reports, Dashboards & Analytics",
+      "Agentforce 360 Fundamentals",
+      "Job-Ready Agents for Sales & Service",
+      "Data 360 for Admins",
+      "AIforce — Salesforce Outside the UI",
+      "Governance, Observability & Trust",
+      "DevOps, Release & Admin Productivity"
+    ]
+  },
+  {
+    "name": "Salesforce Solution / Technical Architect",
+    "route": "/programs/salesforce-solution-architect-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Stack for Architects",
+      "Solution Architecture & Requirements Framing",
+      "Data Architecture & Large Data Volumes",
+      "Security & Sharing Architecture",
+      "Identity & Access Management Architecture",
+      "Integration Architecture",
+      "Development Lifecycle & Technical Architecture",
+      "Agentforce 360 Architecture",
+      "AIforce, MCP & Multi-Model Architecture",
+      "Architecture Governance & Design Authority",
+      "Communication, Presentation & Review Board Practice",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce BA / Consultant",
+    "route": "/programs/salesforce-masters-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Stack for BAs",
+      "Business Analysis Foundations & Agile Delivery",
+      "Stakeholder Discovery & Requirements Elicitation",
+      "Process Analysis & Modelling",
+      "Salesforce Configuration for BAs",
+      "Sales Cloud & Service Cloud Solutioning",
+      "Agentforce 360 Solution Design",
+      "Data 360 & Analytics Requirements",
+      "AIforce Adoption & Change Management",
+      "Testing, UAT, Release & Go-Live",
+      "Consulting Skills & Client Delivery",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce Data 360",
+    "route": "/programs/salesforce-data-cloud-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Data Stack",
+      "Data 360 Architecture & Setup",
+      "Data Ingestion & Connectors",
+      "Zero Copy & Data Federation",
+      "Data Mapping & Harmonization",
+      "Identity Resolution & Unified Profiles",
+      "Calculated Insights & Analytics",
+      "Segmentation & Activation",
+      "Grounding Agentforce & Prompts in Data 360",
+      "AIforce, Governance & Agent Fabric",
+      "Implementation & Consulting Skills",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce Dev (Apex & LWC)",
+    "route": "/programs/salesforce-development-course",
+    "sections": [
+      "Platform Foundations for Developers",
+      "Apex Fundamentals",
+      "Advanced Apex",
+      "JavaScript & Lightning Web Components",
+      "Integrations & APIs",
+      "Agentforce Development",
+      "AI-Assisted Development",
+      "Testing & Quality",
+      "DevOps & Release Management",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce Forward Deployed AI Engineer",
+    "route": "/programs/salesforce-forward-deployed-ai-engineer-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Stack for FDEs",
+      "Platform Configuration Essentials",
+      "Apex, LWC & Integration Essentials",
+      "Sales & Service Cloud for Agent Delivery",
+      "Agentforce 360 Engineering",
+      "Data 360 Grounding",
+      "AIforce, MCP & Interoperability",
+      "Evaluation, Testing & Observability",
+      "Trust, Governance & Agent Fabric",
+      "Forward Deployed Delivery — Vision-Lock to Production",
+      "Squad Residency",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce Marketing Cloud",
+    "route": "/programs/salesforce-marketing-cloud-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Marketing Stack",
+      "Marketing Cloud Engagement Setup & Administration",
+      "Email Studio & Content Builder",
+      "Data Model, Data Extensions & SQL",
+      "AMPscript, SSJS & Personalisation Code",
+      "Journey Builder & Mobile Studio",
+      "Marketing Cloud Growth & Advanced on Data 360",
+      "Account Engagement (Pardot) & B2B Marketing",
+      "Personalization & Real-Time Decisions",
+      "Agentforce for Marketing & AIforce",
+      "Analytics, Intelligence & Optimisation",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce Masters",
+    "route": "/programs/salesforce-all-clouds-masters-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Stack",
+      "Org Setup, Security & Access",
+      "Data Modeling & Data Management",
+      "Flow Builder & Automation",
+      "Apex Development",
+      "Lightning Web Components",
+      "Integrations & APIs",
+      "Agentforce in Salesforce",
+      "Sales Cloud & Service Cloud Implementation",
+      "Data 360 Implementation",
+      "Marketing Cloud Implementation",
+      "Revenue Cloud Implementation",
+      "Governance, DevOps & Release",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce Platform Owner",
+    "route": "/programs/salesforce-platform-owner-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Stack for Owners",
+      "The Platform Owner Role & Operating Model",
+      "Product Management for Salesforce",
+      "Licensing, Consumption & Vendor Management",
+      "Architecture & Design Authority",
+      "Release Management & DevOps Governance",
+      "Security, Risk & Compliance",
+      "AI Governance — Agentforce 360",
+      "AIforce Strategy & Adoption",
+      "Data 360 Ownership & Analytics",
+      "Value Realisation & Leadership",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "Salesforce Revenue Cloud",
+    "route": "/programs/salesforce-revenue-cloud-course",
+    "sections": [
+      "Salesforce Platform & the 2026 Revenue Stack",
+      "Quote-to-Cash Process Foundations",
+      "Product Catalog Management",
+      "Pricing & Discounting",
+      "Quoting & Transaction Manager",
+      "Contracts, Orders & Asset Lifecycle",
+      "Billing, Invoicing & Payments",
+      "Revenue Recognition & Finance Integration",
+      "Salesforce CPQ (Legacy) & Migration",
+      "Agentforce for Revenue & AIforce",
+      "Analytics, Forecasting & RevOps",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "ServiceNow AI Platform Admin (ITSM)",
+    "route": "/programs/servicenow-admin-course",
+    "sections": [
+      "ServiceNow and the AI Platform",
+      "User Interface, Navigation and Admin Productivity",
+      "Data and Database Fundamentals for AI-Ready Administration",
+      "Users, Groups, Roles and Access Controls",
+      "Platform Configuration, Customization and Scripting Essentials",
+      "ITIL Foundations and Service Management Thinking",
+      "ITSM Administration and AI-Assisted Service Operations",
+      "CMDB, CSDM and Context for Enterprise AI",
+      "Incident and Request Administration",
+      "Problem Management and AI-Assisted Root-Cause Work",
+      "Change Enablement, Risk and Human Approval",
+      "Knowledge, AI Search and Grounding Readiness",
+      "Integrations and Workflow Data Fabric Foundations",
+      "Flow Designer and Intelligent Automation",
+      "Reporting, Analytics and AI Value Measurement",
+      "Now Assist and AI Admin Hub",
+      "AI Skill Kit, AI Agent Studio and Agentic Workflows",
+      "AI Control Tower, Governance and Production Operations"
+    ]
+  },
+  {
+    "name": "ServiceNow Solution Architect",
+    "route": "/programs/servicenow-solution-architect-course",
+    "sections": [
+      "ServiceNow AI Platform & Enterprise Workflow Foundations",
+      "Instance, Navigation, Tables & Platform Data",
+      "Users, Groups, Roles, ACLs & Platform Security",
+      "ITIL, Workflow Discovery, Incident & Major Incident Operations",
+      "ITSM: Problem, Change, Request, Catalog, Knowledge & Continual Improvement",
+      "ServiceNow CSDM & CMDB",
+      "ServiceNow Enterprise Integrations",
+      "ServiceNow Testing & DevOps",
+      "ServiceNow AI: Now Assist, AI Agents & AI Control Tower",
+      "Customer Service Management (CSM)",
+      "ServiceNow Sales CRM",
+      "HR Service Delivery (HRSD)",
+      "IT Asset Management (ITAM)",
+      "IT Operations Management (ITOM)",
+      "Strategic Portfolio Management (SPM)",
+      "Governance, Risk & Compliance / Integrated Risk Management",
+      "Technical Architecture & the CTA Capstone Discipline"
+    ]
+  },
+  {
+    "name": "ServiceNow CRM Masters (Sales CRM / Service CRM / CSM)",
+    "route": "/programs/servicenow-csm-course",
+    "sections": [
+      "ServiceNow Platform Administration",
+      "Web Development Foundations",
+      "ServiceNow Scripting",
+      "ServiceNow UI Builder",
+      "ServiceNow IDE",
+      "ServiceNow Testing",
+      "ServiceNow Integrations",
+      "ServiceNow ITSM Implementation",
+      "AI Development on the Now Platform",
+      "ServiceNow Sales CRM",
+      "Service CRM — Customer Service Management (CSM)"
+    ]
+  },
+  {
+    "name": "ServiceNow AI Platform Developer (ITSM)",
+    "route": "/programs/servicenow-development-course",
+    "sections": [
+      "ServiceNow Platform Administration",
+      "Web Development Foundations",
+      "ServiceNow Scripting",
+      "ServiceNow UI Builder",
+      "ServiceNow IDE",
+      "ServiceNow Testing",
+      "ServiceNow Integrations",
+      "ServiceNow ITSM Implementation",
+      "AI Development on the Now Platform"
+    ]
+  },
+  {
+    "name": "ServiceNow Forward Deployed AI Engineer",
+    "route": "/programs/servicenow-forward-deployed-ai-engineer-course",
+    "sections": [
+      "ServiceNow AI Platform & the 2026 Stack",
+      "Platform Administration Essentials",
+      "Scripting & Flow Designer",
+      "ITSM Process Foundations",
+      "Now Assist & Generative AI Skills",
+      "AI Agent Studio & Orchestration",
+      "Data, Integrations & Workflow Data Fabric",
+      "AI Agent Fabric, MCP & Interoperability",
+      "Evaluation, Testing & Observability",
+      "AI Control Tower & Governance",
+      "Forward Deployed Delivery — Vision-Lock to Production",
+      "Capstone, Certifications & Career"
+    ]
+  },
+  {
+    "name": "ServiceNow GRC",
+    "route": "/programs/servicenow-grc-course",
+    "sections": [
+      "ServiceNow Platform Administration",
+      "Web Development Foundations",
+      "ServiceNow Scripting",
+      "ServiceNow UI Builder",
+      "ServiceNow IDE",
+      "ServiceNow Testing",
+      "ServiceNow Integrations",
+      "ServiceNow ITSM Implementation",
+      "AI Development on the Now Platform",
+      "GRC / IRM Foundations",
+      "Advanced GRC & AI Governance"
+    ]
+  },
+  {
+    "name": "ServiceNow HRSD",
+    "route": "/programs/servicenow-hrsd-course",
+    "sections": [
+      "ServiceNow Platform Administration",
+      "Web Development Foundations",
+      "ServiceNow Scripting",
+      "ServiceNow UI Builder",
+      "ServiceNow IDE",
+      "ServiceNow Testing",
+      "ServiceNow Integrations",
+      "ServiceNow ITSM Implementation",
+      "AI Development on the Now Platform",
+      "HRSD Foundations & Case Management",
+      "Employee Journeys, Lifecycle Events & AI in HRSD"
+    ]
+  },
+  {
+    "name": "ServiceNow IT Masters (ITSM, ITOM, ITAM)",
+    "route": "/programs/servicenow-itsm-course",
+    "sections": [
+      "ServiceNow Platform Administration",
+      "Web Development Foundations",
+      "ServiceNow Scripting",
+      "ServiceNow UI Builder",
+      "ServiceNow IDE",
+      "ServiceNow Testing",
+      "ServiceNow Integrations",
+      "ServiceNow ITSM Implementation",
+      "AI Development on the Now Platform",
+      "IT Asset Management (ITAM)",
+      "IT Operations Management (ITOM)"
+    ]
+  },
+  {
+    "name": "ServiceNow Masters (All Applications)",
+    "route": "/programs/servicenow-masters-course",
+    "sections": [
+      "ServiceNow Platform Administration",
+      "Web Development Foundations",
+      "ServiceNow Scripting",
+      "ServiceNow UI Builder",
+      "ServiceNow IDE",
+      "ServiceNow Testing",
+      "ServiceNow Integrations",
+      "ServiceNow ITSM Implementation",
+      "AI in ServiceNow",
+      "ITOM Implementation",
+      "ITAM Implementation",
+      "Sales CRM Implementation",
+      "Service CRM (CSM) Implementation",
+      "HRSD Implementation",
+      "GRC/IRM Implementation",
+      "SPM Implementation"
+    ]
+  },
+  {
+    "name": "ServiceNow Platform Owner & Business Analyst",
+    "route": "/programs/servicenow-platform-owner-course",
+    "sections": [
+      "ServiceNow AI Platform & Enterprise Workflow Foundations",
+      "Instance, Navigation, Tables & Platform Data",
+      "Users, Groups, Roles, ACLs & Platform Security",
+      "ITIL, Workflow Discovery, Incident & Major Incident Operations",
+      "ITSM: Problem, Change, Request, Catalog, Knowledge & Continual Improvement",
+      "ServiceNow CSDM & CMDB",
+      "ServiceNow Enterprise Integrations",
+      "ServiceNow Testing & DevOps",
+      "ServiceNow AI: Now Assist, AI Agents & AI Control Tower",
+      "Customer Service Management (CSM)",
+      "ServiceNow Sales CRM",
+      "HR Service Delivery (HRSD)",
+      "IT Asset Management (ITAM)",
+      "IT Operations Management (ITOM)",
+      "Strategic Portfolio Management (SPM)",
+      "Governance, Risk & Compliance / Integrated Risk Management",
+      "Business Analysis & Platform Ownership in Practice"
+    ]
+  },
+  {
+    "name": "ServiceNow Strategic Portfolio Management (SPM)",
+    "route": "/programs/servicenow-spm-course",
+    "sections": [
+      "ServiceNow Platform Administration",
+      "Web Development Foundations",
+      "ServiceNow Scripting",
+      "ServiceNow UI Builder",
+      "ServiceNow IDE",
+      "ServiceNow Testing",
+      "ServiceNow Integrations",
+      "ServiceNow ITSM Implementation",
+      "AI Development on the Now Platform",
+      "SPM Foundations, Strategy & Demand",
+      "Delivery, Value Realisation & AI in SPM"
+    ]
+  },
+  {
+    "name": "SAP S/4HANA Finance (FICO)",
+    "route": "/programs/sap-s4hana-finance-course",
+    "sections": [
+      "Finance foundations",
+      "Enterprise setup and accounting operations",
+      "Assets, controlling and close",
+      "AI awareness and capstone"
+    ]
+  },
+  {
+    "name": "SAP S/4HANA Sourcing & Procurement (MM)",
+    "route": "/programs/sap-s4hana-sourcing-procurement-course",
+    "sections": [
+      "Procurement foundations and master data",
+      "Purchasing and special procurement",
+      "Inventory, valuation and invoice control",
+      "Analytics and capstone"
+    ]
+  },
+  {
+    "name": "SAP S/4HANA Sales (SD)",
+    "route": "/programs/sap-s4hana-sales-course",
+    "sections": [
+      "Sales foundations and master data",
+      "Order configuration and pricing",
+      "Delivery, billing and exceptions",
+      "Analytics and capstone"
+    ]
+  },
+  {
+    "name": "SAP ABAP Cloud & BTP Development",
+    "route": "/programs/sap-abap-cloud-btp-course",
+    "sections": [
+      "Programming and ABAP foundations",
+      "Data modelling and object-oriented design",
+      "RAP applications and clean-core extensions",
+      "AI-assisted development and capstone"
+    ]
+  },
+  {
+    "name": "SAP SuccessFactors Employee Central",
+    "route": "/programs/sap-successfactors-employee-central-course",
+    "sections": [
+      "HR platform and foundation objects",
+      "Employee transactions and business rules",
+      "Positions, reporting and integration",
+      "AI awareness and capstone"
+    ]
+  },
+  {
+    "name": "SAP EWM & Transportation Management",
+    "route": "/programs/sap-ewm-transportation-management-course",
+    "sections": [
+      "Logistics context and document flow",
+      "EWM warehouse specialism",
+      "TM transportation specialism",
+      "Integration and capstone"
+    ]
+  },
+  {
+    "name": "SAP Analytics Cloud & Datasphere",
+    "route": "/programs/sap-analytics-cloud-datasphere-course",
+    "sections": [
+      "Data fundamentals and SAP landscape",
+      "Datasphere integration and modelling",
+      "SAC analytics, planning and access",
+      "AI validation and capstone"
+    ]
+  },
+  {
+    "name": "SAP Ariba & Integrated Business Planning",
+    "route": "/programs/sap-ariba-ibp-course",
+    "sections": [
+      "Procurement and planning readiness",
+      "Ariba procurement specialism",
+      "IBP planning specialism",
+      "Connected business capstone"
+    ]
+  },
+  {
+    "name": "SAP Business AI — Joule, AI Core & Agents",
+    "route": "/programs/sap-business-ai-joule-course",
+    "sections": [
+      "AI and SAP platform foundations",
+      "Functional Joule and prompting track",
+      "AI Core, retrieval and agent builder track",
+      "Governance and capstone"
+    ]
+  },
+  {
+    "name": "SAP ECC to S/4HANA Migration Essentials",
+    "route": "/programs/sap-ecc-s4hana-migration-course",
+    "sections": [
+      "Transition strategy and SAP Activate",
+      "Readiness, functional change and custom code",
+      "Data, testing and cutover",
+      "Migration assessment capstone"
+    ]
+  }
+]

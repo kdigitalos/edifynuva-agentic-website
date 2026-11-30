@@ -2,6 +2,7 @@ import {isProductionWebsiteHost} from '../lib/production-host.js';
 import { crmApiBase } from '../lib/crm-config.js';
 import { isDedicatedDevHost } from '../lib/dev-host.js';
 import catalog from '../data/program-catalog.json' with { type: 'json' };
+import {publicCourseAnswer} from '../lib/public-course-answer.js';
 
 const activePrograms = catalog.programs.filter((program) => program.status === 'active');
 
@@ -248,6 +249,9 @@ export default async function handler(req, res) {
   if (!messages.length || messages[messages.length - 1].role !== 'user') {
     return respond(res, 400, { ok: false, error: 'Please enter a message.' });
   }
+
+  const outline=publicCourseAnswer(messages[messages.length-1].content,sanitizePageContext(body.pageContext));
+  if(outline)return respond(res,200,{ok:true,...outline});
 
   if (useCrmAdvisor) {
     const base=crmApiBase(),key=process.env.CRM_INTAKE_KEY;

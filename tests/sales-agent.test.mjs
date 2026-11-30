@@ -40,6 +40,21 @@ test('rejects cross-origin requests', async () => {
   assert.equal(res.statusCode, 403);
 });
 
+test('a standard curriculum question returns published course facts without a model citation failure',async()=>{
+  const previousKey=process.env.OPENAI_API_KEY,previousFetch=globalThis.fetch;
+  process.env.OPENAI_API_KEY='test-key-not-sent';
+  globalThis.fetch=async()=>{throw new Error('An outline should not call an upstream model');};
+  try{
+    const res=response();
+    await handler(request({body:{messages:[{role:'user',content:'Synthetic website QA: What will I learn in the ServiceNow Forward Deployed AI Engineer program? Please answer briefly using approved course information.'}]}}),res);
+    assert.equal(res.statusCode,200);
+    assert.equal(res.body.knowledgeSource,'published_course_page');
+    assert.equal(res.body.link,'/programs/servicenow-forward-deployed-ai-engineer-course#curriculum');
+    assert.match(res.body.answer,/ServiceNow AI Platform & the 2026 Stack/);
+    assert.doesNotMatch(res.body.answer,/could not verify/);
+  }finally{globalThis.fetch=previousFetch;if(previousKey)process.env.OPENAI_API_KEY=previousKey;else delete process.env.OPENAI_API_KEY;}
+});
+
 test('is callable from production', async () => {
   const previous = process.env.OPENAI_API_KEY;
   delete process.env.OPENAI_API_KEY;

@@ -57,6 +57,16 @@ body[data-de-course-layout] .de-course-topics{max-width:900px}
  body[data-de-course-layout] .de-home-testimonials{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
 @media(min-width:1800px){body[data-de-course-layout] .de-course-container,body[data-de-course-layout] [data-site-lower] .de-home-container{max-width:1600px!important}}
+/* Give featured programme names the full text column on small screens. */
+@media(max-width:600px){
+ .de-home-featured [data-de-feature]{grid-template-columns:34px minmax(0,1fr) 26px!important;gap:8px!important}
+ .de-home-featured [data-de-feature]>span:first-child{grid-column:1;grid-row:1}
+ .de-home-featured [data-de-feature]>span:nth-child(2){grid-column:2;grid-row:1}
+ .de-home-featured [data-de-feature]>span:nth-child(2)>span:last-child{white-space:normal!important;line-height:1.4}
+ .de-home-featured [data-de-feature]>span:last-child{display:contents!important}
+ .de-home-featured [data-de-feature]>span:last-child>span:last-child{grid-column:3;grid-row:1}
+ .de-home-featured [data-de-feature]>span:last-child>span:not(:last-child){grid-column:2;grid-row:2;justify-self:start}
+}
 @media(max-width:767px){
  body[data-de-course-layout] .de-course-container,body[data-de-course-layout] [data-site-lower] .de-home-container{padding-left:24px!important;padding-right:24px!important}
  body[data-de-course-layout] .de-course-modules{padding:0 8px 16px 16px!important}
