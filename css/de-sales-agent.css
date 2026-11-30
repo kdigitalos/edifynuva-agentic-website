@@ -15,7 +15,8 @@
 .de-agent-intro-copy{margin:0;font-size:13px;line-height:1.5;color:#756181}
 .de-agent-form-interest:empty{display:none}
 .de-agent-form-interest{margin:0 0 12px;padding:9px 11px;border-radius:9px;background:#f6f1fa;color:#694083;font-size:12px;line-height:1.5}
-.de-agent-contacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 6px 16px;padding:0}
+/* Temporarily remove the floating contact shortcut row across the website. */
+.de-agent-contacts{display:none}
 .de-agent-contact{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border:1px solid #e0dbe4;border-radius:999px;background:#fff;color:#43354f;text-decoration:none;font-size:13px;font-weight:650;line-height:1.2;box-shadow:0 4px 16px #21192b12;transition:background .15s,transform .15s}
 .de-agent-contact svg{width:19px;height:19px;flex:0 0 19px}
 .de-agent-contact:hover{background:#f4eff8;transform:translateY(-1px);text-decoration:none}
