@@ -16,6 +16,8 @@
     var meta=document.createElement('meta');meta.name='robots';meta.content='noindex,nofollow,noarchive';document.head.appendChild(meta);
     document.addEventListener('click',function(e){
       var a=e.target.closest('a');if(!a)return;
+      // The Call launcher opens an on-page chooser; only its number links dial.
+      if(a.matches('.btn_caller[data-de-shared-contact]'))return;
       var href=a.getAttribute('href') || '';
       if (/^https:\/\/wa\.me\/919515175554(?:\?|$)/.test(href)) return;
       if (/^(tel:|mailto:|https?:\/\/(wa\.me|api\.whatsapp|rzp\.io|pages\.razorpay))/.test(href) || /(^|\/)payment(?:\.html)?([?#]|$)/.test(href)) {
