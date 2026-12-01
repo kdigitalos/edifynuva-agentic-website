@@ -217,12 +217,12 @@
   ];
   var currentFdeRoute=routeKey(location.pathname);
   var isFdeProgramPage=fdePrograms.concat(fdePreviews).some(function(item){return routeKey(item[2])===currentFdeRoute;});
-  // Preview navigation follows the built environment, with explicit local/Dev
-  // fallbacks for static pages. A generic Vercel hostname is not proof of Dev.
+  // Reviewed FDE design pages are part of the approved website release.
+  // Unknown deployment hosts still require the explicit build marker.
   function showFdePreviews(){
     if(body.dataset.fdePreviews==='false')return false;
     if(body.dataset.fdePreviews==='true')return true;
-    return ['localhost','127.0.0.1','[::1]','edifynuva-admissions-website-dev.vercel.app','edifynuva-admissions-website-dev-kd-igital-os.vercel.app'].indexOf(location.hostname)>-1;
+    return ['localhost','127.0.0.1','[::1]','www.edifynuva.com','edifynuva.com','edifynuva-admissions-website-dev.vercel.app','edifynuva-admissions-website-dev-kd-igital-os.vercel.app'].indexOf(location.hostname)>-1;
   }
   function fdeMenu(){
     function links(items){return items.map(function(item){

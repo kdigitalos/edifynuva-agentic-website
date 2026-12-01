@@ -1,4 +1,4 @@
-import {readFileSync,existsSync} from 'node:fs';
+import {readFileSync,existsSync,readdirSync} from 'node:fs';
 import {JSDOM} from 'jsdom';
 import {resolve} from 'node:path';
 const production=process.argv.includes('--production');
@@ -18,13 +18,12 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  if(d.querySelectorAll('h1').length!==1||d.querySelector('h1').textContent.includes('{{'))fail(path+': unresolved heading');
  if(item.route==='/'){
   const cards=[...d.querySelectorAll('.de-home-featured [data-de-feature]')];
-  if(cards.length!==(production?5:7))fail(path+': incorrect featured programme count');
+  if(cards.length!==7)fail(path+': incorrect featured programme count');
   const links=[...d.querySelectorAll('.de-home-featured [data-de-accordion-panel] a')].map(a=>a.getAttribute('href'));
-  if(production&&links.some(href=>href.startsWith('/previews/')))fail(path+': Dev featured programmes leaked into Production');
-  if(!production){
+  {
    const previews=JSON.parse(readFileSync('previews/course-previews.json','utf8'));
    for(const {slug} of previews)if(!links.includes('/previews/'+slug))fail(path+': missing featured FDE '+slug);
-   if(cards.some(card=>!card.textContent.includes('Forward Deployed AI Engineer')))fail(path+': Dev featured panel contains a non-FDE programme');
+   if(cards.some(card=>!card.textContent.includes('Forward Deployed AI Engineer')))fail(path+': featured panel contains a non-FDE programme');
   }
  }
 
@@ -64,6 +63,17 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  dom.window.close();
 }
 const corpus=JSON.parse(readFileSync('mcp/generated/public-preview.json','utf8'));
+if(production){
+ const expected=JSON.parse(readFileSync('previews/course-previews.json','utf8')).map(x=>x.slug+'.html').sort();
+ if(JSON.stringify(readdirSync('dist/previews').sort())!==JSON.stringify(expected))fail('Production design pages must expose only the reviewed HTML, without research files');
+}
+for(const {slug} of JSON.parse(readFileSync('previews/course-previews.json','utf8'))){
+ const d=new JSDOM(readFileSync('dist/previews/'+slug+'.html','utf8')).window.document;
+ if(d.querySelector('link[rel=canonical]')?.href!==origin+'/previews/'+slug||d.querySelectorAll('h1').length!==1)fail(slug+': incomplete released design page');
+ if(!d.querySelector('meta[name=robots]')?.content.includes('noindex'))fail(slug+': design page must remain noindex');
+ if(production&&(d.querySelector('#de-dev-notice')||!d.querySelector('#de-programme-notice')||d.body.textContent.includes('Dev testing')))fail(slug+': incorrect Production readiness notice');
+ d.defaultView.close();
+}
 for(const item of legacy){
  const d=new JSDOM(readFileSync('dist'+item.route+'.html','utf8')).window.document;
  if(d.querySelector('meta[http-equiv=refresh]')||d.querySelector('link[rel=canonical]')?.href!==origin+item.route)fail(item.route+': restored route is redirected or has the wrong canonical');

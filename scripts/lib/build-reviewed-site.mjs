@@ -7,8 +7,9 @@ import {renderReviewedCourse} from './render-reviewed-course.mjs';
 
 export async function buildReviewedSite(root,{production=false}={}){
 const origin=production?'https://www.edifynuva.com':'https://edifynuva-admissions-website-dev.vercel.app';
-// Programme-design previews are review artifacts and are never part of a Production build.
-if(production)await rm(resolve(root,'dist/previews'),{recursive:true,force:true});
+// Release the reviewed design pages as HTML only. Research and planning files
+// remain outside the Production output; readiness notices stay on the pages.
+if(production){await rm(resolve(root,'dist/previews'),{recursive:true,force:true});await mkdir(resolve(root,'dist/previews'),{recursive:true});}
 else await cp(resolve(root,'previews'),resolve(root,'dist/previews'),{recursive:true});
 await cp(resolve(root,'dev-home'),resolve(root,'dist/dev-home'),{recursive:true});
 const page=await readFile(resolve(root,'dev-home/home.dc.html'),'utf8');
@@ -31,7 +32,7 @@ const org={'@type':'EducationalOrganization','@id':'https://www.edifynuva.com/#o
 const bootstrap=page.match(/<head>([\s\S]*?)<meta charset/)[1].replace(/<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link rel="canonical"[^>]*>/g,'').replace('/dev-home/assets/dc-runtime.js','/dev-home/assets/dc-site-runtime.js');
 function metadata(html,{title,description,path,programId,course,legacy=false}){
  const d=new JSDOM(html).window.document;
- d.body.dataset.fdePreviews=String(!production);
+ d.body.dataset.fdePreviews='true';
  for(const x of d.head.querySelectorAll('link[rel="icon"]'))x.remove();
  d.head.insertAdjacentHTML('beforeend','<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png?v=20261021">');
  for(const x of d.head.querySelectorAll('meta[charset],meta[name="viewport"],title,meta[name="description"],meta[name="robots"],meta[property^="og:"],meta[name^="twitter:"],link[rel="canonical"],link[rel="preconnect"],script[type="application/ld+json"]'))x.remove();
@@ -59,12 +60,12 @@ async function publish(file,html){
  await writeFile(resolve(root,'dist',file),'<!DOCTYPE html>\n'+versionAssetUrls(html,version));
 }
 const lowerParsed=prepareDesign(lower);
-const initialHome=prepareDesign(page,{fdeFeaturedOnly:!production});initialHome.imports=[{name:'Site Lower',...lowerParsed}];
+const initialHome=prepareDesign(page,{fdeFeaturedOnly:true});initialHome.imports=[{name:'Site Lower',...lowerParsed}];
 const renderedHome=await renderDesign(page,initialHome,runtime);
 const homeDoc=new JSDOM(renderedHome).window.document;
 homeDoc.querySelectorAll('[data-de-feature]').forEach((button,i)=>{const panel=button.nextElementSibling;panel.id='de-feature-panel-'+i;button.setAttribute('aria-controls',panel.id);});
 const mainHTML=homeDoc.querySelector('main').innerHTML;homeDoc.defaultView.close();
-const homeParsed=prepareDesign(page,{mainHTML,fdeFeaturedOnly:!production});homeParsed.imports=[{name:'Site Lower',...lowerParsed}];
+const homeParsed=prepareDesign(page,{mainHTML,fdeFeaturedOnly:true});homeParsed.imports=[{name:'Site Lower',...lowerParsed}];
 let home=await renderDesign(page,homeParsed,runtime);
 home=metadata(home,{title:'AI & Enterprise Training in Hyderabad | Edify Nuva',description:'Build practical skills in AI engineering, ServiceNow, Salesforce, data and full-stack development with mentor-led campus and live online programs.',path:'/'});
 await publish('index.html',home);
@@ -88,7 +89,7 @@ for(const item of legacyPrograms){
  const html=metadata(source,{title:item.name+' | Edify Nuva',description,path:item.route,course:{name:item.name,description},legacy:true});
  await publish(file,html);
 }
-if(!production){
+{
  const previews=JSON.parse(await readFile(resolve(root,'previews/course-previews.json'),'utf8'));
  for(const {slug,platform} of previews){
  if(!/^[a-z]+-fde$/.test(slug))throw new Error('Invalid course preview slug');
@@ -100,7 +101,8 @@ if(!production){
  const description=summary.length>170?summary.slice(0,166).replace(/\s+\S*$/,'')+'…':summary;
  html=metadata(html,{title:c.name+' | Edify Nuva',description,path:route});
  const d=new JSDOM(html).window.document;
- const notice=d.getElementById('de-dev-notice');
+ const notice=d.getElementById('de-dev-notice')||d.createElement('div');
+ if(production){notice.id='de-programme-notice';notice.setAttribute('role','note');notice.style.cssText='background:#311159;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial';d.body.prepend(notice);d.querySelector('meta[name="robots"]').content='noindex,nofollow,noarchive';}
  notice.textContent='Edify Nuva · '+platform+' programme design preview · Training access, fees, faculty and batch timetable are to be confirmed.';
  html='<!DOCTYPE html>\n'+versionAssetUrls(d.documentElement.outerHTML,assetVersion([['site',Buffer.from(version)],['course',Buffer.from(JSON.stringify(c))]]));
  d.defaultView.close();

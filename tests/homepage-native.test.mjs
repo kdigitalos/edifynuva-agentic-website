@@ -15,9 +15,8 @@ test('featured programmes keep one open card and preserve their accessible discl
  }finally{dom.window.close();}
 });
 
-// Exercise the actual homepage model in both build modes: review-only FDE
-// routes must never displace the current Production selection.
-test('Dev features every FDE path while Production keeps its five approved programmes',()=>{
+// Exercise the released FDE selection and the explicit legacy fallback.
+test('the released homepage features every FDE path and retains its legacy fallback',()=>{
  const home=readFileSync(new URL('../dev-home/home.dc.html',import.meta.url),'utf8');
  const script=home.match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
  const C=vm.runInNewContext(script+';Component;',{DCLogic:class{props={};setState(s){Object.assign(this.state,s);}},React:{createElement(...args){return args;}},Date});
@@ -26,6 +25,8 @@ test('Dev features every FDE path while Production keeps its five approved progr
  for(const platform of ['Workday','SAP','Snowflake','Databricks','ServiceNow','Salesforce'])assert.ok(dev.some(p=>p.name.startsWith(platform+' ')));
  assert.ok(dev.some(p=>p.name==='Forward Deployed AI Engineer'));
  assert.equal(new Set(dev.map(p=>p.href)).size,7);
+ const renderer=readFileSync(new URL('../scripts/lib/build-reviewed-site.mjs',import.meta.url),'utf8');
+ assert.equal((renderer.match(/fdeFeaturedOnly:true/g)||[]).length,2);
  page.state.fdeFeaturedOnly=false;
  const production=page.renderVals().featured;assert.equal(production.length,5);
  assert.ok(production.every(p=>p.href.includes('programs/')&&!p.href.includes('/previews/')));

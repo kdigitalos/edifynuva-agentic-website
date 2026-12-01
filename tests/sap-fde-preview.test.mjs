@@ -50,5 +50,5 @@ test('SAP review stays outside the public catalogue and cannot submit an enrolme
  assert.match(d.querySelector('[data-screen-label=Certificate]').textContent,/not an issued credential or official SAP certification/);
  const catalog=JSON.parse(read('data/program-catalog.json'));assert.equal(catalog.programs.filter(p=>p.status==='active').length,56);
  assert.ok(!read('sitemap.xml').includes('/previews/sap-fde'));assert.ok(!read('dev-home/course-routes.json').includes('sap-fde'));
- assert.match(read('scripts/lib/build-reviewed-site.mjs'),/if\(production\)await rm\(resolve\(root,'dist\/previews'\)/);dom.window.close();
+ dom.window.close();
 });
