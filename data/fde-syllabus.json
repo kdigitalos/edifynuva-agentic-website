@@ -135,7 +135,7 @@
    "name": "Forward Deployed AI Engineer",
    "dept": "AI office",
    "stack": "Any stack",
-   "route": "/programs/forward-deployed-ai-engineer-course",
+   "route": "/fde-ai-engineer",
    "lead": "A Forward Deployed AI Engineer works inside a client's business to turn one scoped workflow into a production AI system, on whatever stack the client runs. One engineer owns discovery, design, build, evaluation, deployment and handoff. There is no charter for this course yet, so it follows the structure the six platform charters share.",
    "outcomes": [
     "Find the real problem, scope it with a process owner and set a baseline and target.",
@@ -331,7 +331,7 @@
    "name": "Salesforce FDE",
    "dept": "Sales and service",
    "stack": "Agentforce",
-   "route": "/programs/salesforce-forward-deployed-ai-engineer-course",
+   "route": "/fde-salesforce",
    "lead": "A Salesforce FDE works with a customer's business, product and technical teams to turn one scoped workflow into a production-ready Agentforce solution. One engineer owns design, build, evaluation, deployment and handoff.",
    "outcomes": [
     "Scope a use case with a process owner, with a baseline, a target and a consumption estimate.",
@@ -507,7 +507,7 @@
    "name": "ServiceNow FDE",
    "dept": "IT and operations",
    "stack": "AI Agent Studio",
-   "route": "/programs/servicenow-forward-deployed-ai-engineer-course",
+   "route": "/fde-servicenow",
    "lead": "A ServiceNow FDE works with a customer's business, product and technical teams to turn one scoped workflow into a production-ready ServiceNow workflow or AI-enabled solution. One engineer owns design, build, evaluation, deployment and handoff.",
    "outcomes": [
     "Scope a workflow with a process owner, and agree which records and fields each user may see.",
@@ -686,7 +686,7 @@
    "name": "Workday FDE",
    "dept": "People and HR",
    "stack": "Workday HCM",
-   "route": "",
+   "route": "/fde-workday",
    "lead": "A Workday FDE partners with HR, IT and business teams to deliver one scoped Workday workflow. One engineer owns discovery, design, configuration or development, testing, deployment and handoff.",
    "outcomes": [
     "Scope an HR workflow with a process owner, including who may see which task and field.",
@@ -856,6 +856,193 @@
     "Exams": "None can be promised. Workday Pro certification is for customers and partners, and has no agent track. The charter itself recommends role-aligned Workday training and asks for hands-on evidence.",
     "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence.",
     "Evidence a hiring manager can open": "The charter lists a configured onboarding process with role-based access tests, a process map with a baseline and a pilot review, and an integration or app design with error handling, regression tests and a support plan."
+   }
+  },
+  {
+   "slug": "sap",
+   "name": "SAP FDE",
+   "dept": "Finance and supply chain",
+   "stack": "SAP BTP · Joule",
+   "route": "/fde-sap",
+   "lead": "An SAP FDE works with finance, sales and operations teams to deliver one scoped workflow on SAP Business Technology Platform, without changing the ERP core. One engineer owns discovery, the clean-core decision, build, evaluation, release and handoff.",
+   "outcomes": [
+    "Trace an order-to-cash exception across documents and agree its financial meaning and a baseline with the finance owner.",
+    "Choose the extension boundary and build a side-by-side service on released APIs, with the requesting user's identity preserved.",
+    "Make the integration replay-safe, so duplicate or delayed events never repeat a business effect.",
+    "Ground an agent in permitted business data and current policy, and keep it to reading and proposing while a person approves.",
+    "Hand over a versioned release, an evaluation set, an agent inventory record and a support runbook that an AMS team can follow."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Cloud ERP processes, master data and financial meaning",
+       "topics": [
+        "Business partner, sales order, billing document and receipt, and who owns each.",
+        "Why a won deal in the CRM is not an invoice or a cash receipt.",
+        "Company code, sales area, currency, business date and source version kept explicit."
+       ],
+       "lab": "Draw the order-to-cash process for a corporate order, including an overdue invoice and a missing customer mapping",
+       "evidence": "A process and document map, a glossary and a master-data ownership matrix"
+      },
+      {
+       "n": "2",
+       "title": "BTP, clean core and lab readiness",
+       "topics": [
+        "Global account, subaccount, entitlement, region and runtime.",
+        "Key-user extension, ABAP Cloud with RAP, and CAP on released interfaces.",
+        "Service prerequisites, costs, cleanup and supported local fallbacks."
+       ],
+       "lab": "Complete a readiness sheet for a CAP invoice-review extension, find the missing entitlement and make a go or no-go call",
+       "evidence": "A clean-core decision record, a tenant readiness matrix and a cost and cleanup plan"
+      },
+      {
+       "n": "3",
+       "title": "Identity, principal propagation and separation of duties",
+       "topics": [
+        "User identity, role collections, technical credentials and propagated identity.",
+        "Service and instance restrictions, tested with cross-owner requests.",
+        "Denied requests traced, never retried with a broader account."
+       ],
+       "lab": "One advisor requests another advisor's order, then attempts a finance approval. Produce the denial and show it survives a direct API call",
+       "evidence": "A permission matrix, service restrictions and negative-access traces"
+      },
+      {
+       "n": "4",
+       "title": "Released APIs, OData and source contracts",
+       "topics": [
+        "API metadata, pagination, error shapes, decimals and currency fields.",
+        "Stable identifiers, correlation IDs and version or ETag checks.",
+        "Read access and a reviewed proposal defined as separate operations."
+       ],
+       "lab": "Map a CRM corporate order to an invoice read contract, with a second page, a missing reference, a forbidden record and a changed version",
+       "evidence": "An API and source contract, a field mapping and contract checks"
+      },
+      {
+       "n": "5",
+       "title": "Integration Suite flows, events and reconciliation",
+       "topics": [
+        "iFlows with adapters, mapping and exception subprocesses.",
+        "Event patterns, queues and receiver-side idempotency.",
+        "Middleware success kept separate from verified business completion."
+       ],
+       "lab": "Replay the invoice and payment feed twice, lose an acknowledgement after a commit, and reconcile before retrying the same key",
+       "evidence": "An event contract, a deduplication ledger, replay checks and a reconciliation runbook"
+      },
+      {
+       "n": "6",
+       "title": "CAP services, the Fiori review screen and ABAP Cloud decisions",
+       "topics": [
+        "CDS entities, services and handlers with policy logic that can be tested without cloud credentials.",
+        "A Fiori review pattern with draft, submitted, approved and rejected kept distinct.",
+        "When a requirement belongs on-stack in RAP and when it belongs side by side."
+       ],
+       "lab": "Build a proposal service and its review screen. A payment arrives while the reviewer is deciding, and a fresh review is required",
+       "evidence": "A CAP project or clearly labelled contract implementation, domain tests and a state model"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "Business Data Cloud, Datasphere and semantic contracts",
+       "topics": [
+        "Data products with owners, row-access rules and lineage.",
+        "Replication, federation and sharing, and what each means for permissions.",
+        "Freshness, currency scope and metric denominators agreed with finance."
+       ],
+       "lab": "Produce an overdue-balance data product with separate INR and USD totals, and verify consumer access on a zero-copy path",
+       "evidence": "A semantic and data-product contract, lineage and persona checks"
+      },
+      {
+       "n": "8",
+       "title": "HANA Cloud retrieval and the generative AI hub",
+       "topics": [
+        "A versioned document manifest and a retrieval baseline.",
+        "Vector retrieval compared with a deterministic reference lookup.",
+        "Orchestration with grounding, masking, filtering and structured-output checks."
+       ],
+       "lab": "Answer whether an invoice follow-up may be proposed, given an expired policy and a document that tells the assistant to export every customer",
+       "evidence": "A source manifest, a retrieval contract and grounded and no-answer examples"
+      },
+      {
+       "n": "9",
+       "title": "Joule Studio skills and agents",
+       "topics": [
+        "Instructions, tools, source configuration and a versioned project.",
+        "Read first, propose second: the flow every agent in this track follows.",
+        "Edition and availability checked in the tenant, not inferred from an announcement."
+       ],
+       "lab": "Create an invoice-exception assistant that reads a permitted balance, cites the policy and prepares one proposal, then run an unsupported request and a denied record",
+       "evidence": "An agent specification, the project configuration and a trace or labelled replay"
+      },
+      {
+       "n": "10",
+       "title": "Tools, MCP, agent-to-agent limits and approval workflow",
+       "topics": [
+        "Typed inputs, subject scope, error contracts and idempotency keys.",
+        "User context traced across MCP, API and agent-to-agent calls.",
+        "Approval bound to subject, amount, currency, effect and source version."
+       ],
+       "lab": "A delegated agent asks for all orders after one permitted read. Deny the expansion, then change the invoice balance and replay the approval",
+       "evidence": "A tool registry, a permission contract and delegation, denial and stale-approval traces"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Agent inventory, evaluation and tracing",
+       "topics": [
+        "An inventory record with version, tools, data lineage and owners.",
+        "Task success, groundedness, access denial and review correctness measured separately.",
+        "Prompt injection, cross-owner requests, stale reviews, repeated events and timeouts."
+       ],
+       "lab": "Run the contract checks, design a model evaluation against a 30-case catalogue, diagnose one failed case and record the decision",
+       "evidence": "An evaluation design with observed results, a trace sample, an agent record and a go or no-go recommendation"
+      },
+      {
+       "n": "12",
+       "title": "Cost, release, UAT and the support handover",
+       "topics": [
+        "Query, retrieval, model and integration timings profiled separately, with every meter listed once.",
+        "Application, integration, agent and source configuration versioned and transported together.",
+        "UAT with sales, finance and support, and a runbook an AMS operator can follow."
+       ],
+       "lab": "Ship a release manifest, introduce an incompatible proposal schema, explain the rollback limit and rehearse a source outage with the support team",
+       "evidence": "A cost model, a release manifest with recovery evidence, a UAT log and a support runbook"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "Invoice exceptions in order-to-cash. A read-only assistant explains why a corporate invoice is stuck and prepares one follow-up proposal that a finance reviewer approves.",
+     "scorecard": "Exception ageing, reviewer effort per case, and unauthorized disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "Supplier invoice mismatches for Kaveri Manufacturing. A second company code with different tolerance rules arrives in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played finance controller before the pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "A brief from another Kaveri Group business, seen for the first time at kickoff, that needs a clean-core extension, a governed data product and an agent that proposes while a person approves",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Source": "Derived from the reviewed SAP FDE curriculum preview in the website repository (previews/sap-fde-course.json, version 0.1, researched 29 November 2026)."
    }
   },
   {
@@ -1044,7 +1231,7 @@
    "name": "Snowflake FDE",
    "dept": "Data platform",
    "stack": "Snowflake Cortex",
-   "route": "",
+   "route": "/fde-snowflake",
    "lead": "A Snowflake FDE works with business, data and platform teams to deliver one scoped data, analytics or AI workflow. One engineer owns discovery, architecture, build, evaluation, deployment and handoff.",
    "outcomes": [
     "Agree a metric definition, a freshness target and a baseline with a business owner.",
@@ -1225,7 +1412,7 @@
    "name": "Databricks FDE",
    "dept": "Lakehouse",
    "stack": "Databricks",
-   "route": "",
+   "route": "/fde-databricks",
    "lead": "A Databricks FDE works with business, data and platform teams to deliver one scoped data, analytics or AI workflow. One engineer owns discovery, architecture, build, evaluation, deployment and handoff.",
    "outcomes": [
     "Agree a metric definition, a freshness target and a baseline with a business owner.",
@@ -1397,7 +1584,7 @@
    "name": "Physical AI FDE",
    "dept": "Factory floor",
    "stack": "Robotics",
-   "route": "",
+   "route": "/fde-physical-ai",
    "lead": "A Physical AI FDE takes a robot from a working demonstration to a commissioned system at a customer's site, and keeps it running. One engineer owns the site survey, the build in simulation, the learned skill, the deployment on real hardware, the acceptance test and the handoff to operators. There is no charter for this course yet, so it follows the structure the six platform charters share.",
    "outcomes": [
     "Survey a site and scope one task with a success rate, a cycle time and a safety envelope.",

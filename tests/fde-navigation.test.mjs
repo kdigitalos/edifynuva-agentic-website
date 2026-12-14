@@ -9,29 +9,29 @@ function header({url='https://edifynuva-admissions-website-dev.vercel.app/',mark
  dom.window.matchMedia=()=>({matches:mobile});dom.window.addEventListener('error',e=>{errors.push(e.error);e.preventDefault();});dom.window.eval(source);assert.deepEqual(errors,[]);
  return dom;
 }
-test('Dev FDE navigation presents the five hero tracks and three previews',()=>{
+test('Dev FDE navigation presents the five hero tracks and three more platform tracks',()=>{
  const dom=header(),d=dom.window.document,menu=d.querySelector('.r-fde-menu');
  const names=[...d.querySelectorAll('.r-links>.r-nav-area>button')].map(x=>x.textContent.trim());assert.ok(names[0].startsWith('FDE Programs'));assert.ok(names[1].startsWith('Programs'));
  assert.equal(menu.querySelectorAll('.r-fde-programs a').length,8);assert.equal(menu.querySelectorAll('em').length,0);assert.equal(menu.querySelectorAll('.r-fde-group').length,1);assert.doesNotMatch(menu.textContent,/New programme|Dev preview|Core pathways|Dev review/);
- for(const {slug} of registry)if(slug!=='workday-fde')assert.ok(menu.querySelector(`a[href="previews/${slug}"]`));
- for(const page of ['fde-physical-ai','fde-ai-engineer','fde-salesforce','fde-servicenow','fde-workday']){assert.ok(menu.querySelector(`a[href="${page}.html"]`));assert.ok(existsSync(new URL('../'+page+'.html',import.meta.url)));}
+ assert.equal(menu.querySelectorAll('a[href^="previews/"]').length,0);assert.ok(registry.length>0);
+ for(const page of ['fde-physical-ai','fde-ai-engineer','fde-salesforce','fde-servicenow','fde-workday','fde-sap','fde-snowflake','fde-databricks']){assert.ok(menu.querySelector(`a[href="${page}.html"]`));assert.ok(existsSync(new URL('../'+page+'.html',import.meta.url)));}
  for(const a of menu.querySelectorAll('.r-fde-programs a[href^="programs/"]'))assert.ok(existsSync(new URL('../'+a.getAttribute('href'),import.meta.url)));
  assert.ok(menu.querySelector('a[href="fde-hub.html"]'));assert.equal(d.querySelectorAll('.r-links>a.r-nav-fde').length,0);dom.window.close();
 });
-test('unknown deployment hosts require an explicit release marker',()=>{
+test('every host lists the eight track pages and no preview-only links',()=>{
  for(const options of [{url:'https://edifynuva-admissions-website-unknown.vercel.app/'},{marker:'data-fde-previews="false"'}]){
-  const dom=header(options),menu=dom.window.document.querySelector('.r-fde-menu');assert.equal(menu.querySelectorAll('.r-fde-programs a').length,5);assert.equal(menu.querySelectorAll('a[href^="previews/"]').length,0);assert.doesNotMatch(menu.textContent,/Snowflake|Databricks|Dev preview/);dom.window.close();
+  const dom=header(options),menu=dom.window.document.querySelector('.r-fde-menu');assert.equal(menu.querySelectorAll('.r-fde-programs a').length,8);assert.equal(menu.querySelectorAll('a[href^="previews/"]').length,0);assert.doesNotMatch(menu.textContent,/Dev preview/);dom.window.close();
  }
  const dom=header({url:'https://reviewed-dev-release.vercel.app/',marker:'data-fde-previews="true"'});assert.equal(dom.window.document.querySelectorAll('.r-fde-programs a').length,8);dom.window.close();
  assert.match(readFileSync(new URL('../scripts/lib/build-reviewed-site.mjs',import.meta.url),'utf8'),/d\.body\.dataset\.fdePreviews='true'/);
 });
-test('Production navigation includes the five hero tracks and three previews',()=>{
+test('Production navigation includes the five hero tracks and three more platform tracks',()=>{
  for(const url of ['https://www.edifynuva.com/','https://edifynuva.com/programs']){
   const dom=header({url});assert.equal(dom.window.document.querySelectorAll('.r-fde-programs a').length,8);dom.window.close();
  }
 });
 test('FDE routes highlight the dedicated menu and exactly the current programme',()=>{
- for(const route of ['fde-physical-ai','fde-ai-engineer','fde-servicenow.html','fde-salesforce','fde-workday','previews/sap-fde','previews/snowflake-fde','previews/databricks-fde']){
+ for(const route of ['fde-physical-ai','fde-ai-engineer','fde-servicenow.html','fde-salesforce','fde-workday','fde-sap','fde-snowflake','fde-databricks.html']){
   const dom=header({url:'https://edifynuva-admissions-website-dev.vercel.app/'+route}),d=dom.window.document;assert.equal(d.querySelector('.r-fde-menu>button').getAttribute('aria-current'),'page');assert.equal(d.querySelector('.r-programs-menu>button').getAttribute('aria-current'),null);assert.equal(d.querySelectorAll('.r-fde-programs a[aria-current=page]').length,1);dom.window.close();
  }
  const dom=header({url:'https://www.edifynuva.com/programs/python-ai-agents-course'});assert.equal(dom.window.document.querySelector('.r-programs-menu>button').getAttribute('aria-current'),'page');assert.equal(dom.window.document.querySelector('.r-fde-menu>button').getAttribute('aria-current'),null);dom.window.close();
@@ -51,5 +51,5 @@ test('mobile menu exposes FDE choices and closes on navigation or Escape',()=>{
 });
 test('nested resource pages resolve every FDE destination at the site root',()=>{
  const dom=header({url:'https://edifynuva-admissions-website-dev.vercel.app/resources/blog/example',base:'../../'});
- for(const a of dom.window.document.querySelectorAll('.r-fde-menu a'))assert.ok(/^\/(programs|previews|fde-hub|fde-syllabus|fde-physical-ai|fde-ai-engineer|fde-salesforce|fde-servicenow|fde-workday)/.test(new URL(a.href).pathname));dom.window.close();
+ for(const a of dom.window.document.querySelectorAll('.r-fde-menu a'))assert.ok(/^\/(programs|previews|fde-hub|fde-syllabus|fde-physical-ai|fde-ai-engineer|fde-salesforce|fde-servicenow|fde-workday|fde-sap|fde-snowflake|fde-databricks)/.test(new URL(a.href).pathname));dom.window.close();
 });

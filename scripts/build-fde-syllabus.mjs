@@ -2,11 +2,12 @@
 // from data/fde-syllabus.json. Run: node scripts/build-fde-syllabus.mjs
 // The page is static HTML first; js/fde-syllabus.js only enhances it.
 import {readFile, writeFile} from 'node:fs/promises';
+import {existsSync} from 'node:fs';
 import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const VERSION = '20261214-fde-syllabus-v2';
+const VERSION = '20261215-fde-v3';
 const e = (v) => String(v).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -19,7 +20,8 @@ const PUBLIC = {
   microsoft: {tone: '#6FC3FF', status: 'design', lab: 'Microsoft Fabric, with a paid capacity for the data agent modules.', exams: 'DP-700 Fabric Data Engineer Associate and DP-600 Fabric Analytics Engineer Associate.', map: {x: 28, y: 212, w: 132, d: 112, h: 104}},
   snowflake: {tone: '#7FE3F0', status: 'design', lab: 'A Snowflake account with Cortex AI enabled.', exams: 'SnowPro Core, and SnowPro Advanced: Data Engineer for learners with production experience.', map: {x: 400, y: 212, w: 132, d: 112, h: 110}},
   databricks: {tone: '#FF7A59', status: 'design', lab: 'A Databricks workspace with Unity Catalog, Genie Agents and Agent Bricks.', exams: 'Data Engineer Associate and Generative AI Engineer Associate.', map: {x: 28, y: 388, w: 132, d: 120, h: 90}},
-  'physical-ai': {tone: '#E05BD0', status: 'design', lab: 'The Robotics Lab in Gachibowli. Work is reported in three modes that are never mixed up: simulation, recorded data and supervised hardware.', exams: 'No vendor exam. This is not an industrial safety certification or a drone pilot licence.', map: {x: 232, y: 396, w: 300, d: 112, h: 58}},
+  sap: {tone: '#3D8BFF', status: 'design', lab: 'SAP BTP access for the cohort is being confirmed. Where a native tenant is not available, a lab runs as a clearly labelled contract replay.', exams: 'No exam is tied to this track yet. Exams will be named once the lab environment is confirmed.', map: {x: 214, y: 396, w: 132, d: 112, h: 100}},
+  'physical-ai': {tone: '#E05BD0', status: 'design', lab: 'The Robotics Lab in Gachibowli. Work is reported in three modes that are never mixed up: simulation, recorded data and supervised hardware.', exams: 'No vendor exam. This is not an industrial safety certification or a drone pilot licence.', map: {x: 400, y: 388, w: 132, d: 120, h: 70}},
 };
 const STATUS = {open: 'Admissions open', design: 'Programme design preview'};
 const DESIGN_NOTE = 'Programme design preview. Training access, fees, faculty and batch timetable are to be confirmed.';
@@ -39,7 +41,7 @@ function moduleCard(m, label, kind) {
   return `<article class="fx-mod" data-kind="${kind}"><header><span class="fx-mod-n">${e(label)}</span><h4>${e(m.title)}</h4></header><div class="fx-mod-grid"><div><span class="fx-k">You learn</span><ul>${m.topics.map((t) => `<li>${e(t)}</li>`).join('')}</ul></div><div><span class="fx-k">You build</span><p>${e(m.lab)}</p></div><div><span class="fx-k">You hand over</span><p>${e(m.evidence)}</p></div></div></article>`;
 }
 
-function coursePanel(c, i) {
+function coursePanel(c, i, own = false) {
   const usesCore = c.slug !== 'flagship';
   const stageBlocks = STAGES.map((s) => {
     const own = c.stages.find((x) => x.n === s.n);
@@ -55,7 +57,7 @@ function coursePanel(c, i) {
     return `<section class="fx-stage" data-stage="${s.n}"><div class="fx-stage-head"><span class="fx-stage-n">Stage ${s.n}</span><h3>${e(stageName)}</h3><p class="fx-gate"><span>Gate</span>${e(s.gate)}</p></div><div class="fx-mods">${body}</div></section>`;
   }).join('');
   const loops = c.loops.map((l, k) => `<li><span class="fx-loop-n">Loop ${k + 1}</span><strong>${e(['Guided', 'Pod', 'Solo'][k])}</strong><p>${e(l.brief)}</p><p class="fx-score"><span>Scorecard</span>${e(l.scorecard)}</p></li>`).join('');
-  const cta = c.route ? `<a class="fx-btn fx-btn-light" href="${c.route}">Open the ${e(c.name)} page</a>` : `<a class="fx-btn fx-btn-light" href="/contact">Ask about ${e(c.name)}</a>`;
+  const cta = own || !c.route ? '' : `<a class="fx-btn fx-btn-light" href="${c.route}.html">Open the ${e(c.name)} page</a>`;
   return `<div class="fx-course${i === 0 ? ' is-active' : ''}" id="track-${c.slug}" data-course="${c.slug}" style="--tone:${c.tone}" role="tabpanel" aria-labelledby="tab-${c.slug}">
 <div class="fx-course-top"><div><p class="fx-eyebrow"><span class="fx-dot"></span>${e(c.dept)} · ${e(c.stack)}</p><h3 class="fx-course-name">${e(c.name)}</h3><p class="fx-lead">${e(c.lead)}</p>${c.status === 'design' ? `<p class="fx-note">${DESIGN_NOTE}</p>` : ''}</div><div class="fx-outcomes"><span class="fx-k">A graduate can do this alone, on a brief they have not seen</span><ul>${c.outcomes.map((o) => `<li>${e(o)}</li>`).join('')}</ul></div></div>
 <div class="fx-stages">${stageBlocks}</div>
@@ -64,13 +66,12 @@ function coursePanel(c, i) {
 }
 
 const buildings = courses.map((c, i) => `<div role="button" tabindex="0" class="fx-b${i === 0 ? ' is-active' : ''}" data-course="${c.slug}" style="--x:${c.map.x}px;--y:${c.map.y}px;--w:${c.map.w}px;--d:${c.map.d}px;--h:${c.map.h}px;--tone:${c.tone}" aria-label="${e(c.dept)}: ${e(c.name)}"><i class="fx-f fx-top"></i><i class="fx-f fx-front"></i><i class="fx-f fx-left"></i><i class="fx-f fx-right"></i><span class="fx-tag">${e(c.dept)}</span></div>`).join('');
-const mapList = courses.map((c, i) => `<li><button type="button" class="fx-map-item${i === 0 ? ' is-active' : ''}" data-course="${c.slug}" style="--tone:${c.tone}"><span class="fx-dot"></span><span><strong>${e(c.dept)}</strong><em>${e(c.name)}</em></span></button></li>`).join('');
 const mapCards = courses.map((c, i) => `<div class="fx-map-card${i === 0 ? ' is-active' : ''}" data-course="${c.slug}" style="--tone:${c.tone}"><p class="fx-eyebrow"><span class="fx-dot"></span>${e(c.dept)} · ${e(STATUS[c.status])}</p><h3>${e(c.name)}</h3><p class="fx-map-stack">${e(c.stack)}</p><p class="fx-map-brief"><span class="fx-k">Your first brief</span>${e(c.loops[0].brief)}</p><a class="fx-btn fx-btn-tone" href="#track-${c.slug}" data-open-course="${c.slug}">Read this syllabus</a></div>`).join('');
 const tabs = courses.map((c, i) => `<button type="button" role="tab" id="tab-${c.slug}" class="fx-tab${i === 0 ? ' is-active' : ''}" aria-selected="${i === 0}" aria-controls="track-${c.slug}" data-course="${c.slug}" style="--tone:${c.tone}"><span class="fx-dot"></span>${e(c.name)}</button>`).join('');
 const moduleCount = courses.reduce((n, c) => n + c.stages.reduce((k, s) => k + s.modules.length, 0), 0) + data.core.length;
 
-const title = 'FDE Syllabus: Eight Forward Deployed Engineer Tracks';
-const description = 'Try a forward deployed engineer’s job in three taps, walk the Kaveri Group client map, and read the stage-by-stage syllabus for eight FDE tracks.';
+const title = 'FDE Syllabus: Nine Forward Deployed Engineer Tracks';
+const description = 'Try a forward deployed engineer’s job in three taps, walk the Kaveri Group client map, and read the stage-by-stage syllabus for nine FDE tracks.';
 const url = 'https://www.edifynuva.com/fde-syllabus';
 const ld = {'@context': 'https://schema.org', '@graph': [
   {'@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, inLanguage: 'en', dateModified: data.asOf, isPartOf: {'@id': 'https://www.edifynuva.com/#website'}, publisher: {'@id': 'https://www.edifynuva.com/#organization'}},
@@ -107,8 +108,8 @@ const html = `<!DOCTYPE html>
 <p class="fx-eyebrow"><span class="fx-dot fx-pulse"></span>Forward deployed engineering, taught as a deployment</p>
 <h1 id="fx-h1">Don’t read about the job. <em>Do it.</em></h1>
 <p class="fx-sub">A forward deployed engineer goes inside a company, builds the AI that fixes a real problem, and stays until people use it. A brief is waiting for you. It takes three decisions.</p>
-<div class="fx-hero-cta"><a class="fx-btn fx-btn-grad" href="#fx-brief-card">Take the brief</a><a class="fx-btn fx-btn-ghost" href="#syllabus">Skip to the syllabus</a></div>
-<ul class="fx-hero-facts"><li><strong>8</strong> tracks</li><li><strong>${moduleCount}</strong> modules</li><li><strong>3</strong> engagements per track</li><li><strong>0</strong> placement promises</li></ul>
+<div class="fx-hero-cta"><a class="fx-btn fx-btn-ghost" href="#syllabus">Skip to the syllabus</a></div>
+<ul class="fx-hero-facts"><li><strong>${courses.length}</strong> tracks</li><li><strong>${moduleCount}</strong> modules</li><li><strong>3</strong> engagements per track</li><li><strong>0</strong> placement promises</li></ul>
 </div>
 <div class="fx-brief" id="fx-brief-card" data-step="0">
 <div class="fx-brief-bar"><span></span><span></span><span></span><b>brief / kaveri-hospitals / support-queue</b><i>Simulated client</i></div>
@@ -127,7 +128,7 @@ const html = `<!DOCTYPE html>
 <button type="button" data-ok="1" data-say="Evidence first, least privilege, a small pilot and a way back. That is how it survives production.">Test it on past tickets, keep its tools read-only, pilot with one team, rehearse the rollback</button>
 <button type="button" data-ok="0" data-say="The queue is still sorted by hand, and the model you waited for will need the same tests.">Wait six months for a better model</button></div>
 <p class="fx-say" aria-live="polite"></p>
-<div class="fx-done" hidden><div class="fx-pipe" aria-hidden="true"><span>Discover</span><span>Build</span><span>Evaluate</span><span>Deploy</span></div><p class="fx-done-score"></p><p class="fx-done-h">You just did a forward deployed engineer’s job.</p><p class="fx-done-p">Scope with the business. Build the agent. Prove it. Stay until it works. Every track below teaches that, on one platform, three times over.</p><div class="fx-hero-cta"><a class="fx-btn fx-btn-grad" href="#map">Choose where to deploy</a><button type="button" class="fx-btn fx-btn-ghost" data-brief-reset>Run it again</button></div></div>
+<div class="fx-done" hidden><div class="fx-pipe" aria-hidden="true"><span>Discover</span><span>Build</span><span>Evaluate</span><span>Deploy</span></div><p class="fx-done-score"></p><p class="fx-done-h">You just did a forward deployed engineer’s job.</p><p class="fx-done-p">Scope with the business. Build the agent. Prove it. Stay until it works. Every track below teaches that, on one platform, three times over.</p><div class="fx-hero-cta"><a class="fx-btn fx-btn-grad" href="#map">Choose where to deploy</a><button type="button" class="fx-btn fx-btn-ghost" data-brief-reset="1">Run it again</button></div></div>
 </div>
 </div>
 </section>
@@ -155,11 +156,11 @@ release(pilot="one team", rollback=True)</code></pre></article>
 <section class="fx-map" id="map" aria-labelledby="fx-map-h">
 <div class="fx-wrap">
 <p class="fx-eyebrow"><span class="fx-dot"></span>Kaveri Group · the client every learner works for</p>
-<h2 id="fx-map-h">One client. <em>Eight places to deploy.</em></h2>
-<p class="fx-sub">Kaveri Group is a simulated company with a hospital chain, a manufacturer, a retailer and a services arm. Each department runs on a different platform, and each one is a track. Pick a building.</p>
+<h2 id="fx-map-h">One client. <em>Nine places to deploy.</em></h2>
+<p class="fx-sub">Kaveri Group is a simulated company with a hospital chain, a manufacturer, a retailer and a services arm. Each department runs on a different platform, and each one is a track. Pick a building, or drag to turn the campus.</p>
 <div class="fx-map-grid">
 <div class="fx-scene" style="--rz:-34deg"><div class="fx-plane"><div class="fx-ground"></div>${buildings}</div><p class="fx-hint">Drag to turn the campus</p></div>
-<div class="fx-map-side"><ul class="fx-map-list">${mapList}</ul><div class="fx-map-cards" aria-live="polite">${mapCards}</div></div>
+<div class="fx-map-side"><div class="fx-map-cards" aria-live="polite">${mapCards}</div></div>
 </div>
 </div>
 </section>
@@ -193,7 +194,7 @@ ${courses.map(coursePanel).join('\n')}
 <section class="fx-honest" aria-labelledby="fx-honest-h">
 <div class="fx-wrap">
 <h2 id="fx-honest-h">What this page will not tell you</h2>
-<ul><li><strong>That a job is guaranteed.</strong> Edify Nuva does not guarantee an interview, offer, salary, employer or timeline.</li><li><strong>That an FDE certificate exists.</strong> No platform vendor issues one. The exams named here are the ones each track honestly prepares for.</li><li><strong>That every track is open.</strong> Five tracks are marked as design previews until training access, fees, faculty and timetable are confirmed.</li><li><strong>That the platforms stand still.</strong> Labs use generally available features, and every platform fact on this page carries the date it was checked.</li></ul>
+<ul><li><strong>That a job is guaranteed.</strong> Edify Nuva does not guarantee an interview, offer, salary, employer or timeline.</li><li><strong>That an FDE certificate exists.</strong> No platform vendor issues one. The exams named here are the ones each track honestly prepares for.</li><li><strong>That every track is open.</strong> Six tracks are marked as design previews until training access, fees, faculty and timetable are confirmed.</li><li><strong>That the platforms stand still.</strong> Labs use generally available features, and every platform fact on this page carries the date it was checked.</li></ul>
 </div>
 </section>
 
@@ -201,7 +202,7 @@ ${courses.map(coursePanel).join('\n')}
 <div class="fx-wrap">
 <h2 id="fx-end-h">Start with one conversation.</h2>
 <p>Tell an advisor where you are starting from. They will map your background to a track, on campus in Gachibowli or live online.</p>
-<div class="fx-hero-cta"><a class="fx-btn fx-btn-white" href="/contact">Talk to an advisor</a><a class="fx-btn fx-btn-ghost" href="https://wa.me/919515175554">WhatsApp us</a><a class="fx-btn fx-btn-ghost" href="tel:+919963471616">Call +91 99634 71616</a></div>
+<div class="fx-hero-cta"><a class="fx-btn fx-btn-white" href="/contact.html">Talk to an advisor</a></div>
 </div>
 </section>
 
@@ -215,20 +216,28 @@ ${courses.map(coursePanel).join('\n')}
 `;
 await writeFile(resolve(root, 'fde-syllabus.html'), html);
 // ---------------------------------------------------------------------------
-// The five hero tracks: one themed page each, plus the homepage blocks.
-const HEROES = {
-  'physical-ai': {file: 'fde-physical-ai', scene: 'robot', tone2: '#00E5FF', tone: '#FF2E88', bg: '#050507', label: 'Physical AI FDE', kicker: 'Robotics Lab · Gachibowli', h1: 'Take robots from a demo to <em>the factory floor.</em>', title: 'Physical AI FDE Track: Robots on the Factory Floor', description: 'The Physical AI forward deployed engineer track: ROS 2, simulation, robot learning, commissioning and fleet operations, in the Gachibowli Robotics Lab.'},
-  flagship: {file: 'fde-ai-engineer', scene: 'lattice', tone: '#8E7BFF', tone2: '#4F8BFF', bg: '#0B0916', label: 'Forward Deployed AI Engineer', kicker: 'Any stack · agents, MCP, evals', h1: 'Ship production AI on <em>any stack.</em>', title: 'Forward Deployed AI Engineer Track | Edify Nuva FDE', description: 'Learn to scope, build, evaluate and ship production AI agents on any stack, through three client engagements and a fourteen-module syllabus.'},
-  salesforce: {file: 'fde-salesforce', scene: 'cloud', tone: '#1B96FF', tone2: '#9BDCFF', bg: '#051326', label: 'Salesforce FDE', logo: 'dev-home/images/brands/salesforce.webp', kicker: 'Agentforce · Data 360 · Agent Script', h1: 'Put agents into production on <em>Agentforce.</em>', title: 'Salesforce FDE Track: Agentforce in Production', description: 'Become a Salesforce forward deployed engineer: Agentforce, Agent Script, Data 360, testing and release, taught through three client engagements.'},
-  servicenow: {file: 'fde-servicenow', scene: 'rings', tone: '#62D84E', tone2: '#1FD1B2', bg: '#04130F', label: 'ServiceNow FDE', logo: 'dev-home/images/brands/servicenow.webp', kicker: 'Workflow Studio · AI Agent Studio · Action Fabric', h1: 'Put AI to work inside <em>the workflow.</em>', title: 'ServiceNow FDE Track: AI Agents in the Workflow', description: 'Become a ServiceNow forward deployed engineer: Workflow Studio, AI Agent Studio, Action Fabric and governance, taught through three client engagements.'},
-  workday: {file: 'fde-workday', scene: 'arc', tone: '#F5A623', tone2: '#3D8BFF', bg: '#08122A', label: 'Workday FDE', kicker: 'HCM · Extend · Sana · governed agents', h1: 'Bring agents to <em>people, pay and time.</em>', title: 'Workday FDE Track: Agents for HR and Payroll', description: 'A Workday forward deployed engineer track in design: HCM configuration, Extend, Sana and governed agents, taught through three client engagements.'},
+// Track pages: one themed page per track, plus the homepage blocks.
+// The first five are the hero tracks; the homepage stage shows only those.
+const TRACKS = {
+  'physical-ai': {hero: true, file: 'fde-physical-ai', scene: 'robot', tone: '#FF2E88', tone2: '#00E5FF', bg: '#050507', label: 'Physical AI FDE', kicker: 'Robotics Lab · Gachibowli', h1: 'Take robots from a demo to <em>the factory floor.</em>', title: 'Physical AI FDE Track: Robots on the Factory Floor', description: 'The Physical AI forward deployed engineer track: ROS 2, simulation, robot learning, commissioning and fleet operations, in the Gachibowli Robotics Lab.'},
+  flagship: {hero: true, file: 'fde-ai-engineer', scene: 'lattice', tone: '#8E7BFF', tone2: '#4F8BFF', bg: '#0B0916', label: 'Forward Deployed AI Engineer', kicker: 'Any stack · agents, MCP, evals', h1: 'Ship production AI on <em>any stack.</em>', title: 'Forward Deployed AI Engineer Track | Edify Nuva FDE', description: 'Learn to scope, build, evaluate and ship production AI agents on any stack, through three client engagements and a fourteen-module syllabus.'},
+  salesforce: {hero: true, file: 'fde-salesforce', scene: 'cloud', tone: '#1B96FF', tone2: '#9BDCFF', bg: '#051326', label: 'Salesforce FDE', brand: 'salesforce', kicker: 'Agentforce · Data 360 · Agent Script', h1: 'Put agents into production on <em>Agentforce.</em>', title: 'Salesforce FDE Track: Agentforce in Production', description: 'Become a Salesforce forward deployed engineer: Agentforce, Agent Script, Data 360, testing and release, taught through three client engagements.'},
+  servicenow: {hero: true, file: 'fde-servicenow', scene: 'rings', tone: '#62D84E', tone2: '#1FD1B2', bg: '#04130F', label: 'ServiceNow FDE', brand: 'servicenow', kicker: 'Workflow Studio · AI Agent Studio · Action Fabric', h1: 'Put AI to work inside <em>the workflow.</em>', title: 'ServiceNow FDE Track: AI Agents in the Workflow', description: 'Become a ServiceNow forward deployed engineer: Workflow Studio, AI Agent Studio, Action Fabric and governance, taught through three client engagements.'},
+  workday: {hero: true, file: 'fde-workday', scene: 'arc', tone: '#F5A623', tone2: '#3D8BFF', bg: '#08122A', label: 'Workday FDE', brand: 'workday', kicker: 'HCM · Extend · Sana · governed agents', h1: 'Bring agents to <em>people, pay and time.</em>', title: 'Workday FDE Track: Agents for HR and Payroll', description: 'A Workday forward deployed engineer track in design: HCM configuration, Extend, Sana and governed agents, taught through three client engagements.'},
+  sap: {file: 'fde-sap', scene: 'flow', tone: '#3D8BFF', tone2: '#F0AB00', bg: '#050B1E', label: 'SAP FDE', brand: 'sap', kicker: 'BTP · clean core · CAP · Joule', h1: 'Ship agents finance can trust, on <em>a clean core.</em>', title: 'SAP FDE Track: Agents on a Clean Core | Edify Nuva', description: 'An SAP forward deployed engineer track in design: BTP, clean-core extensions, CAP, Integration Suite and Joule agents, taught through three client engagements.', asOf: '29 November 2026'},
+  snowflake: {file: 'fde-snowflake', scene: 'crystal', tone: '#29B5E8', tone2: '#C8F4FF', bg: '#04121C', label: 'Snowflake FDE', brand: 'snowflake', kicker: 'Pipelines · semantic views · Cortex agents', h1: 'Turn governed data into <em>answers people trust.</em>', title: 'Snowflake FDE Track: Governed Data to Cortex Agents', description: 'A Snowflake forward deployed engineer track in design: pipelines, semantic views, Cortex analytics and agents, taught through three client engagements.'},
+  databricks: {file: 'fde-databricks', scene: 'bricks', tone: '#FF5A36', tone2: '#FFB38A', bg: '#140807', label: 'Databricks FDE', brand: 'databricks', kicker: 'Lakehouse · Unity Catalog · Agent Bricks', h1: 'Build the lakehouse, then <em>the agent on top.</em>', title: 'Databricks FDE Track: Lakehouse to Production Agents', description: 'A Databricks forward deployed engineer track in design: lakehouse pipelines, Unity Catalog, Genie and Agent Bricks, taught through three client engagements.'},
 };
-const heroes = Object.keys(HEROES).map((slug) => ({...courses.find((c) => c.slug === slug), ...HEROES[slug]}));
-const themeCss = '/* Generated by scripts/build-fde-syllabus.mjs. Track themes. */\n' + heroes.map((h) => `[data-course="${h.slug}"]{--tone:${h.tone};--tone2:${h.tone2};--tbg:${h.bg}}`).join('\n') + '\n';
+// A vendor logo is used only when its file is already in the repository.
+const brandLogo = (b) => ['webp', 'png', 'svg'].map((x) => `dev-home/images/brands/${b}.${x}`).find((f) => existsSync(resolve(root, f)));
+const tracks = Object.keys(TRACKS).map((slug) => { const t = TRACKS[slug]; return {...courses.find((c) => c.slug === slug), ...t, logo: t.brand ? brandLogo(t.brand) : ''}; });
+const heroes = tracks.filter((t) => t.hero);
+const more = tracks.filter((t) => !t.hero);
+const themeCss = '/* Generated by scripts/build-fde-syllabus.mjs. Track themes. */\n' + tracks.map((h) => `[data-course="${h.slug}"]{--tone:${h.tone};--tone2:${h.tone2};--tbg:${h.bg}}`).join('\n') + '\n';
 await writeFile(resolve(root, 'css/fde-themes.css'), themeCss);
 const mark = (h) => h.logo ? `<span class="fx-logo"><img src="${h.logo}" alt="${e(h.label.replace(' FDE', ''))}" width="28" height="28" loading="lazy"></span>` : `<span class="fx-logo fx-logo-t" aria-hidden="true">${e(h.label.slice(0, 1))}</span>`;
 const count = (h) => h.stages.reduce((n, s) => n + s.modules.length, 0) + (h.slug === 'flagship' ? 0 : data.core.length);
-const others = (cur) => heroes.filter((h) => h.slug !== cur).map((h) => `<a class="fx-other" data-course="${h.slug}" href="/${h.file}">${mark(h)}<span><strong>${e(h.label)}</strong><em>${e(h.kicker)}</em></span><i aria-hidden="true">→</i></a>`).join('');
+const others = (cur) => tracks.filter((h) => h.slug !== cur).map((h) => `<a class="fx-other" data-course="${h.slug}" href="/${h.file}.html">${mark(h)}<span><strong>${e(h.label)}</strong><em>${e(h.kicker)}</em></span><i aria-hidden="true">→</i></a>`).join('');
 
 function trackPage(h) {
   const url = 'https://www.edifynuva.com/' + h.file;
@@ -268,7 +277,7 @@ function trackPage(h) {
 <p class="fx-chip">${mark(h)}<span>${e(h.label)}</span><b>${e(STATUS[h.status])}</b></p>
 <h1 id="fx-h1">${h.h1}</h1>
 <p class="fx-sub">${e(h.lead)}</p>
-<div class="fx-hero-cta"><a class="fx-btn fx-btn-tone2" href="#syllabus">Read the syllabus</a><a class="fx-btn fx-btn-ghost" href="/contact">Talk to an advisor</a></div>
+<div class="fx-hero-cta"><a class="fx-btn fx-btn-tone2" href="#syllabus">Read the syllabus</a><a class="fx-btn fx-btn-ghost" href="#first-brief">See your first brief</a></div>
 <ul class="fx-hero-facts"><li><strong>${count(h)}</strong> modules</li><li><strong>5</strong> stages</li><li><strong>3</strong> client engagements</li></ul>
 ${h.status === 'design' ? `<p class="fx-note">${DESIGN_NOTE}</p>` : ''}
 </div>
@@ -276,7 +285,7 @@ ${h.status === 'design' ? `<p class="fx-note">${DESIGN_NOTE}</p>` : ''}
 <p class="fx-scroll" aria-hidden="true">${e(h.kicker)}</p>
 </section>
 
-<section class="fx-first" aria-labelledby="fx-first-h">
+<section class="fx-first" id="first-brief" aria-labelledby="fx-first-h">
 <div class="fx-wrap fx-first-grid">
 <div><p class="fx-eyebrow"><span class="fx-dot"></span>Your first brief · ${e(h.dept)}, Kaveri Group</p><h2 id="fx-first-h">The work starts with <em>a client problem.</em></h2><p class="fx-first-brief">${e(first.brief)}</p><p class="fx-score fx-first-score"><span>Scorecard</span>${e(first.scorecard)}</p></div>
 <div class="fx-outcomes"><span class="fx-k">A graduate can do this alone, on a brief they have not seen</span><ul>${h.outcomes.map((o) => `<li>${e(o)}</li>`).join('')}</ul></div>
@@ -285,20 +294,20 @@ ${h.status === 'design' ? `<p class="fx-note">${DESIGN_NOTE}</p>` : ''}
 
 <section class="fx-syl" id="syllabus" aria-labelledby="fx-syl-h">
 <div class="fx-wrap">
-<p class="fx-eyebrow"><span class="fx-dot"></span>The syllabus · platform facts checked 14 December 2026</p>
+<p class="fx-eyebrow"><span class="fx-dot"></span>The syllabus · platform facts checked ${h.asOf || '14 December 2026'}</p>
 <h2 id="fx-syl-h">Every module ends in something <em>you hand over.</em></h2>
 <div class="fx-tools"><div class="fx-stagetabs" role="group" aria-label="Filter by stage"><button type="button" class="is-active" data-stage="all">All stages</button>${STAGES.map((s) => `<button type="button" data-stage="${s.n}">${s.n} · ${e(s.name)}</button>`).join('')}</div><label class="fx-search"><span class="fx-sr">Search modules</span><input type="search" placeholder="Search modules: MCP, evals, rollback…" autocomplete="off"></label></div>
 <p class="fx-count" aria-live="polite"></p>
-${coursePanel(h, 0).replace('<div class="fx-course-top">', '<div class="fx-course-top" hidden>')}
+${coursePanel(h, 0, true).replace('<div class="fx-course-top">', '<div class="fx-course-top" hidden>')}
 </div>
 </section>
 
 <section class="fx-more" aria-labelledby="fx-more-h">
 <div class="fx-wrap">
-<p class="fx-eyebrow"><span class="fx-dot"></span>One method, five places to deploy it</p>
-<h2 id="fx-more-h">The other <em>hero tracks.</em></h2>
+<p class="fx-eyebrow"><span class="fx-dot"></span>One method, many places to deploy it</p>
+<h2 id="fx-more-h">The other <em>FDE tracks.</em></h2>
 <div class="fx-others">${others(h.slug)}</div>
-<p class="fx-more-note">Looking for Microsoft Fabric, Snowflake or Databricks? They are in the <a href="/fde-syllabus">full FDE syllabus</a>. Every other Edify Nuva course is in the <a href="/programs">programme catalogue</a>.</p>
+<p class="fx-more-note">Every other Edify Nuva course is in the <a href="/programs.html">programme catalogue</a>.</p>
 </div>
 </section>
 
@@ -306,7 +315,7 @@ ${coursePanel(h, 0).replace('<div class="fx-course-top">', '<div class="fx-cours
 <div class="fx-wrap">
 <h2 id="fx-end-h">Start with one conversation.</h2>
 <p>Tell an advisor where you are starting from. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline, and no platform vendor issues an FDE certificate.</p>
-<div class="fx-hero-cta"><a class="fx-btn fx-btn-white" href="/contact">Talk to an advisor</a><a class="fx-btn fx-btn-ghost" href="https://wa.me/919515175554">WhatsApp us</a><a class="fx-btn fx-btn-ghost" href="tel:+919963471616">Call +91 99634 71616</a></div>
+<div class="fx-hero-cta"><a class="fx-btn fx-btn-white" href="/contact.html">Talk to an advisor</a><a class="fx-btn fx-btn-ghost" href="/fde-syllabus.html">Compare all ${courses.length} tracks</a></div>
 </div>
 </section>
 
@@ -320,22 +329,59 @@ ${coursePanel(h, 0).replace('<div class="fx-course-top">', '<div class="fx-cours
 </html>
 `;
 }
-for (const h of heroes) await writeFile(resolve(root, h.file + '.html'), trackPage(h));
+for (const h of tracks) await writeFile(resolve(root, h.file + '.html'), trackPage(h));
 
-// Homepage blocks. No inline custom properties: the homepage is prerendered through the design runtime.
+// ---------------------------------------------------------------------------
+// Homepage blocks. No inline custom properties and no boolean attributes:
+// the homepage is prerendered through the design runtime.
+// {{cms:...}} markers become CMS field attributes in index.html only.
+const ROLES = [
+  {from: 'Software Engineer', does: 'Builds to a ticket', slug: 'flagship', gains: 'Owns one customer outcome, from discovery to handoff'},
+  {from: 'Salesforce Admin', does: 'Configures orgs, flows and reports', slug: 'salesforce', gains: 'Puts Agentforce agents into production and proves they work'},
+  {from: 'ServiceNow Developer', does: 'Builds catalogue items and workflows', slug: 'servicenow', gains: 'Puts governed AI agents inside the workflow'},
+  {from: 'Workday Consultant', does: 'Configures HCM business processes', slug: 'workday', gains: 'Brings governed agents to people, pay and time'},
+  {from: 'Automation Engineer', does: 'Programs one cell', slug: 'physical-ai', gains: 'Takes robots from simulation to a commissioned floor'},
+  {from: 'SAP Consultant', does: 'Configures modules and writes custom code', slug: 'sap', gains: 'Extends on a clean core and ships agents finance can trust'},
+  {from: 'Data Analyst', does: 'Builds dashboards', slug: 'snowflake', gains: 'Delivers governed metrics and natural-language analytics'},
+  {from: 'Data Engineer', does: 'Builds pipelines', slug: 'databricks', gains: 'Delivers a lakehouse workflow and the agent on top of it'},
+].map((r) => ({...r, track: tracks.find((t) => t.slug === r.slug)}));
+const pdRoles = e(JSON.stringify(ROLES.map((r) => ({from: r.from, to: r.track.label, href: '/' + r.track.file + '.html'}))));
+const totalModules = moduleCount;
+const briefCard = html.slice(html.indexOf('<div class="fx-brief"'), html.indexOf('</div>\n</div>\n</section>\n\n<section class="fx-role"')).replaceAll(' hidden>', '>').replace('href="#map">Choose where to deploy', 'href="#deploy">Choose where to deploy');
 const showTabs = heroes.map((h, i) => `<button type="button" class="fx-show-tab${i === 0 ? ' is-active' : ''}" data-show="${h.slug}" data-scene="${h.scene}" data-course="${h.slug}">${mark(h)}<span><strong>${e(h.label)}</strong><em>${e(h.dept)}</em></span></button>`).join('');
-const showCards = heroes.map((h, i) => `<div class="fx-show-card${i === 0 ? ' is-active' : ''}" data-course="${h.slug}"><p class="fx-eyebrow"><span class="fx-dot"></span>${e(h.kicker)} · ${e(STATUS[h.status])}</p><h3>${h.h1}</h3><p class="fx-show-brief"><span class="fx-k">Your first brief</span>${e(h.loops[0].brief)}</p><a class="fx-btn fx-btn-tone2" href="/${h.file}">Open the ${e(h.label)} track</a></div>`).join('');
-const heroBlock = html.slice(html.indexOf('<section class="fx-hero"'), html.indexOf('<section class="fx-role"')).replace('<strong>8</strong> tracks', '<strong>5</strong> hero tracks').replace(/<li><strong>\d+<\/strong> modules<\/li>/, '').replace('href="#map">Choose where to deploy', 'href="#deploy">Choose where to deploy').replace('href="#syllabus">Skip to the syllabus', 'href="#deploy">Skip to the five tracks').replace('<h1 id="fx-h1">Don’t read about the job. <em>Do it.</em></h1>', '<h1 id="fx-h1" class="fx-h1-long">Don’t read about Forward Deployed Engineering. <em>Do it.</em></h1>');
+const showCards = heroes.map((h, i) => `<div class="fx-show-card${i === 0 ? ' is-active' : ''}" data-course="${h.slug}"><p class="fx-eyebrow"><span class="fx-dot"></span>${e(h.kicker)} · ${e(STATUS[h.status])}</p><h3>${h.h1}</h3><p class="fx-show-brief"><span class="fx-k">Your first brief</span>${e(h.loops[0].brief)}</p><a class="fx-btn fx-btn-tone2" href="/${h.file}.html">Open the ${e(h.label)} track</a></div>`).join('');
+const moreRow = more.map((h) => `<a class="fx-other" data-course="${h.slug}" href="/${h.file}.html">${mark(h)}<span><strong>${e(h.label)}</strong><em>${e(h.kicker)}</em></span><i aria-hidden="true">→</i></a>`).join('');
 const roleBlock = html.slice(html.indexOf('<section class="fx-role"'), html.indexOf('<section class="fx-map"'));
 const runBlock = html.slice(html.indexOf('<section class="fx-run"'), html.indexOf('<section class="fx-syl"'));
 const blocks = {
-  hero: `<div class="fx">${heroBlock}</div>`,
-  show: `<div class="fx"><section class="fx-show" id="deploy" data-course="${heroes[0].slug}" aria-labelledby="fx-show-h"><canvas class="fx-3d" data-scene="${heroes[0].scene}" aria-hidden="true"></canvas><div class="fx-wrap"><p class="fx-eyebrow"><span class="fx-dot"></span>Five hero tracks · one method</p><h2 id="fx-show-h">Choose where <em>you deploy.</em></h2><div class="fx-show-grid"><div class="fx-show-tabs">${showTabs}</div><div class="fx-show-cards">${showCards}</div></div></div></section></div>`,
+  hero: `<div class="fx"><section class="fx-pd" id="top" aria-labelledby="fx-h1" data-roles="${pdRoles}" data-logo="/images/logo.webp">
+<div class="pd-wipe" aria-hidden="true"></div><div class="pd-glow" aria-hidden="true"></div>
+<div class="pd-head"><p class="pd-eyebrow"><span{{cms:hero.eyebrow:Plain Text}}>Forward deployed engineering, taught as a deployment</span></p><h1{{cms:hero.heading:Plain Text}} id="fx-h1">Your next role is <em>Forward Deployed.</em></h1></div>
+<div class="pd-lines" aria-hidden="true"><p class="pd-line pd-l"><span class="pd-stack"><i>The role you know</i><span class="pd-word" data-l="1">${e(ROLES[0].from)}</span></span></p><p class="pd-line pd-r"><span class="pd-stack"><i>The forward deployed role</i><span class="pd-word" data-r="1">Forward Deployed Engineer</span></span></p></div>
+<a class="pd-hit" href="#roles" aria-label="See how each role maps to a forward deployed track"></a>
+<div class="pd-shadow" aria-hidden="true"></div><svg class="pd-cord" aria-hidden="true"><line></line><circle r="3.4"></circle></svg><canvas class="pd-gl" aria-hidden="true"></canvas><span class="pd-grab" aria-hidden="true"></span>
+<div class="pd-foot"><p class="pd-sum"{{cms:hero.summary:Inline HTML}}>A forward deployed engineer goes inside a company, builds the AI that fixes a real problem, and stays until people use it. Grab the tile and throw it.</p></div><div class="pd-cta"><a{{cms:hero.primary_cta:Plain Text}} class="fx-btn fx-btn-grad" href="#brief">Take the brief</a><a{{cms:hero.secondary_cta:Plain Text}} class="fx-btn pd-btn2" href="#deploy">See the tracks</a></div>
+</section></div>`,
+  roles: `<div class="fx"><section class="fx-roles" id="roles" aria-labelledby="fx-roles-h"><div class="fx-wrap">
+<p class="fx-eyebrow fx-ink"><span class="fx-dot"></span>The role map</p>
+<h2 id="fx-roles-h">Same platform. <em>A different job.</em></h2>
+<p class="fx-sub fx-sub-ink">A forward deployed engineer keeps the platform skill and takes on the parts that used to belong to other people: discovery, evaluation, release and handoff.</p>
+<ol class="fx-rolemap">${ROLES.map((r) => `<li data-course="${r.slug}"><div class="fx-rm-from"><span class="fx-k">The role you know</span><strong>${e(r.from)}</strong><p>${e(r.does)}</p></div><span class="fx-rm-arrow" aria-hidden="true"></span><a class="fx-rm-to" href="/${r.track.file}.html"><span class="fx-k">Forward deployed</span><strong>${e(r.track.label)}</strong><p>${e(r.gains)}</p></a></li>`).join('')}</ol>
+<ul class="fx-stats"><li><strong data-count="${courses.length}">${courses.length}</strong><span>FDE tracks</span></li><li><strong data-count="${totalModules}">${totalModules}</strong><span>modules, each ending in something you hand over</span></li><li><strong data-count="3">3</strong><span>client engagements in every track</span></li><li><strong data-count="0">0</strong><span>placement promises</span></li></ul>
+</div></section></div>`,
+  brief: `<div class="fx"><section class="fx-briefsec" id="brief" aria-labelledby="fx-brief-h"><canvas class="fx-field" aria-hidden="true"></canvas><div class="fx-wrap fx-hero-grid"><div class="fx-hero-copy"><p class="fx-eyebrow"><span class="fx-dot fx-pulse"></span>Try the job before you choose a track</p><h2 id="fx-brief-h">Don’t read about the job. <em>Do it.</em></h2><p class="fx-sub">A brief from a simulated client is waiting. It takes three decisions, and each one shows how a senior engineer would think.</p></div>${briefCard}</div></div></section></div>`,
+  show: `<div class="fx"><section class="fx-show" id="deploy" data-course="${heroes[0].slug}" aria-labelledby="fx-show-h"><canvas class="fx-3d" data-scene="${heroes[0].scene}" aria-hidden="true"></canvas><div class="fx-wrap"><p class="fx-eyebrow"><span class="fx-dot"></span>Five hero tracks · one method</p><h2 id="fx-show-h">Choose where <em>you deploy.</em></h2><div class="fx-show-grid"><div class="fx-show-tabs">${showTabs}</div><div class="fx-show-cards">${showCards}</div></div><div class="fx-show-more"><span class="fx-k">More platform tracks</span><div class="fx-others">${moreRow}</div></div></div></section></div>`,
   role: `<div class="fx">${roleBlock}</div>`,
   run: `<div class="fx">${runBlock}</div>`,
-  corner: `<div class="fx"><section class="fx-corner" aria-labelledby="fx-corner-h"><div class="fx-wrap"><p class="fx-eyebrow fx-ink"><span class="fx-dot"></span>Everything else at Edify Nuva</p><h2 id="fx-corner-h">Not here for FDE? <em>The catalogue is one click away.</em></h2><div class="fx-corner-grid"><a href="/programs"><strong>All programmes</strong><span>AI and data, application stack, Salesforce, ServiceNow and SAP courses</span><i aria-hidden="true">→</i></a><a href="/fde-syllabus"><strong>All eight FDE tracks</strong><span>Including Microsoft Fabric, Snowflake and Databricks, stage by stage</span><i aria-hidden="true">→</i></a><a href="/fde-hub"><strong>FDE Hub</strong><span>The role, skills, pay, interview questions and a 90-day roadmap</span><i aria-hidden="true">→</i></a></div></div></section></div>`,
+  founder: `<div class="fx"><section class="fx-crew" id="founder" aria-labelledby="fx-crew-h"><div class="fx-wrap"><div class="cw">
+<div class="cw-bar"><span class="cw-path">edify-nuva / founder</span><span class="cw-status" aria-live="polite">Built by 24 agents</span><button type="button" class="cw-replay" data-crew-replay="1">Replay the build</button></div>
+<div class="cw-stage"><div class="cw-guides" aria-hidden="true"></div>
+<div class="cw-copy"><p class="cw-hello">Founder, Edify Nuva</p><h2 id="fx-crew-h" class="cw-name">Mani Kona.</h2><p class="cw-role">Enterprise AI architect</p><p class="cw-bio">Manikanta Kona founded Edify Nuva after 15 years in enterprise platform architecture, leading rollouts for Fortune-500 banks, telcos and insurers. Most recently he architected production agent deployments that replaced traditional triage tiers with governed, autonomous case handling.</p><div class="cw-vision"><span class="fx-k">The vision</span><p>Train engineers who can walk into a company, own one real problem and leave working AI behind, with evidence a hiring manager can open.</p></div></div>
+<figure class="cw-photo"><img src="images/founder-mani-kona.webp" alt="Manikanta Kona, founder of Edify Nuva" width="760" height="900" loading="lazy"><span class="cw-scan" aria-hidden="true"></span><figcaption>mani-kona.portrait · 760 × 900</figcaption></figure>
+<aside class="cw-inspector" aria-label="In numbers"><span class="fx-k">Inspector</span><dl><div><dt>Years in enterprise platforms</dt><dd data-count="15">15</dd></div><div><dt>FDE tracks designed</dt><dd data-count="${courses.length}">${courses.length}</dd></div><div><dt>Client engagements per track</dt><dd data-count="3">3</dd></div></dl><p class="cw-loc"><span class="fx-dot"></span>Gachibowli, Hyderabad</p></aside>
+</div></div></div></section></div>`,
+  corner: `<div class="fx"><section class="fx-corner" aria-labelledby="fx-corner-h"><div class="fx-wrap"><p class="fx-eyebrow fx-ink"><span class="fx-dot"></span>Everything else at Edify Nuva</p><h2 id="fx-corner-h">Not here for FDE? <em>The catalogue is one click away.</em></h2><div class="fx-corner-grid"><a href="/programs.html"><strong>All programmes</strong><span>AI and data, application stack, Salesforce, ServiceNow and SAP courses</span><i aria-hidden="true">→</i></a><a href="/fde-syllabus.html"><strong>All ${courses.length} FDE tracks, side by side</strong><span>The client map and the full stage-by-stage syllabus, including Microsoft Fabric</span><i aria-hidden="true">→</i></a><a href="/fde-hub.html"><strong>FDE Hub</strong><span>The role, skills, pay, interview questions and a 90-day roadmap</span><i aria-hidden="true">→</i></a></div></div></section></div>`,
 };
 await writeFile(resolve(root, 'dev-home/fde-home-blocks.json'), JSON.stringify(blocks, null, 1) + '\n');
-console.log(`Built ${heroes.length} hero track pages, css/fde-themes.css and the homepage blocks.`);
-
+console.log(`Built ${tracks.length} track pages, css/fde-themes.css and the homepage blocks.`);
 console.log(`Built fde-syllabus.html: ${courses.length} tracks, ${moduleCount} modules, ${(html.length / 1024).toFixed(0)} KB.`);

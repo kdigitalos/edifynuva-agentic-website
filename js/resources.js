@@ -210,13 +210,13 @@
     ['Forward Deployed AI Engineer','Production AI agents on any stack','fde-ai-engineer.html'],
     ['Salesforce FDE','Agentforce, Data 360 and customer delivery','fde-salesforce.html'],
     ['ServiceNow FDE','Workflows and AI agents in production','fde-servicenow.html'],
-    ['Workday FDE','HCM, Extend and governed agents','fde-workday.html']
+    ['Workday FDE','HCM, Extend and governed agents','fde-workday.html'],
+    ['SAP FDE','Clean-core extensions, BTP and Joule agents','fde-sap.html'],
+    ['Snowflake FDE','Governed data, semantic views and Cortex agents','fde-snowflake.html'],
+    ['Databricks FDE','Lakehouse, Unity Catalog and agent delivery','fde-databricks.html']
   ];
-  var fdePreviews=[
-    ['SAP FDE','Business processes, clean-core apps and Joule','previews/sap-fde'],
-    ['Snowflake FDE','Governed data, Cortex agents and applications','previews/snowflake-fde'],
-    ['Databricks FDE','Lakehouse, data engineering and agent delivery','previews/databricks-fde']
-  ];
+  // SAP, Snowflake and Databricks now have full track pages; no preview-only links remain.
+  var fdePreviews=[];
   var currentFdeRoute=routeKey(location.pathname);
   var isFdeProgramPage=fdePrograms.concat(fdePreviews).some(function(item){return routeKey(item[2])===currentFdeRoute;});
   // Reviewed FDE design pages are part of the approved website release.
@@ -370,7 +370,7 @@
     if(current==='for-organizations')return [home,['For Organizations',currentCanonical()]];
     if(current==='fde-hub')return [home,['FDE Hub',currentCanonical()]];
     if(current==='fde-syllabus')return [home,['FDE syllabus',currentCanonical()]];
-    var fdeTracks={'fde-physical-ai':'Physical AI FDE','fde-ai-engineer':'Forward Deployed AI Engineer','fde-salesforce':'Salesforce FDE','fde-servicenow':'ServiceNow FDE','fde-workday':'Workday FDE'};
+    var fdeTracks={'fde-physical-ai':'Physical AI FDE','fde-ai-engineer':'Forward Deployed AI Engineer','fde-salesforce':'Salesforce FDE','fde-servicenow':'ServiceNow FDE','fde-workday':'Workday FDE','fde-sap':'SAP FDE','fde-snowflake':'Snowflake FDE','fde-databricks':'Databricks FDE'};
     if(fdeTracks[current])return [home,['FDE tracks',url('fde-syllabus.html')],[fdeTracks[current],currentCanonical()]];
     if(current==='fde-knowledge-hub')return [home,['Resources',url('blog.html')],['FDE Knowledge Hub',currentCanonical()]];
     var detailMatch=current.match(/^resources\/(blog|ebooks|demos|events|job-roles|interview-guides)\//);

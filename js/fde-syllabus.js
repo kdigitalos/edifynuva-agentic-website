@@ -3,9 +3,15 @@
 // turning campus, the track switcher, stage filter and search.
 (function () {
   'use strict';
-  if (!document.querySelector('.fx')) return;
-  // On pages rendered by the design runtime, wait until it has finished with the DOM.
-  if (document.querySelector('x-dc') && document.readyState !== 'complete') { window.addEventListener('load', function () { window.setTimeout(init, 350); }); } else init();
+  // The homepage is rendered by the design runtime after this script runs, so
+  // wait for the content instead of assuming it is already in the document.
+  var found = function () { var n = document.querySelector('.fx'); return n && !n.closest('x-dc'); }; // a node still inside the runtime's template will be replaced
+  if (found()) init();
+  else {
+    var mo = new MutationObserver(function () { if (found()) { mo.disconnect(); window.setTimeout(init, 120); } });
+    mo.observe(document.documentElement, {childList: true, subtree: true});
+    window.setTimeout(function () { mo.disconnect(); }, 12000);
+  }
   function init() {
   var root = document;
   document.documentElement.classList.add('fx-js');
@@ -171,6 +177,67 @@
       };
       window.requestAnimationFrame(sway);
     }
+  }
+
+  /* 5. Numbers count up the first time they are seen */
+  var countUp = function (el, ms) {
+    var to = Number(el.dataset.count), t0 = 0;
+    if (calm || !isFinite(to)) { el.textContent = el.dataset.count; return; }
+    var tick = function (now) { if (!t0) t0 = now; var k = Math.min(1, (now - t0) / (ms || 1000)); el.textContent = String(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) window.requestAnimationFrame(tick); };
+    el.textContent = '0'; window.requestAnimationFrame(tick);
+  };
+  var stats = $('.fx-stats');
+  if (stats && !calm) {
+    var statsSeen = new IntersectionObserver(function (es) { if (!es[0].isIntersecting) return; statsSeen.disconnect(); $$('[data-count]', stats).forEach(function (el) { countUp(el, 1200); }); }, {threshold: 0.4});
+    statsSeen.observe(stats);
+  }
+
+  /* 6. The founder section builds itself: agents draw the guides, type the name, scan the portrait in */
+  var cw = $('.cw');
+  if (cw && !calm) {
+    var stageEl = $('.cw-stage', cw), guides = $('.cw-guides', cw), nameEl = $('.cw-name', cw), status = $('.cw-status', cw), replay = $('.cw-replay', cw);
+    var full = nameEl.textContent, timers = [], agents = [];
+    nameEl.setAttribute('aria-label', full);
+    [16, 47, 83].forEach(function (p) { var i = document.createElement('i'); i.className = 'h'; i.style.top = p + '%'; guides.appendChild(i); });
+    [5, 50.5, 79].forEach(function (p) { var i = document.createElement('i'); i.className = 'v'; i.style.left = p + '%'; guides.appendChild(i); });
+    var later = function (fn, ms) { timers.push(window.setTimeout(fn, ms)); };
+    var build = function () {
+      timers.forEach(window.clearTimeout); timers = []; agents.forEach(function (a) { a.remove(); }); agents = [];
+      cw.classList.remove('s-g', 's-c', 's-p', 's-n', 'is-scan'); cw.classList.add('is-pre');
+      nameEl.textContent = ''; status.textContent = '24 agents · building';
+      $$('[data-count]', cw).forEach(function (d) { d.textContent = '0'; });
+      var box = stageEl.getBoundingClientRect(), targets = $$('.cw-hello,.cw-name,.cw-role,.cw-bio,.cw-vision,.cw-photo,.cw-inspector dl div,.cw-loc,.cw-guides i', cw);
+      for (var k = 0; k < 24; k++) {
+        var a = document.createElement('div'); a.className = 'cw-agent'; a.innerHTML = '<span>agent ' + (k < 9 ? '0' : '') + (k + 1) + '</span>';
+        a.style.transform = 'translate(' + (box.width * 0.42 + ((k * 37) % 90) - 45) + 'px,' + (box.height * 0.45 + ((k * 53) % 60) - 30) + 'px)';
+        stageEl.appendChild(a); agents.push(a);
+      }
+      later(function () { agents.forEach(function (a) { a.style.opacity = '1'; }); }, 40);
+      later(function () {
+        cw.classList.add('s-g');
+        agents.forEach(function (a, k) { var r = targets[k % targets.length].getBoundingClientRect(), u = ((k * 61) % 100) / 100, v = ((k * 29) % 100) / 100; a.style.transform = 'translate(' + Math.max(4, Math.min(box.width - 70, r.left - box.left + r.width * u)) + 'px,' + Math.max(4, Math.min(box.height - 30, r.top - box.top + r.height * v)) + 'px)'; });
+      }, 380);
+      later(function () {
+        var n = 0, type = function () { n += 1; nameEl.innerHTML = full.slice(0, n).replace(/&/g, '&amp;').replace(/</g, '&lt;') + '<span class="cw-caret"></span>'; if (n < full.length) later(type, 70); else later(function () { nameEl.textContent = full; }, 500); };
+        type();
+      }, 800);
+      later(function () { cw.classList.add('s-p', 'is-scan'); }, 1100);
+      later(function () { cw.classList.add('s-c'); }, 1450);
+      later(function () { cw.classList.add('s-n'); $$('[data-count]', cw).forEach(function (d) { countUp(d, 900); }); }, 1800);
+      later(function () { agents.forEach(function (a) { a.style.opacity = '0'; }); status.textContent = 'Built in 3.0 s by 24 agents'; }, 3000);
+      later(function () { agents.forEach(function (a) { a.remove(); }); agents = []; cw.classList.remove('is-pre', 's-g', 's-c', 's-p', 's-n', 'is-scan'); nameEl.textContent = full; }, 3500);
+    };
+    cw.classList.add('is-pre'); nameEl.textContent = '';
+    var cwSeen = new IntersectionObserver(function (es) { if (!es[0].isIntersecting) return; cwSeen.disconnect(); build(); }, {threshold: 0.3});
+    cwSeen.observe(cw);
+    if (replay) replay.addEventListener('click', build);
+  }
+
+  /* 7. Sections ease in as they are reached */
+  if (!calm && 'IntersectionObserver' in window) {
+    var rv = $$('.fx h2,.fx .fx-sub,.fx-rolemap li,.fx-stats li,.fx-rail li,.fx-loop-cards article,.fx-corner-grid a,.fx-other,.fx-two>*,.fx-first-brief,.fx-outcomes').filter(function (el) { return !el.closest('.fx-pd,.cw,.fx-course'); });
+    var rvSeen = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); rvSeen.unobserve(en.target); } }); }, {rootMargin: '0px 0px -8% 0px'});
+    rv.forEach(function (el) { var sib = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0; el.style.setProperty('--rv', Math.min(sib, 6) * 0.06 + 's'); el.classList.add('fx-rv'); rvSeen.observe(el); });
   }
   }
 })();
