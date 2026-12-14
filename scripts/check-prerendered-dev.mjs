@@ -17,13 +17,13 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  if(production&&(d.querySelector('#de-dev-notice')||d.title.endsWith(' · Dev')||d.querySelector('script[src^="/dev-home/bridge.js"]')))fail(path+': Dev controls leaked into Production');
  if(d.querySelectorAll('h1').length!==1||d.querySelector('h1').textContent.includes('{{'))fail(path+': unresolved heading');
  if(item.route==='/'){
-  const cards=[...d.querySelectorAll('.de-home-featured [data-de-feature]')];
-  if(cards.length!==7)fail(path+': incorrect featured programme count');
-  const links=[...d.querySelectorAll('.de-home-featured [data-de-accordion-panel] a')].map(a=>a.getAttribute('href'));
-  {
-   const previews=JSON.parse(readFileSync('previews/course-previews.json','utf8'));
-   for(const {slug} of previews)if(!links.includes('/previews/'+slug))fail(path+': missing featured FDE '+slug);
-   if(cards.some(card=>!card.textContent.includes('Forward Deployed AI Engineer')))fail(path+': featured panel contains a non-FDE programme');
+  // The homepage leads with the pendulum hero and the five hero FDE tracks; every track link must ship.
+  if(d.querySelectorAll('.fx-pd').length!==1)fail(path+': missing pendulum hero');
+  if(d.querySelectorAll('.fx-show-tab').length!==5)fail(path+': incorrect hero track count');
+  const tracks=new Set([...d.querySelectorAll('.fx a[href^="/fde-"]')].map(a=>a.getAttribute('href')));
+  for(const page of ['fde-physical-ai','fde-ai-engineer','fde-salesforce','fde-servicenow','fde-workday','fde-sap','fde-snowflake','fde-databricks']){
+   if(!tracks.has('/'+page+'.html'))fail(path+': missing track link '+page);
+   if(!existsSync(resolve('dist',page+'.html')))fail(path+': missing track page '+page);
   }
  }
 
