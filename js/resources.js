@@ -205,15 +205,16 @@
       }).join('')+'</div></section>';
     }).join('');
   }
+  // name, one line, page, theme colour, logo file (only where the official file is in the repository)
   var fdePrograms=[
-    ['Physical AI FDE','Robots from a demo to the factory floor','fde-physical-ai.html'],
-    ['Forward Deployed AI Engineer','Production AI agents on any stack','fde-ai-engineer.html'],
-    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','fde-salesforce.html'],
-    ['ServiceNow FDE','Workflows and AI agents in production','fde-servicenow.html'],
-    ['Workday FDE','HCM, Extend and governed agents','fde-workday.html'],
-    ['SAP FDE','Clean-core extensions, BTP and Joule agents','fde-sap.html'],
-    ['Snowflake FDE','Governed data, semantic views and Cortex agents','fde-snowflake.html'],
-    ['Databricks FDE','Lakehouse, Unity Catalog and agent delivery','fde-databricks.html']
+    ['Physical AI FDE','Robots from a demo to the factory floor','fde-physical-ai.html','#FF2E88',''],
+    ['Forward Deployed AI Engineer','Production AI agents on any stack','fde-ai-engineer.html','#8E7BFF',''],
+    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','fde-salesforce.html','#1B96FF','homepage/images/brands/salesforce.webp'],
+    ['ServiceNow FDE','Workflows and AI agents in production','fde-servicenow.html','#62D84E','homepage/images/brands/servicenow.webp'],
+    ['Workday FDE','HCM, Extend and governed agents','fde-workday.html','#F5A623',''],
+    ['SAP FDE','Clean-core extensions, BTP and Joule agents','fde-sap.html','#3D8BFF',''],
+    ['Snowflake FDE','Governed data, semantic views and Cortex agents','fde-snowflake.html','#29B5E8',''],
+    ['Databricks FDE','Lakehouse, Unity Catalog and agent delivery','fde-databricks.html','#FF5A36','']
   ];
   // SAP, Snowflake and Databricks now have full track pages; no preview-only links remain.
   var fdePreviews=[];
@@ -229,9 +230,10 @@
   function fdeMenu(){
     function links(items){return items.map(function(item){
       var current=routeKey(item[2])===currentFdeRoute;
-      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+'><span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
+      var mark=item[4]?'<i class="r-fde-mark has-logo" aria-hidden="true"><img src="'+url(item[4])+'" alt="" width="22" height="22" loading="lazy"></i>':'<i class="r-fde-mark" aria-hidden="true">'+item[0].charAt(0)+'</i>';
+      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+(item[3]?' style="--t:'+item[3]+'"':'')+'>'+(item[3]?mark:'')+'<span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
     }).join('');}
-    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Choose your platform and build practical AI delivery skills.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a><a href="'+url('fde-syllabus.html')+'"'+(currentFdeRoute==='fde-syllabus'?' aria-current="page"':'')+'>Try a deployment <span aria-hidden="true">→</span></a></div>'+
+    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Eight tracks, one method: scope it, build it, prove it, stay until it works.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a><a href="'+url('fde-syllabus.html')+'"'+(currentFdeRoute==='fde-syllabus'?' aria-current="page"':'')+'>Try a deployment <span aria-hidden="true">→</span></a></div>'+
       '<section class="r-fde-group"><h3>FDE Programs</h3><div class="r-fde-programs">'+links(fdePrograms.concat(showFdePreviews()?fdePreviews:[]))+'</div></section>';
   }
   function openAdvisor(){

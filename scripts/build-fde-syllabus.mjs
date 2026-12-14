@@ -81,7 +81,7 @@ const ld = {'@context': 'https://schema.org', '@graph': [
 const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
-<base href="/"><meta charset="utf-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${e(description)}">
@@ -92,7 +92,7 @@ const html = `<!DOCTYPE html>
 <meta property="og:title" content="${title}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${e(description)}"><meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <link rel="icon" href="images/favicon.webp">
-<link rel="stylesheet" href="/dev-home/fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="/css/site-header.css?v=20260918-program-roles-v1">
 <link rel="stylesheet" href="/css/fde-syllabus.css?v=${VERSION}">
 <script type="application/ld+json">${JSON.stringify(ld).replaceAll('<', '\\u003c')}</script>
@@ -229,7 +229,8 @@ const TRACKS = {
   databricks: {file: 'fde-databricks', scene: 'bricks', tone: '#FF5A36', tone2: '#FFB38A', bg: '#140807', label: 'Databricks FDE', brand: 'databricks', kicker: 'Lakehouse · Unity Catalog · Agent Bricks', h1: 'Build the lakehouse, then <em>the agent on top.</em>', title: 'Databricks FDE Track: Lakehouse to Production Agents', description: 'A Databricks forward deployed engineer track in design: lakehouse pipelines, Unity Catalog, Genie and Agent Bricks, taught through three client engagements.'},
 };
 // A vendor logo is used only when its file is already in the repository.
-const brandLogo = (b) => ['webp', 'png', 'svg'].map((x) => `dev-home/images/brands/${b}.${x}`).find((f) => existsSync(resolve(root, f)));
+// Pages use the copy under homepage/, which ships with the production build.
+const brandLogo = (b) => ['svg', 'webp', 'png'].map((x) => `homepage/images/brands/${b}.${x}`).find((f) => existsSync(resolve(root, f)));
 const tracks = Object.keys(TRACKS).map((slug) => { const t = TRACKS[slug]; return {...courses.find((c) => c.slug === slug), ...t, logo: t.brand ? brandLogo(t.brand) : ''}; });
 const heroes = tracks.filter((t) => t.hero);
 const more = tracks.filter((t) => !t.hero);
@@ -249,7 +250,7 @@ function trackPage(h) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-<base href="/"><meta charset="utf-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(h.title)}</title>
 <meta name="description" content="${e(h.description)}">
@@ -260,7 +261,7 @@ function trackPage(h) {
 <meta property="og:title" content="${e(h.title)}"><meta property="og:description" content="${e(h.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(h.title)}"><meta name="twitter:description" content="${e(h.description)}"><meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <link rel="icon" href="images/favicon.webp">
-<link rel="stylesheet" href="/dev-home/fonts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="/css/site-header.css?v=20260918-program-roles-v1">
 <link rel="stylesheet" href="/css/fde-syllabus.css?v=${VERSION}">
 <link rel="stylesheet" href="/css/fde-themes.css?v=${VERSION}">
@@ -336,16 +337,17 @@ for (const h of tracks) await writeFile(resolve(root, h.file + '.html'), trackPa
 // the homepage is prerendered through the design runtime.
 // {{cms:...}} markers become CMS field attributes in index.html only.
 const ROLES = [
-  {from: 'Software Engineer', does: 'Builds to a ticket', slug: 'flagship', gains: 'Owns one customer outcome, from discovery to handoff'},
-  {from: 'Salesforce Admin', does: 'Configures orgs, flows and reports', slug: 'salesforce', gains: 'Puts Agentforce agents into production and proves they work'},
-  {from: 'ServiceNow Developer', does: 'Builds catalogue items and workflows', slug: 'servicenow', gains: 'Puts governed AI agents inside the workflow'},
-  {from: 'Workday Consultant', does: 'Configures HCM business processes', slug: 'workday', gains: 'Brings governed agents to people, pay and time'},
-  {from: 'Automation Engineer', does: 'Programs one cell', slug: 'physical-ai', gains: 'Takes robots from simulation to a commissioned floor'},
-  {from: 'SAP Consultant', does: 'Configures modules and writes custom code', slug: 'sap', gains: 'Extends on a clean core and ships agents finance can trust'},
-  {from: 'Data Analyst', does: 'Builds dashboards', slug: 'snowflake', gains: 'Delivers governed metrics and natural-language analytics'},
-  {from: 'Data Engineer', does: 'Builds pipelines', slug: 'databricks', gains: 'Delivers a lakehouse workflow and the agent on top of it'},
+  {from: 'Software Engineer', does: 'Builds to a ticket', slug: 'flagship', l: ['#FF6A2B', '#3A1306'], r: ['#140A2E', '#C9B8FF', 'linear-gradient(90deg,#9db4ff,#d7b3ff 50%,#ff9ed2)'], gains: 'Owns one customer outcome, from discovery to handoff'},
+  {from: 'Salesforce Admin', does: 'Configures orgs, flows and reports', slug: 'salesforce', l: ['#F1E4D3', '#2A1A10'], r: ['#0B5CAB', '#FFFFFF'], gains: 'Puts Agentforce agents into production and proves they work'},
+  {from: 'ServiceNow Developer', does: 'Builds catalogue items and workflows', slug: 'servicenow', l: ['#111111', '#8F8F8F'], r: ['#62D84E', '#04130F'], gains: 'Puts governed AI agents inside the workflow'},
+  {from: 'Workday Consultant', does: 'Configures HCM business processes', slug: 'workday', l: ['#FF4FA0', '#5A0B31'], r: ['#08122A', '#F5A623'], gains: 'Brings governed agents to people, pay and time'},
+  {from: 'Automation Engineer', does: 'Programs one cell', slug: 'physical-ai', l: ['#FFD8A8', '#4A2508'], r: ['#050507', '#FF2E88', 'linear-gradient(90deg,#FF2E88,#00E5FF)'], gains: 'Takes robots from simulation to a commissioned floor'},
+  {from: 'SAP Consultant', does: 'Configures modules and writes custom code', slug: 'sap', l: ['#2F5BFF', '#F2F5FF'], r: ['#FFD23F', '#0D1640'], gains: 'Extends on a clean core and ships agents finance can trust'},
+  {from: 'Data Analyst', does: 'Builds dashboards', slug: 'snowflake', l: ['#C6FF3D', '#0F1400'], r: ['#04121C', '#29B5E8'], gains: 'Delivers governed metrics and natural-language analytics'},
+  {from: 'Data Engineer', does: 'Builds pipelines', slug: 'databricks', l: ['#F3EEE6', '#1B1A18'], r: ['#FF5A36', '#1A0805'], gains: 'Delivers a lakehouse workflow and the agent on top of it'},
 ].map((r) => ({...r, track: tracks.find((t) => t.slug === r.slug)}));
-const pdRoles = e(JSON.stringify(ROLES.map((r) => ({from: r.from, to: r.track.label, href: '/' + r.track.file + '.html'}))));
+// Each pair brings its own colours: l paints the familiar side, r the forward deployed side.
+const pdRoles = e(JSON.stringify(ROLES.map((r) => ({from: r.from, to: r.track.label, href: '/' + r.track.file + '.html', l: r.l, r: r.r}))));
 const totalModules = moduleCount;
 const briefCard = html.slice(html.indexOf('<div class="fx-brief"'), html.indexOf('</div>\n</div>\n</section>\n\n<section class="fx-role"')).replaceAll(' hidden>', '>').replace('href="#map">Choose where to deploy', 'href="#deploy">Choose where to deploy');
 const showTabs = heroes.map((h, i) => `<button type="button" class="fx-show-tab${i === 0 ? ' is-active' : ''}" data-show="${h.slug}" data-scene="${h.scene}" data-course="${h.slug}">${mark(h)}<span><strong>${e(h.label)}</strong><em>${e(h.dept)}</em></span></button>`).join('');
@@ -355,18 +357,18 @@ const roleBlock = html.slice(html.indexOf('<section class="fx-role"'), html.inde
 const runBlock = html.slice(html.indexOf('<section class="fx-run"'), html.indexOf('<section class="fx-syl"'));
 const blocks = {
   hero: `<div class="fx"><section class="fx-pd" id="top" aria-labelledby="fx-h1" data-roles="${pdRoles}" data-logo="/images/logo.webp">
-<div class="pd-wipe" aria-hidden="true"></div><div class="pd-glow" aria-hidden="true"></div>
-<div class="pd-head"><p class="pd-eyebrow"><span{{cms:hero.eyebrow:Plain Text}}>Forward deployed engineering, taught as a deployment</span></p><h1{{cms:hero.heading:Plain Text}} id="fx-h1">Your next role is <em>Forward Deployed.</em></h1></div>
-<div class="pd-lines" aria-hidden="true"><p class="pd-line pd-l"><span class="pd-stack"><i>The role you know</i><span class="pd-word" data-l="1">${e(ROLES[0].from)}</span></span></p><p class="pd-line pd-r"><span class="pd-stack"><i>The forward deployed role</i><span class="pd-word" data-r="1">Forward Deployed Engineer</span></span></p></div>
+<div class="pd-layer pd-l" aria-hidden="true"><div class="pd-head"><p class="pd-eyebrow">Forward deployed engineering, taught as a deployment</p><p class="pd-h">Your next role is <em>Forward Deployed.</em></p></div><p class="pd-line"><span class="pd-stack"><i>The role you know</i><span class="pd-word" data-l="1">${e(ROLES[0].from)}</span></span></p><p class="pd-sum">A forward deployed engineer goes inside a company, builds the AI that fixes a real problem, and stays until people use it. Grab the tile and throw it.</p></div>
+<div class="pd-layer pd-r"><div class="pd-head"><p class="pd-eyebrow"><span{{cms:hero.eyebrow:Plain Text}}>Forward deployed engineering, taught as a deployment</span></p><h1{{cms:hero.heading:Plain Text}} id="fx-h1" class="pd-h">Your next role is <em>Forward Deployed.</em></h1></div><p class="pd-line" aria-hidden="true"><span class="pd-stack"><i>The forward deployed role</i><span class="pd-word" data-r="1">Forward Deployed Engineer</span></span></p><p class="pd-sum"{{cms:hero.summary:Inline HTML}}>A forward deployed engineer goes inside a company, builds the AI that fixes a real problem, and stays until people use it. Grab the tile and throw it.</p></div>
+<div class="pd-glow" aria-hidden="true"></div>
 <a class="pd-hit" href="#roles" aria-label="See how each role maps to a forward deployed track"></a>
-<div class="pd-shadow" aria-hidden="true"></div><svg class="pd-cord" aria-hidden="true"><line></line><circle r="3.4"></circle></svg><canvas class="pd-gl" aria-hidden="true"></canvas><span class="pd-grab" aria-hidden="true"></span>
-<div class="pd-foot"><p class="pd-sum"{{cms:hero.summary:Inline HTML}}>A forward deployed engineer goes inside a company, builds the AI that fixes a real problem, and stays until people use it. Grab the tile and throw it.</p></div><div class="pd-cta"><a{{cms:hero.primary_cta:Plain Text}} class="fx-btn fx-btn-grad" href="#brief">Take the brief</a><a{{cms:hero.secondary_cta:Plain Text}} class="fx-btn pd-btn2" href="#deploy">See the tracks</a></div>
+<div class="pd-shadow" aria-hidden="true"></div><svg class="pd-cord" aria-hidden="true"><line class="pd-c0"></line><line class="pd-c1"></line><circle r="3.6"></circle></svg><canvas class="pd-gl" aria-hidden="true"></canvas><span class="pd-grab" aria-hidden="true"></span>
+<div class="pd-cta"><a{{cms:hero.primary_cta:Plain Text}} class="fx-btn pd-btn1" href="#brief">Take the brief</a><a{{cms:hero.secondary_cta:Plain Text}} class="fx-btn pd-btn2" href="#deploy">See the tracks</a></div>
 </section></div>`,
   roles: `<div class="fx"><section class="fx-roles" id="roles" aria-labelledby="fx-roles-h"><div class="fx-wrap">
 <p class="fx-eyebrow fx-ink"><span class="fx-dot"></span>The role map</p>
 <h2 id="fx-roles-h">Same platform. <em>A different job.</em></h2>
 <p class="fx-sub fx-sub-ink">A forward deployed engineer keeps the platform skill and takes on the parts that used to belong to other people: discovery, evaluation, release and handoff.</p>
-<ol class="fx-rolemap">${ROLES.map((r) => `<li data-course="${r.slug}"><div class="fx-rm-from"><span class="fx-k">The role you know</span><strong>${e(r.from)}</strong><p>${e(r.does)}</p></div><span class="fx-rm-arrow" aria-hidden="true"></span><a class="fx-rm-to" href="/${r.track.file}.html"><span class="fx-k">Forward deployed</span><strong>${e(r.track.label)}</strong><p>${e(r.gains)}</p></a></li>`).join('')}</ol>
+<ol class="fx-rolemap">${ROLES.map((r) => `<li data-course="${r.slug}"><div class="fx-rm-from"><span class="fx-k">The role you know</span><strong>${e(r.from)}</strong><p>${e(r.does)}</p></div><span class="fx-rm-arrow" aria-hidden="true"></span><a class="fx-rm-to" href="/${r.track.file}.html">${mark(r.track)}<span class="fx-k">Forward deployed</span><strong>${e(r.track.label)}</strong><p>${e(r.gains)}</p></a></li>`).join('')}</ol>
 <ul class="fx-stats"><li><strong data-count="${courses.length}">${courses.length}</strong><span>FDE tracks</span></li><li><strong data-count="${totalModules}">${totalModules}</strong><span>modules, each ending in something you hand over</span></li><li><strong data-count="3">3</strong><span>client engagements in every track</span></li><li><strong data-count="0">0</strong><span>placement promises</span></li></ul>
 </div></section></div>`,
   brief: `<div class="fx"><section class="fx-briefsec" id="brief" aria-labelledby="fx-brief-h"><canvas class="fx-field" aria-hidden="true"></canvas><div class="fx-wrap fx-hero-grid"><div class="fx-hero-copy"><p class="fx-eyebrow"><span class="fx-dot fx-pulse"></span>Try the job before you choose a track</p><h2 id="fx-brief-h">Don’t read about the job. <em>Do it.</em></h2><p class="fx-sub">A brief from a simulated client is waiting. It takes three decisions, and each one shows how a senior engineer would think.</p></div>${briefCard}</div></div></section></div>`,
@@ -374,7 +376,7 @@ const blocks = {
   role: `<div class="fx">${roleBlock}</div>`,
   run: `<div class="fx">${runBlock}</div>`,
   founder: `<div class="fx"><section class="fx-crew" id="founder" aria-labelledby="fx-crew-h"><div class="fx-wrap"><div class="cw">
-<div class="cw-bar"><span class="cw-path">edify-nuva / founder</span><span class="cw-status" aria-live="polite">Built by 24 agents</span><button type="button" class="cw-replay" data-crew-replay="1">Replay the build</button></div>
+<div class="cw-bar"><span class="cw-path">edify-nuva / founder</span><span class="cw-status">Built by 24 agents</span><button type="button" class="cw-toggle" data-crew-toggle="1" aria-pressed="false">Pause</button></div>
 <div class="cw-stage"><div class="cw-guides" aria-hidden="true"></div>
 <div class="cw-copy"><p class="cw-hello">Founder, Edify Nuva</p><h2 id="fx-crew-h" class="cw-name">Mani Kona.</h2><p class="cw-role">Enterprise AI architect</p><p class="cw-bio">Manikanta Kona founded Edify Nuva after 15 years in enterprise platform architecture, leading rollouts for Fortune-500 banks, telcos and insurers. Most recently he architected production agent deployments that replaced traditional triage tiers with governed, autonomous case handling.</p><div class="cw-vision"><span class="fx-k">The vision</span><p>Train engineers who can walk into a company, own one real problem and leave working AI behind, with evidence a hiring manager can open.</p></div></div>
 <figure class="cw-photo"><img src="images/founder-mani-kona.webp" alt="Manikanta Kona, founder of Edify Nuva" width="760" height="900" loading="lazy"><span class="cw-scan" aria-hidden="true"></span><figcaption>mani-kona.portrait · 760 × 900</figcaption></figure>

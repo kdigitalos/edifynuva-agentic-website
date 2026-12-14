@@ -60,6 +60,9 @@ function start(T) {
     const geo = new T.ExtrudeGeometry(s, {depth: Math.max(0.001, d - bv * 2), bevelEnabled: true, bevelThickness: bv, bevelSize: bv, bevelSegments: 5, curveSegments: 10});
     geo.center(); return geo;
   };
+  // A smooth body of revolution from a few [radius, height] points.
+  const lathe = (pts, seg = 44) => new T.LatheGeometry(new T.SplineCurve(pts.map((q) => new T.Vector2(q[0], q[1]))).getPoints(28), seg);
+  const edges = (m, color, opacity = 0.9) => { m.add(new T.LineSegments(new T.EdgesGeometry(m.geometry, 30), new T.LineBasicMaterial({color, transparent: true, opacity, toneMapped: false}))); return m; };
   const mesh = (geo, mat, x = 0, y = 0, z = 0) => { const m = new T.Mesh(geo, mat); m.position.set(x, y, z); return m; };
   const dust = (g, n, R, color, size = 0.07) => {
     const p = new Float32Array(n * 3);
@@ -112,25 +115,33 @@ function start(T) {
       };
     },
 
-    /* Salesforce: a soft cloud with agents in orbit around it. */
+    /* Salesforce: a cloud drawn in points of light, with agents in orbit. */
     cloud(g, a, b) {
-      lights(g, a, b, 2.0);
-      const mat = gloss(0xf4f9ff, {roughness: 0.42, clearcoat: 0.6, emissive: a, emissiveIntensity: 0.14, envMapIntensity: 0.9});
-      const body = new T.Group(); g.add(body);
-      const puffs = [[0, 0.05, 0, 1.3], [-1.3, -0.2, 0.1, 0.98], [1.36, -0.16, 0, 1.04], [-0.62, 0.62, -0.15, 0.96], [0.72, 0.66, 0.1, 0.92], [-2.15, -0.46, 0, 0.64], [2.2, -0.46, 0.1, 0.66], [0.1, -0.5, 0.55, 0.92], [-0.9, -0.45, 0.5, 0.8], [1.0, -0.48, 0.45, 0.8]].map((p, i) => { const m = mesh(new T.SphereGeometry(p[3], 48, 32), mat, p[0], p[1], p[2]); m.userData = {y: p[1], k: i}; body.add(m); return m; });
-      const halo = glow(a, 9, 0.38); halo.position.z = -1.2; g.add(halo);
-      const rings = [[3.05, 1.25, 0.2], [3.5, 1.42, -0.5]].map((r, i) => { const m = mesh(new T.TorusGeometry(r[0], 0.012, 8, 200), neon(i ? a : b, {transparent: true, opacity: 0.5})); m.rotation.set(r[1], 0, r[2]); g.add(m); return m; });
-      const orbs = [...Array(10)].map((_, i) => {
-        const o = new T.Group(), ball = mesh(new T.SphereGeometry(0.1 + (i % 3) * 0.035, 24, 16), gloss(i % 2 ? b : a, {emissive: i % 2 ? b : a, emissiveIntensity: 0.5}));
-        o.add(ball, glow(i % 2 ? b : a, 0.7, 0.55)); o.userData = {ring: i % 2, s: 0.22 + i * 0.03, ph: i * 0.63}; g.add(o); return o;
+      lights(g, a, b, 1.2);
+      const puffs = [[0, 0.05, 0, 1.3], [-1.3, -0.2, 0.1, 0.98], [1.36, -0.16, 0, 1.04], [-0.62, 0.62, -0.15, 0.96], [0.72, 0.66, 0.1, 0.92], [-2.15, -0.46, 0, 0.64], [2.2, -0.46, 0.1, 0.66], [0.1, -0.5, 0.55, 0.92], [-0.9, -0.45, 0.5, 0.8], [1.0, -0.48, 0.45, 0.8]];
+      const N = 5200, pos = [], col = [], white = new T.Color(0xffffff), c = new T.Color();
+      for (let i = 0, tries = 0; pos.length < N * 3 && tries < N * 8; tries++) {
+        const pf = puffs[tries % puffs.length], u = ((tries * 0.61803) % 1), v = ((tries * 0.754877) % 1), th = u * TAU, ph = Math.acos(2 * v - 1);
+        const x = pf[0] + Math.sin(ph) * Math.cos(th) * pf[3], y = pf[1] + Math.cos(ph) * pf[3], z = pf[2] + Math.sin(ph) * Math.sin(th) * pf[3];
+        if (y < -0.62) continue; // a flat base
+        if (puffs.some((q) => q !== pf && Math.hypot(x - q[0], y - q[1], z - q[2]) < q[3] * 0.985)) continue; // keep the outer shell only
+        pos.push(x, y, z); c.copy(white).lerp(i % 3 ? a : b, clamp01(0.25 + (0.7 - y) * 0.45)); col.push(c.r, c.g, c.b); i++;
+      }
+      const geo = new T.BufferGeometry(); geo.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); geo.setAttribute('color', new T.Float32BufferAttribute(col, 3));
+      const body = new T.Points(geo, new T.PointsMaterial({map: soft, size: 0.05, vertexColors: true, transparent: true, opacity: 0.95, blending: T.AdditiveBlending, depthWrite: false, sizeAttenuation: true, toneMapped: false}));
+      g.add(body);
+      const core = glow(a, 6.5, 0.3); core.position.z = -0.4; g.add(core);
+      const rings = [[3.05, 1.25, 0.2], [3.5, 1.42, -0.5]].map((r, i) => { const m = mesh(new T.TorusGeometry(r[0], 0.006, 8, 220), neon(i ? a : b, {transparent: true, opacity: 0.55})); m.rotation.set(r[1], 0, r[2]); g.add(m); return m; });
+      const orbs = [...Array(7)].map((_, i) => {
+        const o = new T.Group(); o.add(mesh(new T.SphereGeometry(0.05 + (i % 3) * 0.015, 20, 14), steel(0xffffff, {emissive: i % 2 ? b : a, emissiveIntensity: 0.9, roughness: 0.2})), glow(i % 2 ? b : a, 0.45, 0.6));
+        o.userData = {ring: i % 2, s: 0.2 + i * 0.03, ph: i * 0.9}; g.add(o); return o;
       });
-      dust(g, 110, 5, b, 0.05);
+      dust(g, 90, 5, b, 0.04);
       const v = new T.Vector3(), eu = new T.Euler();
       return (t) => {
-        puffs.forEach((m) => { m.position.y = m.userData.y + Math.sin(t * 0.8 + m.userData.k) * 0.06; });
-        body.rotation.y = Math.sin(t * 0.25) * 0.25;
+        body.rotation.y = Math.sin(t * 0.22) * 0.32; body.position.y = Math.sin(t * 0.6) * 0.05;
         orbs.forEach((o) => { const u = o.userData, r = rings[u.ring], an = t * u.s * (u.ring ? -1 : 1) + u.ph, R = r.geometry.parameters.radius; v.set(Math.cos(an) * R, Math.sin(an) * R, 0).applyEuler(eu.copy(r.rotation)); o.position.copy(v); });
-        g.rotation.y = Math.sin(t * 0.15) * 0.3;
+        g.rotation.y = Math.sin(t * 0.15) * 0.25;
       };
     },
 
@@ -175,29 +186,28 @@ function start(T) {
 
     /* SAP: a business process running as a closed loop around a clean core. */
     flow(g, a, b) {
-      lights(g, a, b);
-      const loop = new T.Group(); loop.rotation.x = -1.02; g.add(loop);
-      const R = 2.2, track = mesh(new T.TorusGeometry(R, 0.02, 10, 200), neon(a, {transparent: true, opacity: 0.55})); loop.add(track);
-      const inner = mesh(new T.TorusGeometry(R * 0.6, 0.008, 8, 160), neon(b, {transparent: true, opacity: 0.5})); loop.add(inner);
+      lights(g, a, b, 1.3);
+      const loop = new T.Group(); loop.rotation.x = -1.05; g.add(loop);
+      const R = 2.3, glass = () => gloss(0x08132c, {roughness: 0.14, metalness: 0.5, emissive: a, emissiveIntensity: 0.04, envMapIntensity: 1.5});
+      loop.add(mesh(new T.TorusGeometry(R, 0.008, 8, 220), neon(a, {transparent: true, opacity: 0.7})));
+      loop.add(mesh(new T.TorusGeometry(R * 1.22, 0.004, 8, 220), neon(b, {transparent: true, opacity: 0.35})));
+      const hex = new T.CylinderGeometry(0.52, 0.52, 0.1, 6);
       const steps = [...Array(6)].map((_, i) => {
-        const an = (i / 6) * TAU, grp = new T.Group(); grp.position.set(Math.cos(an) * R, Math.sin(an) * R, 0); grp.rotation.x = 1.02;
-        const mat = gloss(0x0c1730, {roughness: 0.16, metalness: 0.35, emissive: a, emissiveIntensity: 0.05});
-        grp.add(mesh(rbox(0.86, 0.6, 0.86, 0.16), mat));
-        const cap = mesh(rbox(0.5, 0.05, 0.5, 0.02), neon(i % 3 === 0 ? b : a), 0, 0.33, 0); grp.add(cap);
-        grp.userData = {an, mat, cap}; loop.add(grp); return grp;
+        const an = (i / 6) * TAU, mat = glass(), tile = edges(mesh(hex, mat), i % 3 === 0 ? b : a, 0.85);
+        tile.position.set(Math.cos(an) * R, Math.sin(an) * R, 0); tile.rotation.x = Math.PI / 2; tile.userData = {an, mat}; loop.add(tile); return tile;
       });
       const core = new T.Group(); g.add(core);
-      [0.0, 0.26, 0.52].forEach((y, i) => core.add(mesh(new T.CylinderGeometry(0.95 - i * 0.2, 0.95 - i * 0.2, 0.16, 6), gloss(i === 2 ? 0xffffff : 0x10234a, {roughness: 0.14, metalness: 0.4, emissive: i === 2 ? b : a, emissiveIntensity: i === 2 ? 0.5 : 0.12}), 0, y - 0.3, 0)));
-      core.add(glow(a, 4.4, 0.42));
-      const pulses = [...Array(5)].map((_, i) => { const p = new T.Group(); p.add(mesh(new T.SphereGeometry(0.075, 16, 12), neon(i % 2 ? b : 0xffffff)), glow(i % 2 ? b : a, 0.9, 0.8)); p.userData = {off: i / 5}; loop.add(p); return p; });
-      dust(g, 100, 4.8, a, 0.05);
+      [[1.0, -0.26], [0.78, -0.02], [0.56, 0.22]].forEach(([r, y], i) => core.add(edges(mesh(new T.CylinderGeometry(r, r, 0.14, 6), gloss(0x0a1836, {roughness: 0.12, metalness: 0.55, emissive: i === 2 ? b : a, emissiveIntensity: i === 2 ? 0.22 : 0.06, envMapIntensity: 1.6}), 0, y, 0), i === 2 ? b : a, 0.9)));
+      core.add(glow(a, 3.6, 0.3));
+      const pulses = [...Array(4)].map((_, i) => { const p = new T.Group(); p.add(mesh(new T.SphereGeometry(0.04, 14, 10), neon(0xffffff)), glow(i % 2 ? b : a, 0.55, 0.85)); p.userData = {off: i / 4}; loop.add(p); return p; });
+      dust(g, 80, 4.8, a, 0.04);
       return (t) => {
-        pulses.forEach((p) => { const an = (t * 0.22 + p.userData.off) * TAU; p.position.set(Math.cos(an) * R, Math.sin(an) * R, 0.04); });
-        steps.forEach((s, i) => {
-          let near = 0; pulses.forEach((p) => { let d = Math.abs((((t * 0.22 + p.userData.off) * TAU - s.userData.an) % TAU + TAU) % TAU); d = Math.min(d, TAU - d); near = Math.max(near, 1 - d / 0.5); });
-          s.userData.mat.emissiveIntensity = 0.05 + clamp01(near) * 0.7; s.position.z = Math.sin(t * 1.1 + i) * 0.06 + clamp01(near) * 0.14;
+        pulses.forEach((p) => { const an = (t * 0.2 + p.userData.off) * TAU; p.position.set(Math.cos(an) * R, Math.sin(an) * R, 0.09); });
+        steps.forEach((s) => {
+          let near = 0; pulses.forEach((p) => { let d = Math.abs((((t * 0.2 + p.userData.off) * TAU - s.userData.an) % TAU + TAU) % TAU); d = Math.min(d, TAU - d); near = Math.max(near, 1 - d / 0.45); });
+          s.userData.mat.emissiveIntensity = 0.04 + clamp01(near) * 0.55; s.position.z = clamp01(near) * 0.1;
         });
-        core.rotation.y = t * 0.35; loop.rotation.z = t * 0.05; g.rotation.y = Math.sin(t * 0.2) * 0.28;
+        core.rotation.y = t * 0.3; loop.rotation.z = t * 0.04; g.rotation.y = Math.sin(t * 0.2) * 0.26;
       };
     },
 
@@ -225,141 +235,142 @@ function start(T) {
       };
     },
 
-    /* Databricks: a lakehouse assembling itself, layer on layer. */
+    /* Databricks: a lakehouse in three layers, with data rising through them. */
     bricks(g, a, b) {
-      lights(g, a, b, 1.9);
-      const wall = new T.Group(); wall.rotation.set(0.52, 0.72, 0); g.add(wall);
-      const geo = rbox(0.62, 0.62, 0.62, 0.11), N = 4, L = 3, layers = [gloss(0x1a100e, {roughness: 0.2, metalness: 0.5}), gloss(b, {roughness: 0.22, emissive: b, emissiveIntensity: 0.12}), gloss(a, {roughness: 0.2, emissive: a, emissiveIntensity: 0.3})], cubes = [];
-      for (let y = 0; y < L; y++) for (let x = 0; x < N; x++) for (let z = 0; z < N; z++) {
-        const c = mesh(geo, layers[y], (x - 1.5) * 0.7, (y - 1) * 0.7, (z - 1.5) * 0.7); c.userData = {x, y, z, p: c.position.clone(), k: (x * 7 + y * 13 + z * 5) % 11}; wall.add(c); cubes.push(c);
-      }
-      const halo = glow(a, 8, 0.36); halo.position.z = -1.4; g.add(halo);
-      const rise = [...Array(16)].map((_, i) => { const s = new T.Group(); s.add(mesh(rbox(0.11, 0.11, 0.11, 0.03), neon(i % 2 ? b : a)), glow(a, 0.45, 0.6)); s.userData = {x: ((i * 37) % 9) / 9 * 2.6 - 1.3, z: ((i * 53) % 9) / 9 * 2.6 - 1.3, off: i / 16}; wall.add(s); return s; });
-      const ring = mesh(new T.TorusGeometry(3.1, 0.01, 8, 180), neon(b, {transparent: true, opacity: 0.45})); ring.rotation.x = 1.3; g.add(ring);
-      dust(g, 90, 4.8, b, 0.05);
+      lights(g, a, b, 1.3);
+      const house = new T.Group(); house.rotation.set(0.5, 0.74, 0); g.add(house);
+      const slab = rbox(3.3, 0.1, 3.3, 0.05), tints = [0x140a08, 0x1a0c08, 0x200d08];
+      const layers = [-1.05, 0, 1.05].map((y, i) => {
+        const m = edges(mesh(slab, gloss(tints[i], {roughness: 0.1, metalness: 0.6, envMapIntensity: 1.7, transparent: true, opacity: 0.92})), i === 2 ? a : b, 0.55 + i * 0.2); m.position.y = y; house.add(m); return m;
+      });
+      // Blocks of data on each layer: rough at the bottom, ordered at the top.
+      const cube = rbox(0.3, 0.3, 0.3, 0.04), blocks = [];
+      [[b, 0.18, 0x2a1712], [b, 0.35, 0x3a1a10], [a, 0.6, 0x4a1c0e]].forEach(([em, k, colr], L) => {
+        const n = 5, mat = gloss(colr, {roughness: 0.22, metalness: 0.45, emissive: em, emissiveIntensity: k});
+        for (let x = 0; x < n; x++) for (let z = 0; z < n; z++) {
+          const seed = (x * 7 + z * 13 + L * 5) % 11;
+          if (L === 0 && seed % 3 === 0) continue; if (L === 1 && seed % 4 === 0) continue;
+          const c = mesh(cube, mat, (x - 2) * 0.6 + (L === 0 ? ((seed % 5) - 2) * 0.05 : 0), layers[L].position.y + 0.21, (z - 2) * 0.6 + (L === 0 ? ((seed % 3) - 1) * 0.06 : 0));
+          c.userData = {y: c.position.y, seed, L}; if (L === 0) c.rotation.y = seed * 0.3; house.add(c); blocks.push(c);
+        }
+      });
+      const rise = [...Array(18)].map((_, i) => { const s = new T.Group(); s.add(mesh(new T.SphereGeometry(0.03, 10, 8), neon(0xffffff)), glow(i % 2 ? b : a, 0.4, 0.7)); s.userData = {x: ((i * 37) % 9) / 9 * 2.6 - 1.3, z: ((i * 53) % 9) / 9 * 2.6 - 1.3, off: i / 18}; house.add(s); return s; });
+      const halo = glow(a, 7, 0.22); halo.position.z = -1.6; g.add(halo);
+      dust(g, 70, 4.8, b, 0.04);
       return (t) => {
-        cubes.forEach((c) => { const u = c.userData, w = Math.sin(t * 1.1 - (u.x + u.z) * 0.6 - u.y * 0.9), pop = Math.max(0, Math.sin(t * 0.6 + u.k * 1.7) - 0.86) * 5; c.position.set(u.p.x, u.p.y + w * 0.05 + (u.y === L - 1 ? pop * 0.6 : 0), u.p.z); const s = 1 - Math.max(0, -w) * 0.04; c.scale.setScalar(s); });
-        rise.forEach((s) => { const u = s.userData, ph = (t * 0.25 + u.off) % 1; s.position.set(u.x, -1.9 + ph * 4.4, u.z); s.scale.setScalar(Math.sin(ph * Math.PI)); });
-        wall.rotation.y = 0.72 + t * 0.16; ring.rotation.z = t * 0.1;
+        blocks.forEach((c) => { const u = c.userData; c.position.y = u.y + Math.max(0, Math.sin(t * 0.9 + u.seed * 1.3 + u.L)) * (0.04 + u.L * 0.02); });
+        rise.forEach((s) => { const u = s.userData, ph = (t * 0.22 + u.off) % 1; s.position.set(u.x, -1.5 + ph * 3.3, u.z); s.scale.setScalar(Math.sin(ph * Math.PI)); });
+        house.rotation.y = 0.74 + Math.sin(t * 0.25) * 0.35;
       };
     },
 
-    /* Physical AI: a humanoid robot on a commissioning stage. */
+    /* Physical AI: a humanoid on a commissioning stage, running its own checks. */
     robot(g, a, b, ptr) {
-      g.add(new T.HemisphereLight(0xffffff, 0x05050a, 0.35));
-      const key = new T.DirectionalLight(0xffffff, 1.2); key.position.set(2.5, 6, 6); g.add(key);
-      const la = new T.PointLight(a, 60, 24); la.position.set(-4.5, 1.5, 1.5); g.add(la);
-      const lb = new T.PointLight(b, 70, 24); lb.position.set(4.5, 3.5, -2.5); g.add(lb);
-      const plate = gloss(0xaeb4c2, {roughness: 0.26, metalness: 0.15, envMapIntensity: 0.85}), shell = gloss(0x1c1f29, {roughness: 0.18, metalness: 0.75, envMapIntensity: 1.9}), dark = gloss(0x08090d, {roughness: 0.22, metalness: 0.6, envMapIntensity: 1.6}), joint = steel(0x30333f), nA = neon(a), nB = neon(b);
-      const FLOOR = -2.2;
-      stage(g, a, b, FLOOR, 2.35);
-      const bot = new T.Group(); bot.position.y = FLOOR + 2.5; g.add(bot);
+      g.add(new T.HemisphereLight(0xffffff, 0x05050a, 0.3));
+      const key = new T.DirectionalLight(0xffffff, 1.5); key.position.set(2.2, 5.5, 6); g.add(key);
+      const rimA = new T.PointLight(a, 130, 22); rimA.position.set(-3.2, 2.2, -3.2); g.add(rimA);
+      const rimB = new T.PointLight(b, 130, 22); rimB.position.set(3.4, 1.2, -3); g.add(rimB);
+      const shell = gloss(0xa9afba, {roughness: 0.36, metalness: 0.6, clearcoat: 0.35, clearcoatRoughness: 0.3, envMapIntensity: 1.15});
+      const under = new T.MeshStandardMaterial({color: 0x0b0c10, roughness: 0.62, metalness: 0.35, envMapIntensity: 0.7});
+      const joint = steel(0x1c1e25, {roughness: 0.36});
+      const glassy = gloss(0x020203, {roughness: 0.04, metalness: 0.8, envMapIntensity: 2.4});
+      const FLOOR = -2.25, SK = 2.48;
+      stage(g, a, b, FLOOR, 2.3);
+      const bot = new T.Group(); bot.position.y = FLOOR; bot.scale.setScalar(SK); g.add(bot);
+      const oval = (m, sx, sz) => { m.scale.set(sx, 1, sz); return m; };
 
-      // Pelvis and spine
-      const hips = new T.Group(); bot.add(hips);
-      hips.add(mesh(rbox(0.86, 0.4, 0.5, 0.16), dark));
-      hips.add(mesh(rbox(0.46, 0.18, 0.52, 0.08), shell, 0, -0.02, 0.01));
-      const spine = new T.Group(); spine.position.y = 0.2; hips.add(spine);
-      [0.3, 0.27, 0.3].forEach((r, i) => spine.add(mesh(new T.CylinderGeometry(r, r * 0.97, 0.13, 32), i === 1 ? joint : dark, 0, 0.07 + i * 0.14, 0)));
-      const chest = new T.Group(); chest.position.y = 0.86; spine.add(chest);
-      chest.add(mesh(rbox(1.18, 0.8, 0.6, 0.26), plate));
-      [-1, 1].forEach((sd) => chest.add(mesh(rbox(0.3, 0.5, 0.56, 0.12), shell, sd * 0.5, -0.2, 0.0)));
-      chest.add(mesh(rbox(0.74, 0.5, 0.1, 0.05), dark, 0, 0.02, 0.3));
-      const coreRing = mesh(new T.TorusGeometry(0.13, 0.026, 12, 48), nA, 0, 0.04, 0.36); chest.add(coreRing);
-      const coreDot = mesh(new T.CircleGeometry(0.07, 32), nB, 0, 0.04, 0.362); chest.add(coreDot);
-      const coreGlow = glow(a, 1.5, 0.6); coreGlow.position.set(0, 0.04, 0.5); chest.add(coreGlow);
-      chest.add(mesh(rbox(0.5, 0.36, 0.22, 0.08), dark, 0, 0.02, -0.36)); // back pack
-      [-1, 1].forEach((sd) => chest.add(mesh(rbox(0.05, 0.3, 0.02, 0.01), nB, sd * 0.3, 0.02, 0.352)));
-      chest.add(mesh(new T.CylinderGeometry(0.15, 0.19, 0.2, 28), joint, 0, 0.5, 0));
+      // Pelvis, waist and chest: bodies of revolution, flattened front to back.
+      const hips = new T.Group(); hips.position.y = 1.0; bot.add(hips);
+      hips.add(oval(mesh(lathe([[0.001, -0.1], [0.08, -0.09], [0.128, -0.04], [0.138, 0.03], [0.118, 0.085], [0.001, 0.09]]), under), 1, 0.76));
+      hips.add(oval(mesh(lathe([[0.09, -0.065], [0.132, -0.03], [0.142, 0.03], [0.12, 0.07]], 44), shell), 1.01, 0.5).translateZ(0.028));
+      const spine = new T.Group(); spine.position.y = 0.085; hips.add(spine);
+      spine.add(oval(mesh(lathe([[0.1, 0], [0.106, 0.045], [0.097, 0.1], [0.108, 0.16]]), under), 1, 0.78));
+      [0.035, 0.075, 0.115].forEach((y) => spine.add(oval(mesh(new T.TorusGeometry(0.104, 0.006, 8, 48), joint, 0, y, 0), 1, 1).rotateX(Math.PI / 2)));
+      const chest = new T.Group(); chest.position.y = 0.16; spine.add(chest);
+      chest.add(oval(mesh(lathe([[0.104, 0], [0.142, 0.05], [0.17, 0.14], [0.174, 0.215], [0.152, 0.285], [0.092, 0.322], [0.05, 0.334]]), shell), 1, 0.7));
+      chest.add(oval(mesh(lathe([[0.11, 0.004], [0.146, 0.055], [0.16, 0.12]]), under), 1.012, 0.712)); // the dark lower ribcage
+      chest.add(mesh(rbox(0.19, 0.22, 0.06, 0.03), under, 0, 0.18, -0.118));
+      const chestLine = mesh(rbox(0.11, 0.006, 0.004, 0.002), neon(b), 0, 0.232, 0.118); chest.add(chestLine);
+      chest.add(mesh(new T.CylinderGeometry(0.043, 0.05, 0.075, 28), under, 0, 0.365, 0));
+      chest.add(mesh(new T.TorusGeometry(0.047, 0.006, 8, 36), joint, 0, 0.345, 0).rotateX(Math.PI / 2));
 
-      // Head
-      const head = new T.Group(); head.position.y = 0.9; chest.add(head);
-      const skull = mesh(new T.SphereGeometry(0.33, 48, 36), shell); skull.scale.set(0.94, 1.1, 1.04); head.add(skull);
-      const visor = mesh(new T.SphereGeometry(0.338, 48, 24, Math.PI / 2 - 1.15, 2.3, 1.1, 0.62), gloss(0x030305, {roughness: 0.04, metalness: 0.8, envMapIntensity: 2.6})); visor.scale.set(0.94, 1.1, 1.04); head.add(visor);
-      const strip = mesh(new T.TorusGeometry(0.33, 0.016, 10, 48, 1.5), nB, 0, 0.03, 0.03); strip.rotation.set(Math.PI / 2, 0, Math.PI / 2 - 0.75); strip.scale.set(0.94, 1.04, 1); head.add(strip); const eyes = [strip];
-      const eyeGlow = glow(b, 0.9, 0.45); eyeGlow.position.set(0, 0.03, 0.42); head.add(eyeGlow);
-      [-1, 1].forEach((sd) => { const ear = mesh(new T.CylinderGeometry(0.1, 0.1, 0.06, 28), dark, sd * 0.32, 0, 0); ear.rotation.z = Math.PI / 2; head.add(ear); const er = mesh(new T.TorusGeometry(0.075, 0.012, 8, 32), nA, sd * 0.352, 0, 0); er.rotation.y = Math.PI / 2; head.add(er); });
-      head.add(mesh(rbox(0.04, 0.12, 0.34, 0.02), nA, 0, 0.37, -0.04));
+      // Head: a smooth shell with a full glass face. No eyes: it reads as a machine, not a character.
+      const head = new T.Group(); head.position.y = 0.468; chest.add(head);
+      const skull = mesh(new T.SphereGeometry(0.1, 56, 40), shell); skull.scale.set(0.9, 1.14, 1.0); head.add(skull);
+      const face = mesh(new T.SphereGeometry(0.1012, 56, 32, Math.PI / 2 - 1.22, 2.44, 0.72, 1.5), glassy); face.scale.set(0.9, 1.14, 1.0); head.add(face);
+      const brow = mesh(new T.TorusGeometry(0.0925, 0.0022, 8, 40, 1.1), neon(b), 0, 0.03, 0); brow.rotation.set(Math.PI / 2, 0, Math.PI / 2 - 0.55); head.add(brow);
+      [-1, 1].forEach((sd) => head.add(mesh(new T.CylinderGeometry(0.026, 0.026, 0.012, 24), joint, sd * 0.09, 0, -0.005).rotateZ(Math.PI / 2)));
 
       // Arms
       const arm = (sd) => {
-        const sh = new T.Group(); sh.position.set(sd * 0.74, 0.22, 0); chest.add(sh);
-        sh.add(mesh(new T.SphereGeometry(0.2, 32, 24), joint));
-        const pad = mesh(new T.SphereGeometry(0.27, 32, 20, 0, TAU, 0, Math.PI * 0.55), plate, sd * 0.03, 0.03, 0); pad.rotation.z = -sd * 0.35; sh.add(pad);
-        sh.add(mesh(new T.CapsuleGeometry(0.125, 0.46, 8, 20), shell, 0, -0.44, 0));
-        sh.add(mesh(new T.TorusGeometry(0.128, 0.012, 8, 32), sd > 0 ? nA : nB, 0, -0.3, 0).rotateX(Math.PI / 2));
-        const el = new T.Group(); el.position.y = -0.84; sh.add(el);
-        el.add(mesh(new T.SphereGeometry(0.135, 28, 20), joint));
-        el.add(mesh(new T.CapsuleGeometry(0.11, 0.42, 8, 20), plate, 0, -0.37, 0));
-        el.add(mesh(new T.CylinderGeometry(0.1, 0.085, 0.1, 24), dark, 0, -0.7, 0));
-        const wr = new T.Group(); wr.position.y = -0.78; el.add(wr);
-        wr.add(mesh(rbox(0.2, 0.2, 0.09, 0.04), dark, 0, -0.1, 0));
-        const fingers = [-0.07, -0.023, 0.023, 0.07].map((x) => { const f = new T.Group(); f.position.set(x, -0.2, 0); f.add(mesh(new T.CapsuleGeometry(0.02, 0.11, 4, 10), joint, 0, -0.075, 0)); wr.add(f); return f; });
-        const thumb = new T.Group(); thumb.position.set(sd * 0.11, -0.1, 0.02); thumb.rotation.z = sd * 0.9; thumb.add(mesh(new T.CapsuleGeometry(0.022, 0.08, 4, 10), joint, 0, -0.06, 0)); wr.add(thumb);
-        const palm = new T.Object3D(); palm.position.set(0, -0.2, 0.12); wr.add(palm);
-        return {sh, el, wr, fingers, palm};
+        const sh = new T.Group(); sh.position.set(sd * 0.205, 0.272, 0); chest.add(sh);
+        sh.add(mesh(new T.SphereGeometry(0.056, 28, 20), joint));
+        const cap = mesh(new T.SphereGeometry(0.07, 32, 20, 0, TAU, 0, Math.PI * 0.52), shell, sd * 0.012, 0.008, 0); cap.rotation.z = -sd * 0.45; sh.add(cap);
+        sh.add(mesh(lathe([[0.038, -0.275], [0.046, -0.2], [0.051, -0.07], [0.044, 0.0]]), shell));
+        const el = new T.Group(); el.position.y = -0.292; sh.add(el);
+        el.add(mesh(new T.SphereGeometry(0.043, 24, 18), joint));
+        el.add(mesh(lathe([[0.03, -0.25], [0.039, -0.17], [0.046, -0.07], [0.039, 0.0]]), shell));
+        el.add(mesh(new T.TorusGeometry(0.041, 0.0025, 8, 36), neon(sd > 0 ? a : b), 0, -0.2, 0).rotateX(Math.PI / 2));
+        const wr = new T.Group(); wr.position.y = -0.268; el.add(wr);
+        wr.add(mesh(new T.CylinderGeometry(0.028, 0.026, 0.03, 20), under));
+        wr.add(mesh(rbox(0.07, 0.085, 0.026, 0.012), under, 0, -0.06, 0));
+        const fingers = [-0.026, -0.009, 0.009, 0.026].map((x, i) => {
+          const f = new T.Group(); f.position.set(x, -0.105, 0); f.add(mesh(new T.CapsuleGeometry(0.0078, 0.034 - Math.abs(i - 1.5) * 0.004, 4, 10), joint, 0, -0.022, 0));
+          const f2 = new T.Group(); f2.position.y = -0.045; f2.add(mesh(new T.CapsuleGeometry(0.007, 0.028, 4, 10), joint, 0, -0.018, 0)); f.add(f2); f.userData = {f2}; wr.add(f); return f;
+        });
+        const thumb = new T.Group(); thumb.position.set(sd * 0.038, -0.045, 0.012); thumb.rotation.z = sd * 0.75; thumb.add(mesh(new T.CapsuleGeometry(0.0085, 0.04, 4, 10), joint, 0, -0.024, 0)); wr.add(thumb);
+        return {sh, el, wr, fingers};
       };
       const R = arm(1), Lf = arm(-1);
 
       // Legs
       const leg = (sd) => {
-        const hip = new T.Group(); hip.position.set(sd * 0.25, -0.24, 0); hips.add(hip);
-        hip.add(mesh(new T.SphereGeometry(0.18, 28, 20), joint));
-        hip.add(mesh(new T.CapsuleGeometry(0.165, 0.56, 8, 22), shell, 0, -0.5, 0));
-        hip.add(mesh(rbox(0.05, 0.36, 0.02, 0.01), sd > 0 ? nA : nB, sd * 0.155, -0.5, 0.06));
-        const kn = new T.Group(); kn.position.y = -0.98; hip.add(kn);
-        kn.add(mesh(new T.SphereGeometry(0.155, 28, 20), joint));
-        kn.add(mesh(rbox(0.2, 0.2, 0.08, 0.04), plate, 0, 0, 0.14));
-        kn.add(mesh(new T.CapsuleGeometry(0.135, 0.58, 8, 22), plate, 0, -0.5, 0));
-        const an = new T.Group(); an.position.y = -1.0; kn.add(an);
-        an.add(mesh(new T.SphereGeometry(0.11, 20, 14), joint));
-        an.add(mesh(rbox(0.3, 0.17, 0.6, 0.07), dark, 0, -0.13, 0.11));
-        an.add(mesh(rbox(0.26, 0.03, 0.04, 0.01), nA, 0, -0.1, 0.4));
+        const hip = new T.Group(); hip.position.set(sd * 0.094, -0.07, 0); hips.add(hip);
+        hip.add(mesh(new T.SphereGeometry(0.068, 28, 20), joint));
+        hip.add(oval(mesh(lathe([[0.056, -0.4], [0.068, -0.3], [0.083, -0.12], [0.074, 0.0]]), shell), 1, 0.96));
+        const kn = new T.Group(); kn.position.y = -0.425; hip.add(kn);
+        kn.add(mesh(new T.SphereGeometry(0.055, 24, 18), joint));
+        kn.add(mesh(rbox(0.07, 0.085, 0.03, 0.014), shell, 0, 0.0, 0.05));
+        kn.add(oval(mesh(lathe([[0.038, -0.4], [0.048, -0.3], [0.064, -0.14], [0.054, 0.0]]), shell), 0.95, 1.05));
+        kn.add(mesh(rbox(0.006, 0.16, 0.004, 0.002), neon(sd > 0 ? a : b), sd * 0.058, -0.2, 0.012));
+        const an = new T.Group(); an.position.y = -0.428; kn.add(an);
+        an.add(mesh(new T.SphereGeometry(0.04, 20, 14), joint));
+        an.add(mesh(rbox(0.092, 0.05, 0.235, 0.02), under, 0, -0.062, 0.05));
+        an.add(mesh(rbox(0.09, 0.034, 0.085, 0.014), shell, 0, -0.058, 0.128));
         return {hip, kn, an};
       };
       const LR = leg(1), LL = leg(-1);
 
-      // What it is working on: a part held in a hologram, and a scan ring.
-      const holo = new T.Group(); g.add(holo);
-      const part = mesh(rbox(0.36, 0.36, 0.36, 0.07), gloss(a, {emissive: a, emissiveIntensity: 0.55, roughness: 0.15})); holo.add(part);
-      const cage = new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(0.62, 0.62, 0.62)), new T.LineBasicMaterial({color: b, transparent: true, opacity: 0.85, toneMapped: false})); holo.add(cage);
-      const orbit = mesh(new T.TorusGeometry(0.56, 0.007, 8, 80), neon(b, {transparent: true, opacity: 0.7})); holo.add(orbit);
-      holo.add(glow(a, 1.7, 0.55));
-      const scan = mesh(new T.TorusGeometry(1.25, 0.012, 8, 120), neon(b, {transparent: true, opacity: 0.0})); scan.rotation.x = Math.PI / 2; g.add(scan);
-      const scanGlow = mesh(new T.CylinderGeometry(1.25, 1.25, 0.5, 64, 1, true), new T.MeshBasicMaterial({color: b, transparent: true, opacity: 0, side: T.DoubleSide, depthWrite: false, blending: T.AdditiveBlending, toneMapped: false})); g.add(scanGlow);
-      const back = glow(a, 9, 0.22); back.position.set(0, 0.2, -2.4); g.add(back);
-      const back2 = glow(b, 6, 0.18); back2.position.set(1.4, 1.4, -2.2); g.add(back2);
-      dust(g, 140, 5.2, b, 0.045);
+      // A scan ring that passes over the robot, and light from behind to cut its outline.
+      const scan = mesh(new T.TorusGeometry(1.2, 0.008, 8, 140), neon(b, {transparent: true, opacity: 0})); scan.rotation.x = Math.PI / 2; g.add(scan);
+      const scanGlow = mesh(new T.CylinderGeometry(1.2, 1.2, 0.4, 72, 1, true), new T.MeshBasicMaterial({color: b, transparent: true, opacity: 0, side: T.DoubleSide, depthWrite: false, blending: T.AdditiveBlending, toneMapped: false})); g.add(scanGlow);
+      const back = glow(a, 8.5, 0.2); back.position.set(-0.6, 0.3, -2.6); g.add(back);
+      const back2 = glow(b, 6, 0.16); back2.position.set(1.3, 1.2, -2.4); g.add(back2);
+      dust(g, 110, 5.2, b, 0.035);
 
-      const v = new T.Vector3(); let hy = 0, hx = 0;
+      const mix = (x, y, k) => x + (y - x) * k; let hy = 0, hx = 0;
       return (t) => {
-        const breath = Math.sin(t * 1.5);
-        bot.position.y = FLOOR + 2.5 + breath * 0.012; hips.rotation.y = Math.sin(t * 0.4) * 0.07; hips.position.x = Math.sin(t * 0.5) * 0.025;
-        spine.rotation.z = Math.sin(t * 0.5) * -0.02; chest.scale.setScalar(1 + breath * 0.006); chest.rotation.y = Math.sin(t * 0.4 + 0.6) * 0.09;
-        // The head follows the visitor's pointer, then glances at the part.
-        const look = Math.sin(t * 0.33) > 0.72 ? 1 : 0, ty = look ? 0.55 : ptr.x * 0.6, tx = look ? 0.05 : ptr.y * 0.3;
-        hy += (ty - hy) * 0.06; hx += (tx - hx) * 0.06; head.rotation.y = hy; head.rotation.x = hx + breath * 0.008;
-        const blink = (t % 4.2) < 0.12 ? 0.12 : 1; strip.scale.y = 1.04 * blink;
-        // The right arm presents the part; the fingers work on it.
-        const work = Math.sin(t * 0.9);
-        R.sh.rotation.set(-0.72 + work * 0.05, 0, 0.3); R.el.rotation.set(-1.18 + Math.sin(t * 1.3) * 0.07, 0, -0.1); R.wr.rotation.set(-0.5, 0.25 + Math.sin(t * 1.1) * 0.12, 0);
-        R.fingers.forEach((f, i) => { f.rotation.x = -0.35 - (Math.sin(t * 3.2 + i * 0.7) * 0.5 + 0.5) * 0.5; });
-        Lf.sh.rotation.set(0.1 + Math.sin(t * 0.8) * 0.04, 0, -0.14); Lf.el.rotation.set(-0.32 + Math.sin(t * 0.8 + 1) * 0.05, 0, 0); Lf.fingers.forEach((f) => { f.rotation.x = -0.5; });
-        LR.hip.rotation.z = 0.035; LL.hip.rotation.z = -0.035; LR.kn.rotation.x = 0.02 + breath * 0.004; LL.kn.rotation.x = 0.02 - breath * 0.004;
-        g.updateMatrixWorld(true); R.palm.getWorldPosition(v); g.worldToLocal(v);
-        holo.position.set(v.x + 0.05, v.y + 0.42 + Math.sin(t * 1.6) * 0.03, v.z + 0.16);
-        part.rotation.set(t * 0.7, t * 0.9, 0); cage.rotation.set(-t * 0.3, t * 0.4, 0); orbit.rotation.set(1.2, t * 1.4, 0);
-        coreRing.rotation.z = t * 1.2; coreGlow.material.opacity = 0.5 + breath * 0.12;
-        // A scan passes over the robot every few seconds.
-        const sc = (t % 6.5) / 2.6, on = sc < 1 ? Math.sin(sc * Math.PI) : 0, sy = FLOOR + 0.1 + clamp01(sc) * 4.5;
-        scan.position.y = sy; scan.material.opacity = on * 0.9; scanGlow.position.y = sy - 0.25; scanGlow.material.opacity = on * 0.08;
+        const breath = Math.sin(t * 1.3);
+        hips.position.set(Math.sin(t * 0.45) * 0.006 + 0.008, 1.0 + breath * 0.0018, 0); hips.rotation.set(0, Math.sin(t * 0.3) * 0.05, 0.022);
+        spine.rotation.z = -0.03 + Math.sin(t * 0.45) * 0.008; chest.rotation.y = Math.sin(t * 0.3 + 0.7) * 0.06; chest.scale.setScalar(1 + breath * 0.004);
+        // Every nine seconds it raises a hand, looks at it and runs the fingers: a self-check.
+        const ph = (t % 9) / 9, k = ease(clamp01(ph < 0.12 ? ph / 0.12 : ph > 0.52 ? 1 - (ph - 0.52) / 0.14 : 1));
+        const ty = mix(ptr.x * 0.5, 0.42, k), tx = mix(ptr.y * 0.22, 0.34, k);
+        hy += (ty - hy) * 0.07; hx += (tx - hx) * 0.07; head.rotation.set(hx, hy, 0);
+        R.sh.rotation.set(mix(0.05, -0.62, k), 0, mix(0.1, 0.16, k)); R.el.rotation.set(mix(-0.2, -1.55, k), mix(0, -0.3, k), 0); R.wr.rotation.set(mix(0, -0.25, k), mix(0, 1.2, k), 0);
+        R.fingers.forEach((f, i) => { const c2 = k * (Math.sin(t * 4.2 - i * 0.8) * 0.5 + 0.5); f.rotation.x = -0.12 - c2 * 0.9; f.userData.f2.rotation.x = -0.15 - c2 * 1.0; });
+        Lf.sh.rotation.set(0.04 + Math.sin(t * 0.7) * 0.02, 0, -0.1); Lf.el.rotation.set(-0.22 + Math.sin(t * 0.7 + 1) * 0.03, 0, 0); Lf.fingers.forEach((f) => { f.rotation.x = -0.25; f.userData.f2.rotation.x = -0.35; });
+        LR.hip.rotation.set(-0.03, 0, 0.03); LL.hip.rotation.set(0.05, 0, -0.045); LR.kn.rotation.x = 0.06; LL.kn.rotation.x = 0.02; LR.an.rotation.x = -0.03; LL.an.rotation.x = -0.07;
+        chestLine.material.opacity = 1; brow.visible = true;
+        const sc = (t % 7) / 2.4, on = sc < 1 ? Math.sin(sc * Math.PI) : 0, sy = FLOOR + 0.1 + clamp01(sc) * 4.6;
+        scan.position.y = sy; scan.material.opacity = on * 0.8; scanGlow.position.y = sy - 0.2; scanGlow.material.opacity = on * 0.06;
       };
     },
   };
 
   // Where each scene sits: [x, y, scale] on wide and narrow canvases, camera height and target.
   const FRAME = {
-    robot: {wide: [2.75, 0.25, 0.92], narrow: [0, 0.2, 0.8], cam: [0, 0.6, 9.5], at: [0, 0.2, 0]},
+    robot: {wide: [2.8, 0.2, 0.92], narrow: [0, 0.15, 0.8], cam: [0, 0.5, 9.5], at: [0, 0.15, 0]},
     crystal: {wide: [2.9, 0.15, 0.78], narrow: [0, 0.05, 0.6], cam: [0, 0.4, 9], at: [0, 0, 0]},
     bricks: {wide: [2.9, 0.1, 0.9], narrow: [0, 0.05, 0.74], cam: [0, 0.4, 9], at: [0, 0, 0]},
     flow: {wide: [2.8, 0.2, 0.84], narrow: [0, 0.1, 0.66], cam: [0, 0.4, 9], at: [0, 0, 0]},

@@ -114,12 +114,54 @@
     });
   }
 
-  /* 3. Tracks: the campus, the list and the syllabus stay in step */
-  var scene = $('.fx-scene'), input = $('.fx-search input'), count = $('.fx-count');
-  var current = ($('.fx-course.is-active') || {dataset: {}}).dataset.course, stage = 'all';
+  /* 3. Tracks: the campus and the syllabus stay in step.
+        The syllabus opens as a timeline: every module is a stop on a rail, and one
+        module is on screen at a time. The complete list is one switch away. */
+  var scene = $('.fx-scene'), input = $('.fx-search input'), count = $('.fx-count'), syl = $('.fx-syl');
+  var current = ($('.fx-course.is-active') || {dataset: {}}).dataset.course, stage = 'all', xOn = !!syl;
+  var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+  var two = function (n) { return (n < 10 ? '0' : '') + n; };
+  var showX = function (panel, i, quiet) {
+    var x = panel._x; if (!x || !x.mods[i]) return;
+    var m = x.mods[i], st = m.stage, gate = $('.fx-gate', st), n = x.mods.length;
+    x.i = i; x.seen[i] = 1;
+    $$('.fx-xnode', x.bar).forEach(function (nd, k) { nd.classList.toggle('is-current', k === i); nd.classList.toggle('is-seen', !!x.seen[k]); nd.setAttribute('aria-selected', String(k === i)); nd.tabIndex = k === i ? 0 : -1; });
+    x.view.innerHTML = '<div class="fx-xhead"><span class="fx-xstep">Stage ' + esc(st.dataset.stage) + '</span><strong>' + esc($('h3', st).textContent) + '</strong>' + (gate ? '<p class="fx-gate">' + gate.innerHTML + '</p>' : '') + '</div>' +
+      '<div class="fx-xcard" data-kind="' + esc(m.el.dataset.kind || '') + '"><span class="fx-xbig" aria-hidden="true">' + two(i + 1) + '</span>' + m.el.innerHTML + '</div>' +
+      '<div class="fx-xfoot"><button type="button" class="fx-xstepb" data-x-go="-1"' + (i === 0 ? ' disabled' : '') + '>← Previous</button><span class="fx-xprog" aria-hidden="true"><i style="width:' + ((i + 1) / n * 100).toFixed(1) + '%"></i></span><span class="fx-xnum">' + two(i + 1) + ' / ' + two(n) + '</span><button type="button" class="fx-xstepb fx-xnext" data-x-go="1"' + (i === n - 1 ? ' disabled' : '') + '>Next module →</button></div>';
+    if (!quiet && !calm) { x.view.classList.remove('is-in'); void x.view.offsetWidth; x.view.classList.add('is-in'); }
+    var cur = $('.fx-xnode.is-current', x.bar); if (cur && x.bar.scrollWidth > x.bar.clientWidth) x.bar.scrollTo({left: cur.offsetLeft - x.bar.clientWidth / 2, behavior: calm ? 'auto' : 'smooth'});
+  };
+  var buildX = function (panel) {
+    if (panel._x) return;
+    var stagesEl = $('.fx-stages', panel), mods = [], bar = document.createElement('div'), view = document.createElement('div');
+    bar.className = 'fx-xbar'; bar.setAttribute('role', 'tablist'); bar.setAttribute('aria-label', 'Modules, in order, by stage');
+    $$('.fx-stage', stagesEl).forEach(function (st) {
+      var seg = document.createElement('div'); seg.className = 'fx-xseg';
+      seg.innerHTML = '<span class="fx-xstage"><b>' + esc(st.dataset.stage) + '</b>' + esc($('h3', st).textContent) + '</span><div class="fx-xnodes"></div>';
+      $$('.fx-mod', st).forEach(function (m) {
+        var nd = document.createElement('button'), lab = $('.fx-mod-n', m), ttl = $('h4', m);
+        nd.type = 'button'; nd.className = 'fx-xnode'; nd.setAttribute('role', 'tab'); nd.dataset.xi = String(mods.length); nd.textContent = lab ? lab.textContent : String(mods.length + 1); nd.title = ttl ? ttl.textContent : '';
+        seg.lastChild.appendChild(nd); mods.push({el: m, stage: st, text: m.textContent.toLowerCase()});
+      });
+      bar.appendChild(seg);
+    });
+    view.className = 'fx-xview'; view.setAttribute('aria-live', 'polite');
+    stagesEl.parentNode.insertBefore(bar, stagesEl); stagesEl.parentNode.insertBefore(view, stagesEl);
+    panel._x = {mods: mods, bar: bar, view: view, i: 0, seen: {}};
+    showX(panel, 0, true);
+  };
   var filter = function () {
     var panel = $('.fx-course.is-active'); if (!panel) return;
     var q = (input && input.value || '').trim().toLowerCase(), shown = 0, total = 0;
+    if (xOn) {
+      buildX(panel);
+      var x = panel._x, first = -1; total = x.mods.length;
+      $$('.fx-xnode', x.bar).forEach(function (nd, k) { var hit = !q || x.mods[k].text.indexOf(q) !== -1; nd.classList.toggle('is-dim', !hit); if (hit) { shown += 1; if (first < 0) first = k; } });
+      if (q && first >= 0 && x.mods[x.i].text.indexOf(q) === -1) showX(panel, first);
+      if (count) count.textContent = q ? shown + ' of ' + total + ' modules match' : total + ' modules in this track · ' + Object.keys(x.seen).length + ' opened';
+      return;
+    }
     $$('.fx-stage', panel).forEach(function (st) {
       var match = stage === 'all' || st.dataset.stage === stage, any = false;
       $$('.fx-mod', st).forEach(function (m) {
@@ -130,25 +172,50 @@
     });
     if (count) count.textContent = q || stage !== 'all' ? shown + ' of ' + total + ' modules shown' : total + ' modules in this track';
   };
+  if (syl) {
+    syl.classList.add('is-x');
+    var tools = $('.fx-tools', syl);
+    if (tools) { var sw = document.createElement('button'); sw.type = 'button'; sw.className = 'fx-xtoggle'; sw.setAttribute('data-x-toggle', '1'); sw.textContent = 'Show the full list'; tools.insertBefore(sw, tools.firstChild); }
+  }
   var pick = function (slug, scroll) {
     if (!slug || !$('.fx-course[data-course="' + slug + '"]')) return;
     current = slug;
-    $$('.fx-course,.fx-tab,.fx-b,.fx-map-item,.fx-map-card').forEach(function (el) { el.classList.toggle('is-active', el.dataset.course === slug); });
+    $$('.fx-course,.fx-tab,.fx-b,.fx-map-card').forEach(function (el) { el.classList.toggle('is-active', el.dataset.course === slug); });
     $$('.fx-tab').forEach(function (t) { t.setAttribute('aria-selected', String(t.dataset.course === slug)); });
     filter();
-    if (scroll) { var syl = $('#syllabus'); if (syl) syl.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'start'}); }
+    if (scroll) { var top = $('#syllabus'); if (top) top.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'start'}); }
   };
+  // In-page links scroll in place. With a <base> element a bare #hash would
+  // otherwise resolve against the site root and load another page.
+  root.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="#"]');
+    if (!a || ev.defaultPrevented || a.hasAttribute('data-open-course')) return;
+    var id = a.getAttribute('href').slice(1), target = id && document.getElementById(id);
+    if (!target) return;
+    ev.preventDefault(); target.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'start'});
+    if (window.history && window.history.replaceState) window.history.replaceState(null, '', window.location.pathname + window.location.search + '#' + id);
+  });
   root.addEventListener('click', function (ev) {
     var open = ev.target.closest('[data-open-course]');
     if (open) { ev.preventDefault(); pick(open.dataset.openCourse, true); return; }
-    var el = ev.target.closest('.fx-b,.fx-map-item,.fx-tab');
+    var el = ev.target.closest('.fx-b,.fx-tab');
     if (el && !(scene && scene.dataset.moved === '1')) pick(el.dataset.course, false);
     var st = ev.target.closest('.fx-stagetabs button');
     if (st) { stage = st.dataset.stage; $$('.fx-stagetabs button').forEach(function (b) { b.classList.toggle('is-active', b === st); }); filter(); }
+    var panel = $('.fx-course.is-active'), nd = ev.target.closest('.fx-xnode'), go = ev.target.closest('[data-x-go]');
+    if (nd && panel) { showX(panel, Number(nd.dataset.xi)); filter(); }
+    if (go && panel && panel._x) { showX(panel, panel._x.i + Number(go.dataset.xGo)); filter(); }
+    var tg = ev.target.closest('[data-x-toggle]');
+    if (tg && syl) { xOn = !xOn; syl.classList.toggle('is-x', xOn); tg.textContent = xOn ? 'Show the full list' : 'Back to the timeline'; filter(); }
   });
   root.addEventListener('keydown', function (ev) {
     var b = ev.target.closest && ev.target.closest('.fx-b');
     if (b && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); pick(b.dataset.course, false); }
+    var nd = ev.target.closest && ev.target.closest('.fx-xnode'), panel = $('.fx-course.is-active');
+    if (nd && panel && panel._x && (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft')) {
+      ev.preventDefault(); showX(panel, Math.max(0, Math.min(panel._x.mods.length - 1, panel._x.i + (ev.key === 'ArrowRight' ? 1 : -1)))); filter();
+      var cur = $('.fx-xnode.is-current', panel._x.bar); if (cur) cur.focus();
+    }
   });
   if (input) input.addEventListener('input', filter);
   var fromHash = function () { var m = /^#track-([a-z-]+)$/.exec(window.location.hash); if (m) pick(m[1], true); };
@@ -192,46 +259,55 @@
     statsSeen.observe(stats);
   }
 
-  /* 6. The founder section builds itself: agents draw the guides, type the name, scan the portrait in */
-  var cw = $('.cw');
-  if (cw && !calm) {
-    var stageEl = $('.cw-stage', cw), guides = $('.cw-guides', cw), nameEl = $('.cw-name', cw), status = $('.cw-status', cw), replay = $('.cw-replay', cw);
-    var full = nameEl.textContent, timers = [], agents = [];
+  /* 6. The founder section assembles itself and comes apart again on a seven-second loop.
+        Agents draw the guides, type the name, scan the portrait in and count the numbers;
+        then they take it apart in reverse. It runs only while in view, and can be paused. */
+  if (!calm) $$('.cw').forEach(function (cw) {
+    var stageEl = $('.cw-stage', cw), guides = $('.cw-guides', cw), nameEl = $('.cw-name', cw), status = $('.cw-status', cw), toggle = $('.cw-toggle', cw);
+    var full = nameEl.textContent, timers = [], agents = [], inView = false, paused = false, running = false;
+    var esc = function (t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
     nameEl.setAttribute('aria-label', full);
     [16, 47, 83].forEach(function (p) { var i = document.createElement('i'); i.className = 'h'; i.style.top = p + '%'; guides.appendChild(i); });
     [5, 50.5, 79].forEach(function (p) { var i = document.createElement('i'); i.className = 'v'; i.style.left = p + '%'; guides.appendChild(i); });
+    for (var k = 0; k < 24; k++) { var a = document.createElement('div'); a.className = 'cw-agent'; a.innerHTML = '<span>agent ' + (k < 9 ? '0' : '') + (k + 1) + '</span>'; stageEl.appendChild(a); agents.push(a); }
     var later = function (fn, ms) { timers.push(window.setTimeout(fn, ms)); };
-    var build = function () {
-      timers.forEach(window.clearTimeout); timers = []; agents.forEach(function (a) { a.remove(); }); agents = [];
-      cw.classList.remove('s-g', 's-c', 's-p', 's-n', 'is-scan'); cw.classList.add('is-pre');
-      nameEl.textContent = ''; status.textContent = '24 agents · building';
+    var show = function (on) { agents.forEach(function (a) { a.style.opacity = on ? '1' : '0'; }); };
+    var gather = function (box) { agents.forEach(function (a, k) { a.style.transform = 'translate(' + (box.width * 0.42 + ((k * 37) % 90) - 45) + 'px,' + (box.height * 0.45 + ((k * 53) % 60) - 30) + 'px)'; }); };
+    var spread = function (box) {
+      var targets = $$('.cw-hello,.cw-name,.cw-role,.cw-bio,.cw-vision,.cw-photo,.cw-inspector dl div,.cw-loc,.cw-guides i', cw);
+      agents.forEach(function (a, k) { var r = targets[k % targets.length].getBoundingClientRect(), u = ((k * 61) % 100) / 100, v = ((k * 29) % 100) / 100; a.style.transform = 'translate(' + Math.max(4, Math.min(box.width - 70, r.left - box.left + r.width * u)) + 'px,' + Math.max(4, Math.min(box.height - 30, r.top - box.top + r.height * v)) + 'px)'; });
+    };
+    var typeName = function (n, step, gap, done) { nameEl.innerHTML = esc(full.slice(0, n)) + '<span class="cw-caret"></span>'; var next = n + step; if (next >= 0 && next <= full.length) later(function () { typeName(next, step, gap, done); }, gap); else if (done) done(); };
+    var built = function () { timers.forEach(window.clearTimeout); timers = []; running = false; show(false); cw.classList.remove('is-scan', 'is-unscan'); cw.classList.add('is-pre', 's-g', 's-p', 's-c', 's-n'); nameEl.textContent = full; $$('[data-count]', cw).forEach(function (d) { d.textContent = d.dataset.count; }); };
+    var cycle = function () {
+      timers.forEach(window.clearTimeout); timers = []; running = true;
+      var box = stageEl.getBoundingClientRect();
+      cw.classList.remove('s-g', 's-c', 's-p', 's-n', 'is-scan', 'is-unscan'); cw.classList.add('is-pre');
+      nameEl.textContent = ''; status.textContent = '24 agents · assembling';
       $$('[data-count]', cw).forEach(function (d) { d.textContent = '0'; });
-      var box = stageEl.getBoundingClientRect(), targets = $$('.cw-hello,.cw-name,.cw-role,.cw-bio,.cw-vision,.cw-photo,.cw-inspector dl div,.cw-loc,.cw-guides i', cw);
-      for (var k = 0; k < 24; k++) {
-        var a = document.createElement('div'); a.className = 'cw-agent'; a.innerHTML = '<span>agent ' + (k < 9 ? '0' : '') + (k + 1) + '</span>';
-        a.style.transform = 'translate(' + (box.width * 0.42 + ((k * 37) % 90) - 45) + 'px,' + (box.height * 0.45 + ((k * 53) % 60) - 30) + 'px)';
-        stageEl.appendChild(a); agents.push(a);
-      }
-      later(function () { agents.forEach(function (a) { a.style.opacity = '1'; }); }, 40);
-      later(function () {
-        cw.classList.add('s-g');
-        agents.forEach(function (a, k) { var r = targets[k % targets.length].getBoundingClientRect(), u = ((k * 61) % 100) / 100, v = ((k * 29) % 100) / 100; a.style.transform = 'translate(' + Math.max(4, Math.min(box.width - 70, r.left - box.left + r.width * u)) + 'px,' + Math.max(4, Math.min(box.height - 30, r.top - box.top + r.height * v)) + 'px)'; });
-      }, 380);
-      later(function () {
-        var n = 0, type = function () { n += 1; nameEl.innerHTML = full.slice(0, n).replace(/&/g, '&amp;').replace(/</g, '&lt;') + '<span class="cw-caret"></span>'; if (n < full.length) later(type, 70); else later(function () { nameEl.textContent = full; }, 500); };
-        type();
-      }, 800);
-      later(function () { cw.classList.add('s-p', 'is-scan'); }, 1100);
-      later(function () { cw.classList.add('s-c'); }, 1450);
-      later(function () { cw.classList.add('s-n'); $$('[data-count]', cw).forEach(function (d) { countUp(d, 900); }); }, 1800);
-      later(function () { agents.forEach(function (a) { a.style.opacity = '0'; }); status.textContent = 'Built in 3.0 s by 24 agents'; }, 3000);
-      later(function () { agents.forEach(function (a) { a.remove(); }); agents = []; cw.classList.remove('is-pre', 's-g', 's-c', 's-p', 's-n', 'is-scan'); nameEl.textContent = full; }, 3500);
+      gather(box); later(function () { show(true); }, 40);
+      later(function () { cw.classList.add('s-g'); spread(box); }, 350);
+      later(function () { typeName(1, 1, 64, function () { later(function () { if (running) nameEl.textContent = full; }, 300); }); }, 750);
+      later(function () { cw.classList.add('s-p', 'is-scan'); }, 1050);
+      later(function () { cw.classList.add('s-c'); }, 1400);
+      later(function () { cw.classList.add('s-n'); $$('[data-count]', cw).forEach(function (d) { countUp(d, 900); }); }, 1750);
+      later(function () { show(false); cw.classList.remove('is-scan'); status.textContent = 'Assembled by 24 agents'; }, 2900);
+      // Hold, then take it apart in reverse.
+      later(function () { spread(stageEl.getBoundingClientRect()); show(true); status.textContent = '24 agents · taking it apart'; }, 5250);
+      later(function () { cw.classList.remove('s-n'); }, 5450);
+      later(function () { cw.classList.remove('s-c'); typeName(full.length - 1, -1, 34); }, 5650);
+      later(function () { cw.classList.remove('s-p'); cw.classList.add('is-unscan'); gather(stageEl.getBoundingClientRect()); }, 5900);
+      later(function () { cw.classList.remove('s-g'); }, 6200);
+      later(function () { show(false); cw.classList.remove('is-unscan'); nameEl.textContent = ''; }, 6650);
+      later(function () { if (inView && !paused) cycle(); else built(); }, 7000);
     };
     cw.classList.add('is-pre'); nameEl.textContent = '';
-    var cwSeen = new IntersectionObserver(function (es) { if (!es[0].isIntersecting) return; cwSeen.disconnect(); build(); }, {threshold: 0.3});
-    cwSeen.observe(cw);
-    if (replay) replay.addEventListener('click', build);
-  }
+    new IntersectionObserver(function (es) { inView = es[0].isIntersecting; if (inView && !running && !paused) cycle(); }, {threshold: 0.25}).observe(cw);
+    if (toggle) toggle.addEventListener('click', function () {
+      paused = !paused; toggle.setAttribute('aria-pressed', String(paused)); toggle.textContent = paused ? 'Play' : 'Pause';
+      if (paused) { built(); status.textContent = 'Paused'; } else if (inView) cycle();
+    });
+  });
 
   /* 7. Sections ease in as they are reached */
   if (!calm && 'IntersectionObserver' in window) {

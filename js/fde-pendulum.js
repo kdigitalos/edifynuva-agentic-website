@@ -35,8 +35,10 @@ function pendulum(THREE) {
   try { roles = JSON.parse(el.dataset.roles || '[]'); } catch (err) { roles = []; }
   if (!roles.length) { el.classList.add('pd-still'); return; }
   const lineL = $('.pd-l'), lineR = $('.pd-r'), wordL = $('[data-l]'), wordR = $('[data-r]');
-  const svg = $('.pd-cord'), cord = svg.querySelector('line'), knot = svg.querySelector('circle');
-  const shadow = $('.pd-shadow'), wipe = $('.pd-wipe'), grab = $('.pd-grab'), hit = $('.pd-hit'), canvas = $('canvas.pd-gl');
+  const svg = $('.pd-cord'), cords = [...svg.querySelectorAll('line')], knot = svg.querySelector('circle');
+  const shadow = $('.pd-shadow'), grab = $('.pd-grab'), hit = $('.pd-hit'), canvas = $('canvas.pd-gl');
+  // Each pair brings its own colours. A side is repainted only while the cord has it fully hidden.
+  const paint = (layer, c) => { if (!c) return; layer.style.setProperty('--bg', c[0]); layer.style.setProperty('--fg', c[1]); layer.style.setProperty('--word', c[2] || `linear-gradient(${c[1]},${c[1]})`); };
   const intro = wordR.textContent;
   const SPEED = 0.82, TILE = '#1B1230';
 
@@ -104,7 +106,7 @@ function pendulum(THREE) {
       const ts = tileSizeFor(), py = pivotY(), Lt = widest.b + ts * 1.05 - py;
       const need = Math.atan((Math.max(W / 2 - widest.l, widest.r - W / 2) + (phone ? 12 : 26)) / (widest.t - py));
       const can = Math.asin(Math.min(0.98, (W / 2 - ts * (phone ? 0.5 : 0.75)) / Lt));
-      const foot = $('.pd-foot'), floor = foot ? foot.getBoundingClientRect().top - el.getBoundingClientRect().top - 10 : H - 10; // the tile hangs clear of the foot
+      const foot = [$('.pd-r .pd-sum'), $('.pd-cta')].find((n) => n && n.offsetHeight > 0), floor = foot ? foot.getBoundingClientRect().top - el.getBoundingClientRect().top - 10 : H - 10; // the tile hangs clear of the summary and buttons
       const low = widest.b + ts * 1.75;
       if (need <= can && low <= floor) break;
       const kw = need > can ? Math.tan(can) / Math.tan(need) : 1;
@@ -186,18 +188,17 @@ function pendulum(THREE) {
     tile.rotation.set(0.1 + omega * 0.03, -theta * 0.45 + omega * 0.08, theta); tile.updateMatrixWorld();
     // Then the cord, tied to where the loop really is on screen.
     const k = loopTop.clone().applyMatrix4(tile.matrixWorld), kx = k.x, ky = -k.y;
-    cord.setAttribute('x1', pivot.x); cord.setAttribute('y1', pivot.y); cord.setAttribute('x2', kx); cord.setAttribute('y2', ky);
+    cords.forEach((c) => { c.setAttribute('x1', pivot.x); c.setAttribute('y1', pivot.y); c.setAttribute('x2', kx); c.setAttribute('y2', ky); });
     knot.setAttribute('cx', kx); knot.setAttribute('cy', ky);
     // The wipe follows the cord exactly: the familiar role on its left, the forward deployed role on its right.
     const len = Math.hypot(kx - pivot.x, ky - pivot.y) || 1, dx = (kx - pivot.x) / len, dy = (ky - pivot.y) / len;
-    const right = half(dx, dy, true);
-    lineL.style.clipPath = half(dx, dy, false); lineR.style.clipPath = right; wipe.style.clipPath = right;
+    lineL.style.clipPath = half(dx, dy, false); lineR.style.clipPath = half(dx, dy, true);
     // Each side changes its word only while it is fully hidden: at the far right the
     // forward deployed role is hidden, at the far left the familiar one is.
     const side = Math.sign(omega);
     if (!dragging) {
-      if (side < 0 && lastSide > 0 && theta > amp * 0.55) { shown = roles[i]; wordR.textContent = shown.to; }
-      if (side > 0 && lastSide < 0 && theta < -amp * 0.55 && shown) { i = (i + 1) % roles.length; wordL.textContent = roles[i].from; }
+      if (side < 0 && lastSide > 0 && theta > amp * 0.55) { shown = roles[i]; wordR.textContent = shown.to; paint(lineR, shown.r); }
+      if (side > 0 && lastSide < 0 && theta < -amp * 0.55 && shown) { i = (i + 1) % roles.length; wordL.textContent = roles[i].from; paint(lineL, roles[i].l); }
     }
     if (side) lastSide = side;
     setLink(theta < 0);
@@ -209,6 +210,7 @@ function pendulum(THREE) {
     raf = requestAnimationFrame(frame);
   }
 
+  paint(lineL, roles[0].l);
   layout(); el.classList.add('pd-on');
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { widest = null; layout(); });
   raf = requestAnimationFrame(frame);
