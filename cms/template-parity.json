@@ -3,7 +3,7 @@
   "routes": {
     "/": {
       "sourceFile": "index.html",
-      "structureHash": "b2ec0c4285dc68c3dcb1fae7fbd056e7de6a3e843d81dffe593053f87b4a934f"
+      "structureHash": "6a69d844dfc44d630daf918102928b99649b73700879ff90be0cfd862337eed7"
     },
     "/programs/ai-agentic-engineer-course": {
       "sourceFile": "programs/ai-agentic-engineer-course.html",

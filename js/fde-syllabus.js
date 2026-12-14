@@ -3,17 +3,21 @@
 // turning campus, the track switcher, stage filter and search.
 (function () {
   'use strict';
-  var root = document.querySelector('main.fx');
-  if (!root) return;
-  root.classList.add('fx-js');
+  if (!document.querySelector('.fx')) return;
+  // On pages rendered by the design runtime, wait until it has finished with the DOM.
+  if (document.querySelector('x-dc') && document.readyState !== 'complete') { window.addEventListener('load', function () { window.setTimeout(init, 350); }); } else init();
+  function init() {
+  var root = document;
+  document.documentElement.classList.add('fx-js');
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var $ = function (s, el) { return (el || root).querySelector(s); };
-  var $$ = function (s, el) { return Array.prototype.slice.call((el || root).querySelectorAll(s)); };
+  var $ = function (s, el) { return (el || document).querySelector(s); };
+  var $$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
 
   /* 1. The brief: three decisions */
   var brief = $('.fx-brief');
   if (brief) {
     var say = $('.fx-say', brief), done = $('.fx-done', brief), steps = $$('.fx-steps li', brief), score = 0;
+    done.hidden = true;
     var show = function (n) {
       $$('.fx-q', brief).forEach(function (q) { q.hidden = Number(q.dataset.q) !== n; });
       steps.forEach(function (li, i) { li.classList.toggle('is-now', i + 1 === n); li.classList.toggle('is-done', i + 1 < n); });
@@ -91,6 +95,19 @@
     }
   }
 
+  /* 2b. Homepage showcase: one stage, five themed scenes */
+  var showSec = $('.fx-show');
+  if (showSec) {
+    showSec.addEventListener('click', function (ev) {
+      var tab = ev.target.closest('.fx-show-tab'); if (!tab) return;
+      var slug = tab.dataset.show, cv = $('.fx-3d', showSec);
+      showSec.setAttribute('data-course', slug);
+      if (cv) cv.setAttribute('data-scene', tab.dataset.scene);
+      $$('.fx-show-tab', showSec).forEach(function (t) { t.classList.toggle('is-active', t === tab); });
+      $$('.fx-show-card', showSec).forEach(function (c) { c.classList.toggle('is-active', c.dataset.course === slug); });
+    });
+  }
+
   /* 3. Tracks: the campus, the list and the syllabus stay in step */
   var scene = $('.fx-scene'), input = $('.fx-search input'), count = $('.fx-count');
   var current = ($('.fx-course.is-active') || {dataset: {}}).dataset.course, stage = 'all';
@@ -110,7 +127,7 @@
   var pick = function (slug, scroll) {
     if (!slug || !$('.fx-course[data-course="' + slug + '"]')) return;
     current = slug;
-    $$('[data-course]').forEach(function (el) { el.classList.toggle('is-active', el.dataset.course === slug); });
+    $$('.fx-course,.fx-tab,.fx-b,.fx-map-item,.fx-map-card').forEach(function (el) { el.classList.toggle('is-active', el.dataset.course === slug); });
     $$('.fx-tab').forEach(function (t) { t.setAttribute('aria-selected', String(t.dataset.course === slug)); });
     filter();
     if (scroll) { var syl = $('#syllabus'); if (syl) syl.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'start'}); }
@@ -154,5 +171,6 @@
       };
       window.requestAnimationFrame(sway);
     }
+  }
   }
 })();

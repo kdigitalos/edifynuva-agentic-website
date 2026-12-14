@@ -206,12 +206,13 @@
     }).join('');
   }
   var fdePrograms=[
-    ['Forward Deployed AI Engineer','Cross-platform discovery, building and delivery','programs/forward-deployed-ai-engineer-course.html'],
-    ['ServiceNow FDE','Customer workflows and enterprise AI delivery','programs/servicenow-forward-deployed-ai-engineer-course.html'],
-    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','programs/salesforce-forward-deployed-ai-engineer-course.html']
+    ['Physical AI FDE','Robots from a demo to the factory floor','fde-physical-ai.html'],
+    ['Forward Deployed AI Engineer','Production AI agents on any stack','fde-ai-engineer.html'],
+    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','fde-salesforce.html'],
+    ['ServiceNow FDE','Workflows and AI agents in production','fde-servicenow.html'],
+    ['Workday FDE','HCM, Extend and governed agents','fde-workday.html']
   ];
   var fdePreviews=[
-    ['Workday FDE','HCM, Finance, integrations and governed agents','previews/workday-fde'],
     ['SAP FDE','Business processes, clean-core apps and Joule','previews/sap-fde'],
     ['Snowflake FDE','Governed data, Cortex agents and applications','previews/snowflake-fde'],
     ['Databricks FDE','Lakehouse, data engineering and agent delivery','previews/databricks-fde']
@@ -369,6 +370,8 @@
     if(current==='for-organizations')return [home,['For Organizations',currentCanonical()]];
     if(current==='fde-hub')return [home,['FDE Hub',currentCanonical()]];
     if(current==='fde-syllabus')return [home,['FDE syllabus',currentCanonical()]];
+    var fdeTracks={'fde-physical-ai':'Physical AI FDE','fde-ai-engineer':'Forward Deployed AI Engineer','fde-salesforce':'Salesforce FDE','fde-servicenow':'ServiceNow FDE','fde-workday':'Workday FDE'};
+    if(fdeTracks[current])return [home,['FDE tracks',url('fde-syllabus.html')],[fdeTracks[current],currentCanonical()]];
     if(current==='fde-knowledge-hub')return [home,['Resources',url('blog.html')],['FDE Knowledge Hub',currentCanonical()]];
     var detailMatch=current.match(/^resources\/(blog|ebooks|demos|events|job-roles|interview-guides)\//);
     if(detailMatch){
