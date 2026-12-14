@@ -21,6 +21,15 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 
 - [AI engineering and career journal](https://www.edifynuva.com/blog)
 - [FDE Hub — Forward Deployed Engineering](https://www.edifynuva.com/fde-hub): Role, delivery loop, skills matrix, market context, programs, a 90-day roadmap and interview preparation.
+- [FDE syllabus — nine forward deployed engineer tracks](https://www.edifynuva.com/fde-syllabus): A three-decision client brief, the Kaveri Group client map, and the stage-by-stage syllabus for nine FDE tracks with the lab and evidence for every module.
+- [Physical AI FDE track](https://www.edifynuva.com/fde-physical-ai): Robots from a demo to the factory floor: ROS 2, simulation, robot learning, commissioning and fleet operations. Programme design preview.
+- [Forward Deployed AI Engineer track](https://www.edifynuva.com/fde-ai-engineer): Production AI agents on any stack across fourteen modules and three client engagements.
+- [Salesforce FDE track](https://www.edifynuva.com/fde-salesforce): Agentforce, Agent Script, Data 360, testing and release, with the lab and evidence for every module.
+- [ServiceNow FDE track](https://www.edifynuva.com/fde-servicenow): Workflow Studio, AI Agent Studio, Action Fabric and governance, with the lab and evidence for every module.
+- [Workday FDE track](https://www.edifynuva.com/fde-workday): HCM configuration, Extend, Sana and governed agents. Programme design preview.
+- [SAP FDE track](https://www.edifynuva.com/fde-sap): BTP, clean-core extensions, CAP, Integration Suite and Joule agents. Programme design preview.
+- [Snowflake FDE track](https://www.edifynuva.com/fde-snowflake): Pipelines, semantic views, Cortex analytics and agents. Programme design preview.
+- [Databricks FDE track](https://www.edifynuva.com/fde-databricks): Lakehouse pipelines, Unity Catalog, Genie and Agent Bricks. Programme design preview.
 - [Technical interview guides](https://www.edifynuva.com/interview-guides)
 - [AI and technology career guides](https://www.edifynuva.com/job-roles)
 - [Free demo classes](https://www.edifynuva.com/demos)

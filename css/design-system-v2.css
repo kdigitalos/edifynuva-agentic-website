@@ -110,3 +110,25 @@ body .r-site-header .r-brand small{display:block}
 }
 body.is-index .hero .htext h1 .grad-text{font-size:inherit!important;line-height:inherit!important}
 @media(max-width:600px){body .r-site-header .r-links{top:76px;height:calc(100dvh - 76px)}}
+
+/* V3 refinement (December 2026): one hero language across the site, a tighter rhythm and crisper cards. */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+::selection{background:#6B1FB8;color:#fff}
+body :is(.r-hero,.page-hero){position:relative;isolation:isolate;padding:clamp(52px,6.4vw,88px) 0 clamp(48px,5.6vw,76px);background:radial-gradient(60% 90% at 12% 0,rgba(31,63,207,.52),transparent 62%),radial-gradient(55% 80% at 94% 100%,rgba(199,25,122,.32),transparent 62%),radial-gradient(42% 60% at 68% 18%,rgba(107,31,184,.5),transparent 70%),#0E0A14;color:#fff}
+body :is(.r-hero,.page-hero)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/100% 52px,linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/52px 100%;-webkit-mask-image:radial-gradient(80% 90% at 50% 30%,#000,transparent);mask-image:radial-gradient(80% 90% at 50% 30%,#000,transparent)}
+body .page-hero::before{display:none}
+body :is(.r-hero,.page-hero) h1{color:#fff;letter-spacing:-.045em;text-wrap:balance}
+body :is(.r-hero,.page-hero) h1 :is(.r-grad,.grad-text,i,em){background:var(--en-gradient-dark);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+body .r-hero .r-hero-copy,body .page-hero :is(.lede,.hero-lede,p){color:#cbc3d8}
+body :is(.r-hero,.page-hero) :is(.r-kicker,.kicker,.eyebrow){color:#d7b3ff}
+body .r-hero .r-crumb,body .r-hero .r-crumb a{color:#b9b0c6}
+body .r-hero .r-actions .r-btn:not(.r-btn-primary),body .page-hero .btn:not(.btn-primary):not(.btn-grad){background:transparent;color:#fff;border-color:rgba(255,255,255,.42)}
+body .r-hero .r-actions .r-btn:not(.r-btn-primary):hover,body .page-hero .btn:not(.btn-primary):not(.btn-grad):hover{background:#fff;color:#0E0A14;border-color:#fff}
+body .r-hero .r-feature{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 30px 60px -36px rgba(0,0,0,.7)}
+body .r-btn,body .btn{border-radius:999px;transition:transform .22s cubic-bezier(.2,.8,.2,1),background .2s,color .2s,border-color .2s,filter .2s}
+body .r-btn:hover,body .btn:hover{transform:translateY(-2px)}
+body .r-section{padding:clamp(52px,6vw,76px) 0}
+body .r-section h2,body .section-head h2{text-wrap:balance}
+body :is(.r-card,.out-card,.prog-card){transition:transform .28s cubic-bezier(.2,.8,.2,1),border-color .2s,box-shadow .28s}
+body :is(.r-card,.out-card,.prog-card):hover{transform:translateY(-3px);border-color:#0E0A14;box-shadow:0 22px 44px -28px rgba(14,10,20,.5)}
