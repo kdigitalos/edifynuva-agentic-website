@@ -50,5 +50,5 @@ test('mobile menu exposes FDE choices and closes on navigation or Escape',()=>{
 });
 test('nested resource pages resolve every FDE destination at the site root',()=>{
  const dom=header({url:'https://edifynuva-admissions-website-dev.vercel.app/resources/blog/example',base:'../../'});
- for(const a of dom.window.document.querySelectorAll('.r-fde-menu a'))assert.ok(/^\/(programs|previews|fde-hub)/.test(new URL(a.href).pathname));dom.window.close();
+ for(const a of dom.window.document.querySelectorAll('.r-fde-menu a'))assert.ok(/^\/(programs|previews|fde-hub|fde-syllabus)/.test(new URL(a.href).pathname));dom.window.close();
 });

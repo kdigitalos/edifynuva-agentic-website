@@ -1,0 +1,1571 @@
+{
+ "asOf": "2026-12-14",
+ "core": [
+  {
+   "id": "C1",
+   "title": "The engagement",
+   "topics": [
+    "The role charter and single-FDE model.",
+    "Kickoff: sponsor, access, review checkpoints, handoff owner.",
+    "Interviewing subject-matter experts.",
+    "Mapping users, systems, data and constraints."
+   ],
+   "lab": "Three discovery interviews with tutor-played staff at Kaveri Group",
+   "evidence": "Workflow and org map. Subject-matter experts confirm it."
+  },
+  {
+   "id": "C2",
+   "title": "Scoping and value",
+   "topics": [
+    "In-scope actions and exclusions.",
+    "Baseline and target.",
+    "Like-for-like comparison and the seven-day repeat-contact measure.",
+    "A first consumption estimate.",
+    "When AI is the wrong answer."
+   ],
+   "lab": "Write and negotiate a use-case brief; the tutor pushes back on scope",
+   "evidence": "Use-case brief. Process owner approves it."
+  },
+  {
+   "id": "C3",
+   "title": "Production engineering",
+   "topics": [
+    "Git and reviewed pull requests.",
+    "Tests.",
+    "Reading and extending inherited code.",
+    "AI-assisted coding with logging and retention rules agreed first."
+   ],
+   "lab": "Extend an undocumented service another learner wrote",
+   "evidence": "A tested change merged through review"
+  },
+  {
+   "id": "C4",
+   "title": "Data readiness",
+   "topics": [
+    "Source ownership, quality checks, freshness, access rules.",
+    "SQL and APIs.",
+    "Legacy formats and sign-in."
+   ],
+   "lab": "Profile a messy Kaveri source and define what the solution may read",
+   "evidence": "Data and grounding plan. Data owner confirms sources and access."
+  },
+  {
+   "id": "C5",
+   "title": "LLM applications and grounding",
+   "topics": [
+    "Prompting and context engineering.",
+    "Structured output.",
+    "Permission-aware retrieval and citations.",
+    "What belongs in a deterministic action and what belongs in a prompt.",
+    "Cost per request."
+   ],
+   "lab": "A sandbox prototype tested with pilot users",
+   "evidence": "Working prototype and feedback log, with decisions on failed assumptions"
+  },
+  {
+   "id": "C6",
+   "title": "Agent design",
+   "topics": [
+    "Tools and deterministic actions.",
+    "Sub-agents and agent skills.",
+    "Human escalation.",
+    "Exception handling.",
+    "Integration contracts.",
+    "The identity an agent runs as."
+   ],
+   "lab": "Draw the flow, then build a versioned agent with one escalation path",
+   "evidence": "Versioned agent, integration contracts, exception handling. Core and failure paths pass integration checks."
+  },
+  {
+   "id": "C7",
+   "title": "MCP and interoperability",
+   "topics": [
+    "The July 2026 MCP specification: stateless requests, server discovery, long-running tasks, tighter authorization.",
+    "Building a server.",
+    "Approving only the tools a workflow needs.",
+    "Agent-to-agent calls."
+   ],
+   "lab": "A custom MCP server over a Kaveri system, read-only until sign-off",
+   "evidence": "MCP server with an approved tool list and a log of every call"
+  },
+  {
+   "id": "C8",
+   "title": "Evaluation and quality",
+   "topics": [
+    "Reference datasets across normal, edge and failure cases.",
+    "The authorization test matrix.",
+    "Calibrating model judges against people.",
+    "Persona tests.",
+    "Building evals from production traces.",
+    "Regression on every change."
+   ],
+   "lab": "Build the eval set with tutor-played experts and wire it into the build",
+   "evidence": "Reviewed reference dataset and regression results. Thresholds met before pilot."
+  },
+  {
+   "id": "C9",
+   "title": "Security and production readiness",
+   "topics": [
+    "Access, escalation, observability, latency, cost, release and rollback.",
+    "Prompt injection.",
+    "India's DPDP Act.",
+    "Architecture decision records."
+   ],
+   "lab": "A review with a person playing the client's security head",
+   "evidence": "Production readiness evidence and decision records. Customer security approves the controls."
+  },
+  {
+   "id": "C10",
+   "title": "Pilot, handoff, value and reuse",
+   "topics": [
+    "Pilot plan and results.",
+    "Hypercare, alert thresholds and rollback authority.",
+    "Runbook and support training.",
+    "Value review.",
+    "Packaging the reusable part.",
+    "Reporting product gaps."
+   ],
+   "lab": "Run a two-week pilot with another pod as users, then hand over",
+   "evidence": "Pilot results, deployment record, runbook, value review and a reuse package. Process owner and operations owner accept."
+  }
+ ],
+ "courses": [
+  {
+   "slug": "flagship",
+   "name": "Forward Deployed AI Engineer",
+   "dept": "AI office",
+   "stack": "Any stack",
+   "route": "/programs/forward-deployed-ai-engineer-course",
+   "lead": "A Forward Deployed AI Engineer works inside a client's business to turn one scoped workflow into a production AI system, on whatever stack the client runs. One engineer owns discovery, design, build, evaluation, deployment and handoff. There is no charter for this course yet, so it follows the structure the six platform charters share.",
+   "outcomes": [
+    "Find the real problem, scope it with a process owner and set a baseline and target.",
+    "Build a grounded agent in code, with access checks and business rules outside the model.",
+    "Connect it to the client's systems through MCP and ordinary APIs, including legacy ones.",
+    "Prove it with an evaluation set and get it through a security review.",
+    "Deploy it to the client's cloud, run a pilot, hand it over and report the value."
+   ],
+   "stages": [
+    {
+     "n": 1,
+     "name": "Foundations",
+     "modules": [
+      {
+       "n": "1",
+       "title": "The engagement and scoping",
+       "topics": [
+        "The FDE role.",
+        "Kickoff, discovery interviews, workflow and org maps.",
+        "Scope, exclusions, baseline, target and a first cost estimate."
+       ],
+       "lab": "Interview tutor-played staff at Kaveri Group and negotiate the scope",
+       "evidence": "A workflow map confirmed by experts and a use-case brief approved by the process owner"
+      },
+      {
+       "n": "2",
+       "title": "Production Python and AI-assisted engineering",
+       "topics": [
+        "Typed Python, packaging, tests, Git and reviewed pull requests.",
+        "Working with coding agents under agreed logging rules."
+       ],
+       "lab": "Ship a small service through review, half of it written with a coding agent",
+       "evidence": "A tested service and a note on what the coding agent got wrong"
+      },
+      {
+       "n": "3",
+       "title": "APIs and services",
+       "topics": [
+        "REST design, FastAPI, authentication, queues, idempotency"
+       ],
+       "lab": "Wrap a Kaveri system in a service with an error contract",
+       "evidence": "An integration contract with exception handling"
+      },
+      {
+       "n": "4",
+       "title": "Data for agents",
+       "topics": [
+        "SQL, pandas, text-to-SQL, source ownership, quality and freshness checks"
+       ],
+       "lab": "Profile a messy source and define what the agent may read",
+       "evidence": "A data and grounding plan confirmed by the data owner"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Core build",
+     "modules": [
+      {
+       "n": "5",
+       "title": "LLM application engineering",
+       "topics": [
+        "Prompting, context engineering, structured output, model choice across providers, cost per request, when fine-tuning is worth it"
+       ],
+       "lab": "Build the ticket-triage prototype on two model providers and compare",
+       "evidence": "A working prototype with a cost sheet"
+      },
+      {
+       "n": "6",
+       "title": "Retrieval and grounding",
+       "topics": [
+        "Hybrid and permission-aware retrieval, citations, graph retrieval, evaluation of retrieval on its own"
+       ],
+       "lab": "Ground the triage agent on a knowledge base with per-user access",
+       "evidence": "Answers that cite sources, and a retrieval score"
+      },
+      {
+       "n": "7",
+       "title": "Front ends for agents",
+       "topics": [
+        "React or Next.js, streaming responses, approval screens, feedback capture"
+       ],
+       "lab": "Build the reviewer screen where a person approves edge cases",
+       "evidence": "A usable front end and a feedback log from pilot users"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "8",
+       "title": "Agents",
+       "topics": [
+        "Tools, sub-agents, agent skills, memory, human escalation.",
+        "The Claude Agent SDK, the OpenAI Agents SDK and LangGraph, taught side by side."
+       ],
+       "lab": "Build the same agent on two frameworks and defend the choice",
+       "evidence": "A versioned agent with deterministic actions and exception handling"
+      },
+      {
+       "n": "9",
+       "title": "Interoperability and enterprise systems",
+       "topics": [
+        "MCP servers and clients under the July 2026 specification, agent-to-agent calls, legacy integration (SOAP, XML, single sign-on)"
+       ],
+       "lab": "A custom MCP server over a legacy system, read-only until sign-off",
+       "evidence": "An MCP server with an approved tool list and a call log"
+      },
+      {
+       "n": "10",
+       "title": "Evaluation",
+       "topics": [
+        "Reference datasets, the authorization test matrix, model judges calibrated against people, evaluation by simulation, evals from production traces, regression in the build"
+       ],
+       "lab": "Build the eval set with tutor-played experts and gate the build on it",
+       "evidence": "A reviewed reference dataset and regression results that meet the thresholds"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Security and trust",
+       "topics": [
+        "Prompt injection, least privilege, data protection under the DPDP Act, guardrails, audit logs"
+       ],
+       "lab": "A review with a person playing the client's security head",
+       "evidence": "Production readiness evidence and architecture decision records"
+      },
+      {
+       "n": "12",
+       "title": "Cloud deployment",
+       "topics": [
+        "Containers, infrastructure as code, one cloud in depth and a second for contrast, secrets, cost controls"
+       ],
+       "lab": "Deploy to a client-style cloud account with a rollback path",
+       "evidence": "A deployment record and a rehearsed rollback"
+      },
+      {
+       "n": "13",
+       "title": "Operations, inherited code and performance",
+       "topics": [
+        "Observability, tracing, long-running agents, incident response.",
+        "Extending undocumented code.",
+        "Latency tuning."
+       ],
+       "lab": "Take over another learner's system mid-incident and fix it",
+       "evidence": "An incident report and a measured latency improvement"
+      },
+      {
+       "n": "14",
+       "title": "Pilot, handoff, value and reuse",
+       "topics": [
+        "Pilot plan and results, hypercare, runbook, support training, value review, reuse package, product-gap report"
+       ],
+       "lab": "Run a two-week pilot with another pod as users and hand over",
+       "evidence": "Pilot results, a runbook, a value review and a reuse package"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "Support-ticket triage for Kaveri Group's operations team. Three people sort the queue by hand each morning. The agent routes tickets with a reason, and a person approves edge cases.",
+     "scorecard": "Correct routing, time to first response, and unauthorized disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "A finance close assistant under audit for Kaveri's services arm. The auditor's evidence requirements change in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played finance owner before the pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "An agent system for an acquired pharmacy chain with legacy stock data, running in the client's cloud, on a brief seen for the first time at kickoff",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "Each learner works in their own cloud account and repository, with model credits supplied. Frameworks and model providers are taught in pairs, so no lab depends on a single vendor.",
+    "Exams": "None is tied to this course. A cloud associate certification is a sensible extra for learners without cloud experience.",
+    "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence. The final gate is a timed practical on an unseen case, the format Anthropic uses at the end of its own intensive.",
+    "Who it suits": "Postings from OpenAI, Anthropic and Snowflake ask for three to five or more years of engineering. Working developers can aim at FDE roles directly. Freshers should expect a first role as an implementation, solutions or AI engineer."
+   }
+  },
+  {
+   "slug": "salesforce",
+   "name": "Salesforce FDE",
+   "dept": "Sales and service",
+   "stack": "Agentforce",
+   "route": "/programs/salesforce-forward-deployed-ai-engineer-course",
+   "lead": "A Salesforce FDE works with a customer's business, product and technical teams to turn one scoped workflow into a production-ready Agentforce solution. One engineer owns design, build, evaluation, deployment and handoff.",
+   "outcomes": [
+    "Scope a use case with a process owner, with a baseline, a target and a consumption estimate.",
+    "Build a versioned agent whose access checks and business rules sit in Flow or Apex, not in a prompt.",
+    "Prove it with a regression suite that includes every authorization test.",
+    "Promote it from sandbox to production, rehearse the rollback, and hand over a runbook.",
+    "Report adoption, outcomes and consumption against the baseline."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Org readiness and the Agentforce map",
+       "topics": [
+        "The Agentforce 360 map.",
+        "Edition, enabled features, contract entitlements, release status, channels and consumption terms."
+       ],
+       "lab": "Audit a Developer Edition org against a client brief",
+       "evidence": "A dated readiness check that says what can and cannot be committed"
+      },
+      {
+       "n": "2",
+       "title": "Data model and security",
+       "topics": [
+        "Objects and relationships.",
+        "Sharing, permission sets and field-level security.",
+        "The identity an agent action runs as."
+       ],
+       "lab": "Design access for the case-status brief and try to break it from another account",
+       "evidence": "Access design and an authorization test matrix"
+      },
+      {
+       "n": "3",
+       "title": "Flow as deterministic action",
+       "topics": [
+        "Autolaunched and record-triggered flows, fault paths, flows as agent actions"
+       ],
+       "lab": "A read-only Flow that checks the signed-in customer's access before returning approved fields",
+       "evidence": "A tested Flow action with escalation on missing or stale status"
+      },
+      {
+       "n": "4",
+       "title": "Apex and LWC",
+       "topics": [
+        "Invocable Apex, test classes, limits, Lightning Web Components for agent surfaces"
+       ],
+       "lab": "Rebuild the access check in Apex and compare it with the Flow",
+       "evidence": "An Apex action with tests, and a written choice between Flow and Apex"
+      },
+      {
+       "n": "5",
+       "title": "Integration",
+       "topics": [
+        "REST, Bulk and event APIs, MuleSoft, named credentials, external data in Snowflake or Databricks"
+       ],
+       "lab": "Connect an order system with retries and an error contract",
+       "evidence": "An integration contract with exception handling"
+      },
+      {
+       "n": "6",
+       "title": "Data 360",
+       "topics": [
+        "Ingestion, identity resolution, search indexes and retrievers, unstructured data, consumption"
+       ],
+       "lab": "Ground an agent on knowledge articles and measure retrieval",
+       "evidence": "A data and grounding plan, confirmed by the data owner"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "Agentforce Builder and Agent Script",
+       "topics": [
+        "The new builder only.",
+        "Subagents, hybrid reasoning, Agent Script functions, Prompt Builder, the prebuilt AI Skills."
+       ],
+       "lab": "Build the case-status agent as an Agent Script authoring bundle",
+       "evidence": "A versioned agent in source control"
+      },
+      {
+       "n": "8",
+       "title": "Grounding and channels",
+       "topics": [
+        "Prompt templates, citations, the authenticated portal, Messaging and Slack.",
+        "Voice as a demonstration."
+       ],
+       "lab": "Publish the agent to an authenticated portal",
+       "evidence": "A grounded agent on one channel, with a feedback log from pilot users"
+      },
+      {
+       "n": "9",
+       "title": "MCP, multi-agent and outside agents",
+       "topics": [
+        "Hosted MCP servers.",
+        "Exposing an agent as an MCP tool.",
+        "An orchestrator with connected subagents.",
+        "Third-party agents over A2A."
+       ],
+       "lab": "Add a second agent and an orchestrator, with an approved tool list",
+       "evidence": "A two-agent system and a record of which tools were approved and why"
+      },
+      {
+       "n": "10",
+       "title": "Testing Center and Agentforce DX",
+       "topics": [
+        "Test suites, the Testing API, custom personas, response-format assertions, custom scoring where available, regression in the build"
+       ],
+       "lab": "Write the regression suite: another customer's case, a signed-out user, a missing case, a back-end failure",
+       "evidence": "Regression results that meet the agreed thresholds before pilot"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Observability, trust and consumption",
+       "topics": [
+        "Observability in Agentforce Studio, session-log visibility and masking, latency, credit consumption against the estimate"
+       ],
+       "lab": "Review a week of sessions and find the three costliest failure patterns",
+       "evidence": "Production readiness evidence and a consumption report"
+      },
+      {
+       "n": "12",
+       "title": "Release, rollback and handoff",
+       "topics": [
+        "Salesforce DX.",
+        "Agent metadata from API v68: one metadata format per deployment, the agent definition and version, the matching authoring bundle.",
+        "Sandbox-to-production promotion."
+       ],
+       "lab": "Promote the agent, then roll it back, against the clock",
+       "evidence": "A deployment record, a rehearsed rollback and a support runbook"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "Case-status self-service, from the charter. An Agentforce assistant in an authenticated portal retrieves approved status fields for cases the customer may view, and routes exceptions to a human agent.",
+     "scorecard": "Successful resolution, seven-day repeat contact, and incorrect disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "Order and returns for Kaveri Retail, across Service Cloud and Data 360. The returns policy changes in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played service owner before the pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "Claim status and first notice of loss for an insurer, on a brief the learner sees for the first time at kickoff",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "Every learner has a free Developer Edition org, which includes Agentforce, Data 360, Agentforce Vibes and hosted MCP servers. I could not confirm that Voice runs there, so Voice is demonstrated.",
+    "Exams": "The course prepares for Agentforce Specialist and Platform Developer I. Data 360 Consultant and Platform Developer II are stretch goals for data-heavy or complex work. Salesforce has no FDE certification.",
+    "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence. The capstone itself is scored by the panel.",
+    "Evidence a hiring manager can open": "The charter lists what to review when staffing an FDE: a shipped integration or automation, agent regression results, a discovery brief with a baseline, and a production readiness and handoff plan. Each graduate's proof page holds exactly those."
+   }
+  },
+  {
+   "slug": "servicenow",
+   "name": "ServiceNow FDE",
+   "dept": "IT and operations",
+   "stack": "AI Agent Studio",
+   "route": "/programs/servicenow-forward-deployed-ai-engineer-course",
+   "lead": "A ServiceNow FDE works with a customer's business, product and technical teams to turn one scoped workflow into a production-ready ServiceNow workflow or AI-enabled solution. One engineer owns design, build, evaluation, deployment and handoff.",
+   "outcomes": [
+    "Scope a workflow with a process owner, and agree which records and fields each user may see.",
+    "Build it in Workflow Studio or script, with authorization and business rules in deterministic actions.",
+    "Add an AI agent only where the workflow needs one, and test its execution and its access.",
+    "Promote it between instances with alerting and a rollback agreed with operations.",
+    "Record the business owner, execution identity, allowed tools and escalation path at handoff."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Instance readiness and platform foundations",
+       "topics": [
+        "Tables, applications and the data model.",
+        "Instance release and patch, Store app versions, entitlements, activated applications, channel support."
+       ],
+       "lab": "Audit an instance against a client brief",
+       "evidence": "A dated readiness check"
+      },
+      {
+       "n": "2",
+       "title": "Roles, ACLs and access",
+       "topics": [
+        "Role and access control list design.",
+        "Deny-by-default for agentic records on newly activated instances.",
+        "Access Analyzer.",
+        "The identity a flow or agent runs as."
+       ],
+       "lab": "Decide which incident fields an employee may see, then test as five different users",
+       "evidence": "Access design and an authorization test matrix"
+      },
+      {
+       "n": "3",
+       "title": "Workflow Studio",
+       "topics": [
+        "Flows, subflows, actions, decision tables and error handling, built as deterministic actions"
+       ],
+       "lab": "A subflow that checks the signed-in user's authority to view an incident and returns only approved fields",
+       "evidence": "A tested subflow that routes missing, stale or inaccessible records to the service desk"
+      },
+      {
+       "n": "4",
+       "title": "Scripting and scoped applications",
+       "topics": [
+        "Server-side JavaScript, GlideRecord, script includes, scoped application design, source control"
+       ],
+       "lab": "Rebuild the lookup as a scripted action in a scoped app",
+       "evidence": "A scoped app in source control with a written choice between flow and script"
+      },
+      {
+       "n": "5",
+       "title": "ITSM, CMDB and knowledge",
+       "topics": [
+        "Incident and request processes, the Common Service Data Model, knowledge visibility, self-service channels"
+       ],
+       "lab": "Map the incident process with the tutor-played process owner and baseline status contacts",
+       "evidence": "A workflow map and a baseline for status contacts and seven-day repeat contacts"
+      },
+      {
+       "n": "6",
+       "title": "Integration and data",
+       "topics": [
+        "IntegrationHub, REST, MID Server, Workflow Data Fabric and governed data products"
+       ],
+       "lab": "Connect an outside monitoring system with retries and an error contract",
+       "evidence": "An integration contract and a data and grounding plan"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "AI Agent Studio",
+       "topics": [
+        "The redesigned single-canvas studio in Brazil.",
+        "Agent design, tools, access controls, versions, built-in automated evaluations."
+       ],
+       "lab": "Add a conversational layer to the incident lookup, only for cases the pilot needs",
+       "evidence": "A versioned agent with its approved tools recorded"
+      },
+      {
+       "n": "8",
+       "title": "Now Assist and Playbooks",
+       "topics": [
+        "Now Assist for ITSM, such as incident summaries for fulfillers.",
+        "Agentic and Conversational Playbooks.",
+        "The Otto naming now appearing in release notes."
+       ],
+       "lab": "Evaluate incident summarization separately for authorized fulfillers",
+       "evidence": "A fulfiller-side evaluation, kept apart from the employee pilot"
+      },
+      {
+       "n": "9",
+       "title": "Action Fabric, MCP and outside agents",
+       "topics": [
+        "The MCP Server and the product MCP servers for ITSM, ITOM, SPM and HR.",
+        "AI Gateway and scoped identity.",
+        "Outside agents over A2A."
+       ],
+       "lab": "Let an outside agent read incident status through MCP with the narrowest tool set",
+       "evidence": "An approved tool list and an access test for each tool"
+      },
+      {
+       "n": "10",
+       "title": "Testing",
+       "topics": [
+        "Automated Test Framework for workflow regressions.",
+        "AI Agent Studio evaluations for agent behaviour.",
+        "AI asset access testing."
+       ],
+       "lab": "Write regressions for normal, edge and failure cases, and verify record and field permissions separately",
+       "evidence": "Regression results and agent evaluation results that meet the thresholds before pilot"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Governance",
+       "topics": [
+        "Super Intelligence Control Tower, formerly AI Control Tower: inventory, oversight and monitoring.",
+        "Autonomous Workforce as a concept."
+       ],
+       "lab": "Register the agent with its owner, identity, tools and escalation path",
+       "evidence": "Production readiness evidence, approved by the tutor-played security owner"
+      },
+      {
+       "n": "12",
+       "title": "Release and operations",
+       "topics": [
+        "Application repository and update sets, environment promotion, alerting, rollback, hypercare.",
+        "Build Agent as a development aid."
+       ],
+       "lab": "Promote the solution, trigger an alert, and roll back",
+       "evidence": "A deployment record, a rehearsed rollback and a service-desk runbook"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "Employee incident-status self-service, from the charter. A read-only lookup in an authenticated channel returns approved incident fields and routes exceptions to the service desk.",
+     "scorecard": "Correct self-service resolution, seven-day repeat contact, and unauthorized disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "Employee onboarding across IT and HR for Kaveri Hospitals. A second department joins in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played process owner before the pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "One front door for a hospital group's IT, HR and facilities desks, on a brief the learner sees for the first time at kickoff",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "Each learner has a free Personal Developer Instance for modules 1 to 6, 10 and 12. Replies on ServiceNow's community forum say Now Assist and AI Agent Studio cannot be activated there. Modules 7 to 9 and 11 need a licensed or partner instance, which Edify Nuva has to arrange.",
+    "Exams": "The course prepares for Certified System Administrator and Certified Application Developer, and for the ITSM implementation specialist exam for learners headed to ITSM work. ServiceNow University's product training is the route for the AI capabilities.",
+    "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence.",
+    "Evidence a hiring manager can open": "The charter lists a shipped workflow or scoped application with access controls and tests, an incident workflow design with a baseline, and a workflow or agent evaluation with a production readiness review."
+   }
+  },
+  {
+   "slug": "workday",
+   "name": "Workday FDE",
+   "dept": "People and HR",
+   "stack": "Workday HCM",
+   "route": "",
+   "lead": "A Workday FDE partners with HR, IT and business teams to deliver one scoped Workday workflow. One engineer owns discovery, design, configuration or development, testing, deployment and handoff.",
+   "outcomes": [
+    "Scope an HR workflow with a process owner, including who may see which task and field.",
+    "Configure a business process and its security, and prove the access rules role by role.",
+    "Build a custom view in Extend or an integration in Orchestrate when configuration is not enough.",
+    "Add an agent where one is available, with permissions and process rules enforced outside the model.",
+    "Hand over a runbook, an escalation queue and rollback steps to HR Operations."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Tenant readiness and foundations",
+       "topics": [
+        "The Workday object model.",
+        "Tenant configuration, security, licensing and feature enablement, confirmed before any estimate."
+       ],
+       "lab": "Audit a tenant against a client brief",
+       "evidence": "A dated readiness check"
+      },
+      {
+       "n": "2",
+       "title": "HCM core and Human Resource Management",
+       "topics": [
+        "Organisations, positions, staffing and job changes"
+       ],
+       "lab": "Pilot job-change routing for one business unit: map approvals and test common paths and exceptions",
+       "evidence": "A configured routing, with median time to complete as the measure"
+      },
+      {
+       "n": "3",
+       "title": "Business Process Framework and security",
+       "topics": [
+        "Business process definitions, steps, conditions and approvals.",
+        "Domain and business process security policies."
+       ],
+       "lab": "Test as a new hire, a manager, an unrelated worker and an HR partner",
+       "evidence": "A configured business process and a role-by-role access test"
+      },
+      {
+       "n": "4",
+       "title": "Reporting and data",
+       "topics": [
+        "Custom reports, calculated fields, measure definitions, reconciliation.",
+        "Workday Data Cloud as a concept."
+       ],
+       "lab": "A read-only view of headcount, hires and transfers for one business unit, reconciled to source",
+       "evidence": "Agreed definitions, reconciled totals and a list of which roles can see them"
+      },
+      {
+       "n": "5",
+       "title": "Payroll and Workforce Management",
+       "topics": [
+        "Pay groups and pre-payroll checks.",
+        "Time tracking, scheduling and exception queues."
+       ],
+       "lab": "A pre-payroll exception review for one pay group, and a time-exception queue for one site",
+       "evidence": "Exceptions caught before cutoff, with the payroll owner keeping pay-run approval"
+      },
+      {
+       "n": "6",
+       "title": "Talent and onboarding",
+       "topics": [
+        "Onboarding tasks and post-hire cohorts.",
+        "Performance review cycles."
+       ],
+       "lab": "The onboarding status view from the charter, read-only, for one cohort",
+       "evidence": "A view that shows only authorized tasks and routes delays to HR Operations"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "Integration and Orchestrate",
+       "topics": [
+        "Integration tools and approved APIs.",
+        "Orchestrate for cross-system steps.",
+        "Integration identity, permissions, retries and reconciliation."
+       ],
+       "lab": "Pull badge-collection status from an outside system into the onboarding view",
+       "evidence": "An integration contract with error handling and a reconciliation report"
+      },
+      {
+       "n": "8",
+       "title": "Extend applications",
+       "topics": [
+        "App components, pages, orchestrations and business processes in Extend apps"
+       ],
+       "lab": "Build the onboarding view as an Extend app where delivered configuration falls short",
+       "evidence": "A versioned Extend app and a written case for why configuration was not enough"
+      },
+      {
+       "n": "9",
+       "title": "Sana and delivered agents",
+       "topics": [
+        "Sana as the new Workday Home.",
+        "Sana Concierge, in early adopter access with general availability expected in the first quarter of 2027."
+       ],
+       "lab": "Design the pilot so it still works if Concierge is not enabled in the tenant",
+       "evidence": "A channel decision with a fallback, and a dated eligibility check"
+      },
+      {
+       "n": "10",
+       "title": "Custom agents and Agent-Ready Tools",
+       "topics": [
+        "Developer Agent and Custom Agents in Extend AI.",
+        "Agent-Ready Tools over MCP, and agents that sit outside Workday."
+       ],
+       "lab": "Let an outside agent read onboarding status through an Agent-Ready Tool with the narrowest scope",
+       "evidence": "A versioned agent, an approved tool list and an evaluation set"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Governance and cost",
+       "topics": [
+        "Agent System of Record and Agent Gateway.",
+        "Keeping existing approval paths in place.",
+        "Flex Credits and what an agent costs to run."
+       ],
+       "lab": "Register the agent and estimate its yearly consumption",
+       "evidence": "Production readiness evidence and a consumption estimate"
+      },
+      {
+       "n": "12",
+       "title": "Testing, release and operations",
+       "topics": [
+        "Tenant strategy, regression by role, stale-data tests, the twice-yearly feature releases, monitoring and rollback"
+       ],
+       "lab": "Move the configuration between tenants and rehearse the rollback",
+       "evidence": "A deployment record, a rehearsed rollback and an HR Operations runbook"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "New-hire onboarding status, from the charter. A read-only view for one post-hire cohort shows only the tasks the signed-in user may see, returns the next approved step, and routes delays to HR Operations.",
+     "scorecard": "Accurate status, seven-day repeat contact, and unauthorized disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "One of the charter's five HCM pilots for Kaveri Group, chosen by the pod: the headcount view, job-change routing, the pre-payroll exception review, the performance review completion view, or the time-exception queue",
+     "scorecard": "The measure and approver the charter names for that pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "Agent-assisted HR processes for a 5,000-employee services company, on a brief the learner sees for the first time at kickoff",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "Workday's developer programme lets a person join with a personal email and request a personal development tenant, under an open access beta. Workday does not say whether paid training may use these tenants. Get that in writing before the course is sold. The fallback is a simulated tenant built against the public API and MCP documentation.",
+    "Exams": "None can be promised. Workday Pro certification is for customers and partners, and has no agent track. The charter itself recommends role-aligned Workday training and asks for hands-on evidence.",
+    "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence.",
+    "Evidence a hiring manager can open": "The charter lists a configured onboarding process with role-based access tests, a process map with a baseline and a pilot review, and an integration or app design with error handling, regression tests and a support plan."
+   }
+  },
+  {
+   "slug": "microsoft",
+   "name": "Microsoft FDE",
+   "dept": "Analytics office",
+   "stack": "Microsoft Fabric",
+   "route": "",
+   "lead": "A Microsoft AI and Data FDE works with business, data and platform teams to deliver one scoped solution centred on Microsoft Fabric. One engineer owns discovery, architecture, build, evaluation, deployment and handoff. The client owns approval, data access decisions and live operations.",
+   "outcomes": [
+    "Agree a metric definition, a freshness target and a baseline with a business owner.",
+    "Ingest, curate and model data in OneLake, and publish shared measures in a Power BI semantic model.",
+    "Reconcile every number to approved SQL and test access with real user roles.",
+    "Add a Fabric data agent over the same approved metrics, benchmark it, and keep the pilot working without it.",
+    "Hand over job alerts, a recovery runbook, a permissions inventory and rollback steps."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Tenant and capacity readiness",
+       "topics": [
+        "The Fabric workloads.",
+        "Tenant settings, capacity, region, workload availability and permissions.",
+        "What a trial capacity excludes."
+       ],
+       "lab": "Audit a tenant against a client brief and size the capacity",
+       "evidence": "A dated readiness check and a first consumption estimate"
+      },
+      {
+       "n": "2",
+       "title": "Python and PySpark",
+       "topics": [
+        "Fabric notebooks, schema validation, quarantining bad records, backfills"
+       ],
+       "lab": "Validate shipment files, quarantine malformed records and benchmark a historical backfill",
+       "evidence": "A notebook with data quality results and backfill runtime"
+      },
+      {
+       "n": "3",
+       "title": "SQL and warehousing",
+       "topics": [
+        "T-SQL in Fabric Warehouse, the SQL analytics endpoint, reconciliation queries"
+       ],
+       "lab": "Transform and reconcile order and shipment tables",
+       "evidence": "Reconciliation variance and query latency, approved by the data owner"
+      },
+      {
+       "n": "4",
+       "title": "Data Factory",
+       "topics": [
+        "Pipelines, Copy job, Dataflow Gen2, incremental loads, dependencies, retry rules, alerts"
+       ],
+       "lab": "Orchestrate incremental loads from two sources and break one on purpose",
+       "evidence": "On-time run rate and recovery time"
+      },
+      {
+       "n": "5",
+       "title": "OneLake and Lakehouse",
+       "topics": [
+        "Shortcuts and mirroring.",
+        "Bronze, silver and gold Delta layers.",
+        "Freshness rules and lineage."
+       ],
+       "lab": "Build the three layers and document freshness and lineage",
+       "evidence": "A data and grounding plan with freshness checks passing"
+      },
+      {
+       "n": "6",
+       "title": "Data modelling and Power BI",
+       "topics": [
+        "Fact and dimension grain.",
+        "Shared measures in a semantic model.",
+        "Row-level security.",
+        "Reports."
+       ],
+       "lab": "Define delayed-order metrics and publish the fulfilment report",
+       "evidence": "Validated joins, totals and measure definitions, approved by the analytics owner"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "Real-Time Intelligence",
+       "topics": [
+        "Eventstreams, Eventhouse, KQL, Activator rules and alerts"
+       ],
+       "lab": "Route shipment events to Eventhouse and query exceptions",
+       "evidence": "Event-to-query lag and recovery after a restart"
+      },
+      {
+       "n": "8",
+       "title": "Fabric data agent",
+       "topics": [
+        "Up to five sources per agent.",
+        "Instructions and example queries.",
+        "Queries run as the signed-in user.",
+        "The agent is read-only.",
+        "Publishing to Microsoft 365 Copilot and Copilot Studio."
+       ],
+       "lab": "Build an agent over the semantic model and benchmark it on trusted answers and ambiguous questions",
+       "evidence": "Answer accuracy on a reviewed benchmark, and an access test per role"
+      },
+      {
+       "n": "9",
+       "title": "Fabric IQ and Foundry agents",
+       "topics": [
+        "Ontology in Fabric IQ.",
+        "The Fabric IQ tool that lets a Foundry agent call a data agent over MCP.",
+        "The legacy Foundry connector, retired on 6 November 2026."
+       ],
+       "lab": "Call the data agent from a Foundry agent, and write down which parts are still in preview",
+       "evidence": "A working cross-agent call and a dated preview register"
+      },
+      {
+       "n": "10",
+       "title": "Machine learning",
+       "topics": [
+        "MLflow tracking in Fabric Data Science, batch scoring, model monitoring"
+       ],
+       "lab": "Track a delay-prediction model and evaluate a separate grounded agent with human escalation",
+       "evidence": "Model precision and supported-answer rate, with both owners approving"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Governance and capacity",
+       "topics": [
+        "Workspace roles, semantic-model access, sensitivity labels, the effective identity of every data path.",
+        "The Capacity Metrics app and surge protection."
+       ],
+       "lab": "Run the access tests and set capacity thresholds",
+       "evidence": "Access-test pass rate and agreed capacity thresholds"
+      },
+      {
+       "n": "12",
+       "title": "Release and operations",
+       "topics": [
+        "Git integration, deployment pipelines, the variable library, the Fabric command line and fabric-cicd.",
+        "Job alerts and recovery."
+       ],
+       "lab": "Promote from development to production and rehearse the rollback",
+       "evidence": "A deployment record, a rehearsed rollback, a permissions inventory and a recovery runbook"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "Order fulfilment exceptions, from the charter. A Power BI report for one fulfilment team, on curated OneLake data and a shared semantic model, with a read-only data agent as an optional extension.",
+     "scorecard": "KPI and answer accuracy, time to answer, and unauthorized disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "Plant downtime for Kaveri Manufacturing. Machine events arrive as a stream, and the definition of downtime changes in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played operations owner before the pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "A brief from another Kaveri Group business, seen for the first time at kickoff, that needs a governed model, a report and an agent",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "The 60-day Fabric trial covers modules 2 to 7 and 10 to 12. It excludes Copilot, data agents and AI functions, and a data agent needs a paid F2 capacity or higher. Modules 8 and 9 therefore run on a paid capacity that Edify Nuva provides and pauses between sessions.",
+    "Exams": "The course prepares for DP-700, Fabric Data Engineer Associate, and DP-600, Fabric Analytics Engineer Associate. Both skill outlines were last updated on 19 October 2026. Exam AI-103, for Azure AI apps and agents, is a stretch goal for learners going deeper into Foundry; confirm its status before advertising it.",
+    "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence.",
+    "Evidence a hiring manager can open": "The charter lists a monitored batch or streaming pipeline with data quality and recovery evidence, a governed semantic model with validated measures and role-based access tests, and a versioned model or agent evaluation with a monitoring plan and rollback."
+   }
+  },
+  {
+   "slug": "snowflake",
+   "name": "Snowflake FDE",
+   "dept": "Data platform",
+   "stack": "Snowflake Cortex",
+   "route": "",
+   "lead": "A Snowflake FDE works with business, data and platform teams to deliver one scoped data, analytics or AI workflow. One engineer owns discovery, architecture, build, evaluation, deployment and handoff.",
+   "outcomes": [
+    "Agree a metric definition, a freshness target and a baseline with a business owner.",
+    "Load, validate and curate data, in batch or as a stream, at a known cost.",
+    "Define the metrics once in a semantic view and reconcile them to approved SQL.",
+    "Put natural-language analytics and an agent on top, benchmarked against verified queries and tested with restricted roles.",
+    "Hand over pipeline and semantic-view versions, tested roles, a cost baseline, alerts and rollback steps."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Account readiness and cost",
+       "topics": [
+        "Cloud, region, edition, enabled features, privileges.",
+        "Credits, warehouse sizes and budgets.",
+        "What a trial account leaves out."
+       ],
+       "lab": "Audit an account against a client brief and estimate monthly credits",
+       "evidence": "A dated readiness check and a first consumption estimate"
+      },
+      {
+       "n": "2",
+       "title": "Python for data engineering",
+       "topics": [
+        "Snowpark Python, file parsing and validation, repeatable loads, the Snowflake command line"
+       ],
+       "lab": "Parse supplier files, separate invalid records and prove the load can be rerun",
+       "evidence": "Load success and rejection rates"
+      },
+      {
+       "n": "3",
+       "title": "SQL for data engineering",
+       "topics": [
+        "Deduplication, MERGE, error logging and CHECK constraints on loads.",
+        "Dynamic tables compared with Streams and Tasks."
+       ],
+       "lab": "Deduplicate shipments, merge updates into curated tables, then rebuild the same flow as dynamic tables",
+       "evidence": "Duplicate keys and reconciliation gaps, with a written choice of approach"
+      },
+      {
+       "n": "4",
+       "title": "Data modelling and semantic views",
+       "topics": [
+        "Facts, dimensions and grain.",
+        "Semantic views as the recommended way to define metrics.",
+        "Verified queries."
+       ],
+       "lab": "Model order lines and define fulfilment KPIs in a semantic view",
+       "evidence": "Validated grain, joins and KPI totals, approved by the analytics owner"
+      },
+      {
+       "n": "5",
+       "title": "Large-scale processing",
+       "topics": [
+        "Warehouse sizing, Query Profile, query acceleration, clustering"
+       ],
+       "lab": "Benchmark representative joins at two warehouse sizes",
+       "evidence": "Runtime and credits at the same data volume"
+      },
+      {
+       "n": "6",
+       "title": "Lakehouse and open data",
+       "topics": [
+        "Apache Iceberg tables, Horizon Catalog, catalog ownership, which engines can read and write"
+       ],
+       "lab": "Pilot an Iceberg table read by a second engine",
+       "evidence": "Interoperability and query performance, approved by the architecture owner"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "Real-time data engineering",
+       "topics": [
+        "Snowpipe Streaming, duplicates, late data, restart, source-to-table lag.",
+        "Openflow for connectors."
+       ],
+       "lab": "Stream shipment events, kill the client and recover",
+       "evidence": "Freshness and recovery time"
+      },
+      {
+       "n": "8",
+       "title": "BI and natural-language analytics",
+       "topics": [
+        "Dashboards.",
+        "Cortex Analyst over a semantic view.",
+        "Benchmarking answers against verified SQL."
+       ],
+       "lab": "Publish the operations dashboard and score Cortex Analyst on a reviewed question set",
+       "evidence": "Benchmark accuracy and analyst time saved"
+      },
+      {
+       "n": "9",
+       "title": "Cortex Search and Cortex Agents",
+       "topics": [
+        "Agent tools: Cortex Analyst, Cortex Search, code execution, custom tools, agent skills, MCP connectors.",
+        "Privileges tool by tool.",
+        "The request context an agent runs in.",
+        "The default sandbox change.",
+        "The Snowflake-managed MCP server."
+       ],
+       "lab": "Build an agent that answers from metrics and from service guidance, then review each tool's privileges",
+       "evidence": "A versioned agent, a tool-privilege review and an evidence-quality score"
+      },
+      {
+       "n": "10",
+       "title": "Snowflake ML",
+       "topics": [
+        "Feature Store, Model Registry, serving, experiment tracking, monitors"
+       ],
+       "lab": "Pilot a shipment-delay model and track it",
+       "evidence": "Model precision, approved by the model owner"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Governance and AI evaluation",
+       "topics": [
+        "Role grants, masking, row access, tag-based policies.",
+        "Agent evaluations and their judge model.",
+        "Cortex AI Gateway for cost and observability.",
+        "Guardrails against prompt injection."
+       ],
+       "lab": "Publish a restricted dataset and run the access tests; run the agent evaluation twice and compare",
+       "evidence": "Access-test pass rate and evaluation results that meet the thresholds"
+      },
+      {
+       "n": "12",
+       "title": "Release and operations",
+       "topics": [
+        "Git, DCM Projects, environments, alerts, behaviour-change bundles, upgrading the streaming SDK safely"
+       ],
+       "lab": "Promote a pipeline and semantic view, then roll back",
+       "evidence": "A deployment record, a rehearsed rollback, a permissions inventory and a recovery runbook"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "Order fulfilment exceptions, from the charter. A read-only dashboard and natural-language analytics for one fulfilment team, on approved data and a semantic view.",
+     "scorecard": "Benchmark accuracy, time to answer, and unauthorized disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "Supplier delivery performance for Kaveri Retail. A second data source with different keys arrives in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played operations owner before the pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "A brief from another Kaveri Group business, seen for the first time at kickoff, that needs a governed pipeline, a semantic view and an agent",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "A Snowflake trial lasts 30 days or until the free balance runs out. AI features stay off until a credit card is added, and external network access, hybrid tables and Openflow are not available on a trial. A learner will need more than one 30-day window, so a shared paid account run by Edify Nuva is the dependable option.",
+    "Exams": "The course prepares for SnowPro Core and, for learners with production experience, SnowPro Advanced: Data Engineer, which asks for two or more years of hands-on work. I found no AI-specific SnowPro exam on the certification page.",
+    "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence.",
+    "Evidence a hiring manager can open": "The charter lists a deployed pipeline with reconciliation, monitoring and recovery evidence, governed metrics with role-based access tests and a verified-query benchmark, and an evaluation set with deployment evidence and a rollback plan. Snowflake's own FDE posting asks for the same: golden datasets, eval loops and regressions caught."
+   }
+  },
+  {
+   "slug": "databricks",
+   "name": "Databricks FDE",
+   "dept": "Lakehouse",
+   "stack": "Databricks",
+   "route": "",
+   "lead": "A Databricks FDE works with business, data and platform teams to deliver one scoped data, analytics or AI workflow. One engineer owns discovery, architecture, build, evaluation, deployment and handoff.",
+   "outcomes": [
+    "Agree a metric definition, a freshness target and a baseline with a business owner.",
+    "Ingest and curate data into Delta tables with quality checks and lineage in Unity Catalog.",
+    "Publish approved views, a dashboard and a Genie Agent, and benchmark its answers against trusted SQL.",
+    "Build and evaluate a retrieval agent, with uncertain answers routed to a person.",
+    "Hand over pipeline and agent versions, access tests, a cost baseline, alerts and rollback steps."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Workspace readiness and cost",
+       "topics": [
+        "Cloud, region, workspace settings, runtime, entitlements, unit costs.",
+        "Serverless compute and the billing system tables."
+       ],
+       "lab": "Audit a workspace against a client brief and estimate monthly cost",
+       "evidence": "A dated readiness check and a first consumption estimate"
+      },
+      {
+       "n": "2",
+       "title": "Python for data engineering",
+       "topics": [
+        "A reusable ingestion module, schema validation, structured logging, safe retries"
+       ],
+       "lab": "Build the module and quarantine malformed records",
+       "evidence": "Valid loads and rejected records, approved by the data engineering lead"
+      },
+      {
+       "n": "3",
+       "title": "SQL for data engineering",
+       "topics": [
+        "Deduplication, MERGE into Delta, reconciliation, Databricks SQL"
+       ],
+       "lab": "Deduplicate incoming orders and reconcile source and target totals",
+       "evidence": "Duplicate keys and reconciliation gaps"
+      },
+      {
+       "n": "4",
+       "title": "Data modelling",
+       "topics": [
+        "Order-line grain, facts and dimensions, KPI definitions, Unity Catalog metric views"
+       ],
+       "lab": "Model an order fact with three dimensions and document each KPI",
+       "evidence": "Validated grain, relationships and KPI totals"
+      },
+      {
+       "n": "5",
+       "title": "Spark for big data",
+       "topics": [
+        "PySpark, skew and shuffle, benchmarking, liquid clustering"
+       ],
+       "lab": "Process historical shipment events and fix a skewed join",
+       "evidence": "Runtime and compute cost at the same data volume"
+      },
+      {
+       "n": "6",
+       "title": "Lakehouse with Lakeflow",
+       "topics": [
+        "Lakeflow Connect, Spark Declarative Pipelines, Lakeflow Jobs, quality expectations, lineage"
+       ],
+       "lab": "Build bronze, silver and gold layers with quality rules",
+       "evidence": "Freshness and rules passed, approved by the data owner"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "Real-time data engineering",
+       "topics": [
+        "Structured Streaming, duplicate and late events, checkpoints, restart and replay.",
+        "Zerobus Ingest for direct streaming writes."
+       ],
+       "lab": "Stream shipment events, stop the job and replay from a checkpoint",
+       "evidence": "End-to-end lag and recovery time"
+      },
+      {
+       "n": "8",
+       "title": "AI/BI and Genie Agents",
+       "topics": [
+        "AI/BI dashboards.",
+        "Genie Agent setup: up to 50 Unity Catalog objects, example SQL, instructions, benchmarks.",
+        "Each user's own grants apply.",
+        "Flash mode."
+       ],
+       "lab": "Build a dashboard and a Genie Agent over approved views, then benchmark it in the standard mode and in Flash",
+       "evidence": "Answer accuracy and latency in both modes, and an access test per persona"
+      },
+      {
+       "n": "9",
+       "title": "Agents on Agent Bricks",
+       "topics": [
+        "Agent Runtime, tools, AI Search for retrieval, managed and external MCP servers, Unity Gateway.",
+        "MLflow tracing and evaluation with model judges, custom scorers and expert feedback."
+       ],
+       "lab": "Build a document-retrieval agent and evaluate evidence quality and escalation",
+       "evidence": "A versioned agent, traces, and a supported-answer rate"
+      },
+      {
+       "n": "10",
+       "title": "Machine learning",
+       "topics": [
+        "MLflow tracking and the registry in Unity Catalog, shadow mode, monitoring"
+       ],
+       "lab": "Track a shipment-delay model and run it in shadow mode",
+       "evidence": "Precision at the team's review capacity, approved by the model owner"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Governance",
+       "topics": [
+        "Unity Catalog grants, row filters and column masks through attribute-based policies, lineage, AI guardrail policies on Unity Gateway"
+       ],
+       "lab": "Publish an operations dataset and test it as a restricted user",
+       "evidence": "Access-test pass rate and lineage to source"
+      },
+      {
+       "n": "12",
+       "title": "Release and operations",
+       "topics": [
+        "Bundles and Git folders for versioned deployment, job alerts, staged rollouts, cost baseline, rollback"
+       ],
+       "lab": "Promote the pipeline and the agent to a second workspace, then roll back",
+       "evidence": "A deployment record, a rehearsed rollback, a permissions inventory and a recovery runbook"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "Order fulfilment exceptions, from the charter. A read-only dashboard and a Genie Agent for one fulfilment team, on approved Unity Catalog views.",
+     "scorecard": "Benchmark accuracy, time to answer, and unauthorized disclosure with zero as the launch threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "Claims backlog for Kaveri Hospitals. Policy documents arrive as a second, unstructured source in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played operations owner before the pilot"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "A brief from another Kaveri Group business, seen for the first time at kickoff, that needs a governed pipeline, a Genie Agent and a retrieval agent",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "Databricks Free Edition is serverless only, with one small SQL warehouse, one active pipeline per type and one AI Search endpoint. It does not support Knowledge Assistant, and its terms say it may not be used for commercial purposes. Ask Databricks whether a paid course may use it. Until then, plan on a paid workspace run by Edify Nuva.",
+    "Exams": "The course prepares for Data Engineer Associate and Generative AI Engineer Associate. The second is 45 scored questions in 90 minutes for $200, with application development and deployment making up just over half. Databricks has added a Context Engineering Associate certification, which is the closest match to agent work and a good stretch goal.",
+    "Assessment": "As a proposal, stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence.",
+    "Evidence a hiring manager can open": "The charter lists a deployed, monitored pipeline with data quality checks and a recovery runbook, governed metrics with role-based access tests and a Genie benchmark, and an evaluation set with deployment evidence and a rollback plan."
+   }
+  },
+  {
+   "slug": "physical-ai",
+   "name": "Physical AI FDE",
+   "dept": "Factory floor",
+   "stack": "Robotics",
+   "route": "",
+   "lead": "A Physical AI FDE takes a robot from a working demonstration to a commissioned system at a customer's site, and keeps it running. One engineer owns the site survey, the build in simulation, the learned skill, the deployment on real hardware, the acceptance test and the handoff to operators. There is no charter for this course yet, so it follows the structure the six platform charters share.",
+   "outcomes": [
+    "Survey a site and scope one task with a success rate, a cycle time and a safety envelope.",
+    "Build the task in simulation and on a real arm, with recovery from blocked paths and stale sensing.",
+    "Collect demonstrations, train a policy and report simulation and hardware results separately.",
+    "Commission the cell: calibration, networking, acceptance tests and operator training.",
+    "Diagnose a failure from logs and telemetry, and hand over runbooks and an on-call plan."
+   ],
+   "stages": [
+    {
+     "n": 2,
+     "name": "Platform",
+     "modules": [
+      {
+       "n": "1",
+       "title": "Robotics foundations and site readiness",
+       "topics": [
+        "Robot types, frames, units, kinematics, actuators, sampling and feedback.",
+        "Surveying a site: space, power, network, people, safety."
+       ],
+       "lab": "Survey the Robotics Lab as if it were a customer site",
+       "evidence": "A site survey and a scoped task with a success measure"
+      },
+      {
+       "n": "2",
+       "title": "ROS 2 engineering",
+       "topics": [
+        "Workspaces, nodes, topics, quality of service, actions, executors, robot descriptions and transforms, controller interfaces.",
+        "ROS 2 Lyrical Luth."
+       ],
+       "lab": "A sensor observer and a cancellable action, with an injected frame error to find",
+       "evidence": "Tested ROS 2 packages built from a clean workspace"
+      },
+      {
+       "n": "3",
+       "title": "Perception",
+       "topics": [
+        "Camera, depth and IMU inputs, calibration, timestamps, recording and replay, state estimation, detection and 6-DoF pose"
+       ],
+       "lab": "Record a route, replay it and detect stale input",
+       "evidence": "A calibration record and an estimation report on held-out data"
+      },
+      {
+       "n": "4",
+       "title": "Navigation and manipulation",
+       "topics": [
+        "Mapping, Nav2, behaviour trees, cancellation and recovery.",
+        "Planning scenes, reachability and collision checks."
+       ],
+       "lab": "Waypoint inspection with blocked-path recovery, and one collision-aware pick",
+       "evidence": "A navigation baseline and a failure report that names the cause of each failure"
+      },
+      {
+       "n": "5",
+       "title": "Simulation and digital twins",
+       "topics": [
+        "MuJoCo and Isaac Sim.",
+        "Isaac Lab with switchable physics back ends.",
+        "Domain randomisation and synthetic data."
+       ],
+       "lab": "Build a digital twin of a pick-and-place cell",
+       "evidence": "A twin that reproduces three measured behaviours of the real cell"
+      },
+      {
+       "n": "6",
+       "title": "Robot learning and data collection",
+       "topics": [
+        "Teleoperation, demonstration quality, imitation and reinforcement learning on LeRobot, evaluation on held-out cases"
+       ],
+       "lab": "Collect demonstrations on an SO-101 arm and train a first policy",
+       "evidence": "A dataset with provenance and a policy with a measured success rate"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Agentic build",
+     "modules": [
+      {
+       "n": "7",
+       "title": "Commissioning",
+       "topics": [
+        "Calibration on site, network setup, bring-up checklists, acceptance tests, operator training, supervised bench tests"
+       ],
+       "lab": "Commission the cell for another pod acting as the customer",
+       "evidence": "A signed acceptance test and an operator training record"
+      },
+      {
+       "n": "8",
+       "title": "Vision-language-action models",
+       "topics": [
+        "Fine-tuning SmolVLA, pi0.5 and GR00T N1.7.",
+        "What GR00T 2 and Cosmos 3 change.",
+        "A language model never overrides a safety limit."
+       ],
+       "lab": "Fine-tune an open model on the pod's own demonstrations and compare it with the first policy",
+       "evidence": "Success rate against the baseline, on hardware and in simulation, reported separately"
+      },
+      {
+       "n": "9",
+       "title": "Agentic robots",
+       "topics": [
+        "An operations agent that reads telemetry over MCP and asks approval before acting.",
+        "Task dispatch across robots."
+       ],
+       "lab": "Give the cell an agent that proposes actions and waits for a person",
+       "evidence": "A versioned agent with an approval step and a call log"
+      },
+      {
+       "n": "10",
+       "title": "Edge deployment",
+       "topics": [
+        "Jetson boards, quantisation, TensorRT, real-time limits and watchdogs"
+       ],
+       "lab": "Deploy the stack to a Jetson and meet a frame-rate budget",
+       "evidence": "Measured latency and a watchdog that stops the arm safely"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Trust and operations",
+     "modules": [
+      {
+       "n": "11",
+       "title": "Sim-to-real and safety",
+       "topics": [
+        "The sim-to-real gap, perturbation testing, ISO 10218, ISO 13482 and ISO/TS 15066 as reading, a written safety case"
+       ],
+       "lab": "Run a perturbation matrix and write the safety case",
+       "evidence": "A safety case and a statement of what simulation did not show"
+      },
+      {
+       "n": "12",
+       "title": "Fleet operations",
+       "topics": [
+        "Fault-finding from logs and telemetry with Foxglove, Rerun and Grafana.",
+        "Ticket triage, updates, runbooks and on-call."
+       ],
+       "lab": "Diagnose three recorded failures and write the runbook entry for each",
+       "evidence": "Three root-cause reports and a runbook with rollback"
+      }
+     ]
+    }
+   ],
+   "loops": [
+    {
+     "name": "1. Guided",
+     "brief": "A warehouse robot that recovers. A simulated indoor robot visits checkpoints, handles blocked paths and stale sensing, and is tested on unseen starts and obstacles.",
+     "scorecard": "Task completion on held-out scenarios, interventions per run, and unsafe motions with zero as the threshold"
+    },
+    {
+     "name": "2. Pod",
+     "brief": "A bin-picking arm for Kaveri Manufacturing, on a real SO-101. The part changes in the second sprint.",
+     "scorecard": "Set by the pod with the tutor-played plant owner before the acceptance test"
+    },
+    {
+     "name": "3. Solo",
+     "brief": "A kitting cell on a real arm, trained from the learner's own demonstrations, with a site test plan and operator procedures, on a brief seen for the first time at kickoff",
+     "scorecard": "Set by the learner and defended before the panel"
+    }
+   ],
+   "facts": {
+    "Lab": "Work runs in three modes that are never mixed up in a report: simulation, recorded data, and physical platforms under supervision. The lean kit for 20 learners is ten SO-101 arm pairs, cameras, two Jetson boards and cloud GPUs, at an estimated ₹6 to 8 lakh. The page for this course names only equipment that is in the room.",
+    "Exams": "None is tied to this course. It does not give an industrial safety certification or a drone pilot licence.",
+    "Assessment": "Stage work is graded 30% on labs, 20% on practical checkpoints, 35% on the capstone and 15% on individual debugging and defence, with a pass at 70% overall and 60% in the capstone and defence. These are the weights RoboEdify published.",
+    "Entry check": "Readiness is shown, not assumed: C++, Linux and build tools; mathematics and control; and, for the hardware modules, bounded commands and supervised recovery on a physical actuator."
+   }
+  }
+ ]
+}

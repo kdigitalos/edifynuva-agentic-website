@@ -21,6 +21,7 @@ Campus address: 11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad,
 
 - [AI engineering and career journal](https://www.edifynuva.com/blog)
 - [FDE Hub — Forward Deployed Engineering](https://www.edifynuva.com/fde-hub): Role, delivery loop, skills matrix, market context, programs, a 90-day roadmap and interview preparation.
+- [FDE syllabus — eight forward deployed engineer tracks](https://www.edifynuva.com/fde-syllabus): A three-decision client brief, the Kaveri Group client map, and the stage-by-stage syllabus for eight FDE tracks with the lab and evidence for every module.
 - [Technical interview guides](https://www.edifynuva.com/interview-guides)
 - [AI and technology career guides](https://www.edifynuva.com/job-roles)
 - [Free demo classes](https://www.edifynuva.com/demos)

@@ -134,7 +134,8 @@
       ['Learn and research',[
         ['Journal and blog','Research, curriculum notes and guidance','blog.html','article'],
         ['Ebooks','Practical AI-native career handbooks','ebooks.html','book'],
-        ['FDE Hub','Roles, skills, interviews and comparisons','fde-hub.html','ai']
+        ['FDE Hub','Roles, skills, interviews and comparisons','fde-hub.html','ai'],
+        ['FDE syllabus','Eight tracks, stage by stage','fde-syllabus.html','role']
       ]],
       ['Browse by topic',[
         ['AI engineering research','Applied AI and agent lifecycle articles','blog.html?topic=ai-engineering','ai'],
@@ -229,7 +230,7 @@
       var current=routeKey(item[2])===currentFdeRoute;
       return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+'><span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
     }).join('');}
-    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Choose your platform and build practical AI delivery skills.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a></div>'+
+    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Choose your platform and build practical AI delivery skills.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a><a href="'+url('fde-syllabus.html')+'"'+(currentFdeRoute==='fde-syllabus'?' aria-current="page"':'')+'>Try a deployment <span aria-hidden="true">→</span></a></div>'+
       '<section class="r-fde-group"><h3>FDE Programs</h3><div class="r-fde-programs">'+links(fdePrograms.concat(showFdePreviews()?fdePreviews:[]))+'</div></section>';
   }
   function openAdvisor(){
@@ -367,6 +368,7 @@
     if(current==='learning-experience')return [home,['Learning Experience',currentCanonical()]];
     if(current==='for-organizations')return [home,['For Organizations',currentCanonical()]];
     if(current==='fde-hub')return [home,['FDE Hub',currentCanonical()]];
+    if(current==='fde-syllabus')return [home,['FDE syllabus',currentCanonical()]];
     if(current==='fde-knowledge-hub')return [home,['Resources',url('blog.html')],['FDE Knowledge Hub',currentCanonical()]];
     var detailMatch=current.match(/^resources\/(blog|ebooks|demos|events|job-roles|interview-guides)\//);
     if(detailMatch){

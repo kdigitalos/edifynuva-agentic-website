@@ -1,0 +1,158 @@
+// Enhances /fde-syllabus. The page is complete without this file:
+// every track and module is in the HTML. This adds the brief, the
+// turning campus, the track switcher, stage filter and search.
+(function () {
+  'use strict';
+  var root = document.querySelector('main.fx');
+  if (!root) return;
+  root.classList.add('fx-js');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s, el) { return (el || root).querySelector(s); };
+  var $$ = function (s, el) { return Array.prototype.slice.call((el || root).querySelectorAll(s)); };
+
+  /* 1. The brief: three decisions */
+  var brief = $('.fx-brief');
+  if (brief) {
+    var say = $('.fx-say', brief), done = $('.fx-done', brief), steps = $$('.fx-steps li', brief), score = 0;
+    var show = function (n) {
+      $$('.fx-q', brief).forEach(function (q) { q.hidden = Number(q.dataset.q) !== n; });
+      steps.forEach(function (li, i) { li.classList.toggle('is-now', i + 1 === n); li.classList.toggle('is-done', i + 1 < n); });
+    };
+    var finish = function () {
+      $$('.fx-q', brief).forEach(function (q) { q.hidden = true; });
+      steps.forEach(function (li) { li.classList.remove('is-now'); li.classList.add('is-done'); });
+      say.textContent = '';
+      $('.fx-done-score', brief).textContent = score + ' of 3 calls a senior engineer would make';
+      done.hidden = false;
+    };
+    brief.addEventListener('click', function (ev) {
+      var b = ev.target.closest('.fx-q button');
+      if (b) {
+        var q = b.closest('.fx-q');
+        if (q.classList.contains('is-locked')) return;
+        var ok = b.dataset.ok === '1';
+        b.classList.add(ok ? 'is-ok' : 'is-no');
+        say.textContent = b.dataset.say + (ok ? '' : ' Try the other options, or go on.');
+        if (!ok) { q.dataset.missed = '1'; return; }
+        if (!q.dataset.missed) score += 1;
+        q.classList.add('is-locked');
+        var next = Number(q.dataset.q) + 1;
+        window.setTimeout(function () { if (next > 3) finish(); else { show(next); } }, calm ? 0 : 1400);
+        return;
+      }
+      if (ev.target.closest('[data-brief-reset]')) {
+        score = 0; done.hidden = true; say.textContent = '';
+        $$('.fx-q', brief).forEach(function (q) { q.classList.remove('is-locked'); delete q.dataset.missed; $$('button', q).forEach(function (x) { x.classList.remove('is-ok', 'is-no'); }); });
+        show(1);
+      }
+    });
+    show(1);
+  }
+
+  /* 2. The hero field: a small WebGL shader, paused when off screen */
+  var canvas = $('.fx-field');
+  if (canvas && !calm) {
+    var gl = null;
+    try { gl = canvas.getContext('webgl', {antialias: false, alpha: false, powerPreference: 'low-power'}); } catch (err) { gl = null; }
+    if (gl) {
+      var vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+      var fs = 'precision mediump float;uniform vec2 r;uniform float t;' +
+        'float n(vec2 p){return sin(p.x)*sin(p.y);}' +
+        'void main(){vec2 u=gl_FragCoord.xy/r;vec2 p=u*vec2(3.2,2.4);float a=0.;' +
+        'for(int i=1;i<5;i++){float f=float(i);p+=vec2(sin(p.y*1.3+t*.13*f),cos(p.x*1.1-t*.1*f))*.62;a+=n(p*f*.7)/f;}' +
+        'a=a*.5+.5;vec3 c1=vec3(.12,.25,.81),c2=vec3(.42,.12,.72),c3=vec3(.78,.1,.48),k=vec3(.055,.04,.08);' +
+        'vec3 c=mix(c1,c2,smoothstep(.2,.6,a));c=mix(c,c3,smoothstep(.55,.95,a));' +
+        'float v=smoothstep(1.25,.15,length((u-vec2(.5,.5))*vec2(1.,1.25)));' +
+        'float g=step(.985,fract(u.x*r.x/46.))+step(.985,fract(u.y*r.y/46.));' +
+        'c=mix(k,c,(.18+.6*a)*v)+g*.035*v;gl_FragColor=vec4(c,1.);}';
+      var mk = function (type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+      var prog = gl.createProgram();
+      gl.attachShader(prog, mk(gl.VERTEX_SHADER, vs)); gl.attachShader(prog, mk(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(prog);
+      if (gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+        gl.useProgram(prog);
+        gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+        var loc = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+        var ur = gl.getUniformLocation(prog, 'r'), ut = gl.getUniformLocation(prog, 't'), live = false, raf = 0, slow = 0, last = 0;
+        var size = function () { var w = Math.max(1, Math.round(canvas.clientWidth / 2)), h = Math.max(1, Math.round(canvas.clientHeight / 2)); if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; gl.viewport(0, 0, w, h); } };
+        var frame = function (now) {
+          if (!live) return;
+          // Step down for good on devices that cannot keep up.
+          if (last && now - last > 70) { slow += 1; if (slow > 24) { live = false; canvas.classList.remove('is-on'); return; } }
+          last = now; size(); gl.uniform2f(ur, canvas.width, canvas.height); gl.uniform1f(ut, now / 1000); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+          raf = window.requestAnimationFrame(frame);
+        };
+        new IntersectionObserver(function (es) {
+          var on = es[0].isIntersecting && slow <= 24;
+          if (on && !live) { live = true; last = 0; canvas.classList.add('is-on'); raf = window.requestAnimationFrame(frame); }
+          if (!on) { live = false; window.cancelAnimationFrame(raf); }
+        }).observe(canvas);
+      }
+    }
+  }
+
+  /* 3. Tracks: the campus, the list and the syllabus stay in step */
+  var scene = $('.fx-scene'), input = $('.fx-search input'), count = $('.fx-count');
+  var current = ($('.fx-course.is-active') || {dataset: {}}).dataset.course, stage = 'all';
+  var filter = function () {
+    var panel = $('.fx-course.is-active'); if (!panel) return;
+    var q = (input && input.value || '').trim().toLowerCase(), shown = 0, total = 0;
+    $$('.fx-stage', panel).forEach(function (st) {
+      var match = stage === 'all' || st.dataset.stage === stage, any = false;
+      $$('.fx-mod', st).forEach(function (m) {
+        var hit = match && (!q || m.textContent.toLowerCase().indexOf(q) !== -1);
+        m.hidden = !hit; total += 1; if (hit) { shown += 1; any = true; }
+      });
+      st.hidden = !any;
+    });
+    if (count) count.textContent = q || stage !== 'all' ? shown + ' of ' + total + ' modules shown' : total + ' modules in this track';
+  };
+  var pick = function (slug, scroll) {
+    if (!slug || !$('.fx-course[data-course="' + slug + '"]')) return;
+    current = slug;
+    $$('[data-course]').forEach(function (el) { el.classList.toggle('is-active', el.dataset.course === slug); });
+    $$('.fx-tab').forEach(function (t) { t.setAttribute('aria-selected', String(t.dataset.course === slug)); });
+    filter();
+    if (scroll) { var syl = $('#syllabus'); if (syl) syl.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'start'}); }
+  };
+  root.addEventListener('click', function (ev) {
+    var open = ev.target.closest('[data-open-course]');
+    if (open) { ev.preventDefault(); pick(open.dataset.openCourse, true); return; }
+    var el = ev.target.closest('.fx-b,.fx-map-item,.fx-tab');
+    if (el && !(scene && scene.dataset.moved === '1')) pick(el.dataset.course, false);
+    var st = ev.target.closest('.fx-stagetabs button');
+    if (st) { stage = st.dataset.stage; $$('.fx-stagetabs button').forEach(function (b) { b.classList.toggle('is-active', b === st); }); filter(); }
+  });
+  root.addEventListener('keydown', function (ev) {
+    var b = ev.target.closest && ev.target.closest('.fx-b');
+    if (b && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); pick(b.dataset.course, false); }
+  });
+  if (input) input.addEventListener('input', filter);
+  var fromHash = function () { var m = /^#track-([a-z-]+)$/.exec(window.location.hash); if (m) pick(m[1], true); };
+  window.addEventListener('hashchange', fromHash);
+  filter(); fromHash();
+
+  /* 4. Turning the campus: drag, or a slow sway while it is in view */
+  if (scene) {
+    var rz = -34, start = null, touched = false, seen = false;
+    var set = function (v) { rz = Math.max(-78, Math.min(78, v)); scene.style.setProperty('--rz', rz.toFixed(2) + 'deg'); };
+    scene.addEventListener('pointerdown', function (ev) { start = {x: ev.clientX, rz: rz}; scene.dataset.moved = '0'; touched = true; });
+    window.addEventListener('pointermove', function (ev) {
+      if (!start) return;
+      var dx = ev.clientX - start.x;
+      if (Math.abs(dx) > 6) { scene.dataset.moved = '1'; scene.classList.add('is-drag'); set(start.rz + dx * 0.32); }
+    });
+    window.addEventListener('pointerup', function () { if (!start) return; start = null; scene.classList.remove('is-drag'); window.setTimeout(function () { scene.dataset.moved = '0'; }, 0); });
+    scene.addEventListener('keydown', function (ev) { if (ev.key === 'ArrowLeft') { touched = true; set(rz - 8); } if (ev.key === 'ArrowRight') { touched = true; set(rz + 8); } });
+    if (!calm) {
+      new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }, {threshold: 0.3}).observe(scene);
+      var t0 = 0;
+      var sway = function (now) {
+        if (touched) return;
+        if (seen) { if (!t0) t0 = now; scene.classList.add('is-drag'); set(-34 + Math.sin((now - t0) / 2600) * 9); }
+        window.requestAnimationFrame(sway);
+      };
+      window.requestAnimationFrame(sway);
+    }
+  }
+})();
