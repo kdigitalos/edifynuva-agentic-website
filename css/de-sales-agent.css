@@ -1,6 +1,6 @@
 :root{--de-agent-violet:#6528af;--de-agent-ink:#21192b;--de-agent-muted:#766d81;--de-agent-rule:#e7e2eb;--de-agent-warm:#f7f4fa}
 @media(min-width:769px){.btn_whatsapp{display:none!important}html[data-de-sales-agent] body .btn_whatsapp{display:none!important}}
-@media(max-width:768px){.de-agent-root{display:none!important}html body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))!important}html body .btn_whatsapp,html body .btn_caller{height:calc(60px + env(safe-area-inset-bottom,0px))!important;padding-bottom:env(safe-area-inset-bottom,0px)!important}}
+@media(max-width:768px){.de-agent-root{display:none!important}}
 .de-agent-root,.de-agent-root *{box-sizing:border-box}
 .de-agent-root{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px) + var(--de-agent-keyboard,0px));z-index:99990;transform:translateX(-50%);width:min(780px,calc(100vw - 48px));font-family:Inter,Arial,sans-serif;color:var(--de-agent-ink);text-align:left;line-height:1.5}
 .de-agent-root [hidden]{display:none!important}
@@ -87,3 +87,16 @@
 /* Center the advisor and keep narrower desktop layouts above the Call control. */
 @media(min-width:769px){.de-agent-root{left:50%;right:auto;transform:translateX(-50%);width:min(420px,calc(100vw - 48px))}.de-agent-root.is-open{width:min(760px,calc(100vw - 48px))}}
 @media(min-width:769px) and (max-width:1279px){.de-agent-root{bottom:calc(104px + env(safe-area-inset-bottom,0px) + var(--de-agent-keyboard,0px))}}
+/* 2026-12 corner dock: the advisor rests as a small pill beside the Call button, bottom right. */
+@media(min-width:769px){
+.de-agent-root,.de-agent-root.is-open{left:auto;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px) + var(--de-agent-keyboard,0px));transform:none;transition:none}
+.de-agent-root:not(.is-open){right:82px;width:228px}
+.de-agent-root.is-open{width:min(560px,calc(100vw - 48px))}
+.de-agent-root:not(.is-open) .de-agent-inputrow{height:48px;min-height:48px;padding:0 6px 0 18px;gap:4px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:#0e0a14;box-shadow:0 10px 28px -10px rgba(14,10,20,.6);transition:background .18s}
+.de-agent-root:not(.is-open) .de-agent-inputrow:hover{background:#2b2335}
+.de-agent-root:not(.is-open) .de-agent-input{height:46px;padding:13px 0;overflow:hidden;color:#fff;font:500 14px/20px "Inter Tight",Inter,Arial,sans-serif;white-space:nowrap;cursor:pointer}
+.de-agent-root:not(.is-open) .de-agent-input::placeholder{color:rgba(255,255,255,.9)}
+.de-agent-root:not(.is-open) .de-agent-send,.de-agent-root:not(.is-open) .de-agent-send:disabled{width:34px;height:34px;flex:0 0 34px;background:rgba(255,255,255,.12);color:#fff}
+.de-agent-root:not(.is-open) .de-agent-send svg{width:16px;height:16px}
+html body:has(.de-agent-root.is-open) .btn_caller[data-de-shared-contact]{display:none!important}
+}

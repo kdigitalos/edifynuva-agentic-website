@@ -109,7 +109,7 @@
     ]]
   ];
   var navAreas=[
-    ['learning','Learning Experience',[
+    ['learning','Learning',[
       ['Explore learning',[
         ['Learning Experience overview','How concepts become reviewed evidence','learning-experience.html','book'],
         ['Project gallery','Inspect practical learner work','projects.html','layers'],
@@ -231,10 +231,10 @@
     function links(items){return items.map(function(item){
       var current=routeKey(item[2])===currentFdeRoute;
       var mark=item[4]?'<i class="r-fde-mark has-logo" aria-hidden="true"><img src="'+url(item[4])+'" alt="" width="22" height="22" loading="lazy"></i>':'<i class="r-fde-mark" aria-hidden="true">'+item[0].charAt(0)+'</i>';
-      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+(item[3]?' style="--t:'+item[3]+'"':'')+'>'+(item[3]?mark:'')+'<span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
+      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+(item[3]?' style="--t:'+item[3]+'"':'')+'>'+(item[3]?mark:'')+'<span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small></a>';
     }).join('');}
-    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Eight tracks, one method: scope it, build it, prove it, stay until it works.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a><a href="'+url('fde-syllabus.html')+'"'+(currentFdeRoute==='fde-syllabus'?' aria-current="page"':'')+'>Try a deployment <span aria-hidden="true">→</span></a></div>'+
-      '<section class="r-fde-group"><h3>FDE Programs</h3><div class="r-fde-programs">'+links(fdePrograms.concat(showFdePreviews()?fdePreviews:[]))+'</div></section>';
+    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">Forward deployed engineering</span><h2>Eight tracks.<br>One method.</h2><p>Scope it, build it, prove it, and stay until it works.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>FDE Hub <span aria-hidden="true">→</span></a><a href="'+url('fde-syllabus.html')+'"'+(currentFdeRoute==='fde-syllabus'?' aria-current="page"':'')+'>Read the syllabus <span aria-hidden="true">→</span></a></div>'+
+      '<section class="r-fde-group"><h3>Tracks</h3><div class="r-fde-programs">'+links(fdePrograms.concat(showFdePreviews()?fdePreviews:[]))+'</div></section>';
   }
   function openAdvisor(){
     if(!body.dataset.intakeThankyou)body.dataset.intakeThankyou=url('thankyou.html');
@@ -260,15 +260,15 @@
   }
   function navArea(key,label,content,extraClass){
     var id='r-nav-'+key;
-    return '<div class="r-program-menu r-nav-area r-'+key+'-menu '+(extraClass||'')+'"><button type="button" aria-expanded="false" aria-controls="'+id+'" '+(areaIsActive(key)?'aria-current="page" ':'')+'>'+label+' <span class="r-nav-chevron" aria-hidden="true">⌄</span></button><div class="r-program-dropdown" id="'+id+'">'+content+'</div></div>';
+    return '<div class="r-program-menu r-nav-area r-'+key+'-menu '+(extraClass||'')+'"><button type="button" aria-expanded="false" aria-controls="'+id+'" '+(areaIsActive(key)?'aria-current="page" ':'')+'><span class="r-nav-label">'+label+'<span class="r-nav-chevron" aria-hidden="true"></span></span></button><div class="r-program-dropdown" id="'+id+'">'+content+'</div></div>';
   }
   class ResourceHeader extends HTMLElement{
     connectedCallback(){
       var primaryNavigation=navArea('fde','FDE Programs',fdeMenu(),'r-secondary-menu r-fde-menu')+navArea('programs','Programs',programMenu(),'r-programs-menu')+navAreas.filter(function(area){return area[0]!=='organizations';}).map(function(area){return navArea(area[0],area[1],navAreaMenu(area[2]),'r-secondary-menu');}).join('');
       this.innerHTML='<header class="r-site-header"><div class="r-wrap r-nav">'+
         '<a class="r-brand" href="'+url('index.html')+'"><img src="'+url('images/logo.webp')+'" width="140" height="128" alt="" aria-hidden="true"><span><strong>Edify Nuva</strong><small>FDE AI Institute</small></span></a>'+
-        '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book Demo</button></div></nav>'+
-        '<div class="r-nav-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click"><span class="r-demo-desktop">Book a demo</span><span class="r-demo-mobile">Book Demo</span></button><button class="r-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span class="r-menu-icon" aria-hidden="true"></span></button></div></div></header>';
+        '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book a demo</button></div></nav>'+
+        '<div class="r-nav-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book a demo</button><button class="r-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span class="r-menu-icon" aria-hidden="true"></span></button></div></div></header>';
       var nav=this.querySelector('.r-links');
       var toggle=this.querySelector('.r-menu-toggle');
       var header=this.querySelector('.r-site-header');
@@ -311,11 +311,15 @@
         fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');
       });
       fdeArea.addEventListener('focusout',function(event){
+        // In the phone sheet the menus are accordions; closing one on focus loss moves the row being tapped.
+        if(matchMedia('(max-width:1100px)').matches)return;
         if(!fdeArea.contains(event.relatedTarget)){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
       });
       this.querySelectorAll('.r-nav-area:not(.r-fde-menu)').forEach(function(area){
         area.addEventListener('mouseenter',function(){
-          if(!matchMedia('(max-width:1100px)').matches){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
+          if(matchMedia('(max-width:1100px)').matches)return;
+          fdeHoverOpen=false;
+          nav.querySelectorAll('.r-nav-area.open').forEach(function(item){if(item!==area){item.classList.remove('open');item.querySelector('button').setAttribute('aria-expanded','false');}});
         });
       });
       this.querySelectorAll('.r-rail-item').forEach(function(item){
