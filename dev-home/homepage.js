@@ -9,7 +9,7 @@
     card.style.borderColor = open ? button.dataset.deFeatureColor : '#EFE9E1';
     card.style.background = open ? button.dataset.deFeatureTint : '#fff';
     icon.style.background = open ? button.dataset.deFeatureColor : '#F0EEE9';
-    icon.style.color = open ? '#fff' : '#3B2E4A'; icon.textContent = open ? '−' : '+';
+    icon.style.color = open ? '#fff' : '#2E3340'; icon.textContent = open ? '−' : '+';
   }
   buttons.forEach(function (button) { button.addEventListener('click', function () {
     var open = button.getAttribute('aria-expanded') !== 'true';

@@ -13,7 +13,7 @@ const pad = (n) => String(n).padStart(2, '0');
 
 // Public wording for lab, exams and status. Planning notes stay in the plan, not on the page.
 const PUBLIC = {
-  flagship: {tone: '#8E7BFF', status: 'open', lab: 'Your own cloud account and repository. Frameworks and model providers are taught in pairs, so no lab depends on one vendor.', exams: 'No vendor exam is tied to this track. A cloud associate certificate is a useful extra.', map: {x: 208, y: 196, w: 144, d: 144, h: 150}},
+  flagship: {tone: '#5B8CFF', status: 'open', lab: 'Your own cloud account and repository. Frameworks and model providers are taught in pairs, so no lab depends on one vendor.', exams: 'No vendor exam is tied to this track. A cloud associate certificate is a useful extra.', map: {x: 208, y: 196, w: 144, d: 144, h: 150}},
   salesforce: {tone: '#3FA9F5', status: 'open', lab: 'A free Salesforce Developer Edition org with Agentforce and Data 360, one per learner.', exams: 'Agentforce Specialist and Platform Developer I. Salesforce has no FDE certification.', map: {x: 28, y: 44, w: 132, d: 112, h: 96}},
   servicenow: {tone: '#52D6A4', status: 'open', lab: 'A Personal Developer Instance for platform work. The AI Agent Studio modules run on a licensed instance.', exams: 'Certified System Administrator, Certified Application Developer and, for ITSM work, CIS-ITSM.', map: {x: 208, y: 28, w: 144, d: 112, h: 118}},
   workday: {tone: '#F5B544', status: 'design', lab: 'Workday developer tenant access is being confirmed with Workday.', exams: 'No exam is promised. Workday Pro certification is open to customers and partners only.', map: {x: 400, y: 44, w: 132, d: 112, h: 84}},
@@ -21,7 +21,7 @@ const PUBLIC = {
   snowflake: {tone: '#7FE3F0', status: 'design', lab: 'A Snowflake account with Cortex AI enabled.', exams: 'SnowPro Core, and SnowPro Advanced: Data Engineer for learners with production experience.', map: {x: 400, y: 212, w: 132, d: 112, h: 110}},
   databricks: {tone: '#FF7A59', status: 'design', lab: 'A Databricks workspace with Unity Catalog, Genie Agents and Agent Bricks.', exams: 'Data Engineer Associate and Generative AI Engineer Associate.', map: {x: 28, y: 388, w: 132, d: 120, h: 90}},
   sap: {tone: '#3D8BFF', status: 'design', lab: 'SAP BTP access for the cohort is being confirmed. Where a native tenant is not available, a lab runs as a clearly labelled contract replay.', exams: 'The track follows the ground covered by SAP’s Joule Studio Developer (C_JSD) and Generative AI Developer (C_AIG) certifications. No exam is promised until the lab environment is confirmed.', map: {x: 214, y: 396, w: 132, d: 112, h: 100}},
-  'physical-ai': {tone: '#E05BD0', status: 'design', lab: 'The Robotics Lab in Gachibowli. Work is reported in three modes that are never mixed up: simulation, recorded data and supervised hardware.', exams: 'No vendor exam. This is not an industrial safety certification or a drone pilot licence.', map: {x: 400, y: 388, w: 132, d: 120, h: 70}},
+  'physical-ai': {tone: '#FFB400', status: 'design', lab: 'The Robotics Lab in Gachibowli. Work is reported in three modes that are never mixed up: simulation, recorded data and supervised hardware.', exams: 'No vendor exam. This is not an industrial safety certification or a drone pilot licence.', map: {x: 400, y: 388, w: 132, d: 120, h: 70}},
 };
 const STATUS = {open: 'Admissions open', design: 'Programme design preview'};
 const DESIGN_NOTE = 'Programme design preview. Training access, fees, faculty and batch timetable are to be confirmed.';
@@ -86,13 +86,13 @@ const html = `<!DOCTYPE html>
 <title>${title}</title>
 <meta name="description" content="${e(description)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0E0A14">
+<meta name="theme-color" content="#0B0D12">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Edify Nuva"><meta property="og:locale" content="en_IN">
 <meta property="og:title" content="${title}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${e(description)}"><meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <link rel="icon" href="images/favicon.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="/css/site-header.css?v=20260918-program-roles-v1">
 <link rel="stylesheet" href="/css/fde-syllabus.css?v=${VERSION}">
 <script type="application/ld+json">${JSON.stringify(ld).replaceAll('<', '\\u003c')}</script>
@@ -219,8 +219,8 @@ await writeFile(resolve(root, 'fde-syllabus.html'), html);
 // Track pages: one themed page per track, plus the homepage blocks.
 // The first five are the hero tracks; the homepage stage shows only those.
 const TRACKS = {
-  'physical-ai': {hero: true, file: 'fde-physical-ai', scene: 'robot', tone: '#FF2E88', tone2: '#00E5FF', bg: '#050507', label: 'Physical AI FDE', kicker: 'Robotics Lab · Gachibowli', h1: 'Take robots from a demo to <em>the factory floor.</em>', title: 'Physical AI FDE Track: Robots on the Factory Floor', description: 'The Physical AI forward deployed engineer track: ROS 2, simulation, robot learning, commissioning and fleet operations, in the Gachibowli Robotics Lab.'},
-  flagship: {hero: true, file: 'fde-ai-engineer', scene: 'lattice', tone: '#8E7BFF', tone2: '#4F8BFF', bg: '#0B0916', label: 'Forward Deployed AI Engineer', kicker: 'Any stack · agents, MCP, evals', h1: 'Ship production AI on <em>any stack.</em>', title: 'Forward Deployed AI Engineer Track | Edify Nuva FDE', description: 'Learn to scope, build, evaluate and ship production AI agents on any stack, through three client engagements and a fourteen-module syllabus.'},
+  'physical-ai': {hero: true, brand: 'physical-ai', file: 'fde-physical-ai', scene: 'robot', tone: '#FFB400', tone2: '#FF6A1F', bg: '#0A0906', label: 'Physical AI FDE', kicker: 'Robotics Lab · Gachibowli', h1: 'Take robots from a demo to <em>the factory floor.</em>', title: 'Physical AI FDE Track: Robots on the Factory Floor', description: 'The Physical AI forward deployed engineer track: ROS 2, simulation, robot learning, commissioning and fleet operations, in the Gachibowli Robotics Lab.'},
+  flagship: {hero: true, file: 'fde-ai-engineer', scene: 'lattice', tone: '#5B8CFF', tone2: '#A9C1FF', bg: '#070B18', label: 'Forward Deployed AI Engineer', kicker: 'Any stack · agents, MCP, evals', h1: 'Ship production AI on <em>any stack.</em>', title: 'Forward Deployed AI Engineer Track | Edify Nuva FDE', description: 'Learn to scope, build, evaluate and ship production AI agents on any stack, through three client engagements and a fourteen-module syllabus.'},
   salesforce: {hero: true, file: 'fde-salesforce', scene: 'cloud', tone: '#1B96FF', tone2: '#9BDCFF', bg: '#051326', label: 'Salesforce FDE', brand: 'salesforce', kicker: 'Agentforce · Data 360 · Agent Script', h1: 'Put agents into production on <em>Agentforce.</em>', title: 'Salesforce FDE Track: Agentforce in Production', description: 'Become a Salesforce forward deployed engineer: Agentforce, Agent Script, Data 360, testing and release, taught through three client engagements.'},
   servicenow: {hero: true, file: 'fde-servicenow', scene: 'rings', tone: '#62D84E', tone2: '#1FD1B2', bg: '#04130F', label: 'ServiceNow FDE', brand: 'servicenow', kicker: 'Workflow Studio · AI Agent Studio · Action Fabric', h1: 'Put AI to work inside <em>the workflow.</em>', title: 'ServiceNow FDE Track: AI Agents in the Workflow', description: 'Become a ServiceNow forward deployed engineer: Workflow Studio, AI Agent Studio, Action Fabric and governance, taught through three client engagements.'},
   workday: {hero: true, file: 'fde-workday', scene: 'arc', tone: '#F5A623', tone2: '#3D8BFF', bg: '#08122A', label: 'Workday FDE', brand: 'workday', kicker: 'HCM · Extend · Sana · governed agents', h1: 'Bring agents to <em>people, pay and time.</em>', title: 'Workday FDE Track: Agents for HR and Payroll', description: 'A Workday forward deployed engineer track in design: HCM configuration, Extend, Sana and governed agents, taught through three client engagements.'},
@@ -261,7 +261,7 @@ function trackPage(h) {
 <meta property="og:title" content="${e(h.title)}"><meta property="og:description" content="${e(h.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(h.title)}"><meta name="twitter:description" content="${e(h.description)}"><meta name="twitter:image" content="https://www.edifynuva.com/images/og-cover.webp">
 <link rel="icon" href="images/favicon.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="/css/site-header.css?v=20260918-program-roles-v1">
 <link rel="stylesheet" href="/css/fde-syllabus.css?v=${VERSION}">
 <link rel="stylesheet" href="/css/fde-themes.css?v=${VERSION}">
@@ -337,11 +337,11 @@ for (const h of tracks) await writeFile(resolve(root, h.file + '.html'), trackPa
 // the homepage is prerendered through the design runtime.
 // {{cms:...}} markers become CMS field attributes in index.html only.
 const ROLES = [
-  {from: 'Software Engineer', does: 'Builds to a ticket', slug: 'flagship', l: ['#FF6A2B', '#3A1306'], r: ['#140A2E', '#C9B8FF', 'linear-gradient(90deg,#9db4ff,#d7b3ff 50%,#ff9ed2)'], gains: 'Owns one customer outcome, from discovery to handoff'},
+  {from: 'Software Engineer', does: 'Builds to a ticket', slug: 'flagship', l: ['#FF6A2B', '#3A1306'], r: ['#0A1230', '#BFD0FF', 'linear-gradient(90deg,#9db4ff,#BFD0FF 50%,#E4ECFF)'], gains: 'Owns one customer outcome, from discovery to handoff'},
   {from: 'Salesforce Admin', does: 'Configures orgs, flows and reports', slug: 'salesforce', l: ['#F1E4D3', '#2A1A10'], r: ['#0B5CAB', '#FFFFFF'], gains: 'Puts Agentforce agents into production and proves they work'},
   {from: 'ServiceNow Developer', does: 'Builds catalogue items and workflows', slug: 'servicenow', l: ['#111111', '#8F8F8F'], r: ['#62D84E', '#04130F'], gains: 'Puts governed AI agents inside the workflow'},
-  {from: 'Workday Consultant', does: 'Configures HCM business processes', slug: 'workday', l: ['#FF4FA0', '#5A0B31'], r: ['#08122A', '#F5A623'], gains: 'Brings governed agents to people, pay and time'},
-  {from: 'Automation Engineer', does: 'Programs one cell', slug: 'physical-ai', l: ['#FFD8A8', '#4A2508'], r: ['#050507', '#FF2E88', 'linear-gradient(90deg,#FF2E88,#00E5FF)'], gains: 'Takes robots from simulation to a commissioned floor'},
+  {from: 'Workday Consultant', does: 'Configures HCM business processes', slug: 'workday', l: ['#0E7C66', '#E6FFF7'], r: ['#08122A', '#F5A623'], gains: 'Brings governed agents to people, pay and time'},
+  {from: 'Automation Engineer', does: 'Programs one cell', slug: 'physical-ai', l: ['#FFD8A8', '#4A2508'], r: ['#0A0906', '#FFB400', 'linear-gradient(90deg,#FFB400,#FF6A1F)'], gains: 'Takes robots from simulation to a commissioned floor'},
   {from: 'SAP Consultant', does: 'Configures modules and writes custom code', slug: 'sap', l: ['#2F5BFF', '#F2F5FF'], r: ['#FFD23F', '#0D1640'], gains: 'Extends on a clean core and ships agents finance can trust'},
   {from: 'Data Analyst', does: 'Builds dashboards', slug: 'snowflake', l: ['#C6FF3D', '#0F1400'], r: ['#04121C', '#29B5E8'], gains: 'Delivers governed metrics and natural-language analytics'},
   {from: 'Data Engineer', does: 'Builds pipelines', slug: 'databricks', l: ['#F3EEE6', '#1B1A18'], r: ['#FF5A36', '#1A0805'], gains: 'Delivers a lakehouse workflow and the agent on top of it'},
@@ -351,7 +351,9 @@ const pdRoles = e(JSON.stringify(ROLES.map((r) => ({from: r.from, to: r.track.la
 const totalModules = moduleCount;
 const briefCard = html.slice(html.indexOf('<div class="fx-brief"'), html.indexOf('</div>\n</div>\n</section>\n\n<section class="fx-role"')).replaceAll(' hidden>', '>').replace('href="#map">Choose where to deploy', 'href="#deploy">Choose where to deploy');
 const showTabs = heroes.map((h, i) => `<button type="button" class="fx-show-tab${i === 0 ? ' is-active' : ''}" data-show="${h.slug}" data-scene="${h.scene}" data-course="${h.slug}">${mark(h)}<span><strong>${e(h.label)}</strong><em>${e(h.dept)}</em></span></button>`).join('');
-const showCards = heroes.map((h, i) => `<div class="fx-show-card${i === 0 ? ' is-active' : ''}" data-course="${h.slug}"><p class="fx-eyebrow"><span class="fx-dot"></span>${e(h.kicker)} · ${e(STATUS[h.status])}</p><h3>${h.h1}</h3><p class="fx-show-brief"><span class="fx-k">Your first brief</span>${e(h.loops[0].brief)}</p><a class="fx-btn fx-btn-tone2" href="/${h.file}.html">Open the ${e(h.label)} track</a></div>`).join('');
+// The stage card: status, headline, the first brief in one line, three facts, one button.
+const briefTitle = (h) => h.loops[0].brief.split('. ')[0].replace(', from the charter', '').replace(/\.$/, '');
+const showCards = heroes.map((h, i) => `<div class="fx-show-card${i === 0 ? ' is-active' : ''}" data-course="${h.slug}"><p class="fx-eyebrow"><span class="fx-dot"></span>${e(h.dept)} · ${e(STATUS[h.status])}</p><h3>${h.h1}</h3><p class="fx-show-brief"><span class="fx-k">Your first brief</span>${e(briefTitle(h))}</p><ul class="fx-show-facts"><li><strong>${count(h)}</strong> modules</li><li><strong>5</strong> stages</li><li><strong>3</strong> client engagements</li></ul><a class="fx-btn fx-btn-tone2" href="/${h.file}.html">Open the ${e(h.label)} track</a></div>`).join('');
 const moreRow = more.map((h) => `<a class="fx-other" data-course="${h.slug}" href="/${h.file}.html">${mark(h)}<span><strong>${e(h.label)}</strong><em>${e(h.kicker)}</em></span><i aria-hidden="true">→</i></a>`).join('');
 const roleBlock = html.slice(html.indexOf('<section class="fx-role"'), html.indexOf('<section class="fx-map"'));
 const runBlock = html.slice(html.indexOf('<section class="fx-run"'), html.indexOf('<section class="fx-syl"'));
@@ -365,10 +367,12 @@ const blocks = {
 <div class="pd-cta"><a{{cms:hero.primary_cta:Plain Text}} class="fx-btn pd-btn1" href="#brief">Take the brief</a><a{{cms:hero.secondary_cta:Plain Text}} class="fx-btn pd-btn2" href="#deploy">See the tracks</a></div>
 </section></div>`,
   roles: `<div class="fx"><section class="fx-roles" id="roles" aria-labelledby="fx-roles-h"><div class="fx-wrap">
-<p class="fx-eyebrow fx-ink"><span class="fx-dot"></span>The role map</p>
-<h2 id="fx-roles-h">Same platform. <em>A different job.</em></h2>
-<p class="fx-sub fx-sub-ink">A forward deployed engineer keeps the platform skill and takes on the parts that used to belong to other people: discovery, evaluation, release and handoff.</p>
-<ol class="fx-rolemap">${ROLES.map((r) => `<li data-course="${r.slug}"><div class="fx-rm-from"><span class="fx-k">The role you know</span><strong>${e(r.from)}</strong><p>${e(r.does)}</p></div><span class="fx-rm-arrow" aria-hidden="true"></span><a class="fx-rm-to" href="/${r.track.file}.html">${mark(r.track)}<span class="fx-k">Forward deployed</span><strong>${e(r.track.label)}</strong><p>${e(r.gains)}</p></a></li>`).join('')}</ol>
+<p class="fx-eyebrow"><span class="fx-dot"></span>The role map</p>
+<div class="fx-rm-head"><h2 id="fx-roles-h">Same platform. <em>A different job.</em></h2></div>
+<p class="fx-k fx-rm-hint">Pick the role you have today</p>
+<div class="fx-rolemap"><div class="fx-rm-chips">${ROLES.map((r) => `<button type="button" class="fx-rm-from" data-course="${r.slug}">${e(r.from)}</button>`).join('')}</div>
+<div class="fx-ring-stage"><div class="fx-ring-glow" aria-hidden="true"></div><div class="fx-ring" aria-hidden="true">${ROLES.map((r) => `<div class="fx-ring-panel" data-course="${r.slug}"><span class="fx-ring-face"><span class="fx-ring-top"><i>Today</i><s>${e(r.from)}</s></span>${mark(r.track).replace(/ alt="[^"]*"/, ' alt=""')}<span class="fx-ring-bot"><i>Forward deployed</i><b>${e(r.track.label)}</b></span></span><span class="fx-ring-shade"></span></div>`).join('')}</div></div>
+<div class="fx-ring-caps">${ROLES.map((r) => `<div class="fx-ring-cap" data-course="${r.slug}"><strong>${e(r.track.label)}</strong><em>${e(r.gains)}</em><a class="fx-btn fx-ring-go" href="/${r.track.file}.html">Explore the track <i aria-hidden="true">→</i></a></div>`).join('')}</div></div>
 <ul class="fx-stats"><li><strong data-count="${courses.length}">${courses.length}</strong><span>FDE tracks</span></li><li><strong data-count="${totalModules}">${totalModules}</strong><span>modules, each ending in something you hand over</span></li><li><strong data-count="3">3</strong><span>client engagements in every track</span></li><li><strong data-count="0">0</strong><span>placement promises</span></li></ul>
 </div></section></div>`,
   brief: `<div class="fx"><section class="fx-briefsec" id="brief" aria-labelledby="fx-brief-h"><canvas class="fx-field" aria-hidden="true"></canvas><div class="fx-wrap fx-hero-grid"><div class="fx-hero-copy"><p class="fx-eyebrow"><span class="fx-dot fx-pulse"></span>Try the job before you choose a track</p><h2 id="fx-brief-h">Don’t read about the job. <em>Do it.</em></h2><p class="fx-sub">A brief from a simulated client is waiting. It takes three decisions, and each one shows how a senior engineer would think.</p></div>${briefCard}</div></div></section></div>`,
@@ -376,13 +380,11 @@ const blocks = {
   role: `<div class="fx">${roleBlock}</div>`,
   run: `<div class="fx">${runBlock}</div>`,
   founder: `<div class="fx"><section class="fx-crew" id="founder" aria-labelledby="fx-crew-h"><div class="fx-wrap"><div class="cw">
-<div class="cw-bar"><span class="cw-path">edify-nuva / founder</span><span class="cw-status">Built by 24 agents</span><button type="button" class="cw-toggle" data-crew-toggle="1" aria-pressed="false">Pause</button></div>
-<div class="cw-stage"><div class="cw-guides" aria-hidden="true"></div>
+<div class="cw-stage">
 <div class="cw-copy"><p class="cw-hello">Founder, Edify Nuva</p><h2 id="fx-crew-h" class="cw-name">Mani Kona.</h2><p class="cw-role">Enterprise AI architect</p><p class="cw-bio">Manikanta Kona founded Edify Nuva after 15 years in enterprise platform architecture, leading rollouts for Fortune-500 banks, telcos and insurers. Most recently he architected production agent deployments that replaced traditional triage tiers with governed, autonomous case handling.</p><div class="cw-vision"><span class="fx-k">The vision</span><p>Train engineers who can walk into a company, own one real problem and leave working AI behind, with evidence a hiring manager can open.</p></div></div>
-<figure class="cw-photo"><img src="images/founder-mani-kona.webp" alt="Manikanta Kona, founder of Edify Nuva" width="760" height="900" loading="lazy"><span class="cw-scan" aria-hidden="true"></span><figcaption>mani-kona.portrait · 760 × 900</figcaption></figure>
-<aside class="cw-inspector" aria-label="In numbers"><span class="fx-k">Inspector</span><dl><div><dt>Years in enterprise platforms</dt><dd data-count="15">15</dd></div><div><dt>FDE tracks designed</dt><dd data-count="${courses.length}">${courses.length}</dd></div><div><dt>Client engagements per track</dt><dd data-count="3">3</dd></div></dl><p class="cw-loc"><span class="fx-dot"></span>Gachibowli, Hyderabad</p></aside>
+<figure class="cw-photo"><img src="images/founder-mani-kona.webp" alt="Manikanta Kona, founder of Edify Nuva" width="760" height="900" loading="lazy"></figure>
+<aside class="cw-inspector" aria-label="In numbers"><span class="fx-k">In numbers</span><dl><div><dt>Years in enterprise platforms</dt><dd data-count="15">15</dd></div><div><dt>FDE tracks designed</dt><dd data-count="${courses.length}">${courses.length}</dd></div><div><dt>Client engagements per track</dt><dd data-count="3">3</dd></div></dl><p class="cw-loc"><span class="fx-dot"></span>Gachibowli, Hyderabad</p></aside>
 </div></div></div></section></div>`,
-  corner: `<div class="fx"><section class="fx-corner" aria-labelledby="fx-corner-h"><div class="fx-wrap"><p class="fx-eyebrow fx-ink"><span class="fx-dot"></span>Everything else at Edify Nuva</p><h2 id="fx-corner-h">Not here for FDE? <em>The catalogue is one click away.</em></h2><div class="fx-corner-grid"><a href="/programs.html"><strong>All programmes</strong><span>AI and data, application stack, Salesforce, ServiceNow and SAP courses</span><i aria-hidden="true">→</i></a><a href="/fde-syllabus.html"><strong>All ${courses.length} FDE tracks, side by side</strong><span>The client map and the full stage-by-stage syllabus, including Microsoft Fabric</span><i aria-hidden="true">→</i></a><a href="/fde-hub.html"><strong>FDE Hub</strong><span>The role, skills, pay, interview questions and a 90-day roadmap</span><i aria-hidden="true">→</i></a></div></div></section></div>`,
 };
 await writeFile(resolve(root, 'dev-home/fde-home-blocks.json'), JSON.stringify(blocks, null, 1) + '\n');
 console.log(`Built ${tracks.length} track pages, css/fde-themes.css and the homepage blocks.`);

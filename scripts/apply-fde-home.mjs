@@ -21,10 +21,11 @@ function place(page, isStatic) {
   swap(main, at('<section data-screen-label="Logos"'), fit(blocks.hero));
   // 2. Between the logo strip and "Why now": the role map, the brief and the tracks.
   const logos = at('<section data-screen-label="Logos"');
-  swap(at('<div class="fx">', logos), at('<section data-screen-label="Why now"'), fit(blocks.roles + blocks.brief + blocks.show));
-  // 3. Between "Why now" and "Roles and salary": how tracks run, the founder and the catalogue corner.
+  swap(at('<div class="fx">', logos), at('<section data-screen-label="Why now"'), fit(blocks.roles + blocks.brief + blocks.show + blocks.founder));
+  // 3. Between "Why now" and "Roles and salary": how tracks run and the founder.
   const why = at('<section data-screen-label="Why now"');
-  swap(at('<div class="fx">', why), at('<section data-screen-label="Roles and salary"'), fit(blocks.run + blocks.founder + blocks.corner));
+  const old = page.indexOf('<div class="fx">', why), pay = at('<section data-screen-label="Roles and salary"');
+  if (old >= 0 && old < pay) swap(old, pay, '');
   // Head: our styles and scripts, once.
   page = page.replace(OURS, '').replace('</head>', HEAD + '</head>');
   return page;
@@ -47,7 +48,7 @@ for (const [file, isStatic] of [['dev-home/home.dc.html', false], ['index.html',
     if (hero < 0) throw new Error('About page hero not found');
     page = page.slice(0, after) + '\n' + block + page.slice(after);
   }
-  const head = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&display=swap" data-fx="1"><link rel="stylesheet" href="css/fde-syllabus.css"><link rel="stylesheet" href="css/fde-home.css"><script defer src="js/fde-syllabus.js"></script>';
+  const head = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" data-fx="1"><link rel="stylesheet" href="css/fde-syllabus.css"><link rel="stylesheet" href="css/fde-home.css"><script defer src="js/fde-syllabus.js"></script>';
   page = page.replace(/<link rel="stylesheet" href="[^"]*" data-fx="1">|<link rel="stylesheet" href="(?:dev-home\/fonts|css\/fde-[a-z]+)\.css">|<script defer src="js\/fde-[a-z]+\.js"><\/script>/g, '').replace('</head>', head + '</head>');
   await writeFile(path, page);
 }

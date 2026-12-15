@@ -70,7 +70,7 @@
         'float n(vec2 p){return sin(p.x)*sin(p.y);}' +
         'void main(){vec2 u=gl_FragCoord.xy/r;vec2 p=u*vec2(3.2,2.4);float a=0.;' +
         'for(int i=1;i<5;i++){float f=float(i);p+=vec2(sin(p.y*1.3+t*.13*f),cos(p.x*1.1-t*.1*f))*.62;a+=n(p*f*.7)/f;}' +
-        'a=a*.5+.5;vec3 c1=vec3(.12,.25,.81),c2=vec3(.42,.12,.72),c3=vec3(.78,.1,.48),k=vec3(.055,.04,.08);' +
+        'a=a*.5+.5;vec3 c1=vec3(.05,.15,.56),c2=vec3(.12,.27,.88),c3=vec3(.26,.45,1.),k=vec3(.043,.051,.07);' +
         'vec3 c=mix(c1,c2,smoothstep(.2,.6,a));c=mix(c,c3,smoothstep(.55,.95,a));' +
         'float v=smoothstep(1.25,.15,length((u-vec2(.5,.5))*vec2(1.,1.25)));' +
         'float g=step(.985,fract(u.x*r.x/46.))+step(.985,fract(u.y*r.y/46.));' +
@@ -104,14 +104,35 @@
   /* 2b. Homepage showcase: one stage, five themed scenes */
   var showSec = $('.fx-show');
   if (showSec) {
-    showSec.addEventListener('click', function (ev) {
-      var tab = ev.target.closest('.fx-show-tab'); if (!tab) return;
+    var showTabs = $$('.fx-show-tab', showSec);
+    var showCards = $('.fx-show-cards', showSec), showMore = $('.fx-show-more', showSec);
+    var showFit = function () {
+      if (!showCards) return;
+      var s0 = showSec.getBoundingClientRect(), c0 = showCards.getBoundingClientRect(), m0 = showMore ? showMore.getBoundingClientRect() : null;
+      showSec.style.setProperty('--show-top', Math.round(c0.top - s0.top - 14) + 'px');
+      showSec.style.setProperty('--show-bottom', Math.round(m0 ? s0.bottom - m0.top : 40) + 'px');
+    };
+    showFit(); window.addEventListener('resize', showFit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(showFit);
+    if (window.ResizeObserver) new ResizeObserver(showFit).observe(showSec);
+    var showPick = function (tab) {
       var slug = tab.dataset.show, cv = $('.fx-3d', showSec);
       showSec.setAttribute('data-course', slug);
       if (cv) cv.setAttribute('data-scene', tab.dataset.scene);
-      $$('.fx-show-tab', showSec).forEach(function (t) { t.classList.toggle('is-active', t === tab); });
+      showTabs.forEach(function (t) { t.classList.toggle('is-active', t === tab); });
       $$('.fx-show-card', showSec).forEach(function (c) { c.classList.toggle('is-active', c.dataset.course === slug); });
-    });
+    };
+    showSec.addEventListener('click', function (ev) { var tab = ev.target.closest('.fx-show-tab'); if (tab) showPick(tab); });
+    // The stage moves to the next track by itself. The timer is the line that fills under the
+    // active tab: when it ends, the next tab is picked. The stylesheet pauses that line while
+    // the pointer or keyboard focus is on the tabs or the card, which pauses the timer with it.
+    if (!calm && showTabs.length > 1 && 'IntersectionObserver' in window) {
+      showSec.addEventListener('animationend', function (ev) {
+        if (ev.animationName !== 'fxShowFill' || !ev.target.classList.contains('is-active')) return;
+        showPick(showTabs[(showTabs.indexOf(ev.target) + 1) % showTabs.length]);
+      });
+      new IntersectionObserver(function (es) { showSec.classList.toggle('is-auto', es[0].isIntersecting); }, {threshold: 0.3}).observe(showSec);
+    }
   }
 
   /* 3. Tracks: the campus and the syllabus stay in step.
@@ -259,59 +280,259 @@
     statsSeen.observe(stats);
   }
 
-  /* 6. The founder section assembles itself and comes apart again on a seven-second loop.
-        Agents draw the guides, type the name, scan the portrait in and count the numbers;
-        then they take it apart in reverse. It runs only while in view, and can be paused. */
-  if (!calm) $$('.cw').forEach(function (cw) {
-    var stageEl = $('.cw-stage', cw), guides = $('.cw-guides', cw), nameEl = $('.cw-name', cw), status = $('.cw-status', cw), toggle = $('.cw-toggle', cw);
-    var full = nameEl.textContent, timers = [], agents = [], inView = false, paused = false, running = false;
-    var esc = function (t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
-    nameEl.setAttribute('aria-label', full);
-    [16, 47, 83].forEach(function (p) { var i = document.createElement('i'); i.className = 'h'; i.style.top = p + '%'; guides.appendChild(i); });
-    [5, 50.5, 79].forEach(function (p) { var i = document.createElement('i'); i.className = 'v'; i.style.left = p + '%'; guides.appendChild(i); });
-    for (var k = 0; k < 24; k++) { var a = document.createElement('div'); a.className = 'cw-agent'; a.innerHTML = '<span>agent ' + (k < 9 ? '0' : '') + (k + 1) + '</span>'; stageEl.appendChild(a); agents.push(a); }
-    var later = function (fn, ms) { timers.push(window.setTimeout(fn, ms)); };
-    var show = function (on) { agents.forEach(function (a) { a.style.opacity = on ? '1' : '0'; }); };
-    var gather = function (box) { agents.forEach(function (a, k) { a.style.transform = 'translate(' + (box.width * 0.42 + ((k * 37) % 90) - 45) + 'px,' + (box.height * 0.45 + ((k * 53) % 60) - 30) + 'px)'; }); };
-    var spread = function (box) {
-      var targets = $$('.cw-hello,.cw-name,.cw-role,.cw-bio,.cw-vision,.cw-photo,.cw-inspector dl div,.cw-loc,.cw-guides i', cw);
-      agents.forEach(function (a, k) { var r = targets[k % targets.length].getBoundingClientRect(), u = ((k * 61) % 100) / 100, v = ((k * 29) % 100) / 100; a.style.transform = 'translate(' + Math.max(4, Math.min(box.width - 70, r.left - box.left + r.width * u)) + 'px,' + Math.max(4, Math.min(box.height - 30, r.top - box.top + r.height * v)) + 'px)'; });
+  /* 5a. Why now: the cards rise in once and every number counts up to its value.
+     The small figures in the cards loop in the stylesheet. */
+  var wn = $('.wn');
+  if (wn && !calm && 'IntersectionObserver' in window) {
+    var wnPut = function (el, v) { el.textContent = (el.dataset.pre || '') + Math.round(v).toLocaleString('en-US') + (el.dataset.suf || ''); };
+    wn.classList.add('is-live');
+    var wnSeen = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return;
+      wnSeen.disconnect(); wn.classList.add('is-in');
+      $$('[data-wn]', wn).forEach(function (el, i) {
+        var to = Number(el.dataset.wn), t0 = 0, ms = 1300 + i * 140;
+        if (!isFinite(to)) return;
+        var tick = function (now) { if (!t0) t0 = now; var k = Math.min(1, (now - t0) / ms); wnPut(el, to * (1 - Math.pow(1 - k, 4))); if (k < 1) window.requestAnimationFrame(tick); };
+        wnPut(el, 0); window.requestAnimationFrame(tick);
+      });
+    }, {threshold: 0.18});
+    wnSeen.observe(wn);
+  }
+
+  /* 5b. The role map: a ring of track panels. The panels stand in a circle (each turned
+        360/N degrees and pushed out by r = (w / 2) / tan(180/N)). The ring opens with a
+        long spin as the section arrives, then turns one panel at a time: by itself, when a
+        role is picked, when a side panel is clicked, or when it is dragged. */
+  var rm = $('.fx-rolemap');
+  if (rm && $('.fx-ring', rm)) (function () {
+    var list = function (sel) { return Array.prototype.slice.call(rm.querySelectorAll(sel)); };
+    var sec = rm.closest('.fx-roles') || rm, stage = $('.fx-ring-stage', rm), ring = $('.fx-ring', rm);
+    var panels = list('.fx-ring-panel'), shades = list('.fx-ring-shade'), chips = list('.fx-rm-from'), caps = list('.fx-ring-cap');
+    var N = panels.length, STEP = 360 / N, w = 0, R = 0, cur = 0, vel = 0, target = 0, shown = -1, raf = 0, last = 0;
+    var seen = false, user = false, hover = false, drag = null, moved = false, timer = null, t0 = 0;
+    var tones = panels.map(function (p) { return window.getComputedStyle(p).getPropertyValue('--tone').trim() || '#1F45E0'; });
+    var glowBox = $('.fx-ring-glow', rm), glows = [document.createElement('i'), document.createElement('i')], glowOn = 0, hit = [];
+    glows.forEach(function (g) { glowBox.appendChild(g); });
+    var size = function () {
+      var vw = window.innerWidth, h;
+      w = vw < 700 ? Math.min(vw * 0.5, 220) : Math.min(vw * 0.16, 214);
+      h = w * 1.3;
+      R = w / 2 / Math.tan(Math.PI / N) + w * 0.12;
+      panels.forEach(function (p) { p.style.width = w + 'px'; p.style.height = h + 'px'; p.style.marginLeft = -w / 2 + 'px'; p.style.marginTop = -h / 2 + 'px'; });
+      panels.forEach(function (p, i) { p.style.transform = 'rotateY(' + i * STEP + 'deg) translateZ(' + R + 'px)'; });
+      stage.style.setProperty('--rw', Math.round(w) + 'px'); stage.style.setProperty('--rh', Math.round(h) + 'px');
+      stage.style.height = Math.round(h + (vw < 700 ? 64 : 84)) + 'px';
     };
-    var typeName = function (n, step, gap, done) { nameEl.innerHTML = esc(full.slice(0, n)) + '<span class="cw-caret"></span>'; var next = n + step; if (next >= 0 && next <= full.length) later(function () { typeName(next, step, gap, done); }, gap); else if (done) done(); };
-    var built = function () { timers.forEach(window.clearTimeout); timers = []; running = false; show(false); cw.classList.remove('is-scan', 'is-unscan'); cw.classList.add('is-pre', 's-g', 's-p', 's-c', 's-n'); nameEl.textContent = full; $$('[data-count]', cw).forEach(function (d) { d.textContent = d.dataset.count; }); };
-    var cycle = function () {
-      timers.forEach(window.clearTimeout); timers = []; running = true;
-      var box = stageEl.getBoundingClientRect();
-      cw.classList.remove('s-g', 's-c', 's-p', 's-n', 'is-scan', 'is-unscan'); cw.classList.add('is-pre');
-      nameEl.textContent = ''; status.textContent = '24 agents · assembling';
-      $$('[data-count]', cw).forEach(function (d) { d.textContent = '0'; });
-      gather(box); later(function () { show(true); }, 40);
-      later(function () { cw.classList.add('s-g'); spread(box); }, 350);
-      later(function () { typeName(1, 1, 64, function () { later(function () { if (running) nameEl.textContent = full; }, 300); }); }, 750);
-      later(function () { cw.classList.add('s-p', 'is-scan'); }, 1050);
-      later(function () { cw.classList.add('s-c'); }, 1400);
-      later(function () { cw.classList.add('s-n'); $$('[data-count]', cw).forEach(function (d) { countUp(d, 900); }); }, 1750);
-      later(function () { show(false); cw.classList.remove('is-scan'); status.textContent = 'Assembled by 24 agents'; }, 2900);
-      // Hold, then take it apart in reverse.
-      later(function () { spread(stageEl.getBoundingClientRect()); show(true); status.textContent = '24 agents · taking it apart'; }, 5250);
-      later(function () { cw.classList.remove('s-n'); }, 5450);
-      later(function () { cw.classList.remove('s-c'); typeName(full.length - 1, -1, 34); }, 5650);
-      later(function () { cw.classList.remove('s-p'); cw.classList.add('is-unscan'); gather(stageEl.getBoundingClientRect()); }, 5900);
-      later(function () { cw.classList.remove('s-g'); }, 6200);
-      later(function () { show(false); cw.classList.remove('is-unscan'); nameEl.textContent = ''; }, 6650);
-      later(function () { if (inView && !paused) cycle(); else built(); }, 7000);
+    var show = function (i) {
+      shown = i;
+      chips.forEach(function (c, k) { c.classList.toggle('is-on', k === i); });
+      caps.forEach(function (c, k) { c.classList.toggle('is-on', k === i); });
+      panels.forEach(function (c, k) { c.classList.toggle('is-front', k === i); });
+      glowOn = 1 - glowOn;
+      glows[glowOn].style.color = tones[i];
+      glows[glowOn].classList.add('is-on'); glows[1 - glowOn].classList.remove('is-on');
     };
-    cw.classList.add('is-pre'); nameEl.textContent = '';
-    new IntersectionObserver(function (es) { inView = es[0].isIntersecting; if (inView && !running && !paused) cycle(); }, {threshold: 0.25}).observe(cw);
-    if (toggle) toggle.addEventListener('click', function () {
-      paused = !paused; toggle.setAttribute('aria-pressed', String(paused)); toggle.textContent = paused ? 'Play' : 'Pause';
-      if (paused) { built(); status.textContent = 'Paused'; } else if (inView) cycle();
+    var pick = function (i) {
+      var base = Math.round(target), d = i - (((base % N) + N) % N);
+      if (d > N / 2) d -= N;
+      if (d < -N / 2) d += N;
+      target = base + d;
+    };
+    var draw = function (now) {
+      var dt = Math.min(0.05, (now - last) / 1000), spin = 0, lift = 1, k, i, a, c, k2, fi;
+      last = now;
+      if (!calm && t0) {
+        k = Math.min(1, (now - t0) / 2400);
+        spin = 200 * (k >= 1 ? 0 : Math.pow(2, -10 * k));
+        lift = 1 - Math.pow(1 - Math.min(1, (now - t0) / 1400), 3);
+      }
+      if (drag) vel = 0;
+      else if (calm) cur = target;
+      else { vel += ((target - cur) * 30 - vel * 9.6) * dt; cur += vel * dt; }
+      var theta = -cur * STEP + spin;
+      ring.style.transform = 'translateZ(' + -R + 'px) rotateX(-6deg) rotateY(' + theta + 'deg) scale(' + (0.85 + 0.15 * lift) + ')';
+      for (i = 0; i < N; i++) {
+        a = ((((i * STEP + theta) % 360) + 360) % 360) * (Math.PI / 180);
+        c = Math.cos(a); k2 = (c + 1) / 2;
+        panels[i].style.opacity = String((0.3 + 0.7 * Math.pow(k2, 0.9)) * lift);
+        panels[i].style.setProperty('--sx', (Math.sin(a) * 34).toFixed(1) + '%');
+        if (hit[i] !== (c > 0.3)) { hit[i] = c > 0.3; panels[i].style.pointerEvents = hit[i] ? 'auto' : 'none'; }
+        shades[i].style.opacity = String(0.82 * Math.pow(1 - k2, 1.2));
+      }
+      fi = ((Math.round(cur) % N) + N) % N;
+      if (fi !== shown) show(fi);
+      if (seen) raf = window.requestAnimationFrame(draw);
+    };
+    var stop = function () { window.clearInterval(timer); timer = null; rm.classList.remove('is-auto'); };
+    var play = function () {
+      if (calm || user || timer || !seen || document.hidden) return;
+      rm.classList.add('is-auto');
+      timer = window.setInterval(function () { if (!drag) target = Math.round(target) + 1; }, 3500);
+    };
+    var choose = function (i) { stop(); pick(i); play(); };
+    size(); show(0); rm.classList.add('is-live');
+    window.addEventListener('resize', size);
+    chips.forEach(function (c, i) { c.addEventListener('click', function () { choose(i); }); });
+    panels.forEach(function (p, i) {
+      p.addEventListener('click', function () {
+        if (moved) return;
+        var go = caps[i] && caps[i].querySelector('a');
+        if (i === shown && go) window.location.href = go.href; else choose(i);
+      });
     });
+    stage.addEventListener('pointerenter', function () { hover = true; });
+    stage.addEventListener('pointerleave', function () { hover = false; });
+    stage.addEventListener('pointerdown', function (ev) { if (ev.button) return; drag = {x: ev.clientX, c: cur}; moved = false; });
+    window.addEventListener('pointermove', function (ev) {
+      if (!drag) return;
+      var dx = ev.clientX - drag.x;
+      if (Math.abs(dx) > 6 && !moved) { moved = true; stop(); stage.classList.add('is-drag'); }
+      if (moved) { cur = drag.c - dx / (w * 1.05); target = cur; }
+    });
+    var release = function () {
+      if (!drag) return;
+      drag = null; target = Math.round(cur); stage.classList.remove('is-drag');
+      window.setTimeout(function () { moved = false; }, 0);
+      play();
+    };
+    window.addEventListener('pointerup', release);
+    window.addEventListener('pointercancel', release);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        seen = es[0].isIntersecting;
+        window.cancelAnimationFrame(raf);
+        if (seen) { last = window.performance.now(); if (!t0) t0 = last; raf = window.requestAnimationFrame(draw); play(); } else stop();
+      }, {threshold: 0.2}).observe(stage);
+    } else { seen = true; t0 = last = window.performance.now(); raf = window.requestAnimationFrame(draw); }
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else play(); });
+  })();
+
+  /* 6. The founder section is constructed by six agents working at the same time, then
+        rebuilt after a five-second hold. Each agent has its own pointer and its own part.
+        It travels to the part, drags out a frame for it, and the part is filled in inside
+        that frame. Pointers follow a curved path and slow into each stop; drags are straight.
+        It runs only while in view and can be paused. Touch screens and narrow layouts get
+        the same order without pointers or frames. */
+  if (!calm) $$('.cw').forEach(function (cw) {
+    var stageEl = $('.cw-stage', cw), nameEl = $('.cw-name', cw);
+    if (!stageEl || !nameEl || !('IntersectionObserver' in window)) return;
+    var full = nameEl.textContent, HOLD = 5000, inView = false, paused = false, running = false, built = false;
+    var pointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches && window.innerWidth > 1020;
+    var esc = function (t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+    var wait = function (ms) { return new Promise(function (r) { window.setTimeout(r, ms); }); };
+    var box = function () { return stageEl.getBoundingClientRect(); };
+    var show = function (sel) { $$(sel, cw).forEach(function (el) { el.classList.add('is-in'); }); };
+    var agent = function (label, tone) {
+      var el = document.createElement('div'), me = {el: el, x: 0, y: 0};
+      el.className = 'cw-cursor'; el.setAttribute('aria-hidden', 'true'); el.style.setProperty('--c', tone);
+      el.innerHTML = '<i></i><span>' + label + '</span>'; stageEl.appendChild(el);
+      me.put = function (x, y) { me.x = x; me.y = y; el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)'; };
+      // A hand does not move in straight lines or at one speed: the path bows a little, the
+      // time grows with the distance, and the speed rises and falls smoothly (minimum jerk).
+      me.go = function (to, pace, straight, each) {
+        if (!pointer) return wait(140);
+        return new Promise(function (done) {
+          var fx = me.x, fy = me.y, dx = to.x - fx, dy = to.y - fy, d = Math.sqrt(dx * dx + dy * dy) || 1;
+          var ms = Math.min(720, 200 + d * 0.62) * (pace || 1), bow = straight ? 0 : Math.min(90, d * 0.22) * (dx > 0 ? -1 : 1), nx = -dy / d, ny = dx / d;
+          var ax = fx + dx * 0.32 + nx * bow, ay = fy + dy * 0.32 + ny * bow, bx = fx + dx * 0.8 + nx * bow * 0.3, by = fy + dy * 0.8 + ny * bow * 0.3, t0 = 0;
+          var step = function (now) {
+            if (!t0) t0 = now;
+            var k = Math.min(1, (now - t0) / ms), e = k * k * k * (k * (k * 6 - 15) + 10), m = 1 - e;
+            me.put(m * m * m * fx + 3 * m * m * e * ax + 3 * m * e * e * bx + e * e * e * to.x, m * m * m * fy + 3 * m * m * e * ay + 3 * m * e * e * by + e * e * e * to.y);
+            if (each) each();
+            if (k < 1) window.requestAnimationFrame(step); else done();
+          };
+          window.requestAnimationFrame(step);
+        });
+      };
+      me.press = function () {
+        if (!pointer) return wait(0);
+        return wait(110).then(function () { el.classList.remove('is-press'); void el.offsetWidth; el.classList.add('is-press'); return wait(210); });
+      };
+      // Drag a frame out over one part, fill the part in, then let the frame go.
+      me.make = function (sel, pad, fill) {
+        if (!pointer) return wait(140).then(fill);
+        var b = box(), r = $(sel, cw).getBoundingClientRect(), f = null;
+        var l = Math.max(5, r.left - b.left - pad), t = Math.max(5, r.top - b.top - pad), x2 = Math.min(b.width - 5, r.right - b.left + pad), y2 = Math.min(b.height - 5, r.bottom - b.top + pad);
+        return me.go({x: l, y: t}).then(me.press).then(function () {
+          f = document.createElement('div'); f.className = 'cw-frame'; f.setAttribute('aria-hidden', 'true'); f.style.setProperty('--c', tone);
+          f.style.left = l + 'px'; f.style.top = t + 'px'; f.style.width = '0px'; f.style.height = '0px';
+          stageEl.insertBefore(f, el);
+          return me.go({x: x2, y: y2}, 0.82, true, function () { f.style.width = Math.max(0, me.x - l) + 'px'; f.style.height = Math.max(0, me.y - t) + 'px'; });
+        }).then(function () { f.classList.add('is-set'); return fill(); })
+          .then(function () { return wait(220); })
+          .then(function () { f.classList.add('is-gone'); window.setTimeout(function () { if (f.parentNode) f.parentNode.removeChild(f); }, 520); });
+      };
+      me.enter = function (x, y, after) { me.put(x, y); return wait(after).then(function () { if (pointer) el.classList.add('is-on'); return wait(pointer ? 220 : 0); }); };
+      me.leave = function (to) { return me.go(to, 1.1).then(function () { el.classList.remove('is-on'); }); };
+      return me;
+    };
+    var typeName = function (n) {
+      if (n > full.length) return wait(160).then(function () { nameEl.textContent = full; });
+      nameEl.innerHTML = esc(full.slice(0, n)) + '<span class="cw-caret"></span>';
+      var ch = full.charAt(n - 1);
+      return wait(ch === ' ' ? 60 : ch === '.' ? 70 : 24 + Math.random() * 30).then(function () { return typeName(n + 1); });
+    };
+    var name = agent('Name', '#FFFFFF'), title = agent('Title', '#7FE3F0'), photo = agent('Portrait', '#FFB400'), story = agent('Story', '#A9C1FF'), vision = agent('Vision', '#FF8A5C'), nums = agent('Numbers', '#62D84E');
+    var build = function () {
+      var b = box(), W = b.width, H = b.height;
+      var count = function (i) {
+        var sel = '.cw-inspector dl div:nth-child(' + i + ')', r = $(sel, cw).getBoundingClientRect();
+        return nums.go({x: r.left - b.left + r.width * 0.34, y: r.top - b.top + r.height * 0.62}, 0.8).then(nums.press).then(function () { show(sel); $$(sel + ' [data-count]', cw).forEach(function (d) { countUp(d, 480); }); return wait(110); });
+      };
+      // Six jobs at once. Each agent starts from a different edge, a beat after the last.
+      return Promise.all([
+        name.enter(W * 0.16, H + 6, 0)
+          .then(function () { return name.make('.cw-name', 10, function () { return typeName(1); }); })
+          .then(function () { return name.leave({x: -30, y: H * 0.26}); }),
+        title.enter(-24, H * 0.1, 150)
+          .then(function () { return title.make('.cw-hello', 8, function () { show('.cw-hello'); }); })
+          .then(function () { return title.make('.cw-role', 8, function () { show('.cw-role'); }); })
+          .then(function () { return title.leave({x: -30, y: H * 0.5}); }),
+        photo.enter(W * 0.66, -22, 80)
+          .then(function () { return photo.make('.cw-photo', -14, function () { cw.classList.add('s-p'); return wait(380); }); })
+          .then(function () { return photo.leave({x: W * 0.6, y: H + 30}); }),
+        story.enter(-24, H * 0.74, 260)
+          .then(function () { return story.make('.cw-bio', 10, function () { show('.cw-bio'); return wait(260); }); })
+          .then(function () { return story.leave({x: -30, y: H * 0.66}); }),
+        vision.enter(W * 0.34, H + 6, 380)
+          .then(function () { return vision.make('.cw-vision', 8, function () { show('.cw-vision'); return wait(320); }); })
+          .then(function () { return vision.leave({x: W * 0.3, y: H + 30}); }),
+        nums.enter(W + 10, H * 0.16, 200)
+          .then(function () { return nums.make('.cw-inspector dl', 8, function () { show('.cw-inspector>.fx-k'); return count(1).then(function () { return count(2); }).then(function () { return count(3); }); }); })
+          .then(function () { return nums.make('.cw-loc', 8, function () { show('.cw-loc'); }); })
+          .then(function () { return nums.leave({x: W + 30, y: H * 0.86}); })
+      ]);
+    };
+    // Clear the canvas for the next build: everything eases out, then the text is emptied.
+    var clear = function () {
+      cw.classList.add('is-clearing'); cw.classList.remove('s-p');
+      $$('.is-in', cw).forEach(function (el) { el.classList.remove('is-in'); });
+      return wait(620).then(function () { nameEl.textContent = ''; $$('[data-count]', cw).forEach(function (d) { d.textContent = '0'; }); cw.classList.remove('is-clearing'); return wait(280); });
+    };
+    var run = function () {
+      running = true;
+      return (built ? clear() : Promise.resolve()).then(build).then(function () { built = true; return wait(HOLD); }).then(function () {
+        running = false;
+        if (inView && !paused) run();
+      });
+    };
+    var toggle = document.createElement('button');
+    toggle.type = 'button'; toggle.className = 'cw-pause'; toggle.setAttribute('aria-pressed', 'false'); toggle.textContent = 'Pause';
+    toggle.addEventListener('click', function () {
+      paused = !paused; toggle.setAttribute('aria-pressed', String(paused)); toggle.textContent = paused ? 'Play' : 'Pause';
+      if (!paused && inView && !running) run();
+    });
+    cw.appendChild(toggle);
+    nameEl.setAttribute('aria-label', full);
+    cw.classList.add('is-pre'); nameEl.textContent = '';
+    $$('[data-count]', cw).forEach(function (d) { d.textContent = '0'; });
+    new IntersectionObserver(function (es) { inView = es[0].isIntersecting; if (inView && !running && !paused) run(); }, {threshold: 0.3}).observe(cw);
   });
 
   /* 7. Sections ease in as they are reached */
   if (!calm && 'IntersectionObserver' in window) {
-    var rv = $$('.fx h2,.fx .fx-sub,.fx-rolemap li,.fx-stats li,.fx-rail li,.fx-loop-cards article,.fx-corner-grid a,.fx-other,.fx-two>*,.fx-first-brief,.fx-outcomes').filter(function (el) { return !el.closest('.fx-pd,.cw,.fx-course'); });
+    var rv = $$('.fx h2,.fx .fx-sub,.fx-rm-hint,.fx-stats li,.fx-rail li,.fx-loop-cards article,.fx-corner-grid a,.fx-other,.fx-two>*,.fx-first-brief,.fx-outcomes').filter(function (el) { return !el.closest('.fx-pd,.cw,.fx-course'); });
     var rvSeen = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); rvSeen.unobserve(en.target); } }); }, {rootMargin: '0px 0px -8% 0px'});
     rv.forEach(function (el) { var sib = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0; el.style.setProperty('--rv', Math.min(sib, 6) * 0.06 + 's'); el.classList.add('fx-rv'); rvSeen.observe(el); });
   }

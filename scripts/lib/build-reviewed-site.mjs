@@ -45,7 +45,7 @@ function metadata(html,{title,description,path,programId,course,legacy=false}){
  if(!legacy)for(const el of d.head.querySelectorAll('script[src]')) if (/\/(resources|de-intake-form|site-governance)\.js/.test(el.getAttribute('src'))) el.remove();
  if(!legacy){const controls=d.createElement('script');controls.src='/dev-home/site-controls.js';controls.defer=true;d.head.append(controls);}
  if(production){const bridge=d.querySelector('script[src="/dev-home/bridge.js"]');if(bridge)bridge.setAttribute('src','/homepage/bridge.js');}
- if(!production){const note=d.createElement('div');note.id='de-dev-notice';note.setAttribute('role','note');note.style.cssText='background:#311159;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial;position:relative;z-index:999';note.textContent='Edify Nuva · Dev testing — synthetic enquiries only. WhatsApp: +91 9515175554; CRM messages are restricted to approved test recipients.';d.body.prepend(note);}
+ if(!production){const note=d.createElement('div');note.id='de-dev-notice';note.setAttribute('role','note');note.style.cssText='background:#0A1A55;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial;position:relative;z-index:999';note.textContent='Edify Nuva · Dev testing — synthetic enquiries only. WhatsApp: +91 9515175554; CRM messages are restricted to approved test recipients.';d.body.prepend(note);}
  const nojs=d.createElement('noscript');nojs.innerHTML='<style>[data-de-background]{background-image:var(--de-bg)!important}[data-de-accordion-panel][hidden]{display:block!important}</style>';d.body.append(nojs);
  const result=d.documentElement.outerHTML;d.defaultView.close();return result;
 }
@@ -102,7 +102,7 @@ for(const item of legacyPrograms){
  html=metadata(html,{title:c.name+' | Edify Nuva',description,path:route});
  const d=new JSDOM(html).window.document;
  const notice=d.getElementById('de-dev-notice')||d.createElement('div');
- if(production){notice.id='de-programme-notice';notice.setAttribute('role','note');notice.style.cssText='background:#311159;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial';d.body.prepend(notice);d.querySelector('meta[name="robots"]').content='noindex,nofollow,noarchive';}
+ if(production){notice.id='de-programme-notice';notice.setAttribute('role','note');notice.style.cssText='background:#0A1A55;color:#fff;text-align:center;padding:10px 16px;font:600 13px/1.5 Arial';d.body.prepend(notice);d.querySelector('meta[name="robots"]').content='noindex,nofollow,noarchive';}
  notice.textContent='Edify Nuva · '+platform+' programme design preview · Training access, fees, faculty and batch timetable are to be confirmed.';
  html='<!DOCTYPE html>\n'+versionAssetUrls(d.documentElement.outerHTML,assetVersion([['site',Buffer.from(version)],['course',Buffer.from(JSON.stringify(c))]]));
  d.defaultView.close();

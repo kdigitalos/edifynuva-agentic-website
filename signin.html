@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+    href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;1,400&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/main.css">
 
   <!-- Edify Nuva learner sign-in will be connected to its own portal. -->
@@ -28,17 +28,17 @@
       --canvas: #F0EEE9;
       --warm: #F7F2EC;
       --rule: #E7E1DA;
-      --ink: #0E0A14;
-      --ink2: #3B2E4A;
-      --mute: #6B5E74;
-      --hint: #B8ADB8;
-      --violet: #6B1FB8;
-      --magenta: #C7197A;
-      --blue: #1F3FCF;
+      --ink: #0B0D12;
+      --ink2: #2E3340;
+      --mute: #5C6270;
+      --hint: #AEB3BD;
+      --violet: #1F45E0;
+      --magenta: #C93A12;
+      --blue: #1230A8;
     }
 
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--canvas); font-family: 'Inter Tight', system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: var(--canvas); font-family: 'Red Hat Display', system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
     a { color: inherit; }
 
     .signin-shell { min-height: 100vh; display: grid; grid-template-columns: 1fr 1.05fr; }
@@ -48,15 +48,15 @@
 
     /* Right panel ambient orbs */
     .signin-right::before, .signin-right::after { content: ""; position: absolute; border-radius: 50%; filter: blur(90px); pointer-events: none; }
-    .signin-right::before { width: 460px; height: 460px; background: rgba(107, 31, 184, 0.45); top: -140px; right: -120px; }
-    .signin-right::after { width: 380px; height: 380px; background: rgba(199, 25, 122, 0.28); bottom: -140px; left: -100px; }
+    .signin-right::before { width: 460px; height: 460px; background: rgba(31,69,224, 0.45); top: -140px; right: -120px; }
+    .signin-right::after { width: 380px; height: 380px; background: rgba(201,58,18, 0.28); bottom: -140px; left: -100px; }
 
     /* Brand mark */
     .signin-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 18px; letter-spacing: -0.01em; margin-bottom: 28px; }
     .signin-brand img { width: 30px; height: 30px; border-radius: 6px; }
 
     /* Eyebrow with leading dash */
-    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--violet); margin-bottom: 22px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--violet); margin-bottom: 22px; }
     .eyebrow::before { content: ""; width: 26px; height: 1.5px; background: currentColor; display: inline-block; }
     .signin-right .eyebrow { color: rgba(255,255,255,0.92); }
     .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 10px rgba(74,222,128,0.7); animation: livePulse 1.6s ease-out infinite; }
@@ -64,9 +64,9 @@
 
     /* Headlines */
     .h-title { font-size: 44px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 16px; color: var(--ink); }
-    .h-title em { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; }
+    .h-title em { font-family: 'Newsreader', serif; font-style: italic; font-weight: 400; }
     .signin-right .h-title { color: #fff; font-size: 46px; line-height: 1.05; }
-    .grad-italic { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; background: linear-gradient(90deg, #c084fc 0%, #f472b6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .grad-italic { font-family: 'Newsreader', serif; font-style: italic; font-weight: 400; background: linear-gradient(90deg, #c084fc 0%, #7C9BFF 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
     .h-sub { font-size: 14.5px; line-height: 1.6; color: var(--ink2); max-width: 440px; margin: 0 0 30px; }
     .signin-right .h-sub { color: rgba(255,255,255,0.78); font-size: 15px; line-height: 1.7; max-width: 540px; margin-bottom: 32px; }
@@ -77,7 +77,7 @@
     .signin-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: rgba(14,10,20,0.05); padding: 4px; border-radius: 12px; margin: 0 0 22px; }
     .signin-tab { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 14px; border: none; background: transparent; cursor: pointer; border-radius: 9px; font: inherit; font-size: 13px; font-weight: 500; color: var(--ink2); transition: background .2s, color .2s; }
     .signin-tab .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .5; }
-    .signin-tab .act { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.12em; opacity: 0.65; text-transform: uppercase; }
+    .signin-tab .act { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.12em; opacity: 0.65; text-transform: uppercase; }
     .signin-tab.active { background: var(--ink); color: #fff; }
     .signin-tab.active .dot { background: #4ade80; opacity: 1; box-shadow: 0 0 6px rgba(74,222,128,0.7); }
     .signin-tab.active .act { opacity: 0.7; }
@@ -86,17 +86,17 @@
     .signin-social-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 16px; background: #fff; border: 1px solid var(--rule); border-radius: 10px; font: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink); cursor: pointer; text-decoration: none; transition: border-color .18s, transform .18s, box-shadow .18s; }
     .signin-social-btn:hover { border-color: var(--ink); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(20,15,10,0.08); }
 
-    .signin-divider { display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute); margin: 22px 0; }
+    .signin-divider { display: flex; align-items: center; gap: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute); margin: 22px 0; }
     .signin-divider::before, .signin-divider::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
 
     .signin-field { margin-bottom: 16px; }
-    .signin-label { display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute); margin-bottom: 7px; }
+    .signin-label { display: flex; align-items: center; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute); margin-bottom: 7px; }
     .signin-input { width: 100%; padding: 13px 14px; background: #fff; border: 1px solid var(--rule); border-radius: 10px; font: inherit; font-size: 14.5px; color: var(--ink); transition: border-color .2s, box-shadow .2s; }
     .signin-input::placeholder { color: var(--hint); }
-    .signin-input:focus { outline: none; border-color: var(--violet); box-shadow: 0 0 0 3px rgba(107,31,184,0.12); }
+    .signin-input:focus { outline: none; border-color: var(--violet); box-shadow: 0 0 0 3px rgba(31,69,224,0.12); }
 
     .signin-pwd-wrap { position: relative; }
-    .signin-show { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mute); background: var(--warm); border: 1px solid var(--rule); padding: 5px 10px; cursor: pointer; border-radius: 6px; transition: all .15s; }
+    .signin-show { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--mute); background: var(--warm); border: 1px solid var(--rule); padding: 5px 10px; cursor: pointer; border-radius: 6px; transition: all .15s; }
     .signin-show:hover { color: var(--violet); border-color: var(--violet); }
 
     .signin-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 14px 0 22px; font-size: 13.5px; }
@@ -106,7 +106,7 @@
     .signin-forgot:hover { text-decoration: underline; }
 
     .signin-submit { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 15px 18px; background: var(--ink); color: #fff; border: 1px solid var(--ink); border-radius: 10px; font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; transition: transform .18s, box-shadow .25s; }
-    .signin-submit:hover { transform: translateY(-1px); box-shadow: 0 14px 30px -10px rgba(107,31,184,0.45), 0 4px 14px -4px rgba(20,15,10,0.3); }
+    .signin-submit:hover { transform: translateY(-1px); box-shadow: 0 14px 30px -10px rgba(31,69,224,0.45), 0 4px 14px -4px rgba(20,15,10,0.3); }
     .signin-submit-arrow { font-size: 16px; line-height: 1; }
 
     .signin-create { text-align: center; margin: 16px 0 0; font-size: 13.5px; color: var(--ink2); }
@@ -117,27 +117,27 @@
     .signin-right-content { flex: 1; display: flex; flex-direction: column; max-width: 600px; position: relative; z-index: 1; }
 
     .cohort-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10); border-radius: 16px; padding: 22px; margin-bottom: 24px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-    .cohort-head { display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 14px; }
+    .cohort-head { display: flex; align-items: center; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 14px; }
     .cohort-pulse { display: inline-flex; align-items: center; gap: 8px; color: #4ade80; }
     .cohort-pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 8px rgba(74,222,128,0.7); animation: livePulse 1.6s ease-out infinite; }
     .cohort-name { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; color: #fff; }
     .cohort-desc { font-size: 13.5px; line-height: 1.55; color: rgba(255,255,255,0.78); margin: 0 0 16px; }
-    .cohort-meta { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px dashed rgba(255,255,255,0.10); font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: rgba(255,255,255,0.7); }
+    .cohort-meta { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px dashed rgba(255,255,255,0.10); font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: rgba(255,255,255,0.7); }
     .cohort-meta strong { color: #fff; font-weight: 700; }
 
-    .signin-quote { border-left: 2px solid rgba(167,139,250,0.85); padding: 4px 0 4px 18px; margin: 0 0 32px; }
-    .signin-quote-text { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,0.96); margin: 0 0 14px; }
+    .signin-quote { border-left: 2px solid rgba(124,155,255,0.85); padding: 4px 0 4px 18px; margin: 0 0 32px; }
+    .signin-quote-text { font-family: 'Newsreader', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,0.96); margin: 0 0 14px; }
     .signin-quote-author { display: flex; align-items: center; gap: 12px; font-size: 13px; }
-    .signin-quote-avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--violet), var(--magenta)); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; color: #fff; flex-shrink: 0; }
+    .signin-quote-avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--violet), #3E6BFF); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; color: #fff; flex-shrink: 0; }
     .signin-quote-name { font-weight: 700; color: #fff; line-height: 1.2; }
-    .signin-quote-role { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-top: 4px; }
+    .signin-quote-role { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-top: 4px; }
 
     .signin-bigstats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.10); margin-top: auto; }
-    .signin-bigstat-n { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; background: linear-gradient(135deg, #818cf8, #c084fc 60%, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .signin-bigstat-l { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-top: 8px; line-height: 1.4; }
+    .signin-bigstat-n { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; background: linear-gradient(135deg, #818cf8, #c084fc 60%, #7C9BFF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .signin-bigstat-l { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-top: 8px; line-height: 1.4; }
 
     /* Footer rows */
-    .signin-foot { display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute); padding-top: 22px; margin-top: 28px; }
+    .signin-foot { display: flex; align-items: center; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute); padding-top: 22px; margin-top: 28px; }
     .signin-right .signin-foot { color: rgba(255,255,255,0.5); border-top: 1px solid rgba(255,255,255,0.08); margin-top: 22px; }
     .signin-foot a { color: inherit; text-decoration: none; }
     .signin-foot a:hover { color: var(--violet); }
@@ -320,7 +320,7 @@
         var notice = document.createElement('div');
         notice.id = 'signin-error';
         notice.setAttribute('role', 'status');
-        notice.style.cssText = 'margin:14px 0;padding:11px 14px;background:#f5f3ff;border:1px solid #ddd6fe;border-radius:10px;color:#5b21b6;font-size:13px;line-height:1.5';
+        notice.style.cssText = 'margin:14px 0;padding:11px 14px;background:#f5f3ff;border:1px solid #DCE5FF;border-radius:10px;color:#5b21b6;font-size:13px;line-height:1.5';
         notice.textContent = message;
         form.insertBefore(notice, form.firstChild);
       }

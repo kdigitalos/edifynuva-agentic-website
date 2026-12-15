@@ -51,9 +51,9 @@ function pendulum(THREE) {
 
   // A small studio for the reflections: soft boxes, and a bounce in the brand violet.
   const env = new THREE.Scene();
-  env.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), new THREE.MeshBasicMaterial({color: new THREE.Color('#6B1FB8').multiplyScalar(0.3), side: THREE.BackSide})));
+  env.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), new THREE.MeshBasicMaterial({color: new THREE.Color('#1F45E0').multiplyScalar(0.3), side: THREE.BackSide})));
   const box = (w, h, p, col, k) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({color: new THREE.Color(col).multiplyScalar(k), side: THREE.DoubleSide})); m.position.set(p[0], p[1], p[2]); m.lookAt(0, 0, 0); env.add(m); };
-  box(30, 10, [-10, 22, 16], '#ffffff', 5); box(6, 30, [24, 0, 10], '#ffffff', 2.2); box(40, 14, [0, -20, 10], '#C7197A', 1.3); box(14, 20, [-26, 0, 4], '#1F3FCF', 2.4);
+  box(30, 10, [-10, 22, 16], '#ffffff', 5); box(6, 30, [24, 0, 10], '#ffffff', 2.2); box(40, 14, [0, -20, 10], '#C93A12', 1.3); box(14, 20, [-26, 0, 4], '#1230A8', 2.4);
   const pmrem = new THREE.PMREMGenerator(renderer), envRT = pmrem.fromScene(env, 0.03);
   scene.environment = envRT.texture;
   const sun = new THREE.DirectionalLight(0xffffff, 1.2); sun.position.set(-1, 2, 3); scene.add(sun);
@@ -193,6 +193,8 @@ function pendulum(THREE) {
     // The wipe follows the cord exactly: the familiar role on its left, the forward deployed role on its right.
     const len = Math.hypot(kx - pivot.x, ky - pivot.y) || 1, dx = (kx - pivot.x) / len, dy = (ky - pivot.y) / len;
     lineL.style.clipPath = half(dx, dy, false); lineR.style.clipPath = half(dx, dy, true);
+    const sw = theta / (amp || 1), show = (x) => { const k = Math.max(0, Math.min(1, x * 2.4 - 0.25)); return (k * k * (3 - 2 * k)).toFixed(3); };
+    wordL.style.opacity = show(sw); wordR.style.opacity = show(-sw);
     // Each side changes its word only while it is fully hidden: at the far right the
     // forward deployed role is hidden, at the far left the familiar one is.
     const side = Math.sign(omega);
@@ -212,6 +214,8 @@ function pendulum(THREE) {
 
   paint(lineL, roles[0].l);
   layout(); el.classList.add('pd-on');
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { widest = null; layout(); });
+  const settle = () => el.classList.add('pd-set');
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { widest = null; layout(); settle(); });
+  window.setTimeout(settle, 1600);
   raf = requestAnimationFrame(frame);
 }

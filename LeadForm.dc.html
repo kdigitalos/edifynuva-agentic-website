@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://unpkg.com" crossorigin="">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&display=swap">
 <script src="support.js"></script>
 </head>
 <body>
@@ -23,8 +23,8 @@
 @keyframes kLfRise{from{opacity:0;transform:translateY(14px) scale(.985);}to{opacity:1;transform:none;}}
 @keyframes kLfPop{from{opacity:0;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
 
-.kd-lf-input{width:100%;box-sizing:border-box;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:15px;font-weight:500;color:#16151c;background:#fdfcf9;border:1.5px solid #ddd8cd;border-radius:12px;padding:13px 14px;outline:none;appearance:none;-webkit-appearance:none;transition:border-color .15s ease,box-shadow .15s ease,background .15s ease;}
-.kd-lf-input:focus{border-color:#6b46e5;box-shadow:0 0 0 3px rgba(107,70,229,.13);background:#fff;}
+.kd-lf-input{width:100%;box-sizing:border-box;font-family:'Red Hat Display',system-ui,sans-serif;font-size:15px;font-weight:500;color:#16151c;background:#fdfcf9;border:1.5px solid #ddd8cd;border-radius:12px;padding:13px 14px;outline:none;appearance:none;-webkit-appearance:none;transition:border-color .15s ease,box-shadow .15s ease,background .15s ease;}
+.kd-lf-input:focus{border-color:#2F55F0;box-shadow:0 0 0 3px rgba(107,70,229,.13);background:#fff;}
 .kd-lf-input::placeholder{color:#b3ae9f;}
 .kd-lf-input:disabled{opacity:.6;cursor:not-allowed;}
 select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2357555f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:34px;}
@@ -57,8 +57,8 @@ select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;chars
   <div data-kd-lf-card="{{ variant }}" onClick="{{ stopClick }}" style="{{ cardStyle }}">
 
     <sc-if value="{{ isModal }}" hint-placeholder-val="{{ true }}">
-      <div data-kd-lf-head style="position:relative;padding:24px 64px 24px 26px;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%);color:#fff;flex-shrink:0;">
-        <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:8px;">{{ kicker }}</div>
+      <div data-kd-lf-head style="position:relative;padding:24px 64px 24px 26px;background:linear-gradient(100deg,#5a44ef 0%,#1F45E0 52%,#3E6BFF 100%);color:#fff;flex-shrink:0;">
+        <div style="font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:8px;">{{ kicker }}</div>
         <div style="font-size:21px;font-weight:800;letter-spacing:-.018em;line-height:1.2;">{{ heading }}</div>
         <button type="button" onClick="{{ onClose }}" aria-label="Close" style-hover="background:rgba(255,255,255,.34);" style="position:absolute;top:50%;right:18px;transform:translateY(-50%);width:34px;height:34px;border-radius:99px;border:none;background:rgba(255,255,255,.18);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s ease;">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
@@ -70,7 +70,7 @@ select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;chars
 
       <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
         <div style="text-align:center;padding:26px 6px 14px;animation:kLfPop .34s ease both;">
-          <div style="width:62px;height:62px;border-radius:50%;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%);display:grid;place-items:center;margin:0 auto 20px;box-shadow:0 14px 32px -10px rgba(180,40,150,.5);">
+          <div style="width:62px;height:62px;border-radius:50%;background:linear-gradient(100deg,#5a44ef 0%,#1F45E0 52%,#3E6BFF 100%);display:grid;place-items:center;margin:0 auto 20px;box-shadow:0 14px 32px -10px rgba(62,107,255,.5);">
             <svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
           </div>
           <div style="font-size:22px;font-weight:800;letter-spacing:-.02em;color:#16151c;margin-bottom:10px;">{{ successTitle }}</div>
@@ -80,7 +80,7 @@ select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;chars
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Z"></path></svg>
               WhatsApp us now
             </a>
-            <button type="button" onClick="{{ onReset }}" style-hover="border-color:#c3a9ec;" style="display:inline-flex;align-items:center;padding:12px 20px;border-radius:99px;background:#fff;border:1.5px solid #ddd8cd;color:#2a2833;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14px;font-weight:700;cursor:pointer;transition:border-color .15s ease;">{{ resetLabel }}</button>
+            <button type="button" onClick="{{ onReset }}" style-hover="border-color:#A9C1FF;" style="display:inline-flex;align-items:center;padding:12px 20px;border-radius:99px;background:#fff;border:1.5px solid #ddd8cd;color:#2a2833;font-family:'Red Hat Display',system-ui,sans-serif;font-size:14px;font-weight:700;cursor:pointer;transition:border-color .15s ease;">{{ resetLabel }}</button>
           </div>
         </div>
       </sc-if>
@@ -90,7 +90,7 @@ select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;chars
 
           <sc-if value="{{ isInline }}" hint-placeholder-val="{{ false }}">
             <div style="margin-bottom:22px;">
-              <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#6b46e5;margin-bottom:12px;">{{ kicker }}</div>
+              <div style="font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#2F55F0;margin-bottom:12px;">{{ kicker }}</div>
               <div style="font-size:22px;font-weight:800;letter-spacing:-.02em;color:#16151c;line-height:1.25;">{{ heading }}</div>
               <p style="margin:8px 0 0;font-size:14.5px;color:#57555f;line-height:1.6;">{{ sublabel }}</p>
             </div>
@@ -100,12 +100,12 @@ select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;chars
           </sc-if>
 
           <div style="margin-bottom:14px;">
-            <label for="{{ id.name }}" style="display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b887d;margin-bottom:7px;">Full name <span style="color:#e6239a;">*</span></label>
+            <label for="{{ id.name }}" style="display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b887d;margin-bottom:7px;">Full name <span style="color:#E0431B;">*</span></label>
             <input class="kd-lf-input" data-kd-lf-first="1" id="{{ id.name }}" name="name" type="text" autoComplete="name" maxLength="120" placeholder="Manikanta R." disabled="{{ sending }}" value="{{ form.name }}" onInput="{{ onName }}">
           </div>
 
           <div style="margin-bottom:14px;">
-            <label for="{{ id.phone }}" style="display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b887d;margin-bottom:7px;">Mobile <span style="color:#e6239a;">*</span></label>
+            <label for="{{ id.phone }}" style="display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b887d;margin-bottom:7px;">Mobile <span style="color:#E0431B;">*</span></label>
             <div data-kd-lf-phone style="display:grid;grid-template-columns:132px 1fr;gap:10px;">
               <!-- Options come from the COUNTRIES list in the logic block so the
                    dialling codes and their expected digit counts are declared in
@@ -133,7 +133,7 @@ select.kd-lf-input{cursor:pointer;background-image:url("data:image/svg+xml;chars
             </div>
           </sc-if>
 
-          <button type="submit" disabled="{{ sending }}" style-hover="transform:translateY(-1px);box-shadow:0 16px 34px -10px rgba(180,40,150,.55);" style="width:100%;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:16px;border:none;border-radius:13px;background:linear-gradient(100deg,#5a44ef 0%,#a12fd6 52%,#e6239a 100%);color:#fff;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 12px 28px -10px rgba(180,40,150,.5);transition:transform .15s ease,box-shadow .15s ease;">
+          <button type="submit" disabled="{{ sending }}" style-hover="transform:translateY(-1px);box-shadow:0 16px 34px -10px rgba(62,107,255,.55);" style="width:100%;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:16px;border:none;border-radius:13px;background:linear-gradient(100deg,#5a44ef 0%,#1F45E0 52%,#3E6BFF 100%);color:#fff;font-family:'Red Hat Display',system-ui,sans-serif;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 12px 28px -10px rgba(62,107,255,.5);transition:transform .15s ease,box-shadow .15s ease;">
             {{ submitLabel }}
             <sc-if value="{{ notSending }}" hint-placeholder-val="{{ true }}">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
@@ -472,8 +472,8 @@ class Component extends DCLogic {
     const programme = (this._programme || this.props.programme || '').trim();
 
     const shellStyle = isModal
-      ? 'position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(14,11,22,.58);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);animation:kLfIn .18s ease both;font-family:\'Plus Jakarta Sans\',system-ui,sans-serif;overflow-y:auto;'
-      : 'display:block;font-family:\'Plus Jakarta Sans\',system-ui,sans-serif;';
+      ? 'position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(14,11,22,.58);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);animation:kLfIn .18s ease both;font-family:\'Red Hat Display\',system-ui,sans-serif;overflow-y:auto;'
+      : 'display:block;font-family:\'Red Hat Display\',system-ui,sans-serif;';
 
     const cardStyle = isModal
       ? 'width:100%;max-width:470px;display:flex;flex-direction:column;max-height:100%;overflow:hidden;background:#fff;border-radius:22px;box-shadow:0 40px 90px -30px rgba(16,10,26,.6);animation:kLfRise .26s cubic-bezier(.2,.8,.2,1) both;'

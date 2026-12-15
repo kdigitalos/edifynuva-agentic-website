@@ -9,7 +9,7 @@
     var icon = button.lastElementChild;
     if (button.dataset.deDisclosure === 'section') {
       button.parentElement.style.background = open ? '#F7F2EC' : 'transparent';
-      icon = icon.lastElementChild; icon.style.background = open ? '#6B1FB8' : '#F0EEE9'; icon.style.color = open ? '#fff' : '#3B2E4A';
+      icon = icon.lastElementChild; icon.style.background = open ? '#1F45E0' : '#F0EEE9'; icon.style.color = open ? '#fff' : '#2E3340';
     }
     icon.textContent = open ? '−' : '+';
   }
