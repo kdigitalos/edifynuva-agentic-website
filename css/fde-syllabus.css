@@ -378,3 +378,12 @@ html:not(.fx-js) .fx-q[data-q="2"],html:not(.fx-js) .fx-q[data-q="3"],html:not(.
   .fx-xprog{order:3;flex-basis:100%}
   .fx-xstepb{padding:11px 14px;font-size:13.5px}
 }
+
+/* Tools and exam area under each module */
+.fx-mod-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.fx-mod-tools .fx-k{margin:0}
+.fx-chips{display:flex;flex-wrap:wrap;gap:6px}
+.fx-chips li{padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);font:500 11.5px/1 'JetBrains Mono',ui-monospace,monospace;color:#e6dff0;white-space:nowrap}
+.fx-maps{margin-left:auto;font-size:13px;color:var(--muted)}
+.fx-maps span{display:inline-block;margin-right:8px;padding:3px 7px;border-radius:6px;background:var(--tone);color:#0E0A14;font:500 10.5px/1.2 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:1020px){.fx-maps{margin-left:0;flex-basis:100%}}

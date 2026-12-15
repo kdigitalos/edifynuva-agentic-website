@@ -7,7 +7,7 @@ import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const VERSION = '20261215-fde-v3';
+const VERSION = '20261215-fde-v4';
 const e = (v) => String(v).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -20,7 +20,7 @@ const PUBLIC = {
   microsoft: {tone: '#6FC3FF', status: 'design', lab: 'Microsoft Fabric, with a paid capacity for the data agent modules.', exams: 'DP-700 Fabric Data Engineer Associate and DP-600 Fabric Analytics Engineer Associate.', map: {x: 28, y: 212, w: 132, d: 112, h: 104}},
   snowflake: {tone: '#7FE3F0', status: 'design', lab: 'A Snowflake account with Cortex AI enabled.', exams: 'SnowPro Core, and SnowPro Advanced: Data Engineer for learners with production experience.', map: {x: 400, y: 212, w: 132, d: 112, h: 110}},
   databricks: {tone: '#FF7A59', status: 'design', lab: 'A Databricks workspace with Unity Catalog, Genie Agents and Agent Bricks.', exams: 'Data Engineer Associate and Generative AI Engineer Associate.', map: {x: 28, y: 388, w: 132, d: 120, h: 90}},
-  sap: {tone: '#3D8BFF', status: 'design', lab: 'SAP BTP access for the cohort is being confirmed. Where a native tenant is not available, a lab runs as a clearly labelled contract replay.', exams: 'No exam is tied to this track yet. Exams will be named once the lab environment is confirmed.', map: {x: 214, y: 396, w: 132, d: 112, h: 100}},
+  sap: {tone: '#3D8BFF', status: 'design', lab: 'SAP BTP access for the cohort is being confirmed. Where a native tenant is not available, a lab runs as a clearly labelled contract replay.', exams: 'The track follows the ground covered by SAP’s Joule Studio Developer (C_JSD) and Generative AI Developer (C_AIG) certifications. No exam is promised until the lab environment is confirmed.', map: {x: 214, y: 396, w: 132, d: 112, h: 100}},
   'physical-ai': {tone: '#E05BD0', status: 'design', lab: 'The Robotics Lab in Gachibowli. Work is reported in three modes that are never mixed up: simulation, recorded data and supervised hardware.', exams: 'No vendor exam. This is not an industrial safety certification or a drone pilot licence.', map: {x: 400, y: 388, w: 132, d: 120, h: 70}},
 };
 const STATUS = {open: 'Admissions open', design: 'Programme design preview'};
@@ -38,7 +38,7 @@ const courses = data.courses.map((c) => ({...c, ...PUBLIC[c.slug], lead: c.lead.
 const coreByStage = {1: ['C1', 'C2', 'C3', 'C4'], 2: ['C5', 'C6'], 3: ['C7', 'C8'], 4: ['C9', 'C10']};
 
 function moduleCard(m, label, kind) {
-  return `<article class="fx-mod" data-kind="${kind}"><header><span class="fx-mod-n">${e(label)}</span><h4>${e(m.title)}</h4></header><div class="fx-mod-grid"><div><span class="fx-k">You learn</span><ul>${m.topics.map((t) => `<li>${e(t)}</li>`).join('')}</ul></div><div><span class="fx-k">You build</span><p>${e(m.lab)}</p></div><div><span class="fx-k">You hand over</span><p>${e(m.evidence)}</p></div></div></article>`;
+  return `<article class="fx-mod" data-kind="${kind}"><header><span class="fx-mod-n">${e(label)}</span><h4>${e(m.title)}</h4></header><div class="fx-mod-grid"><div><span class="fx-k">You learn</span><ul>${m.topics.map((t) => `<li>${e(t)}</li>`).join('')}</ul></div><div><span class="fx-k">You build</span><p>${e(m.lab)}</p></div><div><span class="fx-k">You hand over</span><p>${e(m.evidence)}</p></div></div>${m.tools || m.maps ? `<div class="fx-mod-tools">${m.tools ? `<span class="fx-k">Tools</span><ul class="fx-chips">${m.tools.map((t) => `<li>${e(t)}</li>`).join('')}</ul>` : ''}${m.maps ? `<p class="fx-maps"><span>Exam area</span>${e(m.maps)}</p>` : ''}</div>` : ''}</article>`;
 }
 
 function coursePanel(c, i, own = false) {
@@ -61,7 +61,7 @@ function coursePanel(c, i, own = false) {
   return `<div class="fx-course${i === 0 ? ' is-active' : ''}" id="track-${c.slug}" data-course="${c.slug}" style="--tone:${c.tone}" role="tabpanel" aria-labelledby="tab-${c.slug}">
 <div class="fx-course-top"><div><p class="fx-eyebrow"><span class="fx-dot"></span>${e(c.dept)} · ${e(c.stack)}</p><h3 class="fx-course-name">${e(c.name)}</h3><p class="fx-lead">${e(c.lead)}</p>${c.status === 'design' ? `<p class="fx-note">${DESIGN_NOTE}</p>` : ''}</div><div class="fx-outcomes"><span class="fx-k">A graduate can do this alone, on a brief they have not seen</span><ul>${c.outcomes.map((o) => `<li>${e(o)}</li>`).join('')}</ul></div></div>
 <div class="fx-stages">${stageBlocks}</div>
-<div class="fx-course-foot"><div class="fx-loops"><h4>Three engagements, one evidence pack each</h4><ol>${loops}</ol></div><div class="fx-facts"><div><span class="fx-k">Lab</span><p>${e(c.lab)}</p></div><div><span class="fx-k">Exams</span><p>${e(c.exams)}</p></div><div><span class="fx-k">Assessment</span><p>Labs, practical checkpoints, the capstone and an individual defence. The final gate is a timed practical on a case you have not seen.</p></div>${cta}</div></div>
+<div class="fx-course-foot"><div class="fx-loops"><h4>Three engagements, one evidence pack each</h4><ol>${loops}</ol></div><div class="fx-facts"><div><span class="fx-k">Lab</span><p>${e(c.lab)}</p></div><div><span class="fx-k">Exams</span><p>${e(c.exams)}</p></div>${c.bench ? `<div><span class="fx-k">Checked against</span><p>${e(c.bench)}</p></div>` : ''}<div><span class="fx-k">Assessment</span><p>Labs, practical checkpoints, the capstone and an individual defence. The final gate is a timed practical on a case you have not seen.</p></div>${cta}</div></div>
 </div>`;
 }
 
@@ -181,7 +181,7 @@ release(pilot="one team", rollback=True)</code></pre></article>
 
 <section class="fx-syl" id="syllabus" aria-labelledby="fx-syl-h">
 <div class="fx-wrap">
-<p class="fx-eyebrow"><span class="fx-dot"></span>The syllabus · platform facts checked 14 December 2026</p>
+<p class="fx-eyebrow"><span class="fx-dot"></span>The syllabus · platform facts checked 14 and 15 December 2026</p>
 <h2 id="fx-syl-h">Every module ends in something <em>you hand over.</em></h2>
 <p class="fx-sub">Each module opens with a client problem, runs a lab on the real platform, and closes with evidence that a reviewer signs off while playing the customer.</p>
 <div class="fx-tabs" role="tablist" aria-label="Tracks">${tabs}</div>
@@ -224,9 +224,9 @@ const TRACKS = {
   salesforce: {hero: true, file: 'fde-salesforce', scene: 'cloud', tone: '#1B96FF', tone2: '#9BDCFF', bg: '#051326', label: 'Salesforce FDE', brand: 'salesforce', kicker: 'Agentforce · Data 360 · Agent Script', h1: 'Put agents into production on <em>Agentforce.</em>', title: 'Salesforce FDE Track: Agentforce in Production', description: 'Become a Salesforce forward deployed engineer: Agentforce, Agent Script, Data 360, testing and release, taught through three client engagements.'},
   servicenow: {hero: true, file: 'fde-servicenow', scene: 'rings', tone: '#62D84E', tone2: '#1FD1B2', bg: '#04130F', label: 'ServiceNow FDE', brand: 'servicenow', kicker: 'Workflow Studio · AI Agent Studio · Action Fabric', h1: 'Put AI to work inside <em>the workflow.</em>', title: 'ServiceNow FDE Track: AI Agents in the Workflow', description: 'Become a ServiceNow forward deployed engineer: Workflow Studio, AI Agent Studio, Action Fabric and governance, taught through three client engagements.'},
   workday: {hero: true, file: 'fde-workday', scene: 'arc', tone: '#F5A623', tone2: '#3D8BFF', bg: '#08122A', label: 'Workday FDE', brand: 'workday', kicker: 'HCM · Extend · Sana · governed agents', h1: 'Bring agents to <em>people, pay and time.</em>', title: 'Workday FDE Track: Agents for HR and Payroll', description: 'A Workday forward deployed engineer track in design: HCM configuration, Extend, Sana and governed agents, taught through three client engagements.'},
-  sap: {file: 'fde-sap', scene: 'flow', tone: '#3D8BFF', tone2: '#F0AB00', bg: '#050B1E', label: 'SAP FDE', brand: 'sap', kicker: 'BTP · clean core · CAP · Joule', h1: 'Ship agents finance can trust, on <em>a clean core.</em>', title: 'SAP FDE Track: Agents on a Clean Core | Edify Nuva', description: 'An SAP forward deployed engineer track in design: BTP, clean-core extensions, CAP, Integration Suite and Joule agents, taught through three client engagements.', asOf: '29 November 2026'},
-  snowflake: {file: 'fde-snowflake', scene: 'crystal', tone: '#29B5E8', tone2: '#C8F4FF', bg: '#04121C', label: 'Snowflake FDE', brand: 'snowflake', kicker: 'Pipelines · semantic views · Cortex agents', h1: 'Turn governed data into <em>answers people trust.</em>', title: 'Snowflake FDE Track: Governed Data to Cortex Agents', description: 'A Snowflake forward deployed engineer track in design: pipelines, semantic views, Cortex analytics and agents, taught through three client engagements.'},
-  databricks: {file: 'fde-databricks', scene: 'bricks', tone: '#FF5A36', tone2: '#FFB38A', bg: '#140807', label: 'Databricks FDE', brand: 'databricks', kicker: 'Lakehouse · Unity Catalog · Agent Bricks', h1: 'Build the lakehouse, then <em>the agent on top.</em>', title: 'Databricks FDE Track: Lakehouse to Production Agents', description: 'A Databricks forward deployed engineer track in design: lakehouse pipelines, Unity Catalog, Genie and Agent Bricks, taught through three client engagements.'},
+  sap: {file: 'fde-sap', scene: 'flow', tone: '#3D8BFF', tone2: '#F0AB00', bg: '#050B1E', label: 'SAP FDE', brand: 'sap', kicker: 'BTP · clean core · CAP · Joule', h1: 'Ship agents finance can trust, on <em>a clean core.</em>', title: 'SAP FDE Track: Agents on a Clean Core | Edify Nuva', description: 'An SAP forward deployed engineer track in design: BTP, clean-core extensions, CAP, Integration Suite and Joule agents, taught through three client engagements.'},
+  snowflake: {file: 'fde-snowflake', scene: 'crystal', tone: '#29B5E8', tone2: '#C8F4FF', bg: '#04121C', asOf: '14 December 2026', label: 'Snowflake FDE', brand: 'snowflake', kicker: 'Pipelines · semantic views · Cortex agents', h1: 'Turn governed data into <em>answers people trust.</em>', title: 'Snowflake FDE Track: Governed Data to Cortex Agents', description: 'A Snowflake forward deployed engineer track in design: pipelines, semantic views, Cortex analytics and agents, taught through three client engagements.'},
+  databricks: {file: 'fde-databricks', scene: 'bricks', tone: '#FF5A36', tone2: '#FFB38A', bg: '#140807', asOf: '14 December 2026', label: 'Databricks FDE', brand: 'databricks', kicker: 'Lakehouse · Unity Catalog · Agent Bricks', h1: 'Build the lakehouse, then <em>the agent on top.</em>', title: 'Databricks FDE Track: Lakehouse to Production Agents', description: 'A Databricks forward deployed engineer track in design: lakehouse pipelines, Unity Catalog, Genie and Agent Bricks, taught through three client engagements.'},
 };
 // A vendor logo is used only when its file is already in the repository.
 // Pages use the copy under homepage/, which ships with the production build.
@@ -295,7 +295,7 @@ ${h.status === 'design' ? `<p class="fx-note">${DESIGN_NOTE}</p>` : ''}
 
 <section class="fx-syl" id="syllabus" aria-labelledby="fx-syl-h">
 <div class="fx-wrap">
-<p class="fx-eyebrow"><span class="fx-dot"></span>The syllabus · platform facts checked ${h.asOf || '14 December 2026'}</p>
+<p class="fx-eyebrow"><span class="fx-dot"></span>The syllabus · platform facts checked ${h.asOf || '15 December 2026'}</p>
 <h2 id="fx-syl-h">Every module ends in something <em>you hand over.</em></h2>
 <div class="fx-tools"><div class="fx-stagetabs" role="group" aria-label="Filter by stage"><button type="button" class="is-active" data-stage="all">All stages</button>${STAGES.map((s) => `<button type="button" data-stage="${s.n}">${s.n} · ${e(s.name)}</button>`).join('')}</div><label class="fx-search"><span class="fx-sr">Search modules</span><input type="search" placeholder="Search modules: MCP, evals, rollback…" autocomplete="off"></label></div>
 <p class="fx-count" aria-live="polite"></p>
