@@ -176,7 +176,7 @@
     unavailable.hidden = true;
     unavailable.style.cssText = 'padding:24px;line-height:1.6';
     unavailable.setAttribute('role', 'status');
-    unavailable.innerHTML = 'Online enquiries are temporarily unavailable. Please <a href="tel:+919963471616">call +91 9963471616</a> or <a href="/contact.html">contact our team</a>.';
+    unavailable.innerHTML = 'Online enquiries are temporarily unavailable. Please <a href="tel:+919963571616">call +91 9963571616</a> or <a href="/contact.html">contact our team</a>.';
     content.appendChild(unavailable);
     fetch('/data/program-catalog.json').then(function(r){if(!r.ok) throw new Error('Catalogue unavailable');return r.json();}).then(function(catalog){
       var select = overlay.querySelector('[name="programName"]');
@@ -279,7 +279,7 @@
             try { sessionStorage.setItem('dl_form_submitted', '1'); sessionStorage.setItem('edify_enquiry_number',out.j.number); } catch (_) {}
             setTimeout(function () { window.location.assign(cfg.thankyouUrl); }, 600);
           } else {
-            status.textContent = ((out.j && out.j.error) || 'Something went wrong. Please try again.') + ' You can also call +91 9963471616.';
+            status.textContent = ((out.j && out.j.error) || 'Something went wrong. Please try again.') + ' You can also call +91 9963571616.';
             status.className = 'err';
             submit.disabled = false;
             submit.textContent = originalLabel;

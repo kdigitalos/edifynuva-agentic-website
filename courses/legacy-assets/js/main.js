@@ -67,7 +67,7 @@ $(document).ready(function() {
   var $contentCallers = $(".content_caller");
   if ($contentCallers.length) {
     var callerHtml = `
-      <div> IND: <a aria-label="Full stack Masters Training Hyderabad" class="popupNumber" href="tel:+919963471616">+91 9963471616</a></div>
+      <div> IND: <a aria-label="Full stack Masters Training Hyderabad" class="popupNumber" href="tel:+919963571616">+91 9963571616</a></div>
        
     `;
     $contentCallers.each(function() {

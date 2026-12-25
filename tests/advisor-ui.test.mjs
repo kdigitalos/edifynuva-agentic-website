@@ -122,7 +122,7 @@ test('unconfigured enquiries expose a usable phone contact instead of a failing 
     assert.equal(doc.getElementById('de_intake_form').hidden, true);
     const notice = doc.querySelector('.de-intake-unavailable');
     assert.equal(notice.hidden, false);
-    assert.equal(notice.querySelector('a').getAttribute('href'), 'tel:+919963471616');
+    assert.equal(notice.querySelector('a').getAttribute('href'), 'tel:+919963571616');
   } finally { dom.window.close(); }
 });
 
@@ -184,7 +184,7 @@ test('unconfigured chat offers direct contact and disables message sending', asy
   try {
     const doc = dom.window.document;
     assert.equal(doc.querySelector('.de-agent-input').disabled, true);
-    assert.ok(doc.querySelector('a[href="tel:+919963471616"]'));
+    assert.ok(doc.querySelector('a[href="tel:+919963571616"]'));
     assert.equal(doc.querySelector('.de-agent-advisor-form'), null);
   } finally { dom.window.close(); }
 });

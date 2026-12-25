@@ -89,7 +89,7 @@ function addShared({ name, key, type, value, usage, evidence = 'Current publishe
   ['Campus hours', 'business.campus_hours', 'Hours', 'Monday–Sunday, 7 AM–9 PM', 'index.html, programs, courses', 'Confirmed by Edify Nuva leadership'],
   ['Advisor support hours', 'business.advisor_hours', 'Hours', 'Monday–Sunday, 7 AM–9 PM IST', 'contact.html', 'Confirmed by Edify Nuva leadership'],
   ['Hyderabad campus address', 'business.campus_address', 'Contact', "11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli, Hyderabad, Telangana 500032, India", 'index.html, contact.html', 'Current published campus address'],
-  ['India phone', 'contact.india_phone', 'Contact', '+91 9963471616', 'all public pages', 'Current published phone number'],
+  ['India phone', 'contact.india_phone', 'Contact', '+91 9963571616', 'all public pages', 'Current published phone number'],
   ['WhatsApp number', 'contact.whatsapp', 'Contact', '+1 256 388 7766', 'all public pages', 'Current published WhatsApp number'],
   ['United States desk', 'contact.us_phone', 'Contact', '+1 256 388 7766', 'index.html, contact.html', 'Current published US desk number'],
   ['Established year', 'claim.established', 'Organization Fact', '2016', 'index.html, footer', 'Confirmed organizational fact'],

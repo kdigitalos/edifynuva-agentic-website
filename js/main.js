@@ -30,7 +30,7 @@ $(document).ready(function () {
     if (window.matchMedia('(max-width: 768px)').matches) {
       e.preventDefault();
       e.stopPropagation();
-      window.location.href = 'tel:+919963471616';
+      window.location.href = 'tel:+919963571616';
       return;
     }
     $(".modal_caller").addClass("active");
@@ -117,7 +117,7 @@ $(document).ready(function () {
     var callerHtml = `
       <div class="caller-row caller-india">
         <span class="caller-label">${indiaFlagSvg} India</span>
-        <a aria-label="Call Edify Nuva Hyderabad" class="popupNumber" href="tel:+919963471616">+91 9963471616</a>
+        <a aria-label="Call Edify Nuva Hyderabad" class="popupNumber" href="tel:+919963571616">+91 9963571616</a>
       </div>
       <div class="caller-row caller-us">
         <span class="caller-label">${usFlagSvg} United States</span>
