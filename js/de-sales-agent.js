@@ -252,7 +252,7 @@
     if (messageList.querySelector('[data-service-contact]')) return;
     var links = element('div', 'de-agent-replies');
     links.setAttribute('data-service-contact', 'true');
-    links.innerHTML = '<a class="de-agent-link" href="tel:+919963471616">Call +91 9963471616</a><a class="de-agent-link" href="/contact.html">Contact our team</a>';
+    links.innerHTML = '<a class="de-agent-link" href="tel:+919963571616">Call +91 9963571616</a><a class="de-agent-link" href="/contact.html">Contact our team</a>';
     messageList.appendChild(links);
   }
 
@@ -345,7 +345,7 @@
       button.disabled = false;
       button.textContent = form._requestKind === 'video' ? 'Request video consultation' : 'Request advisor guidance';
       trackWidget('widget_enquiry_failed', requestIntent);
-      addMessage('assistant', error.message || 'I could not send that request. Please call +91 9963471616.', 'is-error');
+      addMessage('assistant', error.message || 'I could not send that request. Please call +91 9963571616.', 'is-error');
     }).finally(function () { setBusy(false); });
   }
 

@@ -66,7 +66,7 @@ const descriptionOverrides = {
   'franchise-apply.html': "Apply to operate a Edify Nuva training centre or bring its AI-native curriculum and delivery model to your educational institution.",
   'franchise.html': "Explore the Edify Nuva partner model, including AI-native curriculum, trainer certification, centre operations and learner support.",
   'placement.html': "Understand Edify Nuva's portfolio, resume, LinkedIn and interview preparation, plus role-fit introductions without employment guarantees.",
-  'contact.html': 'Talk to a Edify Nuva advisor about programs, campus visits or partnerships. Call +91 9963471616 or WhatsApp +1 256 388 7766.',
+  'contact.html': 'Talk to a Edify Nuva advisor about programs, campus visits or partnerships. Call +91 9963571616 or WhatsApp +1 256 388 7766.',
   'programs.html': directorySchema.description,
   'blog.html': 'Read Edify Nuva research notes and practical guidance on AI engineering, enterprise platforms, data, careers and production project delivery.',
   'events.html': 'Join Edify Nuva free classes, workshops and live events covering AI engineering, enterprise platforms, data, careers and project demonstrations.',
@@ -314,12 +314,12 @@ for (const file of pages) {
 
   html = html
     .replace(/Online classs/gi, 'Online classes')
-    .replace(/\+91-8187887766/g, '+91-9963471616')
-    .replace(/\+918187887766/g, '+919963471616')
-    .replace(/\+91\s+8187887766/g, '+91 9963471616')
+    .replace(/\+91-8187887766/g, '+91-9963571616')
+    .replace(/\+918187887766/g, '+919963571616')
+    .replace(/\+91\s+8187887766/g, '+91 9963571616')
     .replace(/https:\/\/wa\.me\/918187887766/g, 'https://wa.me/12563887766')
     .replace(/(<a\b[^>]*href="https:\/\/wa\.me\/12563887766"[^>]*>)\+91 8187887766(<\/a>)/g, '$1+1 256 388 7766$2')
-    .replace(/\+91 81878 87766/g, '+91 9963471616')
+    .replace(/\+91 81878 87766/g, '+91 9963571616')
     .replace(/\+1-858-666-6719/g, '+1-256-388-7766')
     .replace(/\+18586666719/g, '+12563887766')
     .replace(/\+1\s+858\s+666\s+6719/g, '+1 256 388 7766')

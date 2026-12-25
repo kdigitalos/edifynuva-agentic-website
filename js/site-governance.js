@@ -75,7 +75,7 @@
       panel.setAttribute('role', 'dialog');
       panel.setAttribute('aria-label', 'Call Edify Nuva');
       panel.setAttribute('aria-hidden', 'true');
-      panel.innerHTML = '<div class="head_caller"><span class="contact_txt_caller">Call Us</span><button class="close_call_btn_caller" type="button" aria-label="Close call options">&times;</button></div><div class="content_caller"><div class="de-call-country"><div class="de-call-country-label"><span class="de-call-flag" aria-hidden="true">🇮🇳</span><span>India</span></div><a class="popupNumber" aria-label="Call Edify Nuva India at +91 9963471616" href="tel:+919963471616">+91 9963471616</a></div><div class="de-call-country"><div class="de-call-country-label"><span class="de-call-flag" aria-hidden="true">🇺🇸</span><span>United States</span></div><a class="popupNumber" aria-label="Call Edify Nuva United States at +1 256 388 7766" href="tel:+12563887766">+1 256 388 7766</a></div></div>';
+      panel.innerHTML = '<div class="head_caller"><span class="contact_txt_caller">Call Us</span><button class="close_call_btn_caller" type="button" aria-label="Close call options">&times;</button></div><div class="content_caller"><div class="de-call-country"><div class="de-call-country-label"><span class="de-call-flag" aria-hidden="true">🇮🇳</span><span>India</span></div><a class="popupNumber" aria-label="Call Edify Nuva India at +91 9963571616" href="tel:+919963571616">+91 9963571616</a></div><div class="de-call-country"><div class="de-call-country-label"><span class="de-call-flag" aria-hidden="true">🇺🇸</span><span>United States</span></div><a class="popupNumber" aria-label="Call Edify Nuva United States at +1 256 388 7766" href="tel:+12563887766">+1 256 388 7766</a></div></div>';
       panel.querySelector('.close_call_btn_caller').addEventListener('click', function (event) {
         event.preventDefault();
         event.stopPropagation();
@@ -124,7 +124,7 @@
     if (!callerWidget) {
       callerWidget = document.createElement('a');
       callerWidget.className = 'btn_caller';
-      callerWidget.href = 'tel:+919963471616';
+      callerWidget.href = 'tel:+919963571616';
       callerWidget.setAttribute('data-de-shared-contact', 'call');
       callerWidget.innerHTML = '<span>Call Us</span><img src="/images/call_o_o-32.webp" srcset="/images/call_o_o-32.webp 1x, /images/call_o_o-64.webp 2x" alt="" width="30" height="30" decoding="async">';
       document.body.appendChild(callerWidget);

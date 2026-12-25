@@ -242,7 +242,7 @@ for (const file of pages) {
   if (/js\/(?:resources|guided-journeys)\.js\?v=20260901-single-breadcrumb-v2/.test(html)) failures.push(`${path.relative(root, file)}: stale program catalog asset version`);
 }
 const governance = fs.readFileSync(path.join(root, 'js', 'site-governance.js'), 'utf8');
-if (!/data-de-shared-contact/.test(governance) || !/tel:\+919963471616/.test(governance)) failures.push('site-governance.js: sitewide Call Us control is missing');
+if (!/data-de-shared-contact/.test(governance) || !/tel:\+919963571616/.test(governance)) failures.push('site-governance.js: sitewide Call Us control is missing');
 if (!/@media \(min-width:769px\)[\s\S]*btn_caller\[data-de-shared-contact\]/.test(governance)) failures.push('site-governance.js: desktop Call Us presentation is missing');
 if (!/data-de-shared-call-panel/.test(governance) || !/tel:\+12563887766/.test(governance)) failures.push('site-governance.js: shared India and United States call panel is missing');
 if (!/aria-haspopup/.test(governance) || !/aria-expanded/.test(governance) || !/event\.key === 'Escape'/.test(governance)) failures.push('site-governance.js: shared call panel interaction or accessibility behavior is missing');

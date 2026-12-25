@@ -3,15 +3,15 @@
   "routes": {
     "/": {
       "sourceFile": "index.html",
-      "structureHash": "e7a02a3341551f3429cefb822a1c090abe961fbe059b15223a17e170ab583bc5"
+      "structureHash": "961ba8560aa7b61389e5bf1ba49b6934c856bc8422d0876e354e63b31609f31a"
     },
     "/programs/ai-agentic-engineer-course": {
       "sourceFile": "programs/ai-agentic-engineer-course.html",
-      "structureHash": "f0698e62cfd1a8e8400c3187203aac61246758404b0851c908ac9f24c5c0e7fc"
+      "structureHash": "79ae9ee6f5e3f236f50a9ccd446576e4aae33e485513ab18e2682e0fa235fe24"
     },
     "/programs/servicenow-itsm-course": {
       "sourceFile": "programs/servicenow-itsm-course.html",
-      "structureHash": "325e505dcf3c00382e6a9898c7c1bce94240478927d19ecf3d28e772cb44cbbd"
+      "structureHash": "cfe8b0c00e3348b1cac9fa6fd3192c67de7561f82d79eb28876475e6b0d2028e"
     },
     "/blog": {
       "sourceFile": "blog.html",
@@ -19,75 +19,75 @@
     },
     "/about": {
       "sourceFile": "about.html",
-      "structureHash": "fbf43be2dea54e7728b9f3626279bcf91c34fc51bc71035d79e766d33ee50e99"
+      "structureHash": "637b258bc9c54bdc679f18efea3778ab88241e6af146df39429429181c4e7403"
     },
     "/agentic-coe": {
       "sourceFile": "agentic-coe.html",
-      "structureHash": "6c2e21af2f2aa70a20c3f28c77ff1a9dbcc0e52eac2cce72e398ae079382c696"
+      "structureHash": "493a3bfdd280436c9fb58777a6b55a85d8c751937fdc2ed76269ed51481ce446"
     },
     "/alumni": {
       "sourceFile": "alumni.html",
-      "structureHash": "b519e9dd9e476f518527c3e27793db384793fc22ce57f5ed4ecbb1b4e80b18ae"
+      "structureHash": "393ac682c361e86bb4c593aa7ff74e082451f206224ce9d9cc7f040df5f8fbbc"
     },
     "/contact": {
       "sourceFile": "contact.html",
-      "structureHash": "ed08eeff29141c290b8928f9c0db92083f1ce743d6b0c59cca73c6f2057136e2"
+      "structureHash": "878228bde39d8461ed66307337e8e59ea859eec6087ae550f681ca562ab694e0"
     },
     "/courses/salesforce-admin-course": {
       "sourceFile": "courses/salesforce-admin-course.html",
-      "structureHash": "cd37cc3cd810045725d4c5d966ae404c896b43c1878f694d37c55fb4a29e2439"
+      "structureHash": "c2e4fe685cc366b03add4a9c2faa6b4705cb1636eda1b96945c49bcfd04c6ab6"
     },
     "/programs/salesforce-data-cloud-course": {
       "sourceFile": "programs/salesforce-data-cloud-course.html",
-      "structureHash": "1c4f637570fb221ce917f0f0f58f10854a418a0e02317ad9db20e00d322a2a6e"
+      "structureHash": "b80d6d36d890887cee3e873aabd7fe188fe80e51d536ebf7f7bbda144e481705"
     },
     "/programs/salesforce-development-course": {
       "sourceFile": "programs/salesforce-development-course.html",
-      "structureHash": "5d664ca2c8a4d534434d9cca563b1c0aeb932d8dfc7dd1d4098a3ee3c9958b1b"
+      "structureHash": "7700e8965eeb6c433324992f08ce56da521c3a10a5c8e7d2acabd2e91efca604"
     },
     "/courses/salesforce-marketing-cloud-course": {
       "sourceFile": "courses/salesforce-marketing-cloud-course.html",
-      "structureHash": "959937b0cc333066fd7e8693dfbe5f510701bc2213409e84ce001e44068899da"
+      "structureHash": "dc39fddded784ccb6f3a3d28801369ce2af9340964aa7f977bb6e4df1ea5d024"
     },
     "/programs/salesforce-masters-course": {
       "sourceFile": "programs/salesforce-masters-course.html",
-      "structureHash": "5efa80dcdfa0f4502b843e084d191f58b78eb14f215e9a8da280ed7d1e8436c8"
+      "structureHash": "456636ede50b023eb7fa289e035a6f692913541d5e393dbdbca77b5acb40bf36"
     },
     "/courses/salesforce-revenue-cloud-course": {
       "sourceFile": "courses/salesforce-revenue-cloud-course.html",
-      "structureHash": "5465da9ecf0d8c8e4c51ff4d4e2e4222b795546bfc5199617984ad4ab0eed3ae"
+      "structureHash": "73708c594b499ababc849c5dc65633b0ab8cc5f82371f66da05553bc428ac135"
     },
     "/programs/servicenow-admin-course": {
       "sourceFile": "programs/servicenow-admin-course.html",
-      "structureHash": "82ab14731bd616695ec4175335d01a9d23278a01c1c2521a5f227b6f4863ca1b"
+      "structureHash": "402bcf163b60151a6ebe2affe3c5c7b7d5f81ca38d56711e9c09578b17efde5c"
     },
     "/programs/servicenow-csm-course": {
       "sourceFile": "programs/servicenow-csm-course.html",
-      "structureHash": "73cc94753a91025f79f169d901a590d65560d6e45f6173742abff3f79ed3d76f"
+      "structureHash": "a7bbb677d751ae5ab512873c764d653cc7d80df2301b2c376411a6c4378f47fe"
     },
     "/programs/servicenow-development-course": {
       "sourceFile": "programs/servicenow-development-course.html",
-      "structureHash": "9b752c59262ee67e2112aed6b9def661a4729768e1609adad4c13485c66d4ab0"
+      "structureHash": "8bec20e5a19084b5be047a4fba3bc155d6fa4ddad7ee6f726aaaa3af21652efa"
     },
     "/programs/servicenow-grc-course": {
       "sourceFile": "programs/servicenow-grc-course.html",
-      "structureHash": "35f8a73200b8c98873b4f4a28ddea7ab54949815efb3402a825c7f8bf198317d"
+      "structureHash": "7aa4a437d1d231bc4ec1bb044dd488dad0772dfca21c1b5bb5c7b2650e46cbc0"
     },
     "/programs/servicenow-hrsd-course": {
       "sourceFile": "programs/servicenow-hrsd-course.html",
-      "structureHash": "982a7b278b59463ff8983077451a98ff7ae96940eb24cd669cbbcfe4244ad4f0"
+      "structureHash": "45481bda4de01950cd7c11e267583b856cc63e10b6a1d7f7079a8fc389ce098a"
     },
     "/courses/servicenow-itam-course": {
       "sourceFile": "courses/servicenow-itam-course.html",
-      "structureHash": "fc9a66ba5c82077b5f5529d5819ef8ab790c21b1f38b310a1f1bd2a400d34782"
+      "structureHash": "f42ccf4c43d8b8ecdfb8375cc0a0a3966c9039169e10837d5bd628a2ca95c0c5"
     },
     "/courses/servicenow-itom-course": {
       "sourceFile": "courses/servicenow-itom-course.html",
-      "structureHash": "ab615ffc8f616e43365fb9fba548ed0e0d1d1e93be0b2d269efefafe26212684"
+      "structureHash": "01ec1f7f0ef0b83994726c733598bb455c35744aaf2ebc6fb1841b60e045342c"
     },
     "/programs/servicenow-platform-owner-course": {
       "sourceFile": "programs/servicenow-platform-owner-course.html",
-      "structureHash": "e8dcd1e55a501e13376bf770ae79935f8b99b0cf995f694139f5ebe62dfaecbd"
+      "structureHash": "1b17eb19f61c62923151da3938dd7e8644ffcf92a0ac5febf91d7d9a7ee1eeb2"
     },
     "/franchise": {
       "sourceFile": "franchise.html",
@@ -95,75 +95,75 @@
     },
     "/placement": {
       "sourceFile": "placement.html",
-      "structureHash": "b659de351aa90ab4737ce7cd4dc59af22eda5255ffc8d78b3efe7d9a9f87f33a"
+      "structureHash": "4a80f75ff7520bb960f32353e58d281db1b51e0b611326a4260f7cfc00791722"
     },
     "/programs/ai-cybersecurity-course": {
       "sourceFile": "programs/ai-cybersecurity-course.html",
-      "structureHash": "8e983f96923358850ee849c839ab366d73702bbed1ee1438a1bc32fec386c04f"
+      "structureHash": "4111cf24a83c8687e5724a051dbef76c01b9ef804552a881c0950602fe74fa17"
     },
     "/programs/ai-data-engineering-course": {
       "sourceFile": "programs/ai-data-engineering-course.html",
-      "structureHash": "baf4d60af3bd5c284e41979b96f92f222b614d84dea23ac278ba0509e68f0c6f"
+      "structureHash": "35e25e6d388091643b4cc0a78ebf63008185a5037094015f31101ae1711f970a"
     },
     "/programs/ai-product-manager-owner-course": {
       "sourceFile": "programs/ai-product-manager-owner-course.html",
-      "structureHash": "6398c14de5a87df8d91c113095174f4ac96377f137e6021903f22e128beda233"
+      "structureHash": "7b4eb61b6f9dacb11aa9035428fa78c4d5531a546fb496cc9808d26b3fc63336"
     },
     "/programs/business-analyst-course": {
       "sourceFile": "programs/business-analyst-course.html",
-      "structureHash": "031b60c79efc255b5e3eb60e58e62bb42a5e81f0a46f40038fac0724438273f2"
+      "structureHash": "057767c76ea58c43e4e9521241d3986dad0247bb08b9c936cb1bdc68c040b539"
     },
     "/programs/data-analyst-course": {
       "sourceFile": "programs/data-analyst-course.html",
-      "structureHash": "67e4746f16ea7e6bdae3dbc527b1504f0eb2207fbe8a493950d03c9fb67d70e7"
+      "structureHash": "f17d88c9efb4b31c8c74d9ba829bbd9d139266b5bb43cc594370ba71a806d681"
     },
     "/programs/datascience-ai-course": {
       "sourceFile": "programs/datascience-ai-course.html",
-      "structureHash": "c8727390eb5544d46ad5f452bdbd5be5ca0f33cb36e88c9ce1c1a266f5657b65"
+      "structureHash": "981e4f0d94893152392e41190d592f642fbd2026ceab8b24c06dd652c9b12e28"
     },
     "/programs/full-stack-java-course": {
       "sourceFile": "programs/full-stack-java-course.html",
-      "structureHash": "c11eb430e6434a15cc2d61754f3fad272a8f9ab5c5f82dc81e55dd479beed5f2"
+      "structureHash": "2acb7da92d5c6cd6e07f2c5f7f9addb668b61dfaa47e726cb0ae966d5501a030"
     },
     "/programs/full-stack-mern-course": {
       "sourceFile": "programs/full-stack-mern-course.html",
-      "structureHash": "e7e9d7de37dd9a257e299d15f6109103fb4fb45d4d2f4b1b116b608e3ed0f07a"
+      "structureHash": "cd4736fc66414c4d8a013f1adf600374847bc9c8c1991d63d3b7badf4cf6be05"
     },
     "/programs/fullstack-ai-agents-course": {
       "sourceFile": "programs/fullstack-ai-agents-course.html",
-      "structureHash": "20a8a901ec45b36dd410cfcf40b7b7178463a4d79be30c436c9536e0e3121dc3"
+      "structureHash": "837b9de7c4ef3315e4023a1c2948651bda978ee1d87f8541987203101051138e"
     },
     "/programs/multicloud-devops-ai-agents-course": {
       "sourceFile": "programs/multicloud-devops-ai-agents-course.html",
-      "structureHash": "60f3df52c3bdb0ffe655d1fb590d04811292a3f5bbd2a5671d86f178a16c50d8"
+      "structureHash": "2bf834ca9d6222cd758236894d683bba1317c4bd8e9842da3d5fd8c629859a16"
     },
     "/programs/power-bi-course": {
       "sourceFile": "programs/power-bi-course.html",
-      "structureHash": "ea84554e002e2e44ebcc6426722e04bca09f07d4f15435e6e676b7561278e28f"
+      "structureHash": "bf3edb37fcefa355bd694e9824225ea461a7859c2db93d94d1e21516ca71c281"
     },
     "/programs/python-ai-agents-course": {
       "sourceFile": "programs/python-ai-agents-course.html",
-      "structureHash": "7928e12bdc06aaaaeeeb1b395d00f22235f97d7de11c1c1e39d0ea63c6bc82f2"
+      "structureHash": "53b030b64cd31580d67e23b3c995aa1e1ec8ddc6d723bc3cea05bb2e2e03e6b7"
     },
     "/programs/python-course": {
       "sourceFile": "programs/python-course.html",
-      "structureHash": "5fe1dfc1478521d47d2c2bb2181c5533bb67122708cb05ad3c68296c15266bb7"
+      "structureHash": "8832b2978244279142b01f1873d793f3b0c0ad7a378fc6653c2088930c06ee00"
     },
     "/programs/salesforce-agentforce-course": {
       "sourceFile": "programs/salesforce-agentforce-course.html",
-      "structureHash": "715bf9390e4f64806414692dcf9920d81a0cdefba5be3e964dc891c5a524f9ab"
+      "structureHash": "b9834a135da4b6aec9c4fedbec9630e90e41aedb90e081f10e5c2b2e4baab098"
     },
     "/programs/servicenow-ai-agents-course": {
       "sourceFile": "programs/servicenow-ai-agents-course.html",
-      "structureHash": "81056386ef90a240a44feef401de3abeed0d9d977578a56d53e6bb6a56ccc1b4"
+      "structureHash": "9de5fbedc319c445cabe876854341552a7ebb9f2cb11eca3e2fc681692f4d7ca"
     },
     "/programs/testing-ai-agents-course": {
       "sourceFile": "programs/testing-ai-agents-course.html",
-      "structureHash": "a930ebfaec589e35a752e4b8304325faa51d653a47fe11535b330ce17a8f1c21"
+      "structureHash": "ec042e9df8a8f610ae9d8ceca9e686af80b7ae5225494414e115ef18f5397604"
     },
     "/projects": {
       "sourceFile": "projects.html",
-      "structureHash": "97735bd310673e0aee6086c31999f9560a0b3182278adc677e0f157ae80b9985"
+      "structureHash": "44d900948dbb374da6de1c7718672a3111f5777d46b2d27a01aa01a2e2533a33"
     },
     "/resources/blog/production-ai-agent-lifecycle": {
       "sourceFile": "resources/blog/production-ai-agent-lifecycle.html",

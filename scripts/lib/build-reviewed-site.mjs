@@ -28,7 +28,7 @@ const version=assetVersion([['base',baseVersion],['home',Buffer.from(page)],['co
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const json=value=>JSON.stringify(value).replaceAll('<','\\u003c');
 const corpus=[];
-const org={'@type':'EducationalOrganization','@id':'https://www.edifynuva.com/#organization',name:'Edify Nuva',url:'https://www.edifynuva.com/',logo:'https://www.edifynuva.com/images/logo.webp',telephone:'+91 9963471616',address:{'@type':'PostalAddress',streetAddress:'11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli',addressLocality:'Hyderabad',addressRegion:'Telangana',postalCode:'500032',addressCountry:'IN'}};
+const org={'@type':'EducationalOrganization','@id':'https://www.edifynuva.com/#organization',name:'Edify Nuva',url:'https://www.edifynuva.com/',logo:'https://www.edifynuva.com/images/logo.webp',telephone:'+91 9963571616',address:{'@type':'PostalAddress',streetAddress:'11th Floor, MEENAKSHI TECH PARK, B-Block, Gachibowli',addressLocality:'Hyderabad',addressRegion:'Telangana',postalCode:'500032',addressCountry:'IN'}};
 const bootstrap=page.match(/<head>([\s\S]*?)<meta charset/)[1].replace(/<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link rel="canonical"[^>]*>/g,'').replace('/dev-home/assets/dc-runtime.js','/dev-home/assets/dc-site-runtime.js');
 function metadata(html,{title,description,path,programId,course,legacy=false}){
  const d=new JSDOM(html).window.document;

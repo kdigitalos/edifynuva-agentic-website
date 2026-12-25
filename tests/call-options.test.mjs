@@ -5,7 +5,7 @@ import {JSDOM} from 'jsdom';
 const governance=readFileSync(new URL('../js/site-governance.js',import.meta.url),'utf8');
 const advisor=readFileSync(new URL('../js/de-sales-agent.js',import.meta.url),'utf8');
 async function boot(mobile,dev=false){
- const dom=new JSDOM('<!doctype html><html><head></head><body><main><button id="outside">Outside</button></main><a class="btn_caller" href="tel:+919963471616"><span>Call Us</span></a></body></html>',{url:dev?'https://edifynuva-admissions-website-dev.vercel.app/':'https://www.edifynuva.com/',runScripts:'outside-only',pretendToBeVisual:true});
+ const dom=new JSDOM('<!doctype html><html><head></head><body><main><button id="outside">Outside</button></main><a class="btn_caller" href="tel:+919963571616"><span>Call Us</span></a></body></html>',{url:dev?'https://edifynuva-admissions-website-dev.vercel.app/':'https://www.edifynuva.com/',runScripts:'outside-only',pretendToBeVisual:true});
  const w=dom.window;
  w.matchMedia=()=>({matches:mobile,addEventListener(){}});
  w.fetch=async url=>({ok:true,json:async()=>url==='/data/program-catalog.json'?JSON.parse(readFileSync(new URL('../data/program-catalog.json',import.meta.url))):{enquiries:true,aiAdvisor:true,humanChat:true}});
@@ -29,7 +29,7 @@ for(const mobile of [false,true])test(`${mobile?'mobile':'desktop'} Call opens t
    assert.equal(click.defaultPrevented,true);assert.equal(legacyDialled,false);
    assert.equal(panel.getAttribute('aria-hidden'),'false');assert.ok(panel.classList.contains('active'));
    assert.equal(trigger.getAttribute('aria-expanded'),'true');
-   assert.deepEqual([...panel.querySelectorAll('a')].map(a=>a.getAttribute('href')),['tel:+919963471616','tel:+12563887766']);
+   assert.deepEqual([...panel.querySelectorAll('a')].map(a=>a.getAttribute('href')),['tel:+919963571616','tel:+12563887766']);
    assert.equal(doc.activeElement,panel.querySelector('button'));
    panel.querySelector('button').click();
    assert.equal(panel.getAttribute('aria-hidden'),'true');assert.equal(doc.activeElement,trigger);
