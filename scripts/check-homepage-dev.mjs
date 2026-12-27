@@ -15,6 +15,7 @@ if(!doc.querySelector('script[src="/js/site-governance.js"]'))failures.push('Mis
 for(const input of ['name','phone','phoneCountryCode','email'])if(!doc.querySelector(`form [name="${input}"]`))failures.push('Missing named brochure field: '+input);
 if(html.includes('The brochure is on its way to your inbox and WhatsApp'))failures.push('Unsupported delivery promise.');
 if(html.includes('https://wa.me/12563887766'))failures.push('WhatsApp must use the configured India connection.');
+const programmes=JSON.parse(readFileSync(resolve(root,'data/fde-2027.json'),'utf8')).programmes;
 const urls=new Set();
 for(const node of doc.querySelectorAll('[src],[href]'))urls.add(node.getAttribute('src')||node.getAttribute('href'));
 for(const node of doc.querySelectorAll('[style],style')){
@@ -26,7 +27,9 @@ for(const raw of urls){
  if(!raw||raw.includes('{{')||/^(?:https?:|tel:|mailto:|data:|#)/.test(raw))continue;
  const u=new URL(raw,'https://edifynuva-admissions-website-dev.vercel.app/');
  if(u.pathname==='/')continue;
- if(!existsSync(resolve(root,'.'+u.pathname)))failures.push('Missing local resource: '+u.pathname);
+ const pathname=decodeURIComponent(u.pathname);
+ const generated=programmes.some(p=>pathname==='/fde-'+p.id&&existsSync(resolve(root,'data/fde-2027-courses/fde-2027-'+p.id+'.json')));
+ if(!generated&&!existsSync(resolve(root,'.'+pathname))&&!existsSync(resolve(root,'.'+pathname+'.html')))failures.push('Missing local resource: '+pathname);
 }
 if(failures.length){console.error(failures.join('\n'));process.exit(1);}
 console.log('Dev homepage structure, resource links, CRM fields, routing and noindex checks passed.');

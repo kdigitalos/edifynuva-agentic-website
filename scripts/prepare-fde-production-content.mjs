@@ -1,0 +1,59 @@
+// Content-only preparation on the verified deployed Production commit.
+// Existing stylesheets, fonts, course template and renderer stay unchanged.
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {JSDOM} from 'jsdom';
+const root=process.cwd(),data=JSON.parse(await readFile('data/fde-2027.json','utf8'));
+const e=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const pdf=name=>'/brochures/fde-2027/'+encodeURIComponent(name);
+const master=pdf('Edify Nuva 2027 - Full Curriculum.pdf');
+const route=p=>'/fde-'+p.id;
+const colors=[['#6B1FB8','#F3EBFC'],['#C7197A','#FDECF4'],['#1F3FCF','#EBEFFD'],['#C84F12','#FFF1E6'],['#1672B8','#EBF5FD'],['#BE432C','#FFF0EB'],['#13766F','#EAF7F4']];
+const feat=data.programmes.map((p,i)=>({name:p.name,tags:p.tools.join(' · '),hot:false,color:colors[i][0],tint:colors[i][1],mono:p.code,logo:i===1?'dev-home/images/brands/salesforce.webp':i===2?'dev-home/images/brands/servicenow.webp':'',href:route(p),desc:p.summary,chips:['10 Business and Product','10 AI and Data',p.modules+' '+p.platform,p.total+' modules total'],role:p.name,fde:true}));
+const overline='font-family:JetBrains Mono,monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6B1FB8';
+const heading='margin:16px 0 0;font-size:clamp(32px,3.6vw,52px);line-height:1.06;letter-spacing:-.03em;font-weight:700';
+const section='max-width:1240px;margin:0 auto;padding:80px 32px 0';
+const shared=`<section id="fde-tracks" data-screen-label="Three FDE tracks" class="de-home-container" style="${section}"><p style="${overline}">How every 2027 programme is built</p><h2 style="${heading}">Three tracks, one role.<br><span style="font-family:Instrument Serif,serif;font-style:italic;font-weight:400">Go deep in one. Speak all three.</span></h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:32px">${[...data.sharedTracks.map(t=>({title:t.name,count:'10 modules',summary:t.summary,build:t.project})),{title:'Your platform',count:'7 programme choices',summary:'Deliver on the client’s platform, governed and tested.',build:'Choose platform engineering, Salesforce, ServiceNow, Workday, Snowflake, Databricks or Microsoft Fabric.'}].map((t,i)=>`<article style="padding:28px;background:#fff;border:1px solid #E7E1DA;border-radius:24px"><p style="${overline};color:${colors[i][0]}">0${i+1} / ${e(t.count)}</p><h3 style="font-size:26px;line-height:1.15;letter-spacing:-.025em;margin:18px 0 14px">${e(t.title)}</h3><p style="font-size:16px;line-height:1.55;color:#3B2E4A">${e(t.summary)}</p><p style="margin-top:18px;font-size:14px;line-height:1.6;color:#6B5E74">${e(t.build)}</p></article>`).join('')}</div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:24px">${data.stages.map((s,i)=>`<article style="padding:22px;border:1px solid #E7E1DA;border-radius:18px;background:#F7F2EC"><span style="${overline}">Stage 0${i+1}</span><h3 style="font-size:20px;line-height:1.2;margin:12px 0">${e(s.name)}</h3><p style="font-size:14px;line-height:1.6;color:#6B5E74">${e(s.evidence)}</p></article>`).join('')}</div></section>`;
+export const comparison=`<section id="platform-fde" data-screen-label="2027 FDE programmes" class="de-home-container" style="${section}"><p style="${overline}">Seven programmes / one FDE method</p><h2 style="${heading}">Choose your platform.<br><span style="font-family:Instrument Serif,serif;font-style:italic;font-weight:400">Keep the full delivery perspective.</span></h2><p style="margin:20px 0 28px;max-width:780px;font-size:17px;line-height:1.6;color:#3B2E4A">Each programme includes 10 Business and Product modules, 10 AI and Data modules, and its platform curriculum.</p><div style="overflow-x:auto;border:1px solid #E7E1DA;border-radius:22px;background:#fff"><table style="width:100%;border-collapse:collapse;font-size:14px;text-align:left"><caption style="text-align:left;padding:22px 24px;font-size:13px;color:#6B5E74">2027 curriculum module totals</caption><thead><tr>${['Programme','Business','AI and Data','Platform','Total','Brochure'].map(t=>`<th scope="col" style="padding:14px 20px;border-top:1px solid #E7E1DA;border-bottom:1px solid #E7E1DA;color:#6B5E74;font-weight:600">${t}</th>`).join('')}</tr></thead><tbody>${data.programmes.map(p=>`<tr><th scope="row" style="padding:18px 20px;border-bottom:1px solid #EFE9E1;min-width:240px;font-weight:600"><a href="${route(p)}" style="color:#0E0A14">${e(p.name)}</a></th>${[10,10,p.modules,p.total].map(n=>`<td style="padding:18px 20px;border-bottom:1px solid #EFE9E1">${n}</td>`).join('')}<td style="padding:18px 20px;border-bottom:1px solid #EFE9E1"><a href="${pdf(p.brochure)}" style="color:#6B1FB8;white-space:nowrap">PDF ↗</a></td></tr>`).join('')}</tbody></table></div><a href="${master}" style="display:inline-flex;align-items:center;gap:12px;margin-top:24px;padding:14px 22px;background:#0E0A14;color:#fff;border-radius:999px;font-size:14px;font-weight:600">Read the full 2027 curriculum ↗</a></section>`;
+
+for(const file of ['index.html','dev-home/home.dc.html']){
+ let html=await readFile(file,'utf8');
+ html=html.replace(/const FEAT = \[[^\n]+\];/, 'const FEAT = '+JSON.stringify(feat)+';');
+ html=html.replace('AI Engineer..</h1>','AI Engineer.</h1>').replace('Flagship program · Admissions open','FDE programmes · 2027 curriculum');
+ html=html.replace("Own the journey from an ambiguous enterprise problem to an adopted production AI system: discovery, agents, MCP integration, evals and governance, shipped into Salesforce, ServiceNow and the customer's own stack.",'Own the journey from a real business problem to a working AI system. Every 2027 programme combines Business and Product, AI and Data, and the platform your client runs on.');
+ html=html.replace('<aside class="de-home-featured"','<aside id="fde-programmes" class="de-home-featured"').replace('Featured programs</div>','FDE programmes 2027</div>');
+ html=html.replace('href="#apply" data-home-enquiry="true" style="display:inline-flex','href="#fde-programmes" style="display:inline-flex').replace('Apply for the next cohort <span>→</span>','Explore the programmes <span>→</span>');
+ html=html.replace('href="#brochure" style="display:inline-flex',`href="${master}" style="display:inline-flex`);
+ const a=html.indexOf('<section data-screen-label="Two tracks"')>=0?html.indexOf('<section data-screen-label="Two tracks"'):html.indexOf('<section id="fde-tracks"'),b=html.indexOf('<section id="platform-fde"');
+ if(a<0||b<a)throw new Error('Production homepage section boundaries changed');
+ html=html.slice(0,a)+shared+'\n'+html.slice(b);
+ const start=html.indexOf('<section id="platform-fde"'),end=html.indexOf('<section data-screen-label="Roles and salary"',start);
+ if(end<start)throw new Error('Production comparison boundary changed');
+ html=html.slice(0,start)+comparison+'\n'+html.slice(end);
+ await writeFile(file,html);
+}
+let nav=await readFile('js/resources.js','utf8');
+nav=nav.replace(/var fdePrograms=\[[\s\S]*?\];/, 'var fdePrograms='+JSON.stringify(data.programmes.map(p=>[p.id==='ai-engineer'?p.name:p.shortName+' FDE',p.total+' modules · Business, AI and '+p.platform,route(p).slice(1)+'.html']))+';');
+nav=nav.replace(/var fdePreviews=\[[\s\S]*?\];/,'var fdePreviews=[];');
+await writeFile('js/resources.js',nav);
+
+const base=JSON.parse(await readFile('dev-home/course-data/forward-deployed-ai-engineer.json','utf8'));
+await mkdir('data/fde-2027-courses',{recursive:true});
+const module=(m,tag)=>({n:m.id,t:m.title,tag,topics:[m.summary,m.build?'Build: '+m.build:''].filter(Boolean).length?[m.summary,m.build?'Build: '+m.build:''].filter(Boolean):['Explore the complete module outcomes and practical work in the supplied platform brochure.']});
+for(const p of data.programmes){
+ const c=structuredClone(base);c.slug='fde-2027-'+p.id;c.name=p.name;c.brochureProgram=p.name;c.programmeBrochureUrl=pdf(p.brochure);c.cert={kicker:'Assessment',h2:'Demonstrate the work you can deliver.',body:p.assessment};
+ c.accent=colors[data.programmes.indexOf(p)][0];c.tint=colors[data.programmes.indexOf(p)][1];
+ Object.assign(c.hero,{eyebrow:'2027 curriculum · '+p.total+' modules · three tracks',title:p.name,titlePre:'Become a',titleA:p.name.replace(/ Engineer$/,''),titleB:'Engineer.',titleBreak:false,titleSingleLine:false,summaryText:p.summary,primaryCta:'Explore the curriculum →',secondaryCta:'Read programme brochure',proof:[{n:'3',l:'tracks'},{n:'4',l:'delivery stages'},{n:String(p.total),l:'modules'}],snapshot:[...data.sharedTracks.map(t=>({t:t.name,m:'10 modules · '+t.summary,hot:''})),{t:p.platform,m:p.modules+' modules · '+p.tools.join(' · '),hot:''}]});
+ c.partnersLabel='The Edify Nuva alumni community';
+ c.direct={kicker:'The FDE role',q:'What does this programme prepare you to deliver?',lead:p.summary,body:p.outcome,chainTitle:'Four delivery stages',chainSub:'Every stage closes on evidence.',chain:data.stages.map((s,i)=>({n:'0'+(i+1),t:s.name,items:[s.question,s.evidence]}))};
+ c.who={kicker:'Who this programme suits',h2:p.audience,tags:[p.audience,'Business and Product practitioners','AI and Data practitioners'],note:p.access,abilKicker:'What you build',abilH2:p.project,abilities:[{t:'Understand the business',d:data.sharedTracks[0].summary},{t:'Build the agent',d:data.sharedTracks[1].summary},{t:'Deliver on '+p.platform,d:p.outcome}]};
+ c.curriculum={kicker:'2027 programme curriculum',h2:'The complete '+p.name+' curriculum',sections:[...data.sharedTracks.map((t,i)=>({n:'0'+(i+1),t:t.name,d:t.summary,modules:t.modules.map(m=>module(m,'SHARED TRACK'))})),...p.groups.map((g,i)=>({n:String(i+3).padStart(2,'0'),t:p.platform+' · '+g.title,d:g.summary||p.outcome,modules:g.modules.map(m=>module(m,'PLATFORM'))}))]};
+ c.specs={items:[]};c.whyNow=false;c.howItRuns=false;c.salary=null;
+ c.tools={kicker:'Tools in the curriculum',h2a:'The tools behind',h2b:'the work you deliver.',items:['LangGraph','MCP','Neo4j','Langfuse',...p.tools]};
+ c.projects={kicker:'Hands-on work',h2a:'Build evidence.',h2b:'Explain the result.',sub:p.outcome,items:[{tag:'Platform project',t:p.project,d:p.outcome,steps:data.stages.map((s,i)=>({n:'0'+(i+1),t:s.name,d:s.evidence})),facts:[{k:'Assessment',v:p.assessment}],chips:p.tools},{tag:'Shared track',t:'Business and Product engagement file',d:data.sharedTracks[0].project,steps:[],facts:[],chips:['Discovery','Business case','Requirements','Measured value']},{tag:'Shared track',t:'CampusBridge admissions assistant',d:data.sharedTracks[1].project,steps:[],facts:[],chips:['Data','Agents','MCP','Evals']}]};
+ c.instructors.items=[];
+ c.faq={kicker:'Programme questions',h2a:'Know the structure.',h2b:'Choose your pathway.',sub:'Curriculum and practice access are discussed before enrolment.',items:[{q:'How are the modules counted?',a:'10 Business and Product + 10 AI and Data + '+p.modules+' '+p.platform+' modules = '+p.total+' modules. Learners go deep in one track and learn enough of the other two to work in a delivery pod.'},{q:'Who is this programme for?',a:p.audience+'. '+p.access},{q:'What will I build?',a:p.project+'. '+p.outcome},{q:'How is the work assessed?',a:p.assessment},{q:'Are fees, batches and platform access confirmed?',a:'Discuss dates, fees and training access with an advisor. Vendor entitlements and practice environments must be confirmed. Missing capabilities are labelled simulations.'},{q:'Does completion guarantee employment or a vendor certificate?',a:'No. Curriculum completion does not guarantee a job, salary or vendor certification.'}]};
+ await writeFile(resolve('data/fde-2027-courses',c.slug+'.json'),JSON.stringify(c,null,2)+'\n');
+}
+await mkdir('data/fde-2027-courses',{recursive:true});
+console.log('Prepared reviewed FDE content in the Production homepage and course data structures.');

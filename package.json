@@ -18,7 +18,9 @@
     "dev:local": "node --env-file=.env.local scripts/dev-local.mjs",
     "check:brand": "python3 scripts/audit_brand.py",
     "build:production": "node scripts/check-production-build.mjs && node scripts/build-production.mjs && node scripts/build-homepage-production.mjs && node scripts/check-prerendered-dev.mjs --production",
-    "build:homepage-dev": "node scripts/check-production-build.mjs && node scripts/check-homepage-dev.mjs && node scripts/build-production.mjs && node scripts/build-homepage-dev.mjs && node scripts/check-prerendered-dev.mjs"
+    "build:homepage-dev": "node scripts/check-production-build.mjs && node scripts/check-homepage-dev.mjs && node scripts/build-production.mjs && node scripts/build-homepage-dev.mjs && node scripts/check-prerendered-dev.mjs",
+    "preview:local-production": "node scripts/dev-production-preview.mjs",
+    "build:local-production": "node scripts/prepare-fde-production-content.mjs && node scripts/build-local-production.mjs && node scripts/check-prerendered-dev.mjs --production"
   },
   "dependencies": {
     "@modelcontextprotocol/node": "^2.0.0",

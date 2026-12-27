@@ -17,6 +17,8 @@ const courseTemplate=await readFile(resolve(root,'dev-home/course.dc.html'),'utf
 const lower=await readFile(resolve(root,'dev-home/lower.dc.html'),'utf8');
 const routes=JSON.parse(await readFile(resolve(root,'dev-home/course-routes.json'),'utf8'));
 const catalog=JSON.parse(await readFile(resolve(root,'data/program-catalog.json'),'utf8'));
+const fde2027=JSON.parse(await readFile(resolve(root,'data/fde-2027.json'),'utf8'));
+const fdeProgramByRoute=new Map(fde2027.programmes.map(p=>['/fde-'+p.id,p]));
 const activePrograms=catalog.programs.filter(p=>p.status==='active');
 const legacyPrograms=activePrograms.filter(p=>!routes.some(r=>r.route===p.route));
 const shared=JSON.parse(await readFile(resolve(root,'dev-home/shared.json'),'utf8'));
@@ -54,8 +56,8 @@ async function publish(file,html){
  const path=file==='index.html'?'/':'/'+file.replace(/\.html$/,'');
  doc.querySelectorAll('script,style,noscript').forEach(el=>el.remove());
  const text=doc.body.textContent.replace(/\s+/g,' ').trim();
- const row=activePrograms.find(r=>r.route===path);
- corpus.push({id:path,title:row?.name||'Edify Nuva',url:origin+path,description:doc.querySelector('meta[name="description"]').content,text:text.slice(0,30000),metadata:{type:row?'program':'home'}});
+ const row=activePrograms.find(r=>r.route===path)||fdeProgramByRoute.get(path);
+ corpus.push({id:path,title:row?.name||'Edify Nuva',url:origin+path,description:doc.querySelector('meta[name="description"]').content,text:text.slice(0,30000),metadata:{type:row?'program':file==='fde-syllabus.html'?'resource':'home'}});
  doc.defaultView.close();
  await writeFile(resolve(root,'dist',file),'<!DOCTYPE html>\n'+versionAssetUrls(html,version));
 }
@@ -109,11 +111,38 @@ for(const item of legacyPrograms){
  await writeFile(resolve(root,'dist/previews',slug+'.html'),html);
  }
 }
+// Render the reviewed 2027 programmes with the unchanged Production course template.
+const fdeTemplateDoc=new JSDOM(courseTemplate).window.document;
+fdeTemplateDoc.body.setAttribute('data-de-course-layout','');
+for(const label of ['Instructors','Certificate','Market pay','Roles','Placement','Platform tracks','Why now','How it runs'])fdeTemplateDoc.querySelector('[data-screen-label="'+label+'"]')?.remove();
+for(const a of fdeTemplateDoc.querySelectorAll('a[data-home-enquiry]'))a.removeAttribute('data-home-enquiry');
+for(const a of fdeTemplateDoc.querySelectorAll('a[href="#apply"]'))a.setAttribute('href','#curriculum');
+for(const a of fdeTemplateDoc.querySelectorAll('a[href="#brochure"]'))a.setAttribute('href','{{ c.programmeBrochureUrl }}');
+const fdeTemplate='<!DOCTYPE html>'+fdeTemplateDoc.documentElement.outerHTML;fdeTemplateDoc.defaultView.close();
+for(const p of fde2027.programmes){
+ const c=JSON.parse(await readFile(resolve(root,'data/fde-2027-courses/fde-2027-'+p.id+'.json'),'utf8'));
+ const route='/fde-'+p.id;
+ let html=await renderReviewedCourse({template:fdeTemplate,bootstrap,c,shared,lowerParsed,runtime,route,programName:p.name});
+ const d=new JSDOM(html).window.document;
+ d.body.setAttribute('data-dev-course-program',p.name);
+ for(const a of d.querySelectorAll('a[href]')){
+  const href=a.getAttribute('href');
+  if(href===route+'#apply'){a.href=route+'#curriculum';a.removeAttribute('data-home-enquiry');}
+  if(href===route+'#brochure'){a.href='/brochures/fde-2027/'+encodeURIComponent(p.brochure);a.removeAttribute('data-home-enquiry');}
+ }
+ const docPage='<!DOCTYPE html>'+d.documentElement.outerHTML;d.defaultView.close();
+ html=metadata(docPage,{title:p.shortName+' FDE Programme 2027 | Edify Nuva',description:p.summary,path:route,course:{name:p.name,description:p.summary}});
+ await publish('fde-'+p.id+'.html',html);
+}
+const comparisonSource=await readFile(resolve(root,'fde-syllabus.html'),'utf8');
+const comparisonDoc=new JSDOM(comparisonSource).window.document;
+const comparisonDescription=comparisonDoc.querySelector('meta[name=description]').content;comparisonDoc.defaultView.close();
+await publish('fde-syllabus.html',metadata(comparisonSource,{title:'FDE Programmes and Curriculum 2027 | Edify Nuva',description:comparisonDescription,path:'/fde-syllabus',legacy:true}));
 await mkdir(resolve(root,'mcp/generated'),{recursive:true});
 await writeFile(resolve(root,'mcp/generated/public-preview.json'),json(corpus));
 await writeFile(resolve(root,'dist/asset-version.json'),JSON.stringify({version})+'\n');
 if(production)await cp(resolve(root,'dev-home/production-robots.example.txt'),resolve(root,'dist/robots.txt'));
 else await writeFile(resolve(root,'dist/robots.txt'),'User-agent: *\nDisallow: /\n');
-console.log('Pre-rendered '+(production?'Production':'Dev')+' homepage, '+activePrograms.length+' course pages and matching public MCP corpus prepared.');
+console.log('Pre-rendered '+(production?'Production':'Dev')+' homepage, '+activePrograms.length+' catalogue pages, '+fde2027.programmes.length+' FDE programmes and matching public MCP corpus prepared.');
 
 }

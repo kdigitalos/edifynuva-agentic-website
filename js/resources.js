@@ -204,17 +204,8 @@
       }).join('')+'</div></section>';
     }).join('');
   }
-  var fdePrograms=[
-    ['Forward Deployed AI Engineer','Cross-platform discovery, building and delivery','programs/forward-deployed-ai-engineer-course.html'],
-    ['ServiceNow FDE','Customer workflows and enterprise AI delivery','programs/servicenow-forward-deployed-ai-engineer-course.html'],
-    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','programs/salesforce-forward-deployed-ai-engineer-course.html']
-  ];
-  var fdePreviews=[
-    ['Workday FDE','HCM, Finance, integrations and governed agents','previews/workday-fde'],
-    ['SAP FDE','Business processes, clean-core apps and Joule','previews/sap-fde'],
-    ['Snowflake FDE','Governed data, Cortex agents and applications','previews/snowflake-fde'],
-    ['Databricks FDE','Lakehouse, data engineering and agent delivery','previews/databricks-fde']
-  ];
+  var fdePrograms=[["Forward Deployed AI Engineer","30 modules · Business, AI and Platform Engineering","fde-ai-engineer.html"],["Salesforce FDE","85 modules · Business, AI and Salesforce","fde-salesforce.html"],["ServiceNow FDE","173 modules · Business, AI and ServiceNow","fde-servicenow.html"],["Workday FDE","32 modules · Business, AI and Workday","fde-workday.html"],["Snowflake FDE","30 modules · Business, AI and Snowflake","fde-snowflake.html"],["Databricks FDE","30 modules · Business, AI and Databricks","fde-databricks.html"],["Microsoft Fabric FDE","30 modules · Business, AI and Microsoft Fabric","fde-microsoft-fabric.html"]];
+  var fdePreviews=[];
   var currentFdeRoute=routeKey(location.pathname);
   var isFdeProgramPage=fdePrograms.concat(fdePreviews).some(function(item){return routeKey(item[2])===currentFdeRoute;});
   // Reviewed FDE design pages are part of the approved website release.

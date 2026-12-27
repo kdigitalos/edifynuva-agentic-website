@@ -1,0 +1,1246 @@
+{
+  "slug": "fde-2027-salesforce",
+  "name": "Salesforce Forward Deployed AI Engineer",
+  "accent": "#C7197A",
+  "tint": "#FDECF4",
+  "brochureProgram": "Salesforce Forward Deployed AI Engineer",
+  "hero": {
+    "eyebrow": "2027 curriculum · 85 modules · three tracks",
+    "title": "Salesforce Forward Deployed AI Engineer",
+    "summary": "A customer-embedded, code-first program: own the journey from an <strong>ambiguous enterprise problem to an adopted production AI system</strong> — run discovery and vision-lock, build agents with the Claude Agent SDK, OpenAI Agents SDK and LangGraph, integrate them into the customer's systems through MCP, and ship with <strong>evals, governance evidence and adoption metrics</strong>.",
+    "primaryCta": "Explore the curriculum →",
+    "secondaryCta": "Read programme brochure",
+    "proof": [
+      {
+        "n": "3",
+        "l": "tracks"
+      },
+      {
+        "n": "4",
+        "l": "delivery stages"
+      },
+      {
+        "n": "85",
+        "l": "modules"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Business and Product",
+        "m": "10 modules · Find the problem worth solving, and prove the result.",
+        "hot": ""
+      },
+      {
+        "t": "AI and Data",
+        "m": "10 modules · Build the agent, end to end.",
+        "hot": ""
+      },
+      {
+        "t": "Salesforce",
+        "m": "65 modules · Flow · Apex · LWC · Data 360 · Agentforce · AIforce",
+        "hot": ""
+      }
+    ],
+    "titleA": "Salesforce Forward Deployed AI",
+    "titleB": "Engineer.",
+    "summaryText": "Deliver AI on a Salesforce org that is configured, coded, integrated and verified.",
+    "titlePre": "Become a",
+    "titleBreak": false,
+    "titleSingleLine": false
+  },
+  "partnersLabel": "The Edify Nuva alumni community",
+  "direct": {
+    "kicker": "The FDE role",
+    "q": "What does this programme prepare you to deliver?",
+    "lead": "Deliver AI on a Salesforce org that is configured, coded, integrated and verified.",
+    "body": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+    "chainTitle": "Four delivery stages",
+    "chainSub": "Every stage closes on evidence.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "Discover and scope",
+        "items": [
+          "Is this a real problem worth solving?",
+          "Use-case brief, baseline, target and exclusions."
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Prototype and build",
+        "items": [
+          "Does a small version work on real data?",
+          "A reviewed test set that meets agreed quality and safety thresholds."
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Validate and release",
+        "items": [
+          "Does it work here, with real users, safely?",
+          "Process-owner approval and an accepted operational handoff."
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Measure and improve",
+        "items": [
+          "Did it work, and what comes next?",
+          "A measured decision to expand, change or stop."
+        ]
+      }
+    ]
+  },
+  "landscape": {
+    "kicker": "The forward deployed landscape · 2026",
+    "h2": "Enterprises stopped buying demos. They hire the people who ship.",
+    "h2a": "Enterprises stopped buying demos.",
+    "h2b": "They hire the people who ship.",
+    "items": [
+      {
+        "t": "The FDE model goes mainstream",
+        "layer": "Role",
+        "d": "Pioneered by Palantir and now standard at Anthropic, OpenAI, Salesforce, ServiceNow and the major consultancies — engineers who embed with customers, own the outcome and bring product feedback home. One of the fastest-growing AI job titles of 2026."
+      },
+      {
+        "t": "Agent SDKs & frameworks",
+        "layer": "Build layer",
+        "d": "Claude Agent SDK, OpenAI Agents SDK and Responses API, LangGraph, Google ADK — plus vendor platforms such as Agentforce, ServiceNow AI Agent Studio and Microsoft Copilot Studio that FDEs configure and extend."
+      },
+      {
+        "t": "MCP as the enterprise integration standard",
+        "layer": "Protocol layer",
+        "d": "Salesforce Headless Toolkit, ServiceNow MCP server, GitHub, Slack, Snowflake and thousands of servers speak MCP; A2A and agent skills extend it. FDEs build the custom servers that connect agents to legacy systems."
+      },
+      {
+        "t": "Evals, observability & reliability",
+        "layer": "Proof layer",
+        "d": "Eval datasets, LLM-as-judge, regression suites and tracing — LangSmith, Langfuse, Braintrust, OpenTelemetry. Customers now ask for the eval report before the go-live date."
+      },
+      {
+        "t": "Governance & regulation",
+        "layer": "Trust layer",
+        "d": "EU AI Act obligations phasing in, NIST AI RMF and ISO 42001 adoption, plus vendor trust layers (Salesforce Guardian, ServiceNow AI Control Tower). FDEs produce the evidence pack."
+      },
+      {
+        "t": "Coding agents in delivery",
+        "layer": "Velocity layer",
+        "d": "Claude Code, Codex and Cursor let a small squad deliver what used to take a team — FDEs direct them, review their output and build the skills and MCP servers that make them safe on customer code."
+      }
+    ],
+    "note": "What this means for your career: forward deployed roles pay a premium because they combine engineering with customer delivery — the differentiator is a live engagement you ran from discovery to adopted production system, with eval and governance evidence, not a portfolio of demos."
+  },
+  "who": {
+    "kicker": "Who this programme suits",
+    "h2": "Salesforce administrators, developers and consultants",
+    "tags": [
+      "Salesforce administrators, developers and consultants",
+      "Business and Product practitioners",
+      "AI and Data practitioners"
+    ],
+    "note": "A dedicated synthetic-data practice org. Specialist features depend on the licences and entitlements available.",
+    "abilKicker": "What you build",
+    "abilH2": "A practice Salesforce org with verified configuration, code, integrations and agents",
+    "abilities": [
+      {
+        "t": "Understand the business",
+        "d": "Find the problem worth solving, and prove the result."
+      },
+      {
+        "t": "Build the agent",
+        "d": "Build the agent, end to end."
+      },
+      {
+        "t": "Deliver on Salesforce",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds."
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "2027 programme curriculum",
+    "h2": "The complete Salesforce Forward Deployed AI Engineer curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Business and Product",
+        "d": "Find the problem worth solving, and prove the result.",
+        "modules": [
+          {
+            "n": "B01",
+            "t": "Foundation for the FD AI Engineer",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Connect business, enterprise systems, software delivery and AI in one picture."
+            ]
+          },
+          {
+            "n": "B02",
+            "t": "Delivery lifecycle, pod and role charter",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Work through four evidence gates with a role charter, RACI and weekly client update."
+            ]
+          },
+          {
+            "n": "B03",
+            "t": "Problems, people and discovery",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Turn a request into a measurable problem, baseline and target."
+            ]
+          },
+          {
+            "n": "B04",
+            "t": "Process redesign, data and baselines",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Map real work, decide what the agent and person each own, and fix the baseline."
+            ]
+          },
+          {
+            "n": "B05",
+            "t": "Priorities, business case and AI cost",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Compare options, cost each AI task and test a worse case."
+            ]
+          },
+          {
+            "n": "B06",
+            "t": "Requirements that can be tested",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Write stories, acceptance criteria and measurable AI behaviour thresholds."
+            ]
+          },
+          {
+            "n": "B07",
+            "t": "Designing AI solutions and prototypes",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Choose the simplest design that works and test it with a prototype."
+            ]
+          },
+          {
+            "n": "B08",
+            "t": "Evals, responsible AI and data protection",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build evaluation sets, test fairness and misuse, and prepare the release decision."
+            ]
+          },
+          {
+            "n": "B09",
+            "t": "Proposal, go-live, adoption and enablement",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Pitch the proposal, plan the pilot and rollback, and enable the client team."
+            ]
+          },
+          {
+            "n": "B10",
+            "t": "Measure, operate and expand",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Measure the result caused by the intervention, run weekly operations and assess the next use case."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "AI and Data",
+        "d": "Build the agent, end to end.",
+        "modules": [
+          {
+            "n": "A01",
+            "t": "ML, deep learning and LLM foundations",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Compare rules, classical ML and an LLM; build a propensity model and a model comparison."
+            ]
+          },
+          {
+            "n": "A02",
+            "t": "FastAPI and LLM application engineering",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a typed and tested assistant API with streaming and model fallback."
+            ]
+          },
+          {
+            "n": "A03",
+            "t": "Data engineering essentials for AI",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Create governed and tested data on PostgreSQL and Databricks with dlt and dbt."
+            ]
+          },
+          {
+            "n": "A04",
+            "t": "RAG and knowledge retrieval",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a policy retrieval service with cited, access-controlled answers and measured retrieval quality."
+            ]
+          },
+          {
+            "n": "A05",
+            "t": "Ontology, knowledge graphs and GraphRAG",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Model the admissions domain in Neo4j and ground retrieval and actions in the graph."
+            ]
+          },
+          {
+            "n": "A06",
+            "t": "Agent foundations: workflows and LangGraph",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a stateful admissions agent with memory, approval and recovery."
+            ]
+          },
+          {
+            "n": "A07",
+            "t": "Tools and protocols: MCP, Agent Skills, Claude Agent SDK",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Expose scoped tools through MCP and work with agent skills and coding agents."
+            ]
+          },
+          {
+            "n": "A08",
+            "t": "Multi-agent systems, A2A and n8n automation",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Coordinate agents across frameworks and trigger workflows from business events."
+            ]
+          },
+          {
+            "n": "A09",
+            "t": "Evals, guardrails and observability",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Measure quality with Langfuse and promptfoo and gate unsafe behaviour before release."
+            ]
+          },
+          {
+            "n": "A10",
+            "t": "Autonomous agents in production",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Harden and deploy the agent through an evaluation-gated pipeline; defend it on unseen cases."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Salesforce · Administration",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "A01",
+            "t": "Salesforce fundamentals and user setup",
+            "tag": "PLATFORM",
+            "topics": [
+              "An org is a Salesforce environment with its own data, settings and users. Distinguish objects, fields and records. A user licence sets the ceiling for permissions.",
+              "Build: Review locale, business hours, fiscal year and the user’s time zone. Inspect login history and compare single sign-on (SSO) with multifactor authentication (MFA)."
+            ]
+          },
+          {
+            "n": "A02",
+            "t": "Standard objects and the CRM lifecycle",
+            "tag": "PLATFORM",
+            "topics": [
+              "Distinguish Leads, Accounts, Contacts, Opportunities and Cases. Trace how campaigns, tasks and events relate to these records.",
+              "Build: Create a sample Lead, log an activity and convert it. Compare linking an existing Account with creating a new one. Repeat conversion on another Lead without creating an Opportunity."
+            ]
+          },
+          {
+            "n": "A03",
+            "t": "Fields, record types and validation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Compare standard and custom fields, formulas, dependent picklists, record types and page layouts. Distinguish a display rule from a rule that blocks an invalid save.",
+              "Build: Create two optional date fields. Reject an end date earlier than a populated start date. Configure a dependent picklist and use Dynamic Forms to show a field conditionally."
+            ]
+          },
+          {
+            "n": "A04",
+            "t": "Relationships and roll-up summaries",
+            "tag": "PLATFORM",
+            "topics": [
+              "A lookup connects independent records. In master-detail, the detail depends on the master. A junction object represents many-to-many relationships.",
+              "Build: Compare lookup and master-detail relationships using temporary records. Add a count and a sum on the master. Link two records on each side of a junction and draw the relationships."
+            ]
+          },
+          {
+            "n": "A05",
+            "t": "Permissions, sharing and access control",
+            "tag": "PLATFORM",
+            "topics": [
+              "Object and field permissions govern available operations and values. Organisation-wide defaults, roles, sharing rules and individual shares influence which records are visible.",
+              "Build: Compare two users in User Access Summary. Trace a grant to a profile, permission set or permission set group. Give one user a single record share."
+            ]
+          },
+          {
+            "n": "A06",
+            "t": "Record-triggered and screen flows",
+            "tag": "PLATFORM",
+            "topics": [
+              "Use before-save flows for the current record, after-save flows for related work and screen flows for user input. Add a scheduled path for delayed work.",
+              "Build: Default a blank field. Create a task only when status changes to the target value. Save test scenarios for that transition and for an unrelated edit."
+            ]
+          },
+          {
+            "n": "A07",
+            "t": "Approvals, queues and escalation",
+            "tag": "PLATFORM",
+            "topics": [
+              "A Flow Approval Process groups review steps into stages. A queue can own cases. Assignment rules route new work and escalation rules act on qualifying unresolved cases.",
+              "Build: Model approval at 100 or more with approved and rejected outcomes. Assign a Case to a queue. Set a two-business-hour escalation and define the working calendar."
+            ]
+          },
+          {
+            "n": "A08",
+            "t": "Data import, quality and recovery",
+            "tag": "PLATFORM",
+            "topics": [
+              "Insert creates a record. Update changes an existing one. Upsert uses a matching key to choose between the two. Compare unique identifiers, matching rules and duplicate rules.",
+              "Build: Use the five sample rows. Load parents first, correct any rejection and repeat the upsert. Test a duplicate insert separately. Review field history and restore a disposable record."
+            ]
+          },
+          {
+            "n": "A09",
+            "t": "Reports, dashboards and subscriptions",
+            "tag": "PLATFORM",
+            "topics": [
+              "Report types determine which related records can appear. Filters select the rows, groupings reveal patterns and the running user affects dashboard visibility.",
+              "Build: Create a custom report type, a summary report with a bucket field and a matrix report with a formula. Add a cross filter, dashboard chart, folder access and a subscription where supported."
+            ]
+          },
+          {
+            "n": "A10",
+            "t": "Change management and release readiness",
+            "tag": "PLATFORM",
+            "topics": [
+              "A release moves a reviewed change between environments. User acceptance testing checks whether that change meets the stated need under the correct permissions.",
+              "Build: Compare sandbox types. Record dependencies for a field, validation rule and flow. Review one proposed automation change for excess permissions. Rehearse deployment and rollback in a sandbox."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Salesforce · Development",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "D01",
+            "t": "Apex syntax, types and collections",
+            "tag": "PLATFORM",
+            "topics": [
+              "Apex executes business logic on the Salesforce platform. Learn variables, primitive types, records, conditions, loops, exceptions and transaction limits.",
+              "Build: In anonymous Apex, process the list 2, 2, null, 3. Keep the original List, store distinct non-null values in a Set and count them with a Map."
+            ]
+          },
+          {
+            "n": "D02",
+            "t": "Queries, search and reusable methods",
+            "tag": "PLATFORM",
+            "topics": [
+              "Salesforce Object Query Language (SOQL) returns records matching structured criteria. Salesforce Object Search Language (SOSL) searches text across objects. A reusable method isolates query logic.",
+              "Build: Write a reusable class with a bound filter, a parent-to-child query and an aggregate count. Compare exact field matching with a text search across two objects."
+            ]
+          },
+          {
+            "n": "D03",
+            "t": "Data changes and unit testing",
+            "tag": "PLATFORM",
+            "topics": [
+              "Data manipulation language (DML) operations create, change and delete records. Compare an all-or-none operation with partial success and learn when to use a savepoint.",
+              "Build: Create four valid rows and one invalid row in a test factory. Use a savepoint, inspect each partial DML result, capture the failed input and roll back. Query again."
+            ]
+          },
+          {
+            "n": "D04",
+            "t": "Bulk-safe triggers and execution order",
+            "tag": "PLATFORM",
+            "topics": [
+              "An Apex trigger runs before or after a record operation. Compare old and new values to detect meaningful changes. A handler keeps reusable logic separate from the trigger.",
+              "Build: Process a set of IDs, query related data once and write a collection outside the loop. Review flow and trigger execution together so that one field change has one owner."
+            ]
+          },
+          {
+            "n": "D05",
+            "t": "Custom metadata and custom settings",
+            "tag": "PLATFORM",
+            "topics": [
+              "Custom metadata holds configuration that can move with a release. Hierarchy custom settings can provide different values by user, profile and organisation.",
+              "Build: Move a fixed threshold into custom metadata. Set an organisation default and a user override for a separate option. Define the fallback when a value is missing."
+            ]
+          },
+          {
+            "n": "D06",
+            "t": "Asynchronous and scheduled Apex",
+            "tag": "PLATFORM",
+            "topics": [
+              "Use Queueable Apex for a discrete deferred operation, Batch for work split across transactions and scheduled execution for timing. Compare these with an existing future method.",
+              "Build: Queue a small operation, process a larger set in batches and schedule a run. Inspect job status, failed items and the time zone used for scheduling."
+            ]
+          },
+          {
+            "n": "D07",
+            "t": "Sharing and data security in Apex",
+            "tag": "PLATFORM",
+            "topics": [
+              "Record visibility, object operations and field access are separate controls. Establish the class API version and use a test identity with read access to the object and one row.",
+              "Build: Query an allowed field, then request a hidden field in user mode. Separately apply Security.stripInaccessible with READABLE access to a synthetic in-memory record."
+            ]
+          },
+          {
+            "n": "D08",
+            "t": "Lightning Web Component fundamentals",
+            "tag": "PLATFORM",
+            "topics": [
+              "Lightning Web Components (LWC) combine HTML templates and JavaScript. Use reactive properties, lifecycle hooks, events and promises to coordinate a parent and child.",
+              "Build: Pass a value to the child and return an event. Read through a cacheable Apex @wire method. Await an imperative write and call refreshApex with the saved wire result."
+            ]
+          },
+          {
+            "n": "D09",
+            "t": "Component tests and deployment checks",
+            "tag": "PLATFORM",
+            "topics": [
+              "An isolated component test controls inputs and inspects outputs without a live connection. Combine these tests with Apex tests, code review, version history and deployment validation.",
+              "Build: In Jest, mock successful, rejected and out-of-order responses. Wait for rendering before each assertion. Check keyboard operation, events and errors. Review the change before deployment."
+            ]
+          },
+          {
+            "n": "D10",
+            "t": "Salesforce integrations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Choose how Salesforce should exchange data. Compare REST requests, Apex callouts, platform events and bulk jobs by response time, volume and the consequences of a failed operation.",
+              "Build: Choose an OAuth flow, make a dependent Composite request and mock an outbound callout. Process a change event and reconcile a bulk upsert using external IDs."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "Salesforce · Data 360",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "U01",
+            "t": "Data streams, ingestion and federation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Ingestion copies source records into Data 360. Federation can query data at its source. Enabling acceleration adds a local cache with its own refresh timing.",
+              "Build: Compare an import and an uncached federated query over five rows. Add a sixth source row after import. Record the last successful refresh and inspect both counts."
+            ]
+          },
+          {
+            "n": "U02",
+            "t": "Data model objects and relationships",
+            "tag": "PLATFORM",
+            "topics": [
+              "A data lake object preserves source data. A data model object gives fields common meanings. A fully qualified key combines a source key with a qualifier.",
+              "Build: In one source, map individual keys 11 and 12. Link email rows to 11, 12 and 19. Introduce another source with its own individual 19."
+            ]
+          },
+          {
+            "n": "U03",
+            "t": "Identity matching and reconciliation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Match rules decide which records describe the same person. Reconciliation rules select one value for a unified field when linked sources disagree.",
+              "Build: Match four rows with verified identifiers 7, 7, 8 and 9 in one shared identity scheme. The two rows for 7 carry language codes 1 and 2."
+            ]
+          },
+          {
+            "n": "U04",
+            "t": "Calculated insights by unified profile",
+            "tag": "PLATFORM",
+            "topics": [
+              "A calculated insight summarises related records. A dimension defines each group, while a measure gives a value such as a distinct event count.",
+              "Build: Give each arrival a distinct row key. Profile 7 has event references 21, 22 and 22. Profile 8 has 23 and profile 9 has 24."
+            ]
+          },
+          {
+            "n": "U05",
+            "t": "Segment filters, consent and exclusions",
+            "tag": "PLATFORM",
+            "topics": [
+              "A segment applies selection rules. Preview samples records and Recount can be approximate. Use the complete exercise rows to calculate an exact answer.",
+              "Build: For one email purpose, require at least two distinct events and explicit consent. Three profiles have counts 2, 2, 1 and consent granted, unknown, granted respectively."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "Salesforce · Agentforce",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "F01",
+            "t": "Generative AI and agent fundamentals",
+            "tag": "PLATFORM",
+            "topics": [
+              "Generative artificial intelligence (AI) produces content. An agent can also choose actions and use approved information. Separate language generation, factual retrieval and decisions governed by explicit rules.",
+              "Build: Classify requests as public information, restricted information, a change to data or a decision for a person. Identify the evidence, permission and confirmation each request needs."
+            ]
+          },
+          {
+            "n": "F02",
+            "t": "Subagents, instructions and routing",
+            "tag": "PLATFORM",
+            "topics": [
+              "A subagent defines a specific responsibility. Instructions describe how to handle requests, while permissions and action logic enforce boundaries.",
+              "Build: In Agentforce Studio, use the current Agentforce Builder. Define two subagents, scope their actions and write an Agent Script routing condition with clarification and fallback paths."
+            ]
+          },
+          {
+            "n": "F03",
+            "t": "Actions, prompts and controlled execution",
+            "tag": "PLATFORM",
+            "topics": [
+              "Prompt templates generate text. An autolaunched flow or invocable Apex method can act on records. A verified identity must constrain which records an action can access.",
+              "Build: Use a read-only flow, an eligibility check and a prompt template. Scope the lookup to the verified identity. Check access and require confirmation before changing the temporary record."
+            ]
+          },
+          {
+            "n": "F04",
+            "t": "Grounding, privacy and response evaluation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Grounding uses approved sources to support an answer. Identity verification establishes who is asking. Authorisation determines which information or actions that person may access.",
+              "Build: Use the two practice facts. Ask a supported, unsupported and restricted question. Repeat with another identity and record which sources each can access."
+            ]
+          },
+          {
+            "n": "F05",
+            "t": "Testing, monitoring and human handoff",
+            "tag": "PLATFORM",
+            "topics": [
+              "Simulate lets you inspect routing and action choices. Live Test can change data. A conversation trace shows the path taken, while record history establishes the effect.",
+              "Build: Run the twelve agent tests before and after one draft edit. Inspect the trace and handoff. Use an isolated sandbox to verify actual writes, then restore the baseline."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "Salesforce · AIforce",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "G01",
+            "t": "AIforce and the Headless Toolkit",
+            "tag": "PLATFORM",
+            "topics": [
+              "AIforce, formerly Headless 360, makes Salesforce capabilities available in external AI tools. Agentforce lets teams build agents with their own instructions and actions.",
+              "Build: Draw two paths for the same request to count records. Start one in an external AI assistant and the other in an Agentforce agent."
+            ]
+          },
+          {
+            "n": "G02",
+            "t": "Tool discovery and delegated access",
+            "tag": "PLATFORM",
+            "topics": [
+              "Model Context Protocol (MCP) lets an assistant discover tools. Registration, OAuth authorisation, exposed tools and user permissions each limit what it can do.",
+              "Build: Simulate a registered agent with read-only tools. Allow one user to see three records and a second user to see one. Make the first user an editor."
+            ]
+          },
+          {
+            "n": "G03",
+            "t": "Schema discovery and filtered queries",
+            "tag": "PLATFORM",
+            "topics": [
+              "The SObject Reads server exposes tools for inspecting object definitions, querying records and searching text. A field definition tells the assistant which comparisons are valid.",
+              "Build: Simulate inspecting a numeric field and querying values 4, 8 and 12. Request values of at least 8, limit results to three and calculate their sum."
+            ]
+          },
+          {
+            "n": "G04",
+            "t": "Custom tools and controlled changes",
+            "tag": "PLATFORM",
+            "topics": [
+              "A custom MCP tool can use an autolaunched flow with inputs and outputs, or a global Apex method annotated @InvocableMethod. Validate access inside the operation.",
+              "Build: Design a simulated tool accepting amounts from 1 to 10. Require edit rights and confirmation, then test 0, 10, 11 and an unconfirmed 10."
+            ]
+          },
+          {
+            "n": "G05",
+            "t": "Audit evidence and uncertain outcomes",
+            "tag": "PLATFORM",
+            "topics": [
+              "A request log shows what the assistant attempted. A verified result establishes what changed. A timeout can leave the outcome unknown.",
+              "Build: Match three simulated requests to history by request ID. One response reports success, one denies access and one times out. Check the agent identity and permitted operation."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "Salesforce · Sales Cloud",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "S01",
+            "t": "Lead qualification and conversion",
+            "tag": "PLATFORM",
+            "topics": [
+              "A lead captures potential interest. A sales team defines the evidence needed to qualify a lead and decide whether to open an opportunity.",
+              "Build: Review two test leads with confirmed needs. Only one has a buying date. Require both details and convert the qualified lead against an existing account."
+            ]
+          },
+          {
+            "n": "S02",
+            "t": "Contact roles and opportunity stages",
+            "tag": "PLATFORM",
+            "topics": [
+              "Contact roles explain each person’s part in a decision. The opportunity stage records progress, and Path can highlight evidence needed to advance.",
+              "Build: Add two contacts to one opportunity. Record who evaluates the offer and who decides. Mark the evaluator as primary and log a review task."
+            ]
+          },
+          {
+            "n": "S03",
+            "t": "Products, price books and line totals",
+            "tag": "PLATFORM",
+            "topics": [
+              "A price book entry links a product to a list price. The sales price on each opportunity line determines what the buyer would pay per unit.",
+              "Build: Create two products with standard prices of 100 and 40. Set active custom prices of 90 and 40. Add two units and one unit respectively."
+            ]
+          },
+          {
+            "n": "S04",
+            "t": "Open pipeline and close date changes",
+            "tag": "PLATFORM",
+            "topics": [
+              "A pipeline report groups open opportunities by stage and expected close date. A delayed close can change this month’s total without changing deal value.",
+              "Build: Enter three open opportunities worth 30, 50 and 70 in one currency for this month. Move the second close date to next month."
+            ]
+          },
+          {
+            "n": "S05",
+            "t": "Forecast categories and quota progress",
+            "tag": "PLATFORM",
+            "topics": [
+              "Forecast categories group opportunities by confidence. A single category shows its own amount, while a cumulative forecast can include records from later categories.",
+              "Build: Use one seller, currency and close-date period. Assign 20 to Pipeline, 40 to Commit and 60 to Closed. Use unadjusted opportunity amounts and a quota of 120."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "Salesforce · Service Cloud",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "C01",
+            "t": "Case intake and priority decisions",
+            "tag": "PLATFORM",
+            "topics": [
+              "A case records a request for help. Origin identifies the channel, priority communicates urgency and status shows where the request stands.",
+              "Build: Enter two simulated cases manually. One blocks all users and the other asks for guidance. Use the same origin and assign an owner to each."
+            ]
+          },
+          {
+            "n": "C02",
+            "t": "Queue routing with Enhanced Omni-Channel",
+            "tag": "PLATFORM",
+            "topics": [
+              "A queue groups waiting work. Enhanced Omni-Channel can route a case to an available queue member who has enough capacity to accept it.",
+              "Build: Use a two-unit case without interruptible routing. One queue member is offline with four units free. The other is available with one unit free."
+            ]
+          },
+          {
+            "n": "C03",
+            "t": "Entitlements and milestone deadlines",
+            "tag": "PLATFORM",
+            "topics": [
+              "A service level agreement (SLA) defines support commitments. In simplified Setup, SLA Policies correspond to Entitlement Processes. A milestone tracks a timed step.",
+              "Build: Start a case on Friday at 4 pm. Use weekdays from 9 am to 5 pm, no holidays and 120 business minutes for first response. Apply one time zone."
+            ]
+          },
+          {
+            "n": "C04",
+            "t": "Knowledge articles and case resolution",
+            "tag": "PLATFORM",
+            "topics": [
+              "Knowledge articles provide reusable guidance. Check the publication status, audience and relevance of each article before using it to explain a resolution.",
+              "Build: Compare an internal troubleshooting note with a published customer article that describes the verified fix. Attach the customer article and draft a response without sending it."
+            ]
+          },
+          {
+            "n": "C05",
+            "t": "Case closure, reopening and backlog",
+            "tag": "PLATFORM",
+            "topics": [
+              "A backlog counts cases still open at a chosen time. A reopened case returns to the backlog while keeping its existing case number.",
+              "Build: Start with five open cases. Record resolutions and close three. Reopen one of those three using an open status and record the reason."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "Salesforce · Marketing Cloud",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "M01",
+            "t": "Marketing Cloud Next and Data 360",
+            "tag": "PLATFORM",
+            "topics": [
+              "Marketing Cloud Next uses Data 360 segments and Flow Builder. Engagement uses data extensions and Journey Builder. Use a Unified Individual segment in the default data space for these campaign flows.",
+              "Build: Sketch five source rows for four unified individuals. Mark both rows for the same person and two other people’s rows as interested."
+            ]
+          },
+          {
+            "n": "M02",
+            "t": "Email subscriptions and consent checks",
+            "tag": "PLATFORM",
+            "topics": [
+              "Marketing consent applies to a contact point, channel and communication subscription. Segment membership alone does not establish permission to receive a promotional email.",
+              "Build: Use one promotional subscription requiring explicit email opt-in. Give three segment members one address each. One opts in, one opts out and one has no recorded choice."
+            ]
+          },
+          {
+            "n": "M03",
+            "t": "Segment flows and decision branches",
+            "tag": "PLATFORM",
+            "topics": [
+              "A segment flow starts from a selected audience. A Decision checks outcomes in order, follows the first match and uses the default when none match.",
+              "Build: Sketch an inactive flow with returning customers first and recent enquiries second. Trace four profiles covering both conditions, each condition alone and neither."
+            ]
+          },
+          {
+            "n": "M04",
+            "t": "Email personalisation and preview checks",
+            "tag": "PLATFORM",
+            "topics": [
+              "A merge field inserts a profile value into content. A neutral fallback keeps the greeting readable when the selected value is missing.",
+              "Build: Draft a greeting using a first name and the fallback word ‘there’. Preview a populated profile and a blank one on desktop and mobile."
+            ]
+          },
+          {
+            "n": "M05",
+            "t": "Delivery and unique click measurement",
+            "tag": "PLATFORM",
+            "topics": [
+              "A unique click rate counts distinct people who clicked against delivered emails. Repeated clicks by the same person increase event totals without adding another person.",
+              "Build: Use a simulated report with 100 attempts, 20 bounces, 18 click events and 12 distinct clickers. Each delivered email reached a different recipient."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "Salesforce · Revenue Cloud",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "R01",
+            "t": "Catalogue structure and product attributes",
+            "tag": "PLATFORM",
+            "topics": [
+              "A catalogue organises products into categories. Attributes describe available choices, while a bundle groups several components into one offering.",
+              "Build: Inspect two sample products in one category. Compare a product with two size choices against a bundle containing two distinct components."
+            ]
+          },
+          {
+            "n": "R02",
+            "t": "Bundle options and configuration rules",
+            "tag": "PLATFORM",
+            "topics": [
+              "Configuration rules govern which components belong together. A required component must be included, while an optional component can be omitted.",
+              "Build: Open a draft bundle with one required component and one optional component. Try each component alone and then both together."
+            ]
+          },
+          {
+            "n": "R03",
+            "t": "Quote pricing and volume discounts",
+            "tag": "PLATFORM",
+            "topics": [
+              "A volume adjustment can apply a single rate to every unit under Range pricing. Slab pricing can apply a different rate within each quantity band.",
+              "Build: Quote units at 20 each. Apply 10% off all units from five upwards using Range. Exclude other adjustments. Reprice four, five, six and then four units."
+            ]
+          },
+          {
+            "n": "R04",
+            "t": "Quote, contract and order comparisons",
+            "tag": "PLATFORM",
+            "topics": [
+              "A quote proposes products and prices. A contract records agreed terms. Order lines specify the quantities and dates needed for fulfilment.",
+              "Build: Compare a sample quote and contract for six units over twelve months with a draft order for five units over the same term."
+            ]
+          },
+          {
+            "n": "R05",
+            "t": "Asset changes and subscription renewals",
+            "tag": "PLATFORM",
+            "topics": [
+              "An asset action records a change. An asset state period shows the quantity in effect between changes. A renewal extends the term.",
+              "Build: Inspect a sample subscription with three units on day one and two additional units from day six. Compare that amendment with a renewal at unchanged quantity."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "Salesforce · Financial Services Cloud",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "B01",
+            "t": "Individual and business client records",
+            "tag": "PLATFORM",
+            "topics": [
+              "A Person Account represents an individual. A Business Account represents an organisation or group. A relationship records how a person connects to that organisation.",
+              "Build: Inspect two synthetic individual clients and one organisation. Link each person to the same organisation with an Account Contact Relationship."
+            ]
+          },
+          {
+            "n": "B02",
+            "t": "Household membership and relationships",
+            "tag": "PLATFORM",
+            "topics": [
+              "A Party Relationship Group identifies a Business Account as a household. Membership links describe which individuals belong to that household.",
+              "Build: Use two active household members. On the second Account Contact Relationship, record a past end date and clear Active. Leave the person and household intact."
+            ]
+          },
+          {
+            "n": "B03",
+            "t": "Financial accounts and party roles",
+            "tag": "PLATFORM",
+            "topics": [
+              "A Financial Account represents a financial instrument. The standard model uses Financial Account Party for roles. The managed package uses Financial Account Role. Identify the model before counting.",
+              "Build: Inspect two synthetic accounts. Link an owner and a beneficiary to the first, then link the same owner to the second. Use identifiers only."
+            ]
+          },
+          {
+            "n": "B04",
+            "t": "Action plan templates for onboarding",
+            "tag": "PLATFORM",
+            "topics": [
+              "An action plan template defines repeatable tasks and document requirements. Each plan created from it tracks work for one target record.",
+              "Build: Use a prepared template containing two tasks and one document checklist item. Create plans for two test clients. Complete one task on the first plan."
+            ]
+          },
+          {
+            "n": "B05",
+            "t": "Interaction summaries and note access",
+            "tag": "PLATFORM",
+            "topics": [
+              "An interaction records meeting details and attendees. An interaction summary captures notes. Access to the client record and the summary can differ.",
+              "Build: Use two peers without inherited summary access. Create a fictional private summary, grant a single read share to the second user and then remove it."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "13",
+        "t": "Salesforce · Health Cloud",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "modules": [
+          {
+            "n": "H01",
+            "t": "Patient and member identity records",
+            "tag": "PLATFORM",
+            "topics": [
+              "A Person Account can represent the same individual as both a patient and a member. A Business Account represents an organisation.",
+              "Build: Compare two sample records carrying the same verified person identifier but different roles. Locate the matching Person Account and a linked organisation."
+            ]
+          },
+          {
+            "n": "H02",
+            "t": "Administrative assessments and responses",
+            "tag": "PLATFORM",
+            "topics": [
+              "An assessment gathers structured responses. The assessment definition supplies questions, while each response records what a particular member supplied on that occasion.",
+              "Build: Open a prepared Discovery Framework assessment with two single-select questions. Require language and leave format optional. Try a blank submission, then choose only the language."
+            ]
+          },
+          {
+            "n": "H03",
+            "t": "Care plan goals and coordination tasks",
+            "tag": "PLATFORM",
+            "topics": [
+              "A care plan connects goals with interventions and assigned work. Administrative tasks make responsibility, timing and progress visible to the care team.",
+              "Build: Review a sample plan with one goal to complete orientation. Assign two tasks to different test users to prepare materials and check accessibility."
+            ]
+          },
+          {
+            "n": "H04",
+            "t": "Care team roles and record permissions",
+            "tag": "PLATFORM",
+            "topics": [
+              "A care plan team assigns responsibilities to participants. Test record access and field permissions separately before relying on a participant’s role.",
+              "Build: Compare two test users who can read the same plan. Give only one access to a protected administrative field containing a fictional value."
+            ]
+          },
+          {
+            "n": "H05",
+            "t": "FHIR identifiers and record matching",
+            "tag": "PLATFORM",
+            "topics": [
+              "Fast Healthcare Interoperability Resources (FHIR) defines structures for health data. Map identifier system to SourceSystem and value to IdValue. The matching rule below is for practice.",
+              "Build: Use stored pairs SYS1–701 and SYS2–804. On paper, match incoming SYS2–804, SYS1–701 and SYS3– 701. Require both fields to match and make no writes."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "items": []
+  },
+  "tools": {
+    "kicker": "Tools in the curriculum",
+    "h2a": "The tools behind",
+    "h2b": "the work you deliver.",
+    "items": [
+      "LangGraph",
+      "MCP",
+      "Neo4j",
+      "Langfuse",
+      "Flow",
+      "Apex",
+      "LWC",
+      "Data 360",
+      "Agentforce",
+      "AIforce"
+    ]
+  },
+  "projects": {
+    "kicker": "Hands-on work",
+    "h2a": "Build evidence.",
+    "h2b": "Explain the result.",
+    "sub": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+    "items": [
+      {
+        "tag": "Platform project",
+        "t": "A practice Salesforce org with verified configuration, code, integrations and agents",
+        "d": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Discover and scope",
+            "d": "Use-case brief, baseline, target and exclusions."
+          },
+          {
+            "n": "02",
+            "t": "Prototype and build",
+            "d": "A reviewed test set that meets agreed quality and safety thresholds."
+          },
+          {
+            "n": "03",
+            "t": "Validate and release",
+            "d": "Process-owner approval and an accepted operational handoff."
+          },
+          {
+            "n": "04",
+            "t": "Measure and improve",
+            "d": "A measured decision to expand, change or stop."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Assessment",
+            "v": "Practical assessment: 195 of 260 suggested to pass, with at least half the points in every track."
+          }
+        ],
+        "chips": [
+          "Flow",
+          "Apex",
+          "LWC",
+          "Data 360",
+          "Agentforce",
+          "AIforce"
+        ]
+      },
+      {
+        "tag": "Shared track",
+        "t": "Business and Product engagement file",
+        "d": "A complete engagement file across KDigital and four fictional client cases.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Discovery",
+          "Business case",
+          "Requirements",
+          "Measured value"
+        ]
+      },
+      {
+        "tag": "Shared track",
+        "t": "CampusBridge admissions assistant",
+        "d": "The CampusBridge admissions assistant, built in ten stages.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data",
+          "Agents",
+          "MCP",
+          "Evals"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "cert": {
+    "kicker": "Assessment",
+    "h2": "Demonstrate the work you can deliver.",
+    "body": "Practical assessment: 195 of 260 suggested to pass, with at least half the points in every track."
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Forward Deployed AI Engineer",
+        "d": "Embed with customers to ship agent systems into production."
+      },
+      {
+        "t": "Forward Deployed Solutions Engineer (Applied AI)",
+        "d": "Own discovery, build and launch for enterprise AI deals."
+      },
+      {
+        "t": "AI Delivery / Implementation Engineer",
+        "d": "Deliver agent programs for consultancies and partners."
+      },
+      {
+        "t": "Agentic AI Engineer",
+        "d": "Design and ship multi-agent systems with MCP tools and evals."
+      },
+      {
+        "t": "AI Integration / MCP Engineer",
+        "d": "Build MCP servers connecting agents to Salesforce, ServiceNow, SAP and legacy systems."
+      },
+      {
+        "t": "Customer Engineer — AI Platforms",
+        "d": "Technical delivery for AI platform vendors and labs."
+      },
+      {
+        "t": "AI Solutions Architect (Applied)",
+        "d": "Design enterprise agent solutions across vendors."
+      },
+      {
+        "t": "AI Quality & Governance Engineer",
+        "d": "Own eval harnesses, red-teaming and compliance evidence."
+      },
+      {
+        "t": "Technical Program Lead — AI Missions",
+        "d": "Run squads delivering AI outcomes for customers."
+      },
+      {
+        "t": "Head of Forward Deployed Engineering (career path)",
+        "d": "Grow toward leading FDE teams and practices."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an ambiguous enterprise problem to an adopted production system — run discovery and vision-lock, build agents with the Claude Agent SDK or LangGraph, integrate them through custom MCP servers, prove them with evals and governance evidence, launch in the customer's cloud and report the value."
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "alumni": {
+    "kicker": "AI Engineer alumni",
+    "h2": "Hundreds of AI engineering careers launched."
+  },
+  "locations": {
+    "kicker": "Our locations",
+    "h2a": "Come chat with us — over coffee,",
+    "h2b": "or over Zoom.",
+    "sub": "One flagship campus in Hyderabad, plus online classes running on Indian and US timezones.",
+    "online": "Weekend and evening classes running on IST and PST. Every online class ships the same project — multi-agent system, MCP fleet, A2A coordination, eval harness — as the on‑campus track."
+  },
+  "faq": {
+    "kicker": "Programme questions",
+    "h2a": "Know the structure.",
+    "h2b": "Choose your pathway.",
+    "sub": "Curriculum and practice access are discussed before enrolment.",
+    "items": [
+      {
+        "q": "How are the modules counted?",
+        "a": "10 Business and Product + 10 AI and Data + 65 Salesforce modules = 85 modules. Learners go deep in one track and learn enough of the other two to work in a delivery pod."
+      },
+      {
+        "q": "Who is this programme for?",
+        "a": "Salesforce administrators, developers and consultants. A dedicated synthetic-data practice org. Specialist features depend on the licences and entitlements available."
+      },
+      {
+        "q": "What will I build?",
+        "a": "A practice Salesforce org with verified configuration, code, integrations and agents. Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds."
+      },
+      {
+        "q": "How is the work assessed?",
+        "a": "Practical assessment: 195 of 260 suggested to pass, with at least half the points in every track."
+      },
+      {
+        "q": "Are fees, batches and platform access confirmed?",
+        "a": "Discuss dates, fees and training access with an advisor. Vendor entitlements and practice environments must be confirmed. Missing capabilities are labelled simulations."
+      },
+      {
+        "q": "Does completion guarantee employment or a vendor certificate?",
+        "a": "No. Curriculum completion does not guarantee a job, salary or vendor certification."
+      }
+    ]
+  },
+  "cta": {
+    "h2a": "One million AI‑native professionals by 2027.",
+    "h2b": "Let's put you in that number.",
+    "sub": "Book a 20‑minute advisor call. We'll map your current role to the right program, talk honestly about timelines, and walk you through a real class's project.",
+    "primary": "Book an advisor call →",
+    "secondary": "Download brochure"
+  },
+  "whyNow": false,
+  "howItRuns": false,
+  "salary": null,
+  "programmeBrochureUrl": "/brochures/fde-2027/Salesforce%20FDE%20Programme%20Brochure.pdf"
+}

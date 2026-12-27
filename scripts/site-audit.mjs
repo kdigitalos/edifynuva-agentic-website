@@ -28,10 +28,13 @@ const directHeaderDesignPages = new Set([
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data', 'program-catalog.json'), 'utf8'));
 const activePrograms = catalog.programs.filter((program) => program.status === 'active');
 const catalogRouteByFile = new Map(catalog.programs.map((program) => [`${program.route.replace(/^\//, '')}.html`, program.route]));
+const generatedFdePrograms = JSON.parse(fs.readFileSync(path.join(root,'data/fde-2027.json'),'utf8')).programmes;
 const rel = (file) => path.relative(root, file).split(path.sep).join('/');
 const existsAsPublicFile = (target) => {
   if (fs.existsSync(target) && fs.statSync(target).isFile()) return true;
   if (fs.existsSync(target + '.html')) return true;
+  // The seven 2027 routes are rendered from the Production course template.
+  if (generatedFdePrograms.some(p=>target===path.join(root,'fde-'+p.id) && fs.existsSync(path.join(root,'data/fde-2027-courses','fde-2027-'+p.id+'.json')))) return true;
   if (fs.existsSync(path.join(target, 'index.html'))) return true;
   return false;
 };
@@ -152,7 +155,7 @@ for (const file of pages) {
     let url = match[1].trim();
     if (url.includes('{{')) continue;
     if (!url || url.startsWith('#') || /^(?:https?:|mailto:|tel:|data:|javascript:)/i.test(url)) continue;
-    url = url.split('#')[0].split('?')[0];
+    url = decodeURIComponent(url.split('#')[0].split('?')[0]);
     if (!url) continue;
     const target = url.startsWith('/')
       ? path.join(root, url)
@@ -224,11 +227,10 @@ if (!/"dayOfWeek":\s*\[\s*"Monday",\s*"Tuesday",\s*"Wednesday",\s*"Thursday",\s*
 if (/<x-dc>/i.test(home)) {
   try {
     const featured = JSON.parse(home.match(/const FEAT = (\[[\s\S]*?\]);/)?.[1] || 'null');
-    const previews=JSON.parse(fs.readFileSync(path.join(root,'previews/course-previews.json'),'utf8'));
-    const approved=p=>activePrograms.some(program=>program.name===p.name&&program.route==='/' + p.href.replace(/^\//,'').replace(/\.html$/,''));
-    const preview=p=>p.devOnly===true&&p.fde===true&&previews.some(row=>p.href==='/previews/'+row.slug);
-    if (!Array.isArray(featured) || featured.filter(p=>!p.devOnly).length!==5 || featured.filter(p=>p.fde).length!==7 || new Set(featured.map(p=>p.href)).size!==featured.length || featured.some(p=>p.devOnly?!preview(p):!approved(p))) {
-      failures.push('index.html: featured programmes must preserve the five approved Production entries and seven registered FDE entries in Dev');
+    const programmes=JSON.parse(fs.readFileSync(path.join(root,'data/fde-2027.json'),'utf8')).programmes;
+    const approved=p=>programmes.some(program=>program.name===p.name&&p.href==='/fde-'+program.id&&p.chips.includes(program.total+' modules total'));
+    if (!Array.isArray(featured) || featured.length!==7 || new Set(featured.map(p=>p.href)).size!==7 || featured.some(p=>!p.fde||!approved(p))) {
+      failures.push('index.html: featured programmes must match the seven reviewed 2027 curricula and module totals');
     }
   } catch { failures.push('index.html: featured program data is invalid'); }
 } else if ((home.match(/class="enroll-item[^"\n]*"[^>]*data-platform=/g) || []).length !== 5) failures.push('index.html: expected five enriched featured-program rows');

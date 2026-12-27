@@ -1,0 +1,1822 @@
+{
+  "edition": "2027",
+  "reviewedAt": "2026-12-27",
+  "sharedTracks": [
+    {
+      "id": "business-product",
+      "name": "Business and Product",
+      "eyebrow": "WHY AND WHAT",
+      "summary": "Find the problem worth solving, and prove the result.",
+      "audience": "Senior BAs, AI product managers and FDE analysts",
+      "project": "A complete engagement file across KDigital and four fictional client cases.",
+      "assessment": "Mock FDE interview, MVP cut and a five-minute executive pitch.",
+      "modules": [
+        {
+          "id": "B01",
+          "title": "Foundation for the FD AI Engineer",
+          "summary": "Connect business, enterprise systems, software delivery and AI in one picture."
+        },
+        {
+          "id": "B02",
+          "title": "Delivery lifecycle, pod and role charter",
+          "summary": "Work through four evidence gates with a role charter, RACI and weekly client update."
+        },
+        {
+          "id": "B03",
+          "title": "Problems, people and discovery",
+          "summary": "Turn a request into a measurable problem, baseline and target."
+        },
+        {
+          "id": "B04",
+          "title": "Process redesign, data and baselines",
+          "summary": "Map real work, decide what the agent and person each own, and fix the baseline."
+        },
+        {
+          "id": "B05",
+          "title": "Priorities, business case and AI cost",
+          "summary": "Compare options, cost each AI task and test a worse case."
+        },
+        {
+          "id": "B06",
+          "title": "Requirements that can be tested",
+          "summary": "Write stories, acceptance criteria and measurable AI behaviour thresholds."
+        },
+        {
+          "id": "B07",
+          "title": "Designing AI solutions and prototypes",
+          "summary": "Choose the simplest design that works and test it with a prototype."
+        },
+        {
+          "id": "B08",
+          "title": "Evals, responsible AI and data protection",
+          "summary": "Build evaluation sets, test fairness and misuse, and prepare the release decision."
+        },
+        {
+          "id": "B09",
+          "title": "Proposal, go-live, adoption and enablement",
+          "summary": "Pitch the proposal, plan the pilot and rollback, and enable the client team."
+        },
+        {
+          "id": "B10",
+          "title": "Measure, operate and expand",
+          "summary": "Measure the result caused by the intervention, run weekly operations and assess the next use case."
+        }
+      ],
+      "brochure": "FDE Business and Product Track Brochure.pdf"
+    },
+    {
+      "id": "ai-data",
+      "name": "AI and Data",
+      "eyebrow": "THE AGENT",
+      "summary": "Build the agent, end to end.",
+      "audience": "Developers, data and AI engineers",
+      "project": "The CampusBridge admissions assistant, built in ten stages.",
+      "assessment": "Harden, deploy and defend the agent on unseen cases.",
+      "modules": [
+        {
+          "id": "A01",
+          "title": "ML, deep learning and LLM foundations",
+          "summary": "Compare rules, classical ML and an LLM; build a propensity model and a model comparison."
+        },
+        {
+          "id": "A02",
+          "title": "FastAPI and LLM application engineering",
+          "summary": "Build a typed and tested assistant API with streaming and model fallback."
+        },
+        {
+          "id": "A03",
+          "title": "Data engineering essentials for AI",
+          "summary": "Create governed and tested data on PostgreSQL and Databricks with dlt and dbt."
+        },
+        {
+          "id": "A04",
+          "title": "RAG and knowledge retrieval",
+          "summary": "Build a policy retrieval service with cited, access-controlled answers and measured retrieval quality."
+        },
+        {
+          "id": "A05",
+          "title": "Ontology, knowledge graphs and GraphRAG",
+          "summary": "Model the admissions domain in Neo4j and ground retrieval and actions in the graph."
+        },
+        {
+          "id": "A06",
+          "title": "Agent foundations: workflows and LangGraph",
+          "summary": "Build a stateful admissions agent with memory, approval and recovery."
+        },
+        {
+          "id": "A07",
+          "title": "Tools and protocols: MCP, Agent Skills, Claude Agent SDK",
+          "summary": "Expose scoped tools through MCP and work with agent skills and coding agents."
+        },
+        {
+          "id": "A08",
+          "title": "Multi-agent systems, A2A and n8n automation",
+          "summary": "Coordinate agents across frameworks and trigger workflows from business events."
+        },
+        {
+          "id": "A09",
+          "title": "Evals, guardrails and observability",
+          "summary": "Measure quality with Langfuse and promptfoo and gate unsafe behaviour before release."
+        },
+        {
+          "id": "A10",
+          "title": "Autonomous agents in production",
+          "summary": "Harden and deploy the agent through an evaluation-gated pipeline; defend it on unseen cases."
+        }
+      ],
+      "brochure": "FDE AI and Data Track Brochure.pdf"
+    }
+  ],
+  "stages": [
+    {
+      "name": "Discover and scope",
+      "question": "Is this a real problem worth solving?",
+      "evidence": "Use-case brief, baseline, target and exclusions."
+    },
+    {
+      "name": "Prototype and build",
+      "question": "Does a small version work on real data?",
+      "evidence": "A reviewed test set that meets agreed quality and safety thresholds."
+    },
+    {
+      "name": "Validate and release",
+      "question": "Does it work here, with real users, safely?",
+      "evidence": "Process-owner approval and an accepted operational handoff."
+    },
+    {
+      "name": "Measure and improve",
+      "question": "Did it work, and what comes next?",
+      "evidence": "A measured decision to expand, change or stop."
+    }
+  ],
+  "programmes": [
+    {
+      "id": "ai-engineer",
+      "name": "Forward Deployed AI Engineer",
+      "shortName": "AI Engineer",
+      "platform": "Platform Engineering",
+      "category": "engineering",
+      "color": "#5B8CFF",
+      "code": "FDE",
+      "modules": 10,
+      "total": 30,
+      "pages": [
+        49,
+        61
+      ],
+      "audience": "Cloud, DevOps and security engineers",
+      "summary": "Make AI work inside a real business. Build the agent and the secure, observable, recoverable platform it runs on.",
+      "project": "CampusBridge: the admissions agent and the platform beneath it",
+      "outcome": "Build the estate from a bare cloud account, deploy the agent, and prove recovery in a timed incident.",
+      "tools": [
+        "AWS",
+        "Terraform",
+        "Kubernetes",
+        "Argo CD",
+        "OpenTelemetry",
+        "vLLM"
+      ],
+      "assessment": "Build from zero, then recover from a stolen key and ransomware in an isolated capstone.",
+      "access": "Practice cloud accounts and approved AI hosting access; entry readiness covers Python, Git, Linux shell and YAML.",
+      "groups": [
+        {
+          "title": "Platform Engineering",
+          "modules": [
+            {
+              "id": "P01",
+              "title": "Platform engineering and systems foundations",
+              "summary": "Assess a client environment and build a platform charter with Linux and systems troubleshooting."
+            },
+            {
+              "id": "P02",
+              "title": "Cloud, networking and identity",
+              "summary": "Build an AWS landing zone, private network and scoped pipeline identity."
+            },
+            {
+              "id": "P03",
+              "title": "Infrastructure as Code with Terraform",
+              "summary": "Create repeatable network and EKS modules with remote state and policy checks."
+            },
+            {
+              "id": "P04",
+              "title": "Containers and the software supply chain",
+              "summary": "Build hardened, scanned and signed images with an SBOM."
+            },
+            {
+              "id": "P05",
+              "title": "Kubernetes",
+              "summary": "Run workloads on kind and EKS through Helm, network policy and restricted pods."
+            },
+            {
+              "id": "P06",
+              "title": "CI/CD, GitOps and the Internal Developer Platform",
+              "summary": "Build a golden path using GitHub Actions, Argo CD, Kyverno and Backstage."
+            },
+            {
+              "id": "P07",
+              "title": "Observability: metrics, logs, traces and SLOs",
+              "summary": "Connect Prometheus, Grafana, Loki, Tempo and OpenTelemetry to tested alerts."
+            },
+            {
+              "id": "P08",
+              "title": "Resilience, disaster recovery, cost and governance",
+              "summary": "Prove timed recovery and cost control with Velero, Chaos Mesh and OpenCost."
+            },
+            {
+              "id": "P09",
+              "title": "AI Security I: securing the AI platform",
+              "summary": "Harden model serving, gateways, agent sandboxes and the AI supply chain."
+            },
+            {
+              "id": "P10",
+              "title": "AI Security II: detection, response and recovery",
+              "summary": "Detect and contain incidents, recover AI assets and defend the platform under pressure."
+            }
+          ]
+        }
+      ],
+      "brochure": "FDE Programme 2027 Brochure.pdf",
+      "platformBrochure": "FDE Platform Track Brochure.pdf"
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce Forward Deployed AI Engineer",
+      "shortName": "Salesforce",
+      "platform": "Salesforce",
+      "category": "enterprise",
+      "color": "#1B96FF",
+      "code": "SF",
+      "modules": 65,
+      "total": 85,
+      "pages": [
+        62,
+        89
+      ],
+      "audience": "Salesforce administrators, developers and consultants",
+      "summary": "Deliver AI on a Salesforce org that is configured, coded, integrated and verified.",
+      "project": "A practice Salesforce org with verified configuration, code, integrations and agents",
+      "outcome": "Finish 20 core modules, then explore nine specialist tracks across data, AI and industry clouds.",
+      "tools": [
+        "Flow",
+        "Apex",
+        "LWC",
+        "Data 360",
+        "Agentforce",
+        "AIforce"
+      ],
+      "assessment": "Practical assessment: 195 of 260 suggested to pass, with at least half the points in every track.",
+      "access": "A dedicated synthetic-data practice org. Specialist features depend on the licences and entitlements available.",
+      "groups": [
+        {
+          "title": "Administration",
+          "modules": [
+            {
+              "id": "A01",
+              "title": "Salesforce fundamentals and user setup",
+              "summary": "An org is a Salesforce environment with its own data, settings and users. Distinguish objects, fields and records. A user licence sets the ceiling for permissions.",
+              "build": "Review locale, business hours, fiscal year and the user’s time zone. Inspect login history and compare single sign-on (SSO) with multifactor authentication (MFA)."
+            },
+            {
+              "id": "A02",
+              "title": "Standard objects and the CRM lifecycle",
+              "summary": "Distinguish Leads, Accounts, Contacts, Opportunities and Cases. Trace how campaigns, tasks and events relate to these records.",
+              "build": "Create a sample Lead, log an activity and convert it. Compare linking an existing Account with creating a new one. Repeat conversion on another Lead without creating an Opportunity."
+            },
+            {
+              "id": "A03",
+              "title": "Fields, record types and validation",
+              "summary": "Compare standard and custom fields, formulas, dependent picklists, record types and page layouts. Distinguish a display rule from a rule that blocks an invalid save.",
+              "build": "Create two optional date fields. Reject an end date earlier than a populated start date. Configure a dependent picklist and use Dynamic Forms to show a field conditionally."
+            },
+            {
+              "id": "A04",
+              "title": "Relationships and roll-up summaries",
+              "summary": "A lookup connects independent records. In master-detail, the detail depends on the master. A junction object represents many-to-many relationships.",
+              "build": "Compare lookup and master-detail relationships using temporary records. Add a count and a sum on the master. Link two records on each side of a junction and draw the relationships."
+            },
+            {
+              "id": "A05",
+              "title": "Permissions, sharing and access control",
+              "summary": "Object and field permissions govern available operations and values. Organisation-wide defaults, roles, sharing rules and individual shares influence which records are visible.",
+              "build": "Compare two users in User Access Summary. Trace a grant to a profile, permission set or permission set group. Give one user a single record share."
+            },
+            {
+              "id": "A06",
+              "title": "Record-triggered and screen flows",
+              "summary": "Use before-save flows for the current record, after-save flows for related work and screen flows for user input. Add a scheduled path for delayed work.",
+              "build": "Default a blank field. Create a task only when status changes to the target value. Save test scenarios for that transition and for an unrelated edit."
+            },
+            {
+              "id": "A07",
+              "title": "Approvals, queues and escalation",
+              "summary": "A Flow Approval Process groups review steps into stages. A queue can own cases. Assignment rules route new work and escalation rules act on qualifying unresolved cases.",
+              "build": "Model approval at 100 or more with approved and rejected outcomes. Assign a Case to a queue. Set a two-business-hour escalation and define the working calendar."
+            },
+            {
+              "id": "A08",
+              "title": "Data import, quality and recovery",
+              "summary": "Insert creates a record. Update changes an existing one. Upsert uses a matching key to choose between the two. Compare unique identifiers, matching rules and duplicate rules.",
+              "build": "Use the five sample rows. Load parents first, correct any rejection and repeat the upsert. Test a duplicate insert separately. Review field history and restore a disposable record."
+            },
+            {
+              "id": "A09",
+              "title": "Reports, dashboards and subscriptions",
+              "summary": "Report types determine which related records can appear. Filters select the rows, groupings reveal patterns and the running user affects dashboard visibility.",
+              "build": "Create a custom report type, a summary report with a bucket field and a matrix report with a formula. Add a cross filter, dashboard chart, folder access and a subscription where supported."
+            },
+            {
+              "id": "A10",
+              "title": "Change management and release readiness",
+              "summary": "A release moves a reviewed change between environments. User acceptance testing checks whether that change meets the stated need under the correct permissions.",
+              "build": "Compare sandbox types. Record dependencies for a field, validation rule and flow. Review one proposed automation change for excess permissions. Rehearse deployment and rollback in a sandbox."
+            }
+          ]
+        },
+        {
+          "title": "Development",
+          "modules": [
+            {
+              "id": "D01",
+              "title": "Apex syntax, types and collections",
+              "summary": "Apex executes business logic on the Salesforce platform. Learn variables, primitive types, records, conditions, loops, exceptions and transaction limits.",
+              "build": "In anonymous Apex, process the list 2, 2, null, 3. Keep the original List, store distinct non-null values in a Set and count them with a Map."
+            },
+            {
+              "id": "D02",
+              "title": "Queries, search and reusable methods",
+              "summary": "Salesforce Object Query Language (SOQL) returns records matching structured criteria. Salesforce Object Search Language (SOSL) searches text across objects. A reusable method isolates query logic.",
+              "build": "Write a reusable class with a bound filter, a parent-to-child query and an aggregate count. Compare exact field matching with a text search across two objects."
+            },
+            {
+              "id": "D03",
+              "title": "Data changes and unit testing",
+              "summary": "Data manipulation language (DML) operations create, change and delete records. Compare an all-or-none operation with partial success and learn when to use a savepoint.",
+              "build": "Create four valid rows and one invalid row in a test factory. Use a savepoint, inspect each partial DML result, capture the failed input and roll back. Query again."
+            },
+            {
+              "id": "D04",
+              "title": "Bulk-safe triggers and execution order",
+              "summary": "An Apex trigger runs before or after a record operation. Compare old and new values to detect meaningful changes. A handler keeps reusable logic separate from the trigger.",
+              "build": "Process a set of IDs, query related data once and write a collection outside the loop. Review flow and trigger execution together so that one field change has one owner."
+            },
+            {
+              "id": "D05",
+              "title": "Custom metadata and custom settings",
+              "summary": "Custom metadata holds configuration that can move with a release. Hierarchy custom settings can provide different values by user, profile and organisation.",
+              "build": "Move a fixed threshold into custom metadata. Set an organisation default and a user override for a separate option. Define the fallback when a value is missing."
+            },
+            {
+              "id": "D06",
+              "title": "Asynchronous and scheduled Apex",
+              "summary": "Use Queueable Apex for a discrete deferred operation, Batch for work split across transactions and scheduled execution for timing. Compare these with an existing future method.",
+              "build": "Queue a small operation, process a larger set in batches and schedule a run. Inspect job status, failed items and the time zone used for scheduling."
+            },
+            {
+              "id": "D07",
+              "title": "Sharing and data security in Apex",
+              "summary": "Record visibility, object operations and field access are separate controls. Establish the class API version and use a test identity with read access to the object and one row.",
+              "build": "Query an allowed field, then request a hidden field in user mode. Separately apply Security.stripInaccessible with READABLE access to a synthetic in-memory record."
+            },
+            {
+              "id": "D08",
+              "title": "Lightning Web Component fundamentals",
+              "summary": "Lightning Web Components (LWC) combine HTML templates and JavaScript. Use reactive properties, lifecycle hooks, events and promises to coordinate a parent and child.",
+              "build": "Pass a value to the child and return an event. Read through a cacheable Apex @wire method. Await an imperative write and call refreshApex with the saved wire result."
+            },
+            {
+              "id": "D09",
+              "title": "Component tests and deployment checks",
+              "summary": "An isolated component test controls inputs and inspects outputs without a live connection. Combine these tests with Apex tests, code review, version history and deployment validation.",
+              "build": "In Jest, mock successful, rejected and out-of-order responses. Wait for rendering before each assertion. Check keyboard operation, events and errors. Review the change before deployment."
+            },
+            {
+              "id": "D10",
+              "title": "Salesforce integrations",
+              "summary": "Choose how Salesforce should exchange data. Compare REST requests, Apex callouts, platform events and bulk jobs by response time, volume and the consequences of a failed operation.",
+              "build": "Choose an OAuth flow, make a dependent Composite request and mock an outbound callout. Process a change event and reconcile a bulk upsert using external IDs."
+            }
+          ]
+        },
+        {
+          "title": "Data 360",
+          "modules": [
+            {
+              "id": "U01",
+              "title": "Data streams, ingestion and federation",
+              "summary": "Ingestion copies source records into Data 360. Federation can query data at its source. Enabling acceleration adds a local cache with its own refresh timing.",
+              "build": "Compare an import and an uncached federated query over five rows. Add a sixth source row after import. Record the last successful refresh and inspect both counts."
+            },
+            {
+              "id": "U02",
+              "title": "Data model objects and relationships",
+              "summary": "A data lake object preserves source data. A data model object gives fields common meanings. A fully qualified key combines a source key with a qualifier.",
+              "build": "In one source, map individual keys 11 and 12. Link email rows to 11, 12 and 19. Introduce another source with its own individual 19."
+            },
+            {
+              "id": "U03",
+              "title": "Identity matching and reconciliation",
+              "summary": "Match rules decide which records describe the same person. Reconciliation rules select one value for a unified field when linked sources disagree.",
+              "build": "Match four rows with verified identifiers 7, 7, 8 and 9 in one shared identity scheme. The two rows for 7 carry language codes 1 and 2."
+            },
+            {
+              "id": "U04",
+              "title": "Calculated insights by unified profile",
+              "summary": "A calculated insight summarises related records. A dimension defines each group, while a measure gives a value such as a distinct event count.",
+              "build": "Give each arrival a distinct row key. Profile 7 has event references 21, 22 and 22. Profile 8 has 23 and profile 9 has 24."
+            },
+            {
+              "id": "U05",
+              "title": "Segment filters, consent and exclusions",
+              "summary": "A segment applies selection rules. Preview samples records and Recount can be approximate. Use the complete exercise rows to calculate an exact answer.",
+              "build": "For one email purpose, require at least two distinct events and explicit consent. Three profiles have counts 2, 2, 1 and consent granted, unknown, granted respectively."
+            }
+          ]
+        },
+        {
+          "title": "Agentforce",
+          "modules": [
+            {
+              "id": "F01",
+              "title": "Generative AI and agent fundamentals",
+              "summary": "Generative artificial intelligence (AI) produces content. An agent can also choose actions and use approved information. Separate language generation, factual retrieval and decisions governed by explicit rules.",
+              "build": "Classify requests as public information, restricted information, a change to data or a decision for a person. Identify the evidence, permission and confirmation each request needs."
+            },
+            {
+              "id": "F02",
+              "title": "Subagents, instructions and routing",
+              "summary": "A subagent defines a specific responsibility. Instructions describe how to handle requests, while permissions and action logic enforce boundaries.",
+              "build": "In Agentforce Studio, use the current Agentforce Builder. Define two subagents, scope their actions and write an Agent Script routing condition with clarification and fallback paths."
+            },
+            {
+              "id": "F03",
+              "title": "Actions, prompts and controlled execution",
+              "summary": "Prompt templates generate text. An autolaunched flow or invocable Apex method can act on records. A verified identity must constrain which records an action can access.",
+              "build": "Use a read-only flow, an eligibility check and a prompt template. Scope the lookup to the verified identity. Check access and require confirmation before changing the temporary record."
+            },
+            {
+              "id": "F04",
+              "title": "Grounding, privacy and response evaluation",
+              "summary": "Grounding uses approved sources to support an answer. Identity verification establishes who is asking. Authorisation determines which information or actions that person may access.",
+              "build": "Use the two practice facts. Ask a supported, unsupported and restricted question. Repeat with another identity and record which sources each can access."
+            },
+            {
+              "id": "F05",
+              "title": "Testing, monitoring and human handoff",
+              "summary": "Simulate lets you inspect routing and action choices. Live Test can change data. A conversation trace shows the path taken, while record history establishes the effect.",
+              "build": "Run the twelve agent tests before and after one draft edit. Inspect the trace and handoff. Use an isolated sandbox to verify actual writes, then restore the baseline."
+            }
+          ]
+        },
+        {
+          "title": "AIforce",
+          "modules": [
+            {
+              "id": "G01",
+              "title": "AIforce and the Headless Toolkit",
+              "summary": "AIforce, formerly Headless 360, makes Salesforce capabilities available in external AI tools. Agentforce lets teams build agents with their own instructions and actions.",
+              "build": "Draw two paths for the same request to count records. Start one in an external AI assistant and the other in an Agentforce agent."
+            },
+            {
+              "id": "G02",
+              "title": "Tool discovery and delegated access",
+              "summary": "Model Context Protocol (MCP) lets an assistant discover tools. Registration, OAuth authorisation, exposed tools and user permissions each limit what it can do.",
+              "build": "Simulate a registered agent with read-only tools. Allow one user to see three records and a second user to see one. Make the first user an editor."
+            },
+            {
+              "id": "G03",
+              "title": "Schema discovery and filtered queries",
+              "summary": "The SObject Reads server exposes tools for inspecting object definitions, querying records and searching text. A field definition tells the assistant which comparisons are valid.",
+              "build": "Simulate inspecting a numeric field and querying values 4, 8 and 12. Request values of at least 8, limit results to three and calculate their sum."
+            },
+            {
+              "id": "G04",
+              "title": "Custom tools and controlled changes",
+              "summary": "A custom MCP tool can use an autolaunched flow with inputs and outputs, or a global Apex method annotated @InvocableMethod. Validate access inside the operation.",
+              "build": "Design a simulated tool accepting amounts from 1 to 10. Require edit rights and confirmation, then test 0, 10, 11 and an unconfirmed 10."
+            },
+            {
+              "id": "G05",
+              "title": "Audit evidence and uncertain outcomes",
+              "summary": "A request log shows what the assistant attempted. A verified result establishes what changed. A timeout can leave the outcome unknown.",
+              "build": "Match three simulated requests to history by request ID. One response reports success, one denies access and one times out. Check the agent identity and permitted operation."
+            }
+          ]
+        },
+        {
+          "title": "Sales Cloud",
+          "modules": [
+            {
+              "id": "S01",
+              "title": "Lead qualification and conversion",
+              "summary": "A lead captures potential interest. A sales team defines the evidence needed to qualify a lead and decide whether to open an opportunity.",
+              "build": "Review two test leads with confirmed needs. Only one has a buying date. Require both details and convert the qualified lead against an existing account."
+            },
+            {
+              "id": "S02",
+              "title": "Contact roles and opportunity stages",
+              "summary": "Contact roles explain each person’s part in a decision. The opportunity stage records progress, and Path can highlight evidence needed to advance.",
+              "build": "Add two contacts to one opportunity. Record who evaluates the offer and who decides. Mark the evaluator as primary and log a review task."
+            },
+            {
+              "id": "S03",
+              "title": "Products, price books and line totals",
+              "summary": "A price book entry links a product to a list price. The sales price on each opportunity line determines what the buyer would pay per unit.",
+              "build": "Create two products with standard prices of 100 and 40. Set active custom prices of 90 and 40. Add two units and one unit respectively."
+            },
+            {
+              "id": "S04",
+              "title": "Open pipeline and close date changes",
+              "summary": "A pipeline report groups open opportunities by stage and expected close date. A delayed close can change this month’s total without changing deal value.",
+              "build": "Enter three open opportunities worth 30, 50 and 70 in one currency for this month. Move the second close date to next month."
+            },
+            {
+              "id": "S05",
+              "title": "Forecast categories and quota progress",
+              "summary": "Forecast categories group opportunities by confidence. A single category shows its own amount, while a cumulative forecast can include records from later categories.",
+              "build": "Use one seller, currency and close-date period. Assign 20 to Pipeline, 40 to Commit and 60 to Closed. Use unadjusted opportunity amounts and a quota of 120."
+            }
+          ]
+        },
+        {
+          "title": "Service Cloud",
+          "modules": [
+            {
+              "id": "C01",
+              "title": "Case intake and priority decisions",
+              "summary": "A case records a request for help. Origin identifies the channel, priority communicates urgency and status shows where the request stands.",
+              "build": "Enter two simulated cases manually. One blocks all users and the other asks for guidance. Use the same origin and assign an owner to each."
+            },
+            {
+              "id": "C02",
+              "title": "Queue routing with Enhanced Omni-Channel",
+              "summary": "A queue groups waiting work. Enhanced Omni-Channel can route a case to an available queue member who has enough capacity to accept it.",
+              "build": "Use a two-unit case without interruptible routing. One queue member is offline with four units free. The other is available with one unit free."
+            },
+            {
+              "id": "C03",
+              "title": "Entitlements and milestone deadlines",
+              "summary": "A service level agreement (SLA) defines support commitments. In simplified Setup, SLA Policies correspond to Entitlement Processes. A milestone tracks a timed step.",
+              "build": "Start a case on Friday at 4 pm. Use weekdays from 9 am to 5 pm, no holidays and 120 business minutes for first response. Apply one time zone."
+            },
+            {
+              "id": "C04",
+              "title": "Knowledge articles and case resolution",
+              "summary": "Knowledge articles provide reusable guidance. Check the publication status, audience and relevance of each article before using it to explain a resolution.",
+              "build": "Compare an internal troubleshooting note with a published customer article that describes the verified fix. Attach the customer article and draft a response without sending it."
+            },
+            {
+              "id": "C05",
+              "title": "Case closure, reopening and backlog",
+              "summary": "A backlog counts cases still open at a chosen time. A reopened case returns to the backlog while keeping its existing case number.",
+              "build": "Start with five open cases. Record resolutions and close three. Reopen one of those three using an open status and record the reason."
+            }
+          ]
+        },
+        {
+          "title": "Marketing Cloud",
+          "modules": [
+            {
+              "id": "M01",
+              "title": "Marketing Cloud Next and Data 360",
+              "summary": "Marketing Cloud Next uses Data 360 segments and Flow Builder. Engagement uses data extensions and Journey Builder. Use a Unified Individual segment in the default data space for these campaign flows.",
+              "build": "Sketch five source rows for four unified individuals. Mark both rows for the same person and two other people’s rows as interested."
+            },
+            {
+              "id": "M02",
+              "title": "Email subscriptions and consent checks",
+              "summary": "Marketing consent applies to a contact point, channel and communication subscription. Segment membership alone does not establish permission to receive a promotional email.",
+              "build": "Use one promotional subscription requiring explicit email opt-in. Give three segment members one address each. One opts in, one opts out and one has no recorded choice."
+            },
+            {
+              "id": "M03",
+              "title": "Segment flows and decision branches",
+              "summary": "A segment flow starts from a selected audience. A Decision checks outcomes in order, follows the first match and uses the default when none match.",
+              "build": "Sketch an inactive flow with returning customers first and recent enquiries second. Trace four profiles covering both conditions, each condition alone and neither."
+            },
+            {
+              "id": "M04",
+              "title": "Email personalisation and preview checks",
+              "summary": "A merge field inserts a profile value into content. A neutral fallback keeps the greeting readable when the selected value is missing.",
+              "build": "Draft a greeting using a first name and the fallback word ‘there’. Preview a populated profile and a blank one on desktop and mobile."
+            },
+            {
+              "id": "M05",
+              "title": "Delivery and unique click measurement",
+              "summary": "A unique click rate counts distinct people who clicked against delivered emails. Repeated clicks by the same person increase event totals without adding another person.",
+              "build": "Use a simulated report with 100 attempts, 20 bounces, 18 click events and 12 distinct clickers. Each delivered email reached a different recipient."
+            }
+          ]
+        },
+        {
+          "title": "Revenue Cloud",
+          "modules": [
+            {
+              "id": "R01",
+              "title": "Catalogue structure and product attributes",
+              "summary": "A catalogue organises products into categories. Attributes describe available choices, while a bundle groups several components into one offering.",
+              "build": "Inspect two sample products in one category. Compare a product with two size choices against a bundle containing two distinct components."
+            },
+            {
+              "id": "R02",
+              "title": "Bundle options and configuration rules",
+              "summary": "Configuration rules govern which components belong together. A required component must be included, while an optional component can be omitted.",
+              "build": "Open a draft bundle with one required component and one optional component. Try each component alone and then both together."
+            },
+            {
+              "id": "R03",
+              "title": "Quote pricing and volume discounts",
+              "summary": "A volume adjustment can apply a single rate to every unit under Range pricing. Slab pricing can apply a different rate within each quantity band.",
+              "build": "Quote units at 20 each. Apply 10% off all units from five upwards using Range. Exclude other adjustments. Reprice four, five, six and then four units."
+            },
+            {
+              "id": "R04",
+              "title": "Quote, contract and order comparisons",
+              "summary": "A quote proposes products and prices. A contract records agreed terms. Order lines specify the quantities and dates needed for fulfilment.",
+              "build": "Compare a sample quote and contract for six units over twelve months with a draft order for five units over the same term."
+            },
+            {
+              "id": "R05",
+              "title": "Asset changes and subscription renewals",
+              "summary": "An asset action records a change. An asset state period shows the quantity in effect between changes. A renewal extends the term.",
+              "build": "Inspect a sample subscription with three units on day one and two additional units from day six. Compare that amendment with a renewal at unchanged quantity."
+            }
+          ]
+        },
+        {
+          "title": "Financial Services Cloud",
+          "modules": [
+            {
+              "id": "B01",
+              "title": "Individual and business client records",
+              "summary": "A Person Account represents an individual. A Business Account represents an organisation or group. A relationship records how a person connects to that organisation.",
+              "build": "Inspect two synthetic individual clients and one organisation. Link each person to the same organisation with an Account Contact Relationship."
+            },
+            {
+              "id": "B02",
+              "title": "Household membership and relationships",
+              "summary": "A Party Relationship Group identifies a Business Account as a household. Membership links describe which individuals belong to that household.",
+              "build": "Use two active household members. On the second Account Contact Relationship, record a past end date and clear Active. Leave the person and household intact."
+            },
+            {
+              "id": "B03",
+              "title": "Financial accounts and party roles",
+              "summary": "A Financial Account represents a financial instrument. The standard model uses Financial Account Party for roles. The managed package uses Financial Account Role. Identify the model before counting.",
+              "build": "Inspect two synthetic accounts. Link an owner and a beneficiary to the first, then link the same owner to the second. Use identifiers only."
+            },
+            {
+              "id": "B04",
+              "title": "Action plan templates for onboarding",
+              "summary": "An action plan template defines repeatable tasks and document requirements. Each plan created from it tracks work for one target record.",
+              "build": "Use a prepared template containing two tasks and one document checklist item. Create plans for two test clients. Complete one task on the first plan."
+            },
+            {
+              "id": "B05",
+              "title": "Interaction summaries and note access",
+              "summary": "An interaction records meeting details and attendees. An interaction summary captures notes. Access to the client record and the summary can differ.",
+              "build": "Use two peers without inherited summary access. Create a fictional private summary, grant a single read share to the second user and then remove it."
+            }
+          ]
+        },
+        {
+          "title": "Health Cloud",
+          "modules": [
+            {
+              "id": "H01",
+              "title": "Patient and member identity records",
+              "summary": "A Person Account can represent the same individual as both a patient and a member. A Business Account represents an organisation.",
+              "build": "Compare two sample records carrying the same verified person identifier but different roles. Locate the matching Person Account and a linked organisation."
+            },
+            {
+              "id": "H02",
+              "title": "Administrative assessments and responses",
+              "summary": "An assessment gathers structured responses. The assessment definition supplies questions, while each response records what a particular member supplied on that occasion.",
+              "build": "Open a prepared Discovery Framework assessment with two single-select questions. Require language and leave format optional. Try a blank submission, then choose only the language."
+            },
+            {
+              "id": "H03",
+              "title": "Care plan goals and coordination tasks",
+              "summary": "A care plan connects goals with interventions and assigned work. Administrative tasks make responsibility, timing and progress visible to the care team.",
+              "build": "Review a sample plan with one goal to complete orientation. Assign two tasks to different test users to prepare materials and check accessibility."
+            },
+            {
+              "id": "H04",
+              "title": "Care team roles and record permissions",
+              "summary": "A care plan team assigns responsibilities to participants. Test record access and field permissions separately before relying on a participant’s role.",
+              "build": "Compare two test users who can read the same plan. Give only one access to a protected administrative field containing a fictional value."
+            },
+            {
+              "id": "H05",
+              "title": "FHIR identifiers and record matching",
+              "summary": "Fast Healthcare Interoperability Resources (FHIR) defines structures for health data. Map identifier system to SourceSystem and value to IdValue. The matching rule below is for practice.",
+              "build": "Use stored pairs SYS1–701 and SYS2–804. On paper, match incoming SYS2–804, SYS1–701 and SYS3– 701. Require both fields to match and make no writes."
+            }
+          ]
+        }
+      ],
+      "brochure": "Salesforce FDE Programme Brochure.pdf",
+      "platformBrochure": "Salesforce Platform Track Brochure.pdf"
+    },
+    {
+      "id": "servicenow",
+      "name": "ServiceNow Forward Deployed AI Engineer",
+      "shortName": "ServiceNow",
+      "platform": "ServiceNow",
+      "category": "enterprise",
+      "color": "#62D84E",
+      "code": "SN",
+      "modules": 153,
+      "total": 173,
+      "pages": [
+        90,
+        144
+      ],
+      "audience": "ServiceNow administrators, developers and implementers",
+      "summary": "Deliver on one governed instance, from platform foundations to enterprise workflows and AI agents.",
+      "project": "GlobalTech: one governed instance built out across twelve programs",
+      "outcome": "Build administration, development, testing and AI foundations, then eight enterprise implementations.",
+      "tools": [
+        "Flow Designer",
+        "ATF",
+        "CMDB",
+        "AI Agent Studio",
+        "IntegrationHub",
+        "AI governance"
+      ],
+      "assessment": "A capstone for each of the twelve platform programs; CSA, CAD and CIS exam alignment is indicative.",
+      "access": "Non-production instances and synthetic records. Licensed AI and implementation features require suitable training access.",
+      "groups": [
+        {
+          "id": "P01",
+          "title": "Administration",
+          "summary": "Model records, protect access, run the CMDB to CSDM and move releases safely.",
+          "build": "A governed instance: Loaner Device register with roles and ACLs, 5,000 users imported, five services in CSDM, one release moved to test with a back-out plan.",
+          "modules": [
+            {
+              "id": "P01.01",
+              "title": "Platform, instances and releases"
+            },
+            {
+              "id": "P01.02",
+              "title": "User interface and navigation"
+            },
+            {
+              "id": "P01.03",
+              "title": "Data model: tables, fields, relationships"
+            },
+            {
+              "id": "P01.04",
+              "title": "Forms, lists and no-code behaviour"
+            },
+            {
+              "id": "P01.05",
+              "title": "Users, groups and roles"
+            },
+            {
+              "id": "P01.06",
+              "title": "Access controls and data protection"
+            },
+            {
+              "id": "P01.07",
+              "title": "Importing and maintaining data"
+            },
+            {
+              "id": "P01.08",
+              "title": "CMDB fundamentals"
+            },
+            {
+              "id": "P01.09",
+              "title": "CSDM: modelling services"
+            },
+            {
+              "id": "P01.10",
+              "title": "Notifications, events, scheduled work"
+            },
+            {
+              "id": "P01.11",
+              "title": "Automation without code"
+            },
+            {
+              "id": "P01.12",
+              "title": "Reporting for administrators"
+            },
+            {
+              "id": "P01.13",
+              "title": "Coordinating releases"
+            },
+            {
+              "id": "P01.14",
+              "title": "Platform health, security, AI readiness"
+            }
+          ]
+        },
+        {
+          "id": "P02",
+          "title": "Development",
+          "summary": "Build a scoped application and integrate it securely.",
+          "build": "GlobalTech Training Enrollment: data model, request form, capacity rules, inbound API, outbound integration with stored credentials, packaged with source control.",
+          "modules": [
+            {
+              "id": "P02.01",
+              "title": "The developerʼs environment"
+            },
+            {
+              "id": "P02.02",
+              "title": "JavaScript for ServiceNow"
+            },
+            {
+              "id": "P02.03",
+              "title": "Designing the enrollment data model"
+            },
+            {
+              "id": "P02.04",
+              "title": "Client-side scripting"
+            },
+            {
+              "id": "P02.05",
+              "title": "Server-side APIs"
+            },
+            {
+              "id": "P02.06",
+              "title": "Business rules"
+            },
+            {
+              "id": "P02.07",
+              "title": "Script includes and client-server calls"
+            },
+            {
+              "id": "P02.08",
+              "title": "The request experience"
+            },
+            {
+              "id": "P02.09",
+              "title": "Flows, subflows and custom actions"
+            },
+            {
+              "id": "P02.10",
+              "title": "Integration and inbound APIs"
+            },
+            {
+              "id": "P02.11",
+              "title": "Outbound integrations and IntegrationHub"
+            },
+            {
+              "id": "P02.12",
+              "title": "Secure development"
+            },
+            {
+              "id": "P02.13",
+              "title": "AI-assisted development"
+            },
+            {
+              "id": "P02.14",
+              "title": "Packaging, deployment and handover"
+            }
+          ]
+        },
+        {
+          "id": "P03",
+          "title": "Testing",
+          "summary": "Tie every business rule to a repeatable automated check.",
+          "build": "A traceable test pack: each rule checked positive and negative, persona access tests, an API test, a scheduled regression suite and a release-gate report.",
+          "modules": [
+            {
+              "id": "P03.01",
+              "title": "Testing on ServiceNow: what and why"
+            },
+            {
+              "id": "P03.02",
+              "title": "From business rule to test case"
+            },
+            {
+              "id": "P03.03",
+              "title": "Test data, users and environments"
+            },
+            {
+              "id": "P03.04",
+              "title": "Automated Test Framework fundamentals"
+            },
+            {
+              "id": "P03.05",
+              "title": "Server-side and form tests"
+            },
+            {
+              "id": "P03.06",
+              "title": "Catalog, flow, notification, API tests"
+            },
+            {
+              "id": "P03.07",
+              "title": "Data-driven and parameterised tests"
+            },
+            {
+              "id": "P03.08",
+              "title": "Testing user interfaces"
+            },
+            {
+              "id": "P03.09",
+              "title": "AI-assisted testing"
+            },
+            {
+              "id": "P03.10",
+              "title": "Access and security testing"
+            },
+            {
+              "id": "P03.11",
+              "title": "Integration and non-functional testing"
+            },
+            {
+              "id": "P03.12",
+              "title": "Regression, upgrades, release gates"
+            }
+          ]
+        },
+        {
+          "id": "P04",
+          "title": "AI and Data",
+          "summary": "Connect governed data, build assistants and agents, and govern the AI.",
+          "build": "A governed enrollment assistant: data product, grounded search, one generative skill, one agent with two tools and human approval, an eval set, registered as AI asset 27.",
+          "modules": [
+            {
+              "id": "P04.01",
+              "title": "AI on the platform: a map"
+            },
+            {
+              "id": "P04.02",
+              "title": "Data readiness"
+            },
+            {
+              "id": "P04.03",
+              "title": "Governed data across systems"
+            },
+            {
+              "id": "P04.04",
+              "title": "Predictive Intelligence"
+            },
+            {
+              "id": "P04.05",
+              "title": "Search and knowledge grounding"
+            },
+            {
+              "id": "P04.06",
+              "title": "Conversational assistants"
+            },
+            {
+              "id": "P04.07",
+              "title": "Generative skills and prompts"
+            },
+            {
+              "id": "P04.08",
+              "title": "Understanding documents"
+            },
+            {
+              "id": "P04.09",
+              "title": "Building AI agents"
+            },
+            {
+              "id": "P04.10",
+              "title": "Agentic workflows and human oversight"
+            },
+            {
+              "id": "P04.11",
+              "title": "The open agent ecosystem"
+            },
+            {
+              "id": "P04.12",
+              "title": "Finding work worth automating"
+            },
+            {
+              "id": "P04.13",
+              "title": "Governing AI"
+            },
+            {
+              "id": "P04.14",
+              "title": "Evaluating and operating AI"
+            }
+          ]
+        },
+        {
+          "id": "P05",
+          "title": "IT Service Management",
+          "summary": "Restore services and fulfil requests through accountable, measurable processes.",
+          "build": "ITSM live for five services: incident, a major incident, problem with known error, three change models and a CAB, catalog, knowledge, SLAs, dashboard, cutover plan.",
+          "modules": [
+            {
+              "id": "P05.01",
+              "title": "ITSM and the implementation approach"
+            },
+            {
+              "id": "P05.02",
+              "title": "Agent and manager experience"
+            },
+            {
+              "id": "P05.03",
+              "title": "Incident Management"
+            },
+            {
+              "id": "P05.04",
+              "title": "Major incidents"
+            },
+            {
+              "id": "P05.05",
+              "title": "Problem Management"
+            },
+            {
+              "id": "P05.06",
+              "title": "Change Management"
+            },
+            {
+              "id": "P05.07",
+              "title": "Requests and the Service Catalog"
+            },
+            {
+              "id": "P05.08",
+              "title": "Knowledge Management"
+            },
+            {
+              "id": "P05.09",
+              "title": "Service levels"
+            },
+            {
+              "id": "P05.10",
+              "title": "Self-service and the employee front door"
+            },
+            {
+              "id": "P05.11",
+              "title": "Automation for ITSM"
+            },
+            {
+              "id": "P05.12",
+              "title": "AI for ITSM"
+            },
+            {
+              "id": "P05.13",
+              "title": "Measuring and improving"
+            },
+            {
+              "id": "P05.14",
+              "title": "Go-live"
+            }
+          ]
+        },
+        {
+          "id": "P06",
+          "title": "IT Operations Management",
+          "summary": "Build trustworthy visibility and controlled event-to-action handling.",
+          "build": "One service end to end: MID Server, discovery of a subnet and a cloud account, a mapped service, correlated alerts and one approved, audited remediation.",
+          "modules": [
+            {
+              "id": "P06.01",
+              "title": "ITOM foundations"
+            },
+            {
+              "id": "P06.02",
+              "title": "The CMDB as an operational foundation"
+            },
+            {
+              "id": "P06.03",
+              "title": "MID Server"
+            },
+            {
+              "id": "P06.04",
+              "title": "Discovery"
+            },
+            {
+              "id": "P06.05",
+              "title": "Cloud, containers and connectors"
+            },
+            {
+              "id": "P06.06",
+              "title": "Agents on the endpoint"
+            },
+            {
+              "id": "P06.07",
+              "title": "Service Mapping"
+            },
+            {
+              "id": "P06.08",
+              "title": "Event Management"
+            },
+            {
+              "id": "P06.09",
+              "title": "AIOps: metrics and logs"
+            },
+            {
+              "id": "P06.10",
+              "title": "From event to action, under control"
+            },
+            {
+              "id": "P06.11",
+              "title": "Reliability and synthetic checks"
+            },
+            {
+              "id": "P06.12",
+              "title": "Operating ITOM, and AI"
+            }
+          ]
+        },
+        {
+          "id": "P07",
+          "title": "IT Asset Management",
+          "summary": "Track custody of every asset and reconcile software rights against inventory.",
+          "build": "One hardware model tracked request to disposal, a stockroom with rules, an audit, and one publisher reconciled with a compliance position and renewal advice.",
+          "modules": [
+            {
+              "id": "P07.01",
+              "title": "ITAM foundations"
+            },
+            {
+              "id": "P07.02",
+              "title": "Models, assets and consumables"
+            },
+            {
+              "id": "P07.03",
+              "title": "Organisation data"
+            },
+            {
+              "id": "P07.04",
+              "title": "Request, procure, receive"
+            },
+            {
+              "id": "P07.05",
+              "title": "Custody and inventory control"
+            },
+            {
+              "id": "P07.06",
+              "title": "Maintenance, refresh and disposal"
+            },
+            {
+              "id": "P07.07",
+              "title": "Asset finance"
+            },
+            {
+              "id": "P07.08",
+              "title": "Reliable inventory"
+            },
+            {
+              "id": "P07.09",
+              "title": "Software Asset Management foundations"
+            },
+            {
+              "id": "P07.10",
+              "title": "Reconciliation and compliance"
+            },
+            {
+              "id": "P07.11",
+              "title": "Optimisation and SaaS"
+            },
+            {
+              "id": "P07.12",
+              "title": "Contracts and renewals"
+            },
+            {
+              "id": "P07.13",
+              "title": "Cloud cost at awareness level"
+            },
+            {
+              "id": "P07.14",
+              "title": "Reporting, AI and operating ITAM"
+            }
+          ]
+        },
+        {
+          "id": "P08",
+          "title": "Customer Service Management",
+          "summary": "Resolve cases with correct accounts, entitlements and information boundaries.",
+          "build": "CSM live for three products: accounts and contacts, tiered entitlements driving SLAs, routing, a portal scoped to each company, an engineering handoff, and a no-cross-account test.",
+          "modules": [
+            {
+              "id": "P08.01",
+              "title": "CSM foundations"
+            },
+            {
+              "id": "P08.02",
+              "title": "Accounts, contacts and relationships"
+            },
+            {
+              "id": "P08.03",
+              "title": "Products, install base, sold products"
+            },
+            {
+              "id": "P08.04",
+              "title": "Entitlements, contracts, service levels"
+            },
+            {
+              "id": "P08.05",
+              "title": "Case management"
+            },
+            {
+              "id": "P08.06",
+              "title": "Routing and assignment"
+            },
+            {
+              "id": "P08.07",
+              "title": "Channels"
+            },
+            {
+              "id": "P08.08",
+              "title": "Customer portal and self-service"
+            },
+            {
+              "id": "P08.09",
+              "title": "Information boundaries"
+            },
+            {
+              "id": "P08.10",
+              "title": "Working with engineering and IT"
+            },
+            {
+              "id": "P08.11",
+              "title": "Integration with the CRM"
+            },
+            {
+              "id": "P08.12",
+              "title": "AI for customer service"
+            },
+            {
+              "id": "P08.13",
+              "title": "Measuring service"
+            },
+            {
+              "id": "P08.14",
+              "title": "Go-live"
+            }
+          ]
+        },
+        {
+          "id": "P09",
+          "title": "HR Service Delivery",
+          "summary": "Deliver employee services while keeping HR cases confidential.",
+          "build": "HR services live in three countries: separate COE access, leave by country, case assignment, onboarding that passes only four facts to IT, and a proven confidentiality test.",
+          "modules": [
+            {
+              "id": "P09.01",
+              "title": "HRSD foundations"
+            },
+            {
+              "id": "P09.02",
+              "title": "Data model, administration and scope"
+            },
+            {
+              "id": "P09.03",
+              "title": "Centers of Excellence and HR services"
+            },
+            {
+              "id": "P09.04",
+              "title": "HR case management"
+            },
+            {
+              "id": "P09.05",
+              "title": "Assignment and fulfilment"
+            },
+            {
+              "id": "P09.06",
+              "title": "Service activities and automation"
+            },
+            {
+              "id": "P09.07",
+              "title": "Employee Center and taxonomy"
+            },
+            {
+              "id": "P09.08",
+              "title": "Lifecycle events"
+            },
+            {
+              "id": "P09.09",
+              "title": "Documents and HR knowledge"
+            },
+            {
+              "id": "P09.10",
+              "title": "Confidentiality and boundaries"
+            },
+            {
+              "id": "P09.11",
+              "title": "AI in HR"
+            },
+            {
+              "id": "P09.12",
+              "title": "Measuring HR service and go-live"
+            }
+          ]
+        },
+        {
+          "id": "P10",
+          "title": "Integrated Risk Management",
+          "summary": "Connect risks, controls, evidence and remediation to business decisions.",
+          "build": "One control end to end: mapped to SOC 2 and ISO 27001, monitored, scored into a risk, raised as an issue, audited, remediated and closed, plus a vendor assessment.",
+          "modules": [
+            {
+              "id": "P10.01",
+              "title": "Foundations of GRC and IRM"
+            },
+            {
+              "id": "P10.02",
+              "title": "Platform basics, entities and roles"
+            },
+            {
+              "id": "P10.03",
+              "title": "Policy and Compliance Management"
+            },
+            {
+              "id": "P10.04",
+              "title": "Risk Management"
+            },
+            {
+              "id": "P10.05",
+              "title": "Issue Management"
+            },
+            {
+              "id": "P10.06",
+              "title": "Audit Management"
+            },
+            {
+              "id": "P10.07",
+              "title": "Smart Assessment Engine"
+            },
+            {
+              "id": "P10.08",
+              "title": "Third-party Risk Management"
+            },
+            {
+              "id": "P10.09",
+              "title": "Automation for GRC"
+            },
+            {
+              "id": "P10.10",
+              "title": "Reporting and dashboards"
+            },
+            {
+              "id": "P10.11",
+              "title": "Security and roles"
+            }
+          ]
+        },
+        {
+          "id": "P11",
+          "title": "Security Operations",
+          "summary": "Coordinate defensive investigation and remediation, with closure verified.",
+          "build": "One phishing incident from report to post-incident review, and one critical vulnerability from import to remediation through change, closed only after a re-scan.",
+          "modules": [
+            {
+              "id": "P11.01",
+              "title": "Security operations foundations"
+            },
+            {
+              "id": "P11.02",
+              "title": "Platform setup for security"
+            },
+            {
+              "id": "P11.03",
+              "title": "Security incident intake"
+            },
+            {
+              "id": "P11.04",
+              "title": "Investigation"
+            },
+            {
+              "id": "P11.05",
+              "title": "Response playbooks and containment"
+            },
+            {
+              "id": "P11.06",
+              "title": "Threat intelligence"
+            },
+            {
+              "id": "P11.07",
+              "title": "Post-incident review and reporting"
+            },
+            {
+              "id": "P11.08",
+              "title": "Vulnerability Response foundations"
+            },
+            {
+              "id": "P11.09",
+              "title": "Prioritisation and assignment"
+            },
+            {
+              "id": "P11.10",
+              "title": "Remediation with IT"
+            },
+            {
+              "id": "P11.11",
+              "title": "Verified closure"
+            },
+            {
+              "id": "P11.12",
+              "title": "Exposure management"
+            },
+            {
+              "id": "P11.13",
+              "title": "AI and governance in SecOps"
+            },
+            {
+              "id": "P11.14",
+              "title": "Measuring and operating SecOps"
+            }
+          ]
+        },
+        {
+          "id": "P12",
+          "title": "Strategic Portfolio Management",
+          "summary": "Turn strategy into funded work and measure what it delivered.",
+          "build": "A portfolio chosen on evidence: demands scored on one model, a gated plan, capacity, an earned- value forecast, four scenarios, a decision record and a benefits review.",
+          "modules": [
+            {
+              "id": "P12.01",
+              "title": "Introduction to SPM"
+            },
+            {
+              "id": "P12.02",
+              "title": "Innovation and Demand Management"
+            },
+            {
+              "id": "P12.03",
+              "title": "Project and Programme Management"
+            },
+            {
+              "id": "P12.04",
+              "title": "Resource and Time Management"
+            },
+            {
+              "id": "P12.05",
+              "title": "Financial Planning and Management"
+            },
+            {
+              "id": "P12.06",
+              "title": "Portfolio Management and Planning"
+            },
+            {
+              "id": "P12.07",
+              "title": "Strategic Planning and Scenarios"
+            },
+            {
+              "id": "P12.08",
+              "title": "SPM Execution and Performance"
+            }
+          ]
+        }
+      ],
+      "brochure": "ServiceNow FDE Programme Brochure.pdf",
+      "platformBrochure": "ServiceNow Platform Track Brochure.pdf"
+    },
+    {
+      "id": "workday",
+      "name": "Workday Forward Deployed AI Engineer",
+      "shortName": "Workday",
+      "platform": "Workday",
+      "category": "enterprise",
+      "color": "#F5A623",
+      "code": "WD",
+      "modules": 12,
+      "total": 32,
+      "pages": [
+        145,
+        164
+      ],
+      "audience": "Workday administrators, integrators and HR implementers",
+      "summary": "Deliver secure, effective-dated HR workflows, extensions and AI-assisted experiences.",
+      "project": "Northstar People Operations: one fictional HR company with five test identities",
+      "outcome": "Prove access, effective dates, replay and downstream integration across the HR lifecycle.",
+      "tools": [
+        "HCM",
+        "Extend",
+        "Orchestrate",
+        "Sana",
+        "RaaS",
+        "Analytics"
+      ],
+      "assessment": "Two capstones. Suggested pass: 7 of 10 per module, including both failure-handling points.",
+      "access": "Non-production tenant access must be confirmed. Unavailable capabilities use labelled simulations. Finance, accounting and spend are outside this platform curriculum.",
+      "groups": [
+        {
+          "title": "HR and platform modules",
+          "modules": [
+            {
+              "id": "P01",
+              "title": "Workday Administration and HCM Foundations",
+              "summary": "Tenant administration, organizations, staffing, security, business processes and reporting in five foundation units."
+            },
+            {
+              "id": "P02",
+              "title": "Workday Extend, Orchestrate and Integrations",
+              "summary": "Build governed extensions and interfaces with explicit contracts and replay checks."
+            },
+            {
+              "id": "P03",
+              "title": "Workday Testing",
+              "summary": "Test effective dates, identities, access, integrations and release regression."
+            },
+            {
+              "id": "P04",
+              "title": "Workday AI and Data",
+              "summary": "Use Sana, Trusted Agent Platform and Data Cloud with evaluated and authorized tools."
+            },
+            {
+              "id": "P05",
+              "title": "Recruiting",
+              "summary": "Trace candidates, applications, requisitions and a controlled hire handoff."
+            },
+            {
+              "id": "P06",
+              "title": "Talent and Performance",
+              "summary": "Configure goals, reviews and skills with controlled reviewer access."
+            },
+            {
+              "id": "P07",
+              "title": "Learning",
+              "summary": "Keep courses, offerings, enrollments and verified completion evidence distinct."
+            },
+            {
+              "id": "P08",
+              "title": "Workforce Management",
+              "summary": "Reconcile time, absence and scheduling under approved policies."
+            },
+            {
+              "id": "P09",
+              "title": "Payroll and Integrations",
+              "summary": "Test country-specific payroll handoffs and replay on synthetic data; payments remain off."
+            },
+            {
+              "id": "P10",
+              "title": "Benefits and Compensation",
+              "summary": "Configure eligibility, enrollment and approvals while protecting restricted data."
+            },
+            {
+              "id": "P11",
+              "title": "HR Service and Experience",
+              "summary": "Route employee help and onboarding without exposing confidential cases."
+            },
+            {
+              "id": "P12",
+              "title": "Workday Analytics",
+              "summary": "Publish governed HR measures with correct populations, effective dates and access."
+            }
+          ]
+        }
+      ],
+      "brochure": "Workday FDE Programme Brochure.pdf",
+      "platformBrochure": "Workday Platform Track Brochure.pdf"
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake Forward Deployed AI Engineer",
+      "shortName": "Snowflake",
+      "platform": "Snowflake",
+      "category": "data",
+      "color": "#29B5E8",
+      "code": "SFN",
+      "modules": 10,
+      "total": 30,
+      "pages": [
+        165,
+        176
+      ],
+      "audience": "Data engineers comfortable with SQL and Python",
+      "summary": "Build Snowflake pipelines, governed analytics, Cortex and an application, with access, quality, cost and recovery tested.",
+      "project": "Order Fulfillment Exception Workbench: one project across all ten modules",
+      "outcome": "Trace raw order events to a governed business answer, then an application and a read-only assistant.",
+      "tools": [
+        "Snowpark",
+        "Dynamic Tables",
+        "Iceberg",
+        "Cortex",
+        "Streamlit"
+      ],
+      "assessment": "Final demonstration: 75 of 100 points suggested to complete, with access and replay checks.",
+      "access": "SQL and Python readiness required; Practice accounts, budgets and feature entitlements must be confirmed. Missing features are labelled simulations.",
+      "groups": [
+        {
+          "title": "Snowflake platform modules",
+          "modules": [
+            {
+              "id": "M01",
+              "title": "Architecture, Account Setup and Access",
+              "summary": ""
+            },
+            {
+              "id": "M02",
+              "title": "SQL, Semi-Structured Data and Modeling",
+              "summary": ""
+            },
+            {
+              "id": "M03",
+              "title": "Batch and Streaming Ingestion",
+              "summary": ""
+            },
+            {
+              "id": "M04",
+              "title": "Snowpark Python and Reusable Processing",
+              "summary": ""
+            },
+            {
+              "id": "M05",
+              "title": "Incremental Pipelines: Dynamic Tables, Streams and Tasks",
+              "summary": ""
+            },
+            {
+              "id": "M06",
+              "title": "Lakehouse, Iceberg and Data Collaboration",
+              "summary": ""
+            },
+            {
+              "id": "M07",
+              "title": "Governance, Data Quality and Effective Access",
+              "summary": ""
+            },
+            {
+              "id": "M08",
+              "title": "Performance, Observability and Cost Engineering",
+              "summary": ""
+            },
+            {
+              "id": "M09",
+              "title": "Semantic Analytics, Cortex Analyst, Search and Agents",
+              "summary": ""
+            },
+            {
+              "id": "M10",
+              "title": "Data Application, Testing, Deployment and FDE Handoff",
+              "summary": ""
+            }
+          ]
+        }
+      ],
+      "brochure": "Snowflake FDE Programme Brochure.pdf",
+      "platformBrochure": "Snowflake Platform Track Brochure.pdf"
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks Forward Deployed AI Engineer",
+      "shortName": "Databricks",
+      "platform": "Databricks",
+      "category": "data",
+      "color": "#FF5A36",
+      "code": "DBX",
+      "modules": 10,
+      "total": 30,
+      "pages": [
+        177,
+        187
+      ],
+      "audience": "Data engineers comfortable with SQL and Python",
+      "summary": "Build a governed lakehouse, Genie analytics, MLflow and a reproducible deployment, with access, quality, cost and recovery tested.",
+      "project": "Order Fulfillment Exception Workbench: one project across all ten modules",
+      "outcome": "Trace raw order events to a governed business answer, then an application and a read-only assistant.",
+      "tools": [
+        "Delta Lake",
+        "Lakeflow",
+        "Unity Catalog",
+        "Genie",
+        "MLflow",
+        "Bundles"
+      ],
+      "assessment": "Final demonstration: 75 of 100 points suggested to complete, with access and replay checks.",
+      "access": "SQL and Python readiness required; Spark is taught. Practice accounts, budgets and feature entitlements must be confirmed. Missing features are labelled simulations.",
+      "groups": [
+        {
+          "title": "Databricks platform modules",
+          "modules": [
+            {
+              "id": "M01",
+              "title": "Architecture, Compute and Workspace Foundations",
+              "summary": ""
+            },
+            {
+              "id": "M02",
+              "title": "Delta Lake, PySpark and Medallion Modeling",
+              "summary": ""
+            },
+            {
+              "id": "M03",
+              "title": "Ingestion: Auto Loader, Lakeflow Connect and Streaming",
+              "summary": ""
+            },
+            {
+              "id": "M04",
+              "title": "Declarative Pipelines and Data Quality",
+              "summary": ""
+            },
+            {
+              "id": "M05",
+              "title": "Lakeflow Jobs, Testing and Production Orchestration",
+              "summary": ""
+            },
+            {
+              "id": "M06",
+              "title": "Unity Catalog Governance, Sharing and Security",
+              "summary": ""
+            },
+            {
+              "id": "M07",
+              "title": "Performance, Table Layout and Cost Observability",
+              "summary": ""
+            },
+            {
+              "id": "M08",
+              "title": "SQL, Dashboards and Genie Analytics",
+              "summary": ""
+            },
+            {
+              "id": "M09",
+              "title": "MLflow, Governed Retrieval and Applied AI",
+              "summary": ""
+            },
+            {
+              "id": "M10",
+              "title": "Deployment, Applications and Operational Handoff",
+              "summary": ""
+            }
+          ]
+        }
+      ],
+      "brochure": "Databricks FDE Programme Brochure.pdf",
+      "platformBrochure": "Databricks Platform Track Brochure.pdf"
+    },
+    {
+      "id": "microsoft-fabric",
+      "name": "Microsoft Fabric Forward Deployed AI Engineer",
+      "shortName": "Microsoft Fabric",
+      "platform": "Microsoft Fabric",
+      "category": "data",
+      "color": "#0078D4",
+      "code": "FAB",
+      "modules": 10,
+      "total": 30,
+      "pages": [
+        188,
+        198
+      ],
+      "audience": "Data engineers comfortable with SQL and Python",
+      "summary": "Build OneLake, Power BI, real-time intelligence and an evaluated data agent, with access, quality, cost and recovery tested.",
+      "project": "Order Fulfillment Exception Workbench: one project across all ten modules",
+      "outcome": "Trace raw order events to a governed business answer, then an application and a read-only assistant.",
+      "tools": [
+        "OneLake",
+        "Data Factory",
+        "Spark",
+        "KQL",
+        "Power BI",
+        "Data Agents"
+      ],
+      "assessment": "Final demonstration: 75 of 100 points suggested to complete, with access and replay checks.",
+      "access": "SQL and Python readiness required; Spark, KQL and DAX are taught. Practice accounts, budgets and feature entitlements must be confirmed. Missing features are labelled simulations.",
+      "groups": [
+        {
+          "title": "Microsoft Fabric platform modules",
+          "modules": [
+            {
+              "id": "M01",
+              "title": "Architecture, Workspaces, Capacity and OneLake",
+              "summary": ""
+            },
+            {
+              "id": "M02",
+              "title": "Lakehouse, Spark and Delta Engineering",
+              "summary": ""
+            },
+            {
+              "id": "M03",
+              "title": "Data Factory Ingestion: Copy Jobs, Pipelines, Dataflows and Mirroring",
+              "summary": ""
+            },
+            {
+              "id": "M04",
+              "title": "Warehouse, T-SQL and Analytical Modeling",
+              "summary": ""
+            },
+            {
+              "id": "M05",
+              "title": "Orchestration, Testing and Reliable Operations",
+              "summary": ""
+            },
+            {
+              "id": "M06",
+              "title": "Real-Time Intelligence: Eventstreams, Eventhouse and KQL",
+              "summary": ""
+            },
+            {
+              "id": "M07",
+              "title": "Security, OneLake Governance and Sharing",
+              "summary": ""
+            },
+            {
+              "id": "M08",
+              "title": "Power BI Semantic Models, DAX and Direct Lake",
+              "summary": ""
+            },
+            {
+              "id": "M09",
+              "title": "Data Agents, Copilot and Evaluated AI Analytics",
+              "summary": ""
+            },
+            {
+              "id": "M10",
+              "title": "Performance, Capacity, CI/CD and Operational Handoff",
+              "summary": ""
+            }
+          ]
+        }
+      ],
+      "brochure": "Microsoft Fabric FDE Programme Brochure.pdf",
+      "platformBrochure": "Microsoft Fabric Platform Track Brochure.pdf"
+    }
+  ]
+}

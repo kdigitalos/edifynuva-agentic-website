@@ -1,0 +1,669 @@
+{
+  "slug": "fde-2027-snowflake",
+  "name": "Snowflake Forward Deployed AI Engineer",
+  "accent": "#1672B8",
+  "tint": "#EBF5FD",
+  "brochureProgram": "Snowflake Forward Deployed AI Engineer",
+  "hero": {
+    "eyebrow": "2027 curriculum · 30 modules · three tracks",
+    "title": "Snowflake Forward Deployed AI Engineer",
+    "summary": "A customer-embedded, code-first program: own the journey from an <strong>ambiguous enterprise problem to an adopted production AI system</strong> — run discovery and vision-lock, build agents with the Claude Agent SDK, OpenAI Agents SDK and LangGraph, integrate them into the customer's systems through MCP, and ship with <strong>evals, governance evidence and adoption metrics</strong>.",
+    "primaryCta": "Explore the curriculum →",
+    "secondaryCta": "Read programme brochure",
+    "proof": [
+      {
+        "n": "3",
+        "l": "tracks"
+      },
+      {
+        "n": "4",
+        "l": "delivery stages"
+      },
+      {
+        "n": "30",
+        "l": "modules"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Business and Product",
+        "m": "10 modules · Find the problem worth solving, and prove the result.",
+        "hot": ""
+      },
+      {
+        "t": "AI and Data",
+        "m": "10 modules · Build the agent, end to end.",
+        "hot": ""
+      },
+      {
+        "t": "Snowflake",
+        "m": "10 modules · Snowpark · Dynamic Tables · Iceberg · Cortex · Streamlit",
+        "hot": ""
+      }
+    ],
+    "titleA": "Snowflake Forward Deployed AI",
+    "titleB": "Engineer.",
+    "summaryText": "Build Snowflake pipelines, governed analytics, Cortex and an application, with access, quality, cost and recovery tested.",
+    "titlePre": "Become a",
+    "titleBreak": false,
+    "titleSingleLine": false
+  },
+  "partnersLabel": "The Edify Nuva alumni community",
+  "direct": {
+    "kicker": "The FDE role",
+    "q": "What does this programme prepare you to deliver?",
+    "lead": "Build Snowflake pipelines, governed analytics, Cortex and an application, with access, quality, cost and recovery tested.",
+    "body": "Trace raw order events to a governed business answer, then an application and a read-only assistant.",
+    "chainTitle": "Four delivery stages",
+    "chainSub": "Every stage closes on evidence.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "Discover and scope",
+        "items": [
+          "Is this a real problem worth solving?",
+          "Use-case brief, baseline, target and exclusions."
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Prototype and build",
+        "items": [
+          "Does a small version work on real data?",
+          "A reviewed test set that meets agreed quality and safety thresholds."
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Validate and release",
+        "items": [
+          "Does it work here, with real users, safely?",
+          "Process-owner approval and an accepted operational handoff."
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Measure and improve",
+        "items": [
+          "Did it work, and what comes next?",
+          "A measured decision to expand, change or stop."
+        ]
+      }
+    ]
+  },
+  "landscape": {
+    "kicker": "The forward deployed landscape · 2026",
+    "h2": "Enterprises stopped buying demos. They hire the people who ship.",
+    "h2a": "Enterprises stopped buying demos.",
+    "h2b": "They hire the people who ship.",
+    "items": [
+      {
+        "t": "The FDE model goes mainstream",
+        "layer": "Role",
+        "d": "Pioneered by Palantir and now standard at Anthropic, OpenAI, Salesforce, ServiceNow and the major consultancies — engineers who embed with customers, own the outcome and bring product feedback home. One of the fastest-growing AI job titles of 2026."
+      },
+      {
+        "t": "Agent SDKs & frameworks",
+        "layer": "Build layer",
+        "d": "Claude Agent SDK, OpenAI Agents SDK and Responses API, LangGraph, Google ADK — plus vendor platforms such as Agentforce, ServiceNow AI Agent Studio and Microsoft Copilot Studio that FDEs configure and extend."
+      },
+      {
+        "t": "MCP as the enterprise integration standard",
+        "layer": "Protocol layer",
+        "d": "Salesforce Headless Toolkit, ServiceNow MCP server, GitHub, Slack, Snowflake and thousands of servers speak MCP; A2A and agent skills extend it. FDEs build the custom servers that connect agents to legacy systems."
+      },
+      {
+        "t": "Evals, observability & reliability",
+        "layer": "Proof layer",
+        "d": "Eval datasets, LLM-as-judge, regression suites and tracing — LangSmith, Langfuse, Braintrust, OpenTelemetry. Customers now ask for the eval report before the go-live date."
+      },
+      {
+        "t": "Governance & regulation",
+        "layer": "Trust layer",
+        "d": "EU AI Act obligations phasing in, NIST AI RMF and ISO 42001 adoption, plus vendor trust layers (Salesforce Guardian, ServiceNow AI Control Tower). FDEs produce the evidence pack."
+      },
+      {
+        "t": "Coding agents in delivery",
+        "layer": "Velocity layer",
+        "d": "Claude Code, Codex and Cursor let a small squad deliver what used to take a team — FDEs direct them, review their output and build the skills and MCP servers that make them safe on customer code."
+      }
+    ],
+    "note": "What this means for your career: forward deployed roles pay a premium because they combine engineering with customer delivery — the differentiator is a live engagement you ran from discovery to adopted production system, with eval and governance evidence, not a portfolio of demos."
+  },
+  "who": {
+    "kicker": "Who this programme suits",
+    "h2": "Data engineers comfortable with SQL and Python",
+    "tags": [
+      "Data engineers comfortable with SQL and Python",
+      "Business and Product practitioners",
+      "AI and Data practitioners"
+    ],
+    "note": "SQL and Python readiness required; Practice accounts, budgets and feature entitlements must be confirmed. Missing features are labelled simulations.",
+    "abilKicker": "What you build",
+    "abilH2": "Order Fulfillment Exception Workbench: one project across all ten modules",
+    "abilities": [
+      {
+        "t": "Understand the business",
+        "d": "Find the problem worth solving, and prove the result."
+      },
+      {
+        "t": "Build the agent",
+        "d": "Build the agent, end to end."
+      },
+      {
+        "t": "Deliver on Snowflake",
+        "d": "Trace raw order events to a governed business answer, then an application and a read-only assistant."
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "2027 programme curriculum",
+    "h2": "The complete Snowflake Forward Deployed AI Engineer curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Business and Product",
+        "d": "Find the problem worth solving, and prove the result.",
+        "modules": [
+          {
+            "n": "B01",
+            "t": "Foundation for the FD AI Engineer",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Connect business, enterprise systems, software delivery and AI in one picture."
+            ]
+          },
+          {
+            "n": "B02",
+            "t": "Delivery lifecycle, pod and role charter",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Work through four evidence gates with a role charter, RACI and weekly client update."
+            ]
+          },
+          {
+            "n": "B03",
+            "t": "Problems, people and discovery",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Turn a request into a measurable problem, baseline and target."
+            ]
+          },
+          {
+            "n": "B04",
+            "t": "Process redesign, data and baselines",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Map real work, decide what the agent and person each own, and fix the baseline."
+            ]
+          },
+          {
+            "n": "B05",
+            "t": "Priorities, business case and AI cost",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Compare options, cost each AI task and test a worse case."
+            ]
+          },
+          {
+            "n": "B06",
+            "t": "Requirements that can be tested",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Write stories, acceptance criteria and measurable AI behaviour thresholds."
+            ]
+          },
+          {
+            "n": "B07",
+            "t": "Designing AI solutions and prototypes",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Choose the simplest design that works and test it with a prototype."
+            ]
+          },
+          {
+            "n": "B08",
+            "t": "Evals, responsible AI and data protection",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build evaluation sets, test fairness and misuse, and prepare the release decision."
+            ]
+          },
+          {
+            "n": "B09",
+            "t": "Proposal, go-live, adoption and enablement",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Pitch the proposal, plan the pilot and rollback, and enable the client team."
+            ]
+          },
+          {
+            "n": "B10",
+            "t": "Measure, operate and expand",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Measure the result caused by the intervention, run weekly operations and assess the next use case."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "AI and Data",
+        "d": "Build the agent, end to end.",
+        "modules": [
+          {
+            "n": "A01",
+            "t": "ML, deep learning and LLM foundations",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Compare rules, classical ML and an LLM; build a propensity model and a model comparison."
+            ]
+          },
+          {
+            "n": "A02",
+            "t": "FastAPI and LLM application engineering",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a typed and tested assistant API with streaming and model fallback."
+            ]
+          },
+          {
+            "n": "A03",
+            "t": "Data engineering essentials for AI",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Create governed and tested data on PostgreSQL and Databricks with dlt and dbt."
+            ]
+          },
+          {
+            "n": "A04",
+            "t": "RAG and knowledge retrieval",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a policy retrieval service with cited, access-controlled answers and measured retrieval quality."
+            ]
+          },
+          {
+            "n": "A05",
+            "t": "Ontology, knowledge graphs and GraphRAG",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Model the admissions domain in Neo4j and ground retrieval and actions in the graph."
+            ]
+          },
+          {
+            "n": "A06",
+            "t": "Agent foundations: workflows and LangGraph",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a stateful admissions agent with memory, approval and recovery."
+            ]
+          },
+          {
+            "n": "A07",
+            "t": "Tools and protocols: MCP, Agent Skills, Claude Agent SDK",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Expose scoped tools through MCP and work with agent skills and coding agents."
+            ]
+          },
+          {
+            "n": "A08",
+            "t": "Multi-agent systems, A2A and n8n automation",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Coordinate agents across frameworks and trigger workflows from business events."
+            ]
+          },
+          {
+            "n": "A09",
+            "t": "Evals, guardrails and observability",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Measure quality with Langfuse and promptfoo and gate unsafe behaviour before release."
+            ]
+          },
+          {
+            "n": "A10",
+            "t": "Autonomous agents in production",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Harden and deploy the agent through an evaluation-gated pipeline; defend it on unseen cases."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Snowflake · Snowflake platform modules",
+        "d": "Trace raw order events to a governed business answer, then an application and a read-only assistant.",
+        "modules": [
+          {
+            "n": "M01",
+            "t": "Architecture, Account Setup and Access",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M02",
+            "t": "SQL, Semi-Structured Data and Modeling",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M03",
+            "t": "Batch and Streaming Ingestion",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M04",
+            "t": "Snowpark Python and Reusable Processing",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M05",
+            "t": "Incremental Pipelines: Dynamic Tables, Streams and Tasks",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M06",
+            "t": "Lakehouse, Iceberg and Data Collaboration",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M07",
+            "t": "Governance, Data Quality and Effective Access",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M08",
+            "t": "Performance, Observability and Cost Engineering",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M09",
+            "t": "Semantic Analytics, Cortex Analyst, Search and Agents",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "M10",
+            "t": "Data Application, Testing, Deployment and FDE Handoff",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "items": []
+  },
+  "tools": {
+    "kicker": "Tools in the curriculum",
+    "h2a": "The tools behind",
+    "h2b": "the work you deliver.",
+    "items": [
+      "LangGraph",
+      "MCP",
+      "Neo4j",
+      "Langfuse",
+      "Snowpark",
+      "Dynamic Tables",
+      "Iceberg",
+      "Cortex",
+      "Streamlit"
+    ]
+  },
+  "projects": {
+    "kicker": "Hands-on work",
+    "h2a": "Build evidence.",
+    "h2b": "Explain the result.",
+    "sub": "Trace raw order events to a governed business answer, then an application and a read-only assistant.",
+    "items": [
+      {
+        "tag": "Platform project",
+        "t": "Order Fulfillment Exception Workbench: one project across all ten modules",
+        "d": "Trace raw order events to a governed business answer, then an application and a read-only assistant.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Discover and scope",
+            "d": "Use-case brief, baseline, target and exclusions."
+          },
+          {
+            "n": "02",
+            "t": "Prototype and build",
+            "d": "A reviewed test set that meets agreed quality and safety thresholds."
+          },
+          {
+            "n": "03",
+            "t": "Validate and release",
+            "d": "Process-owner approval and an accepted operational handoff."
+          },
+          {
+            "n": "04",
+            "t": "Measure and improve",
+            "d": "A measured decision to expand, change or stop."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Assessment",
+            "v": "Final demonstration: 75 of 100 points suggested to complete, with access and replay checks."
+          }
+        ],
+        "chips": [
+          "Snowpark",
+          "Dynamic Tables",
+          "Iceberg",
+          "Cortex",
+          "Streamlit"
+        ]
+      },
+      {
+        "tag": "Shared track",
+        "t": "Business and Product engagement file",
+        "d": "A complete engagement file across KDigital and four fictional client cases.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Discovery",
+          "Business case",
+          "Requirements",
+          "Measured value"
+        ]
+      },
+      {
+        "tag": "Shared track",
+        "t": "CampusBridge admissions assistant",
+        "d": "The CampusBridge admissions assistant, built in ten stages.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data",
+          "Agents",
+          "MCP",
+          "Evals"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "cert": {
+    "kicker": "Assessment",
+    "h2": "Demonstrate the work you can deliver.",
+    "body": "Final demonstration: 75 of 100 points suggested to complete, with access and replay checks."
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Forward Deployed AI Engineer",
+        "d": "Embed with customers to ship agent systems into production."
+      },
+      {
+        "t": "Forward Deployed Solutions Engineer (Applied AI)",
+        "d": "Own discovery, build and launch for enterprise AI deals."
+      },
+      {
+        "t": "AI Delivery / Implementation Engineer",
+        "d": "Deliver agent programs for consultancies and partners."
+      },
+      {
+        "t": "Agentic AI Engineer",
+        "d": "Design and ship multi-agent systems with MCP tools and evals."
+      },
+      {
+        "t": "AI Integration / MCP Engineer",
+        "d": "Build MCP servers connecting agents to Salesforce, ServiceNow, SAP and legacy systems."
+      },
+      {
+        "t": "Customer Engineer — AI Platforms",
+        "d": "Technical delivery for AI platform vendors and labs."
+      },
+      {
+        "t": "AI Solutions Architect (Applied)",
+        "d": "Design enterprise agent solutions across vendors."
+      },
+      {
+        "t": "AI Quality & Governance Engineer",
+        "d": "Own eval harnesses, red-teaming and compliance evidence."
+      },
+      {
+        "t": "Technical Program Lead — AI Missions",
+        "d": "Run squads delivering AI outcomes for customers."
+      },
+      {
+        "t": "Head of Forward Deployed Engineering (career path)",
+        "d": "Grow toward leading FDE teams and practices."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an ambiguous enterprise problem to an adopted production system — run discovery and vision-lock, build agents with the Claude Agent SDK or LangGraph, integrate them through custom MCP servers, prove them with evals and governance evidence, launch in the customer's cloud and report the value."
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "alumni": {
+    "kicker": "AI Engineer alumni",
+    "h2": "Hundreds of AI engineering careers launched."
+  },
+  "locations": {
+    "kicker": "Our locations",
+    "h2a": "Come chat with us — over coffee,",
+    "h2b": "or over Zoom.",
+    "sub": "One flagship campus in Hyderabad, plus online classes running on Indian and US timezones.",
+    "online": "Weekend and evening classes running on IST and PST. Every online class ships the same project — multi-agent system, MCP fleet, A2A coordination, eval harness — as the on‑campus track."
+  },
+  "faq": {
+    "kicker": "Programme questions",
+    "h2a": "Know the structure.",
+    "h2b": "Choose your pathway.",
+    "sub": "Curriculum and practice access are discussed before enrolment.",
+    "items": [
+      {
+        "q": "How are the modules counted?",
+        "a": "10 Business and Product + 10 AI and Data + 10 Snowflake modules = 30 modules. Learners go deep in one track and learn enough of the other two to work in a delivery pod."
+      },
+      {
+        "q": "Who is this programme for?",
+        "a": "Data engineers comfortable with SQL and Python. SQL and Python readiness required; Practice accounts, budgets and feature entitlements must be confirmed. Missing features are labelled simulations."
+      },
+      {
+        "q": "What will I build?",
+        "a": "Order Fulfillment Exception Workbench: one project across all ten modules. Trace raw order events to a governed business answer, then an application and a read-only assistant."
+      },
+      {
+        "q": "How is the work assessed?",
+        "a": "Final demonstration: 75 of 100 points suggested to complete, with access and replay checks."
+      },
+      {
+        "q": "Are fees, batches and platform access confirmed?",
+        "a": "Discuss dates, fees and training access with an advisor. Vendor entitlements and practice environments must be confirmed. Missing capabilities are labelled simulations."
+      },
+      {
+        "q": "Does completion guarantee employment or a vendor certificate?",
+        "a": "No. Curriculum completion does not guarantee a job, salary or vendor certification."
+      }
+    ]
+  },
+  "cta": {
+    "h2a": "One million AI‑native professionals by 2027.",
+    "h2b": "Let's put you in that number.",
+    "sub": "Book a 20‑minute advisor call. We'll map your current role to the right program, talk honestly about timelines, and walk you through a real class's project.",
+    "primary": "Book an advisor call →",
+    "secondary": "Download brochure"
+  },
+  "whyNow": false,
+  "howItRuns": false,
+  "salary": null,
+  "programmeBrochureUrl": "/brochures/fde-2027/Snowflake%20FDE%20Programme%20Brochure.pdf"
+}

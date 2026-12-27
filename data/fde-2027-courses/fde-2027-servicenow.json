@@ -1,0 +1,1892 @@
+{
+  "slug": "fde-2027-servicenow",
+  "name": "ServiceNow Forward Deployed AI Engineer",
+  "accent": "#1F3FCF",
+  "tint": "#EBEFFD",
+  "brochureProgram": "ServiceNow Forward Deployed AI Engineer",
+  "hero": {
+    "eyebrow": "2027 curriculum · 173 modules · three tracks",
+    "title": "ServiceNow Forward Deployed AI Engineer",
+    "summary": "A customer-embedded, code-first program: own the journey from an <strong>ambiguous enterprise problem to an adopted production AI system</strong> — run discovery and vision-lock, build agents with the Claude Agent SDK, OpenAI Agents SDK and LangGraph, integrate them into the customer's systems through MCP, and ship with <strong>evals, governance evidence and adoption metrics</strong>.",
+    "primaryCta": "Explore the curriculum →",
+    "secondaryCta": "Read programme brochure",
+    "proof": [
+      {
+        "n": "3",
+        "l": "tracks"
+      },
+      {
+        "n": "4",
+        "l": "delivery stages"
+      },
+      {
+        "n": "173",
+        "l": "modules"
+      }
+    ],
+    "snapshot": [
+      {
+        "t": "Business and Product",
+        "m": "10 modules · Find the problem worth solving, and prove the result.",
+        "hot": ""
+      },
+      {
+        "t": "AI and Data",
+        "m": "10 modules · Build the agent, end to end.",
+        "hot": ""
+      },
+      {
+        "t": "ServiceNow",
+        "m": "153 modules · Flow Designer · ATF · CMDB · AI Agent Studio · IntegrationHub · AI governance",
+        "hot": ""
+      }
+    ],
+    "titleA": "ServiceNow Forward Deployed AI",
+    "titleB": "Engineer.",
+    "summaryText": "Deliver on one governed instance, from platform foundations to enterprise workflows and AI agents.",
+    "titlePre": "Become a",
+    "titleBreak": false,
+    "titleSingleLine": false
+  },
+  "partnersLabel": "The Edify Nuva alumni community",
+  "direct": {
+    "kicker": "The FDE role",
+    "q": "What does this programme prepare you to deliver?",
+    "lead": "Deliver on one governed instance, from platform foundations to enterprise workflows and AI agents.",
+    "body": "Build administration, development, testing and AI foundations, then eight enterprise implementations.",
+    "chainTitle": "Four delivery stages",
+    "chainSub": "Every stage closes on evidence.",
+    "chain": [
+      {
+        "n": "01",
+        "t": "Discover and scope",
+        "items": [
+          "Is this a real problem worth solving?",
+          "Use-case brief, baseline, target and exclusions."
+        ]
+      },
+      {
+        "n": "02",
+        "t": "Prototype and build",
+        "items": [
+          "Does a small version work on real data?",
+          "A reviewed test set that meets agreed quality and safety thresholds."
+        ]
+      },
+      {
+        "n": "03",
+        "t": "Validate and release",
+        "items": [
+          "Does it work here, with real users, safely?",
+          "Process-owner approval and an accepted operational handoff."
+        ]
+      },
+      {
+        "n": "04",
+        "t": "Measure and improve",
+        "items": [
+          "Did it work, and what comes next?",
+          "A measured decision to expand, change or stop."
+        ]
+      }
+    ]
+  },
+  "landscape": {
+    "kicker": "The forward deployed landscape · 2026",
+    "h2": "Enterprises stopped buying demos. They hire the people who ship.",
+    "h2a": "Enterprises stopped buying demos.",
+    "h2b": "They hire the people who ship.",
+    "items": [
+      {
+        "t": "The FDE model goes mainstream",
+        "layer": "Role",
+        "d": "Pioneered by Palantir and now standard at Anthropic, OpenAI, Salesforce, ServiceNow and the major consultancies — engineers who embed with customers, own the outcome and bring product feedback home. One of the fastest-growing AI job titles of 2026."
+      },
+      {
+        "t": "Agent SDKs & frameworks",
+        "layer": "Build layer",
+        "d": "Claude Agent SDK, OpenAI Agents SDK and Responses API, LangGraph, Google ADK — plus vendor platforms such as Agentforce, ServiceNow AI Agent Studio and Microsoft Copilot Studio that FDEs configure and extend."
+      },
+      {
+        "t": "MCP as the enterprise integration standard",
+        "layer": "Protocol layer",
+        "d": "Salesforce Headless Toolkit, ServiceNow MCP server, GitHub, Slack, Snowflake and thousands of servers speak MCP; A2A and agent skills extend it. FDEs build the custom servers that connect agents to legacy systems."
+      },
+      {
+        "t": "Evals, observability & reliability",
+        "layer": "Proof layer",
+        "d": "Eval datasets, LLM-as-judge, regression suites and tracing — LangSmith, Langfuse, Braintrust, OpenTelemetry. Customers now ask for the eval report before the go-live date."
+      },
+      {
+        "t": "Governance & regulation",
+        "layer": "Trust layer",
+        "d": "EU AI Act obligations phasing in, NIST AI RMF and ISO 42001 adoption, plus vendor trust layers (Salesforce Guardian, ServiceNow AI Control Tower). FDEs produce the evidence pack."
+      },
+      {
+        "t": "Coding agents in delivery",
+        "layer": "Velocity layer",
+        "d": "Claude Code, Codex and Cursor let a small squad deliver what used to take a team — FDEs direct them, review their output and build the skills and MCP servers that make them safe on customer code."
+      }
+    ],
+    "note": "What this means for your career: forward deployed roles pay a premium because they combine engineering with customer delivery — the differentiator is a live engagement you ran from discovery to adopted production system, with eval and governance evidence, not a portfolio of demos."
+  },
+  "who": {
+    "kicker": "Who this programme suits",
+    "h2": "ServiceNow administrators, developers and implementers",
+    "tags": [
+      "ServiceNow administrators, developers and implementers",
+      "Business and Product practitioners",
+      "AI and Data practitioners"
+    ],
+    "note": "Non-production instances and synthetic records. Licensed AI and implementation features require suitable training access.",
+    "abilKicker": "What you build",
+    "abilH2": "GlobalTech: one governed instance built out across twelve programs",
+    "abilities": [
+      {
+        "t": "Understand the business",
+        "d": "Find the problem worth solving, and prove the result."
+      },
+      {
+        "t": "Build the agent",
+        "d": "Build the agent, end to end."
+      },
+      {
+        "t": "Deliver on ServiceNow",
+        "d": "Build administration, development, testing and AI foundations, then eight enterprise implementations."
+      }
+    ]
+  },
+  "curriculum": {
+    "kicker": "2027 programme curriculum",
+    "h2": "The complete ServiceNow Forward Deployed AI Engineer curriculum",
+    "sections": [
+      {
+        "n": "01",
+        "t": "Business and Product",
+        "d": "Find the problem worth solving, and prove the result.",
+        "modules": [
+          {
+            "n": "B01",
+            "t": "Foundation for the FD AI Engineer",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Connect business, enterprise systems, software delivery and AI in one picture."
+            ]
+          },
+          {
+            "n": "B02",
+            "t": "Delivery lifecycle, pod and role charter",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Work through four evidence gates with a role charter, RACI and weekly client update."
+            ]
+          },
+          {
+            "n": "B03",
+            "t": "Problems, people and discovery",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Turn a request into a measurable problem, baseline and target."
+            ]
+          },
+          {
+            "n": "B04",
+            "t": "Process redesign, data and baselines",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Map real work, decide what the agent and person each own, and fix the baseline."
+            ]
+          },
+          {
+            "n": "B05",
+            "t": "Priorities, business case and AI cost",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Compare options, cost each AI task and test a worse case."
+            ]
+          },
+          {
+            "n": "B06",
+            "t": "Requirements that can be tested",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Write stories, acceptance criteria and measurable AI behaviour thresholds."
+            ]
+          },
+          {
+            "n": "B07",
+            "t": "Designing AI solutions and prototypes",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Choose the simplest design that works and test it with a prototype."
+            ]
+          },
+          {
+            "n": "B08",
+            "t": "Evals, responsible AI and data protection",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build evaluation sets, test fairness and misuse, and prepare the release decision."
+            ]
+          },
+          {
+            "n": "B09",
+            "t": "Proposal, go-live, adoption and enablement",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Pitch the proposal, plan the pilot and rollback, and enable the client team."
+            ]
+          },
+          {
+            "n": "B10",
+            "t": "Measure, operate and expand",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Measure the result caused by the intervention, run weekly operations and assess the next use case."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "02",
+        "t": "AI and Data",
+        "d": "Build the agent, end to end.",
+        "modules": [
+          {
+            "n": "A01",
+            "t": "ML, deep learning and LLM foundations",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Compare rules, classical ML and an LLM; build a propensity model and a model comparison."
+            ]
+          },
+          {
+            "n": "A02",
+            "t": "FastAPI and LLM application engineering",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a typed and tested assistant API with streaming and model fallback."
+            ]
+          },
+          {
+            "n": "A03",
+            "t": "Data engineering essentials for AI",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Create governed and tested data on PostgreSQL and Databricks with dlt and dbt."
+            ]
+          },
+          {
+            "n": "A04",
+            "t": "RAG and knowledge retrieval",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a policy retrieval service with cited, access-controlled answers and measured retrieval quality."
+            ]
+          },
+          {
+            "n": "A05",
+            "t": "Ontology, knowledge graphs and GraphRAG",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Model the admissions domain in Neo4j and ground retrieval and actions in the graph."
+            ]
+          },
+          {
+            "n": "A06",
+            "t": "Agent foundations: workflows and LangGraph",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Build a stateful admissions agent with memory, approval and recovery."
+            ]
+          },
+          {
+            "n": "A07",
+            "t": "Tools and protocols: MCP, Agent Skills, Claude Agent SDK",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Expose scoped tools through MCP and work with agent skills and coding agents."
+            ]
+          },
+          {
+            "n": "A08",
+            "t": "Multi-agent systems, A2A and n8n automation",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Coordinate agents across frameworks and trigger workflows from business events."
+            ]
+          },
+          {
+            "n": "A09",
+            "t": "Evals, guardrails and observability",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Measure quality with Langfuse and promptfoo and gate unsafe behaviour before release."
+            ]
+          },
+          {
+            "n": "A10",
+            "t": "Autonomous agents in production",
+            "tag": "SHARED TRACK",
+            "topics": [
+              "Harden and deploy the agent through an evaluation-gated pipeline; defend it on unseen cases."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "03",
+        "t": "ServiceNow · Administration",
+        "d": "Model records, protect access, run the CMDB to CSDM and move releases safely.",
+        "modules": [
+          {
+            "n": "P01.01",
+            "t": "Platform, instances and releases",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.02",
+            "t": "User interface and navigation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.03",
+            "t": "Data model: tables, fields, relationships",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.04",
+            "t": "Forms, lists and no-code behaviour",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.05",
+            "t": "Users, groups and roles",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.06",
+            "t": "Access controls and data protection",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.07",
+            "t": "Importing and maintaining data",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.08",
+            "t": "CMDB fundamentals",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.09",
+            "t": "CSDM: modelling services",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.10",
+            "t": "Notifications, events, scheduled work",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.11",
+            "t": "Automation without code",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.12",
+            "t": "Reporting for administrators",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.13",
+            "t": "Coordinating releases",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P01.14",
+            "t": "Platform health, security, AI readiness",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "04",
+        "t": "ServiceNow · Development",
+        "d": "Build a scoped application and integrate it securely.",
+        "modules": [
+          {
+            "n": "P02.01",
+            "t": "The developerʼs environment",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.02",
+            "t": "JavaScript for ServiceNow",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.03",
+            "t": "Designing the enrollment data model",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.04",
+            "t": "Client-side scripting",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.05",
+            "t": "Server-side APIs",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.06",
+            "t": "Business rules",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.07",
+            "t": "Script includes and client-server calls",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.08",
+            "t": "The request experience",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.09",
+            "t": "Flows, subflows and custom actions",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.10",
+            "t": "Integration and inbound APIs",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.11",
+            "t": "Outbound integrations and IntegrationHub",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.12",
+            "t": "Secure development",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.13",
+            "t": "AI-assisted development",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P02.14",
+            "t": "Packaging, deployment and handover",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "05",
+        "t": "ServiceNow · Testing",
+        "d": "Tie every business rule to a repeatable automated check.",
+        "modules": [
+          {
+            "n": "P03.01",
+            "t": "Testing on ServiceNow: what and why",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.02",
+            "t": "From business rule to test case",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.03",
+            "t": "Test data, users and environments",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.04",
+            "t": "Automated Test Framework fundamentals",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.05",
+            "t": "Server-side and form tests",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.06",
+            "t": "Catalog, flow, notification, API tests",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.07",
+            "t": "Data-driven and parameterised tests",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.08",
+            "t": "Testing user interfaces",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.09",
+            "t": "AI-assisted testing",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.10",
+            "t": "Access and security testing",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.11",
+            "t": "Integration and non-functional testing",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P03.12",
+            "t": "Regression, upgrades, release gates",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "06",
+        "t": "ServiceNow · AI and Data",
+        "d": "Connect governed data, build assistants and agents, and govern the AI.",
+        "modules": [
+          {
+            "n": "P04.01",
+            "t": "AI on the platform: a map",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.02",
+            "t": "Data readiness",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.03",
+            "t": "Governed data across systems",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.04",
+            "t": "Predictive Intelligence",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.05",
+            "t": "Search and knowledge grounding",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.06",
+            "t": "Conversational assistants",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.07",
+            "t": "Generative skills and prompts",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.08",
+            "t": "Understanding documents",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.09",
+            "t": "Building AI agents",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.10",
+            "t": "Agentic workflows and human oversight",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.11",
+            "t": "The open agent ecosystem",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.12",
+            "t": "Finding work worth automating",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.13",
+            "t": "Governing AI",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P04.14",
+            "t": "Evaluating and operating AI",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "07",
+        "t": "ServiceNow · IT Service Management",
+        "d": "Restore services and fulfil requests through accountable, measurable processes.",
+        "modules": [
+          {
+            "n": "P05.01",
+            "t": "ITSM and the implementation approach",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.02",
+            "t": "Agent and manager experience",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.03",
+            "t": "Incident Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.04",
+            "t": "Major incidents",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.05",
+            "t": "Problem Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.06",
+            "t": "Change Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.07",
+            "t": "Requests and the Service Catalog",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.08",
+            "t": "Knowledge Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.09",
+            "t": "Service levels",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.10",
+            "t": "Self-service and the employee front door",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.11",
+            "t": "Automation for ITSM",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.12",
+            "t": "AI for ITSM",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.13",
+            "t": "Measuring and improving",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P05.14",
+            "t": "Go-live",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "08",
+        "t": "ServiceNow · IT Operations Management",
+        "d": "Build trustworthy visibility and controlled event-to-action handling.",
+        "modules": [
+          {
+            "n": "P06.01",
+            "t": "ITOM foundations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.02",
+            "t": "The CMDB as an operational foundation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.03",
+            "t": "MID Server",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.04",
+            "t": "Discovery",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.05",
+            "t": "Cloud, containers and connectors",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.06",
+            "t": "Agents on the endpoint",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.07",
+            "t": "Service Mapping",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.08",
+            "t": "Event Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.09",
+            "t": "AIOps: metrics and logs",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.10",
+            "t": "From event to action, under control",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.11",
+            "t": "Reliability and synthetic checks",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P06.12",
+            "t": "Operating ITOM, and AI",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "09",
+        "t": "ServiceNow · IT Asset Management",
+        "d": "Track custody of every asset and reconcile software rights against inventory.",
+        "modules": [
+          {
+            "n": "P07.01",
+            "t": "ITAM foundations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.02",
+            "t": "Models, assets and consumables",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.03",
+            "t": "Organisation data",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.04",
+            "t": "Request, procure, receive",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.05",
+            "t": "Custody and inventory control",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.06",
+            "t": "Maintenance, refresh and disposal",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.07",
+            "t": "Asset finance",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.08",
+            "t": "Reliable inventory",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.09",
+            "t": "Software Asset Management foundations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.10",
+            "t": "Reconciliation and compliance",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.11",
+            "t": "Optimisation and SaaS",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.12",
+            "t": "Contracts and renewals",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.13",
+            "t": "Cloud cost at awareness level",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P07.14",
+            "t": "Reporting, AI and operating ITAM",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "10",
+        "t": "ServiceNow · Customer Service Management",
+        "d": "Resolve cases with correct accounts, entitlements and information boundaries.",
+        "modules": [
+          {
+            "n": "P08.01",
+            "t": "CSM foundations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.02",
+            "t": "Accounts, contacts and relationships",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.03",
+            "t": "Products, install base, sold products",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.04",
+            "t": "Entitlements, contracts, service levels",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.05",
+            "t": "Case management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.06",
+            "t": "Routing and assignment",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.07",
+            "t": "Channels",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.08",
+            "t": "Customer portal and self-service",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.09",
+            "t": "Information boundaries",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.10",
+            "t": "Working with engineering and IT",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.11",
+            "t": "Integration with the CRM",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.12",
+            "t": "AI for customer service",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.13",
+            "t": "Measuring service",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P08.14",
+            "t": "Go-live",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "11",
+        "t": "ServiceNow · HR Service Delivery",
+        "d": "Deliver employee services while keeping HR cases confidential.",
+        "modules": [
+          {
+            "n": "P09.01",
+            "t": "HRSD foundations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.02",
+            "t": "Data model, administration and scope",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.03",
+            "t": "Centers of Excellence and HR services",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.04",
+            "t": "HR case management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.05",
+            "t": "Assignment and fulfilment",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.06",
+            "t": "Service activities and automation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.07",
+            "t": "Employee Center and taxonomy",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.08",
+            "t": "Lifecycle events",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.09",
+            "t": "Documents and HR knowledge",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.10",
+            "t": "Confidentiality and boundaries",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.11",
+            "t": "AI in HR",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P09.12",
+            "t": "Measuring HR service and go-live",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "12",
+        "t": "ServiceNow · Integrated Risk Management",
+        "d": "Connect risks, controls, evidence and remediation to business decisions.",
+        "modules": [
+          {
+            "n": "P10.01",
+            "t": "Foundations of GRC and IRM",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.02",
+            "t": "Platform basics, entities and roles",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.03",
+            "t": "Policy and Compliance Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.04",
+            "t": "Risk Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.05",
+            "t": "Issue Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.06",
+            "t": "Audit Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.07",
+            "t": "Smart Assessment Engine",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.08",
+            "t": "Third-party Risk Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.09",
+            "t": "Automation for GRC",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.10",
+            "t": "Reporting and dashboards",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P10.11",
+            "t": "Security and roles",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "13",
+        "t": "ServiceNow · Security Operations",
+        "d": "Coordinate defensive investigation and remediation, with closure verified.",
+        "modules": [
+          {
+            "n": "P11.01",
+            "t": "Security operations foundations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.02",
+            "t": "Platform setup for security",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.03",
+            "t": "Security incident intake",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.04",
+            "t": "Investigation",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.05",
+            "t": "Response playbooks and containment",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.06",
+            "t": "Threat intelligence",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.07",
+            "t": "Post-incident review and reporting",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.08",
+            "t": "Vulnerability Response foundations",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.09",
+            "t": "Prioritisation and assignment",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.10",
+            "t": "Remediation with IT",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.11",
+            "t": "Verified closure",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.12",
+            "t": "Exposure management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.13",
+            "t": "AI and governance in SecOps",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P11.14",
+            "t": "Measuring and operating SecOps",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "14",
+        "t": "ServiceNow · Strategic Portfolio Management",
+        "d": "Turn strategy into funded work and measure what it delivered.",
+        "modules": [
+          {
+            "n": "P12.01",
+            "t": "Introduction to SPM",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P12.02",
+            "t": "Innovation and Demand Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P12.03",
+            "t": "Project and Programme Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P12.04",
+            "t": "Resource and Time Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P12.05",
+            "t": "Financial Planning and Management",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P12.06",
+            "t": "Portfolio Management and Planning",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P12.07",
+            "t": "Strategic Planning and Scenarios",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          },
+          {
+            "n": "P12.08",
+            "t": "SPM Execution and Performance",
+            "tag": "PLATFORM",
+            "topics": [
+              "Explore the complete module outcomes and practical work in the supplied platform brochure."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "specs": {
+    "items": []
+  },
+  "tools": {
+    "kicker": "Tools in the curriculum",
+    "h2a": "The tools behind",
+    "h2b": "the work you deliver.",
+    "items": [
+      "LangGraph",
+      "MCP",
+      "Neo4j",
+      "Langfuse",
+      "Flow Designer",
+      "ATF",
+      "CMDB",
+      "AI Agent Studio",
+      "IntegrationHub",
+      "AI governance"
+    ]
+  },
+  "projects": {
+    "kicker": "Hands-on work",
+    "h2a": "Build evidence.",
+    "h2b": "Explain the result.",
+    "sub": "Build administration, development, testing and AI foundations, then eight enterprise implementations.",
+    "items": [
+      {
+        "tag": "Platform project",
+        "t": "GlobalTech: one governed instance built out across twelve programs",
+        "d": "Build administration, development, testing and AI foundations, then eight enterprise implementations.",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Discover and scope",
+            "d": "Use-case brief, baseline, target and exclusions."
+          },
+          {
+            "n": "02",
+            "t": "Prototype and build",
+            "d": "A reviewed test set that meets agreed quality and safety thresholds."
+          },
+          {
+            "n": "03",
+            "t": "Validate and release",
+            "d": "Process-owner approval and an accepted operational handoff."
+          },
+          {
+            "n": "04",
+            "t": "Measure and improve",
+            "d": "A measured decision to expand, change or stop."
+          }
+        ],
+        "facts": [
+          {
+            "k": "Assessment",
+            "v": "A capstone for each of the twelve platform programs; CSA, CAD and CIS exam alignment is indicative."
+          }
+        ],
+        "chips": [
+          "Flow Designer",
+          "ATF",
+          "CMDB",
+          "AI Agent Studio",
+          "IntegrationHub",
+          "AI governance"
+        ]
+      },
+      {
+        "tag": "Shared track",
+        "t": "Business and Product engagement file",
+        "d": "A complete engagement file across KDigital and four fictional client cases.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Discovery",
+          "Business case",
+          "Requirements",
+          "Measured value"
+        ]
+      },
+      {
+        "tag": "Shared track",
+        "t": "CampusBridge admissions assistant",
+        "d": "The CampusBridge admissions assistant, built in ten stages.",
+        "steps": [],
+        "facts": [],
+        "chips": [
+          "Data",
+          "Agents",
+          "MCP",
+          "Evals"
+        ]
+      }
+    ]
+  },
+  "instructors": {
+    "kicker": "Your instructors",
+    "h2": "Taught by engineers who shipped agentic AI to production.",
+    "items": [],
+    "h2a": "Learn from the minds behind",
+    "h2b": "Edify.",
+    "journey": [
+      "Business understanding.",
+      "Hands-on engineering.",
+      "Practical AI learning."
+    ],
+    "steps": [
+      "Understand",
+      "Build",
+      "Connect",
+      "Evaluate",
+      "Support"
+    ]
+  },
+  "cert": {
+    "kicker": "Assessment",
+    "h2": "Demonstrate the work you can deliver.",
+    "body": "A capstone for each of the twelve platform programs; CSA, CAD and CIS exam alignment is indicative."
+  },
+  "careers": {
+    "kicker": "Job roles",
+    "h2a": "Roles this program",
+    "h2b": "prepares you for.",
+    "items": [
+      {
+        "t": "Forward Deployed AI Engineer",
+        "d": "Embed with customers to ship agent systems into production."
+      },
+      {
+        "t": "Forward Deployed Solutions Engineer (Applied AI)",
+        "d": "Own discovery, build and launch for enterprise AI deals."
+      },
+      {
+        "t": "AI Delivery / Implementation Engineer",
+        "d": "Deliver agent programs for consultancies and partners."
+      },
+      {
+        "t": "Agentic AI Engineer",
+        "d": "Design and ship multi-agent systems with MCP tools and evals."
+      },
+      {
+        "t": "AI Integration / MCP Engineer",
+        "d": "Build MCP servers connecting agents to Salesforce, ServiceNow, SAP and legacy systems."
+      },
+      {
+        "t": "Customer Engineer — AI Platforms",
+        "d": "Technical delivery for AI platform vendors and labs."
+      },
+      {
+        "t": "AI Solutions Architect (Applied)",
+        "d": "Design enterprise agent solutions across vendors."
+      },
+      {
+        "t": "AI Quality & Governance Engineer",
+        "d": "Own eval harnesses, red-teaming and compliance evidence."
+      },
+      {
+        "t": "Technical Program Lead — AI Missions",
+        "d": "Run squads delivering AI outcomes for customers."
+      },
+      {
+        "t": "Head of Forward Deployed Engineering (career path)",
+        "d": "Grow toward leading FDE teams and practices."
+      }
+    ],
+    "noteLead": "What employers should see in your portfolio:",
+    "note": "that you can take an ambiguous enterprise problem to an adopted production system — run discovery and vision-lock, build agents with the Claude Agent SDK or LangGraph, integrate them through custom MCP servers, prove them with evals and governance evidence, launch in the customer's cloud and report the value."
+  },
+  "placement": {
+    "kicker": "Job placement support",
+    "h2a": "Your first AI Engineer offer isn't a lottery ticket. It's a",
+    "h2b": "built process.",
+    "sub": "GitHub, LinkedIn, resume — and most importantly, warm intros into AI labs and AI-first product orgs. Our placement team works your search like an account, not a helpdesk.",
+    "items": [
+      {
+        "k": "01 / GitHub & portfolio",
+        "t": "A portfolio, not a graveyard.",
+        "d": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL — reviewed 1:1, not via template."
+      },
+      {
+        "k": "02 / Resume prep",
+        "t": "Rewrite, don't proofread.",
+        "d": "A one-page resume rebuilt around the AI systems you shipped (multi-agent topologies, MCP fleets, eval harnesses), the partner-org project, and the business outcome. Reviewed by AI engineers who've read 10,000+ resumes."
+      },
+      {
+        "k": "03 / LinkedIn + intros",
+        "t": "Where most opportunities actually live.",
+        "d": "Profile tuning plus direct warm introductions into AI labs and AI-first product orgs — Microsoft, Anthropic, OpenAI partners, Hugging Face, LangChain, Cohere, Mistral, Databricks, Snowflake, Scale AI, Stripe, Razorpay, Freshworks, Zoho, plus services that staff GenAI teams (Deloitte, Accenture, Cognizant, TCS). You leave with recruiter contacts, not a generic \"good luck.\""
+      }
+    ]
+  },
+  "alumni": {
+    "kicker": "AI Engineer alumni",
+    "h2": "Hundreds of AI engineering careers launched."
+  },
+  "locations": {
+    "kicker": "Our locations",
+    "h2a": "Come chat with us — over coffee,",
+    "h2b": "or over Zoom.",
+    "sub": "One flagship campus in Hyderabad, plus online classes running on Indian and US timezones.",
+    "online": "Weekend and evening classes running on IST and PST. Every online class ships the same project — multi-agent system, MCP fleet, A2A coordination, eval harness — as the on‑campus track."
+  },
+  "faq": {
+    "kicker": "Programme questions",
+    "h2a": "Know the structure.",
+    "h2b": "Choose your pathway.",
+    "sub": "Curriculum and practice access are discussed before enrolment.",
+    "items": [
+      {
+        "q": "How are the modules counted?",
+        "a": "10 Business and Product + 10 AI and Data + 153 ServiceNow modules = 173 modules. Learners go deep in one track and learn enough of the other two to work in a delivery pod."
+      },
+      {
+        "q": "Who is this programme for?",
+        "a": "ServiceNow administrators, developers and implementers. Non-production instances and synthetic records. Licensed AI and implementation features require suitable training access."
+      },
+      {
+        "q": "What will I build?",
+        "a": "GlobalTech: one governed instance built out across twelve programs. Build administration, development, testing and AI foundations, then eight enterprise implementations."
+      },
+      {
+        "q": "How is the work assessed?",
+        "a": "A capstone for each of the twelve platform programs; CSA, CAD and CIS exam alignment is indicative."
+      },
+      {
+        "q": "Are fees, batches and platform access confirmed?",
+        "a": "Discuss dates, fees and training access with an advisor. Vendor entitlements and practice environments must be confirmed. Missing capabilities are labelled simulations."
+      },
+      {
+        "q": "Does completion guarantee employment or a vendor certificate?",
+        "a": "No. Curriculum completion does not guarantee a job, salary or vendor certification."
+      }
+    ]
+  },
+  "cta": {
+    "h2a": "One million AI‑native professionals by 2027.",
+    "h2b": "Let's put you in that number.",
+    "sub": "Book a 20‑minute advisor call. We'll map your current role to the right program, talk honestly about timelines, and walk you through a real class's project.",
+    "primary": "Book an advisor call →",
+    "secondary": "Download brochure"
+  },
+  "whyNow": false,
+  "howItRuns": false,
+  "salary": null,
+  "programmeBrochureUrl": "/brochures/fde-2027/ServiceNow%20FDE%20Programme%20Brochure.pdf"
+}

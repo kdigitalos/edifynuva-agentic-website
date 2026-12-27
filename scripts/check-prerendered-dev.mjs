@@ -6,9 +6,11 @@ const origin=production?'https://www.edifynuva.com':'https://edifynuva-admission
 const routes=JSON.parse(readFileSync('dev-home/course-routes.json','utf8'));
 const catalog=JSON.parse(readFileSync('data/program-catalog.json','utf8'));
 const legacy=catalog.programs.filter(p=>p.status==='active'&&!routes.some(r=>r.route===p.route));
+const programmes=JSON.parse(readFileSync('data/fde-2027.json','utf8')).programmes;
+const fdeRoutes=programmes.map(p=>({route:'/fde-'+p.id,slug:'fde-2027-'+p.id,programName:p.name}));
 const descriptions=new Set(),titles=new Set();
 const fail=message=>{throw new Error(message);};
-for(const item of [{route:'/',programName:'Homepage'},...routes]){
+for(const item of [{route:'/',programName:'Homepage'},...routes,...fdeRoutes]){
  const path=item.route==='/'?'dist/index.html':'dist'+item.route+'.html';
  const dom=new JSDOM(readFileSync(path,'utf8')),d=dom.window.document;
  const canonical=d.querySelector('link[rel=canonical]')?.href;
@@ -21,8 +23,7 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
   if(cards.length!==7)fail(path+': incorrect featured programme count');
   const links=[...d.querySelectorAll('.de-home-featured [data-de-accordion-panel] a')].map(a=>a.getAttribute('href'));
   {
-   const previews=JSON.parse(readFileSync('previews/course-previews.json','utf8'));
-   for(const {slug} of previews)if(!links.includes('/previews/'+slug))fail(path+': missing featured FDE '+slug);
+   for(const p of programmes)if(!links.includes('/fde-'+p.id))fail(path+': missing reviewed 2027 FDE '+p.id);
    if(cards.some(card=>!card.textContent.includes('Forward Deployed AI Engineer')))fail(path+': featured panel contains a non-FDE programme');
   }
  }
@@ -44,7 +45,7 @@ for(const item of [{route:'/',programName:'Homepage'},...routes]){
  if(item.route!=='/'){
   if(!d.body.hasAttribute('data-de-course-layout')||!d.querySelector('.de-course-hero-grid')||!d.querySelector('.de-course-snapshot'))fail(path+': missing shared course layout');
   if(d.querySelector('nav[aria-label="Program sections"]'))fail(path+': removed section navigation remains');
-  const c=JSON.parse(readFileSync('dev-home/course-data/'+item.slug+'.json','utf8'));
+  const c=JSON.parse(readFileSync((item.slug.startsWith('fde-2027-')?'data/fde-2027-courses/':'dev-home/course-data/')+item.slug+'.json','utf8'));
   const course=graph.find(x=>x['@type']==='Course');
   if(course?.url!==canonical||course?.name!==item.programName)fail(path+': invalid Course identity');
   if(!d.querySelector('#curriculum')||!d.querySelector('[data-de-accordion-panel]'))fail(path+': missing curriculum');
@@ -82,5 +83,9 @@ for(const item of legacy){
  if(!d.body.textContent.includes('curriculum'))fail(item.route+': retained curriculum is missing');
  d.defaultView.close();
 }
-if(corpus.length!==catalog.programs.filter(p=>p.status==='active').length+1||corpus.some(x=>!x.text||x.text.includes('{{')||!x.url.startsWith(origin+'/')))fail('Public MCP corpus does not match the static pages');
-console.log((routes.length+legacy.length+1)+' generated '+(production?'Production':'Dev')+' pages: complete curriculum, unique metadata, schema, language, stable routes, indexing and public corpus checks passed.');
+if(corpus.length!==catalog.programs.filter(p=>p.status==='active').length+2+programmes.length||corpus.some(x=>!x.text||x.text.includes('{{')||!x.url.startsWith(origin+'/')))fail('Public MCP corpus does not match the static pages');
+const comparison=new JSDOM(readFileSync('dist/fde-syllabus.html','utf8')).window.document;
+if(comparison.querySelector('link[rel=canonical]')?.href!==origin+'/fde-syllabus'||comparison.querySelector('meta[name=robots]')?.content!==(production?'index,follow':'noindex,nofollow,noarchive'))fail('Comparison page environment metadata mismatch');
+comparison.defaultView.close();
+for(const p of programmes){const row=corpus.find(x=>x.id==='/fde-'+p.id);if(row?.title!==p.name||row.metadata.type!=='program')fail(p.id+': public corpus programme identity mismatch');}
+console.log((routes.length+legacy.length+fdeRoutes.length+2)+' generated '+(production?'Production':'Dev')+' pages: complete curriculum, unique metadata, schema, language, stable routes, indexing and public corpus checks passed.');
