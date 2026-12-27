@@ -109,7 +109,7 @@
     ]]
   ];
   var navAreas=[
-    ['learning','Learning',[
+    ['learning','Learning Experience',[
       ['Explore learning',[
         ['Learning Experience overview','How concepts become reviewed evidence','learning-experience.html','book'],
         ['Project gallery','Inspect practical learner work','projects.html','layers'],
@@ -134,8 +134,7 @@
       ['Learn and research',[
         ['Journal and blog','Research, curriculum notes and guidance','blog.html','article'],
         ['Ebooks','Practical AI-native career handbooks','ebooks.html','book'],
-        ['FDE Hub','Roles, skills, interviews and comparisons','fde-hub.html','ai'],
-        ['FDE syllabus','Eight tracks, stage by stage','fde-syllabus.html','role']
+        ['FDE Hub','Roles, skills, interviews and comparisons','fde-hub.html','ai']
       ]],
       ['Browse by topic',[
         ['AI engineering research','Applied AI and agent lifecycle articles','blog.html?topic=ai-engineering','ai'],
@@ -205,19 +204,17 @@
       }).join('')+'</div></section>';
     }).join('');
   }
-  // name, one line, page, theme colour, logo file (only where the official file is in the repository)
   var fdePrograms=[
-    ['Physical AI FDE','Robots from a demo to the factory floor','fde-physical-ai.html','#FF2E88',''],
-    ['Forward Deployed AI Engineer','Production AI agents on any stack','fde-ai-engineer.html','#8E7BFF',''],
-    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','fde-salesforce.html','#1B96FF','homepage/images/brands/salesforce.webp'],
-    ['ServiceNow FDE','Workflows and AI agents in production','fde-servicenow.html','#62D84E','homepage/images/brands/servicenow.webp'],
-    ['Workday FDE','HCM, Extend and governed agents','fde-workday.html','#F5A623',''],
-    ['SAP FDE','Clean-core extensions, BTP and Joule agents','fde-sap.html','#3D8BFF',''],
-    ['Snowflake FDE','Governed data, semantic views and Cortex agents','fde-snowflake.html','#29B5E8',''],
-    ['Databricks FDE','Lakehouse, Unity Catalog and agent delivery','fde-databricks.html','#FF5A36','']
+    ['Forward Deployed AI Engineer','Cross-platform discovery, building and delivery','programs/forward-deployed-ai-engineer-course.html'],
+    ['ServiceNow FDE','Customer workflows and enterprise AI delivery','programs/servicenow-forward-deployed-ai-engineer-course.html'],
+    ['Salesforce FDE','Agentforce, Data 360 and customer delivery','programs/salesforce-forward-deployed-ai-engineer-course.html']
   ];
-  // SAP, Snowflake and Databricks now have full track pages; no preview-only links remain.
-  var fdePreviews=[];
+  var fdePreviews=[
+    ['Workday FDE','HCM, Finance, integrations and governed agents','previews/workday-fde'],
+    ['SAP FDE','Business processes, clean-core apps and Joule','previews/sap-fde'],
+    ['Snowflake FDE','Governed data, Cortex agents and applications','previews/snowflake-fde'],
+    ['Databricks FDE','Lakehouse, data engineering and agent delivery','previews/databricks-fde']
+  ];
   var currentFdeRoute=routeKey(location.pathname);
   var isFdeProgramPage=fdePrograms.concat(fdePreviews).some(function(item){return routeKey(item[2])===currentFdeRoute;});
   // Reviewed FDE design pages are part of the approved website release.
@@ -230,11 +227,10 @@
   function fdeMenu(){
     function links(items){return items.map(function(item){
       var current=routeKey(item[2])===currentFdeRoute;
-      var mark=item[4]?'<i class="r-fde-mark has-logo" aria-hidden="true"><img src="'+url(item[4])+'" alt="" width="22" height="22" loading="lazy"></i>':'<i class="r-fde-mark" aria-hidden="true">'+item[0].charAt(0)+'</i>';
-      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+(item[3]?' style="--t:'+item[3]+'"':'')+'>'+(item[3]?mark:'')+'<span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small></a>';
+      return '<a href="'+url(item[2])+'"'+(current?' aria-current="page"':'')+'><span class="r-fde-program-title">'+item[0]+'</span><small>'+item[1]+'</small><span class="r-fde-link-arrow" aria-hidden="true">↗</span></a>';
     }).join('');}
-    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">Forward deployed engineering</span><h2>Eight tracks.<br>One method.</h2><p>Scope it, build it, prove it, and stay until it works.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>FDE Hub <span aria-hidden="true">→</span></a><a href="'+url('fde-syllabus.html')+'"'+(currentFdeRoute==='fde-syllabus'?' aria-current="page"':'')+'>Read the syllabus <span aria-hidden="true">→</span></a></div>'+
-      '<section class="r-fde-group"><h3>Tracks</h3><div class="r-fde-programs">'+links(fdePrograms.concat(showFdePreviews()?fdePreviews:[]))+'</div></section>';
+    return '<div class="r-fde-intro"><span class="r-fde-eyebrow">FORWARD DEPLOYED ENGINEERING</span><h2>Build with customers.<br>Deliver working AI.</h2><p>Choose your platform and build practical AI delivery skills.</p><a href="'+url('fde-hub.html')+'"'+(currentFdeRoute==='fde-hub'?' aria-current="page"':'')+'>Explore FDE Hub <span aria-hidden="true">→</span></a></div>'+
+      '<section class="r-fde-group"><h3>FDE Programs</h3><div class="r-fde-programs">'+links(fdePrograms.concat(showFdePreviews()?fdePreviews:[]))+'</div></section>';
   }
   function openAdvisor(){
     if(!body.dataset.intakeThankyou)body.dataset.intakeThankyou=url('thankyou.html');
@@ -260,15 +256,15 @@
   }
   function navArea(key,label,content,extraClass){
     var id='r-nav-'+key;
-    return '<div class="r-program-menu r-nav-area r-'+key+'-menu '+(extraClass||'')+'"><button type="button" aria-expanded="false" aria-controls="'+id+'" '+(areaIsActive(key)?'aria-current="page" ':'')+'><span class="r-nav-label">'+label+'<span class="r-nav-chevron" aria-hidden="true"></span></span></button><div class="r-program-dropdown" id="'+id+'">'+content+'</div></div>';
+    return '<div class="r-program-menu r-nav-area r-'+key+'-menu '+(extraClass||'')+'"><button type="button" aria-expanded="false" aria-controls="'+id+'" '+(areaIsActive(key)?'aria-current="page" ':'')+'>'+label+' <span class="r-nav-chevron" aria-hidden="true">⌄</span></button><div class="r-program-dropdown" id="'+id+'">'+content+'</div></div>';
   }
   class ResourceHeader extends HTMLElement{
     connectedCallback(){
       var primaryNavigation=navArea('fde','FDE Programs',fdeMenu(),'r-secondary-menu r-fde-menu')+navArea('programs','Programs',programMenu(),'r-programs-menu')+navAreas.filter(function(area){return area[0]!=='organizations';}).map(function(area){return navArea(area[0],area[1],navAreaMenu(area[2]),'r-secondary-menu');}).join('');
       this.innerHTML='<header class="r-site-header"><div class="r-wrap r-nav">'+
         '<a class="r-brand" href="'+url('index.html')+'"><img src="'+url('images/logo.webp')+'" width="140" height="128" alt="" aria-hidden="true"><span><strong>Edify Nuva</strong><small>FDE AI Institute</small></span></a>'+
-        '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book a demo</button></div></nav>'+
-        '<div class="r-nav-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book a demo</button><button class="r-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span class="r-menu-icon" aria-hidden="true"></span></button></div></div></header>';
+        '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book Demo</button></div></nav>'+
+        '<div class="r-nav-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click"><span class="r-demo-desktop">Book a demo</span><span class="r-demo-mobile">Book Demo</span></button><button class="r-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span class="r-menu-icon" aria-hidden="true"></span></button></div></div></header>';
       var nav=this.querySelector('.r-links');
       var toggle=this.querySelector('.r-menu-toggle');
       var header=this.querySelector('.r-site-header');
@@ -311,15 +307,11 @@
         fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');
       });
       fdeArea.addEventListener('focusout',function(event){
-        // In the phone sheet the menus are accordions; closing one on focus loss moves the row being tapped.
-        if(matchMedia('(max-width:1100px)').matches)return;
         if(!fdeArea.contains(event.relatedTarget)){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
       });
       this.querySelectorAll('.r-nav-area:not(.r-fde-menu)').forEach(function(area){
         area.addEventListener('mouseenter',function(){
-          if(matchMedia('(max-width:1100px)').matches)return;
-          fdeHoverOpen=false;
-          nav.querySelectorAll('.r-nav-area.open').forEach(function(item){if(item!==area){item.classList.remove('open');item.querySelector('button').setAttribute('aria-expanded','false');}});
+          if(!matchMedia('(max-width:1100px)').matches){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
         });
       });
       this.querySelectorAll('.r-rail-item').forEach(function(item){
@@ -375,9 +367,6 @@
     if(current==='learning-experience')return [home,['Learning Experience',currentCanonical()]];
     if(current==='for-organizations')return [home,['For Organizations',currentCanonical()]];
     if(current==='fde-hub')return [home,['FDE Hub',currentCanonical()]];
-    if(current==='fde-syllabus')return [home,['FDE syllabus',currentCanonical()]];
-    var fdeTracks={'fde-physical-ai':'Physical AI FDE','fde-ai-engineer':'Forward Deployed AI Engineer','fde-salesforce':'Salesforce FDE','fde-servicenow':'ServiceNow FDE','fde-workday':'Workday FDE','fde-sap':'SAP FDE','fde-snowflake':'Snowflake FDE','fde-databricks':'Databricks FDE'};
-    if(fdeTracks[current])return [home,['FDE tracks',url('fde-syllabus.html')],[fdeTracks[current],currentCanonical()]];
     if(current==='fde-knowledge-hub')return [home,['Resources',url('blog.html')],['FDE Knowledge Hub',currentCanonical()]];
     var detailMatch=current.match(/^resources\/(blog|ebooks|demos|events|job-roles|interview-guides)\//);
     if(detailMatch){
