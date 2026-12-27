@@ -11,7 +11,7 @@ function header({url='https://edifynuva-admissions-website-dev.vercel.app/',mark
 }
 test('2027 FDE navigation presents all seven reviewed pathways equally',()=>{
  const dom=header(),d=dom.window.document,menu=d.querySelector('.r-fde-menu');
- const names=[...d.querySelectorAll('.r-links>.r-nav-area>button')].map(x=>x.textContent.trim());assert.ok(names[0].startsWith('FDE Programs'));assert.ok(names[1].startsWith('Programs'));
+ const names=[...d.querySelectorAll('.r-links>.r-nav-area>button')].map(x=>x.textContent.trim());assert.deepEqual(names,['FDE programs','Ways to learn','All courses','Resources']);
  assert.equal(menu.querySelectorAll('.r-fde-programs a').length,7);assert.equal(menu.querySelectorAll('em').length,0);assert.equal(menu.querySelectorAll('.r-fde-group').length,1);assert.doesNotMatch(menu.textContent,/New programme|Dev preview|Core pathways|Dev review/);
  for(const {id} of programmes)assert.ok(menu.querySelector(`a[href="fde-${id}.html"]`));
  for(const a of menu.querySelectorAll('.r-fde-programs a[href^="programs/"]'))assert.ok(existsSync(new URL('../'+a.getAttribute('href'),import.meta.url)));
@@ -51,4 +51,37 @@ test('mobile menu exposes FDE choices and closes on navigation or Escape',()=>{
 test('nested resource pages resolve every FDE destination at the site root',()=>{
  const dom=header({url:'https://edifynuva-admissions-website-dev.vercel.app/resources/blog/example',base:'../../'});
  for(const a of dom.window.document.querySelectorAll('.r-fde-menu a'))assert.ok(/^\/(fde-[a-z-]+)(?:\.html)?$/.test(new URL(a.href).pathname));dom.window.close();
+});
+
+test('reference header keeps the six navigation choices and correct direct phone action',()=>{
+ const dom=header(),d=dom.window.document;
+ const labels=[...d.querySelector('.r-links').children].filter(x=>!x.classList.contains('r-mobile-actions')).map(x=>x.matches('a')?x.textContent.trim():x.querySelector('button').textContent.trim());
+ assert.deepEqual(labels,['FDE programs','Ways to learn','All courses','Resources','Alumni','About']);
+ assert.equal(d.querySelector('.r-nav-actions .r-phone').getAttribute('href'),'tel:+919963571616');
+ assert.equal(d.querySelector('.r-nav-actions .r-phone span').textContent,'+91 99635 71616');
+ assert.equal(d.querySelector('.r-nav-actions .r-header-apply').textContent,'Apply');
+ assert.equal(d.querySelector('.r-nav-actions .r-signin'),null);
+ assert.equal(d.querySelector('.r-menu-toggle').getAttribute('aria-controls'),d.querySelector('.r-links').id);dom.window.close();
+});
+test('Apply opens the existing enquiry flow without submitting or navigating',()=>{
+ const dom=header({mobile:true}),w=dom.window,d=w.document;let opened=0;
+ d.querySelector('.r-menu-toggle').click();
+ w.openFreshworksPopup=()=>{opened++;};d.querySelector('.r-header-apply').click();
+ assert.equal(opened,1);assert.equal(d.querySelector('.r-menu-toggle').getAttribute('aria-expanded'),'false');assert.ok(!d.body.classList.contains('r-mobile-nav-open'));assert.equal(w.location.pathname,'/');assert.equal(d.querySelectorAll('form').length,0);dom.window.close();
+});
+test('Ways to learn retains its menu and Alumni has its own current-page state',()=>{
+ const dom=header({url:'https://edifynuva-admissions-website-dev.vercel.app/alumni'}),d=dom.window.document;
+ assert.equal(d.querySelector('.r-alumni-link').getAttribute('aria-current'),'page');assert.equal(d.querySelector('.r-learning-menu>button').getAttribute('aria-current'),null);
+ const learn=d.querySelector('.r-learning-menu>button');learn.click();assert.equal(learn.getAttribute('aria-expanded'),'true');assert.ok(d.querySelector('.r-learning-menu a[href="learning-experience.html"]'));
+ d.querySelector('.r-programs-menu>button').click();assert.equal(learn.getAttribute('aria-expanded'),'false');assert.equal(d.querySelector('.r-programs-menu>button').getAttribute('aria-expanded'),'true');dom.window.close();
+});
+
+test('all reference dropdowns expose hover state and close with Escape',()=>{
+ const dom=header(),w=dom.window,d=w.document;
+ for(const area of d.querySelectorAll('.r-nav-area:not(.r-fde-menu)')){
+  const b=area.querySelector('button');area.dispatchEvent(new w.MouseEvent('mouseenter'));assert.equal(b.getAttribute('aria-expanded'),'true');
+  b.click();assert.equal(b.getAttribute('aria-expanded'),'true');b.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+  assert.equal(b.getAttribute('aria-expanded'),'false');assert.ok(!area.classList.contains('open'));
+ }
+ dom.window.close();
 });

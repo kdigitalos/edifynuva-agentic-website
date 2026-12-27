@@ -109,7 +109,7 @@
     ]]
   ];
   var navAreas=[
-    ['learning','Learning Experience',[
+    ['learning','Ways to learn',[
       ['Explore learning',[
         ['Learning Experience overview','How concepts become reviewed evidence','learning-experience.html','book'],
         ['Project gallery','Inspect practical learner work','projects.html','layers'],
@@ -239,7 +239,7 @@
     var route=location.pathname.replace(/^\//,'').replace(/\.html$/,'');
     if(key==='programs')return isProgramPage&&!isFdeProgramPage;
     if(key==='fde')return isFdeProgramPage||currentFdeRoute==='fde-hub';
-    if(key==='learning')return ['learning-experience','projects','demos','events','placement','alumni','job-roles','interview-guides'].indexOf(activePage)>-1||/^resources\/(demos|events|job-roles|interview-guides)\//.test(route);
+    if(key==='learning')return ['learning-experience','projects','demos','events','placement','job-roles','interview-guides'].indexOf(activePage)>-1||/^resources\/(demos|events|job-roles|interview-guides)\//.test(route);
     if(key==='resources')return activePage!=='fde-hub'&&(active==='blog'||active==='ebooks'||/^resources\/(blog|ebooks)\//.test(route)||/^(what-is|how-to-become|fde-)/.test(path));
     if(key==='organizations')return ['for-organizations','agentic-coe'].indexOf(activePage)>-1;
     if(key==='about')return ['about','contact','website-facts','privacy','terms','payment'].indexOf(activePage)>-1;
@@ -247,25 +247,35 @@
   }
   function navArea(key,label,content,extraClass){
     var id='r-nav-'+key;
-    return '<div class="r-program-menu r-nav-area r-'+key+'-menu '+(extraClass||'')+'"><button type="button" aria-expanded="false" aria-controls="'+id+'" '+(areaIsActive(key)?'aria-current="page" ':'')+'>'+label+' <span class="r-nav-chevron" aria-hidden="true">⌄</span></button><div class="r-program-dropdown" id="'+id+'">'+content+'</div></div>';
+    return '<div class="r-program-menu r-nav-area r-'+key+'-menu '+(extraClass||'')+'"><button type="button" aria-expanded="false" aria-controls="'+id+'" '+(areaIsActive(key)?'aria-current="page" ':'')+'>'+label+' <span class="r-nav-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m3 6 5 5 5-5"/></svg></span></button><div class="r-program-dropdown" id="'+id+'">'+content+'</div></div>';
   }
   class ResourceHeader extends HTMLElement{
     connectedCallback(){
-      var primaryNavigation=navArea('fde','FDE Programs',fdeMenu(),'r-secondary-menu r-fde-menu')+navArea('programs','Programs',programMenu(),'r-programs-menu')+navAreas.filter(function(area){return area[0]!=='organizations';}).map(function(area){return navArea(area[0],area[1],navAreaMenu(area[2]),'r-secondary-menu');}).join('');
+      var learning=navAreas.find(function(area){return area[0]==='learning';});
+      var resources=navAreas.find(function(area){return area[0]==='resources';});
+      var primaryNavigation=navArea('fde','FDE programs',fdeMenu(),'r-secondary-menu r-fde-menu')+
+        navArea('learning','Ways to learn',navAreaMenu(learning[2]),'r-secondary-menu')+
+        navArea('programs','All courses',programMenu(),'r-programs-menu')+
+        navArea('resources','Resources',navAreaMenu(resources[2]),'r-secondary-menu')+
+        '<a class="r-alumni-link" href="'+url('alumni.html')+'"'+(activePage==='alumni'?' aria-current="page"':'')+'>Alumni</a>'+
+        '<a class="r-about-link" href="'+url('about.html')+'"'+(activePage==='about'?' aria-current="page"':'')+'>About</a>';
+      var phoneLink='<a class="r-phone" href="tel:+919963571616" aria-label="Call Edify Nuva: +91 99635 71616" data-track="phone_click"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M6.7 2.3a1.8 1.8 0 0 0-2.1-.4L2.4 3a2.5 2.5 0 0 0-1.3 2.6c1.6 8.9 8.4 15.7 17.3 17.3a2.5 2.5 0 0 0 2.6-1.3l1.1-2.2a1.8 1.8 0 0 0-.4-2.1l-3-2.7a1.8 1.8 0 0 0-2.1-.2l-2.2 1.4a14.2 14.2 0 0 1-6.3-6.3l1.4-2.2a1.8 1.8 0 0 0-.2-2.1z"/></svg><span>+91 99635 71616</span></a>';
       this.innerHTML='<header class="r-site-header"><div class="r-wrap r-nav">'+
-        '<a class="r-brand" href="'+url('index.html')+'"><img src="'+url('images/logo.webp')+'" width="140" height="128" alt="" aria-hidden="true"><span><strong>Edify Nuva</strong><small>FDE AI Institute</small></span></a>'+
-        '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click">Book Demo</button></div></nav>'+
-        '<div class="r-nav-actions"><a class="r-signin" href="'+url('signin.html')+'">Sign in</a><button class="r-btn r-btn-primary" data-advisor data-track="advisor_click"><span class="r-demo-desktop">Book a demo</span><span class="r-demo-mobile">Book Demo</span></button><button class="r-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span class="r-menu-icon" aria-hidden="true"></span></button></div></div></header>';
+        '<a class="r-brand" href="'+url('index.html')+'" aria-label="Edify Nuva home"><img src="'+url('images/logo.webp')+'" width="40" height="40" alt="" aria-hidden="true"><span><strong>Edify Nuva</strong></span></a>'+
+        '<nav class="r-links" aria-label="Primary navigation">'+primaryNavigation+'<div class="r-mobile-actions">'+phoneLink+'<a class="r-signin" href="'+url('signin.html')+'">Sign in</a></div></nav>'+
+        '<div class="r-nav-actions">'+phoneLink+'<button class="r-btn r-btn-primary r-header-apply" type="button" data-advisor data-track="advisor_click">Apply</button><button class="r-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="r-primary-navigation"><span class="r-menu-icon" aria-hidden="true"></span></button></div></div></header>';
       var nav=this.querySelector('.r-links');
+      nav.id='r-primary-navigation';
       var toggle=this.querySelector('.r-menu-toggle');
       var header=this.querySelector('.r-site-header');
       var fdeArea=this.querySelector('.r-fde-menu');
       var fdeHoverOpen=false;
+      var secondaryHoverOpen=null;
       function positionFdeMenu(){
-        if(!matchMedia('(max-width:1100px)').matches)fdeArea.style.setProperty('--r-fde-menu-top',Math.max(0,header.getBoundingClientRect().bottom)+'px');
+        if(!matchMedia('(max-width:1100px)').matches){var top=Math.max(0,header.getBoundingClientRect().bottom)+'px';header.style.setProperty('--r-header-menu-top',top);fdeArea.style.setProperty('--r-fde-menu-top',top);}
       }
       function closeAreaMenus(){
-        fdeHoverOpen=false;
+        fdeHoverOpen=false;secondaryHoverOpen=null;
         nav.querySelectorAll('.r-nav-area.open').forEach(function(item){item.classList.remove('open');item.querySelector('button').setAttribute('aria-expanded','false');});
       }
       function setMobileNav(open){
@@ -276,12 +286,13 @@
         body.classList.toggle('r-mobile-nav-open',open);
       }
       toggle.addEventListener('click',function(){setMobileNav(!nav.classList.contains('is-open'));});
+      this.querySelector('.r-header-apply').addEventListener('click',function(){closeAreaMenus();setMobileNav(false);});
       this.querySelectorAll('.r-nav-area>button').forEach(function(button){
         button.addEventListener('click',function(){
           var menu=button.parentElement;
-          var open=menu===fdeArea&&fdeHoverOpen?true:!menu.classList.contains('open');
-          fdeHoverOpen=false;
-          if(menu===fdeArea&&open)positionFdeMenu();
+          var open=(menu===fdeArea&&fdeHoverOpen)||menu===secondaryHoverOpen?true:!menu.classList.contains('open');
+          fdeHoverOpen=false;secondaryHoverOpen=null;
+          if(open)positionFdeMenu();
           menu.parentElement.querySelectorAll('.r-nav-area.open').forEach(function(item){item.classList.remove('open');item.querySelector('button').setAttribute('aria-expanded','false');});
           menu.classList.toggle('open',open);
           button.setAttribute('aria-expanded',String(open));
@@ -301,8 +312,18 @@
         if(!fdeArea.contains(event.relatedTarget)){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
       });
       this.querySelectorAll('.r-nav-area:not(.r-fde-menu)').forEach(function(area){
+        var button=area.querySelector('button');
         area.addEventListener('mouseenter',function(){
-          if(!matchMedia('(max-width:1100px)').matches){fdeHoverOpen=false;fdeArea.classList.remove('open');fdeArea.querySelector('button').setAttribute('aria-expanded','false');}
+          if(matchMedia('(max-width:1100px)').matches)return;
+          closeAreaMenus();positionFdeMenu();secondaryHoverOpen=area;area.classList.add('open');button.setAttribute('aria-expanded','true');
+        });
+        area.addEventListener('mouseleave',function(){
+          secondaryHoverOpen=null;
+          if(matchMedia('(max-width:1100px)').matches||area.contains(document.activeElement))return;
+          area.classList.remove('open');button.setAttribute('aria-expanded','false');
+        });
+        area.addEventListener('focusout',function(event){
+          if(!area.contains(event.relatedTarget)){secondaryHoverOpen=null;area.classList.remove('open');button.setAttribute('aria-expanded','false');}
         });
       });
       this.querySelectorAll('.r-rail-item').forEach(function(item){
@@ -326,10 +347,10 @@
         var returnFocus=nav.classList.contains('is-open')?toggle:openMenu&&openMenu.querySelector('button');
         closeAreaMenus();setMobileNav(false);if(returnFocus)returnFocus.focus();
       }});
-      function updateHeaderElevation(){header.classList.toggle('is-scrolled',scrollY>8);if(fdeArea.classList.contains('open'))positionFdeMenu();}
+      function updateHeaderElevation(){header.classList.toggle('is-scrolled',scrollY>8);if(nav.querySelector('.r-nav-area.open'))positionFdeMenu();}
       updateHeaderElevation();
       window.addEventListener('scroll',updateHeaderElevation,{passive:true});
-      window.addEventListener('resize',function(){if(innerWidth>1100&&nav.classList.contains('is-open'))setMobileNav(false);if(fdeArea.classList.contains('open'))positionFdeMenu();});
+      window.addEventListener('resize',function(){if(innerWidth>1100&&nav.classList.contains('is-open'))setMobileNav(false);if(nav.querySelector('.r-nav-area.open'))positionFdeMenu();});
     }
   }
   function routeKey(route){return String(route||'').replace(/^https?:\/\/[^/]+\//,'').replace(/^\//,'').replace(/\.html(?=($|[?#]))/,'').split(/[?#]/)[0].replace(/\/$/,'');}
