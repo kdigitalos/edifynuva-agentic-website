@@ -19,9 +19,10 @@ for(const item of [{route:'/',programName:'Homepage'},...routes,...fdeRoutes]){
  if(production&&(d.querySelector('#de-dev-notice')||d.title.endsWith(' · Dev')||d.querySelector('script[src^="/dev-home/bridge.js"]')))fail(path+': Dev controls leaked into Production');
  if(d.querySelectorAll('h1').length!==1||d.querySelector('h1').textContent.includes('{{'))fail(path+': unresolved heading');
  if(item.route==='/'){
-  const cards=[...d.querySelectorAll('.de-home-featured [data-de-feature]')];
-  if(cards.length!==7)fail(path+': incorrect featured programme count');
-  const links=[...d.querySelectorAll('.de-home-featured [data-de-accordion-panel] a')].map(a=>a.getAttribute('href'));
+  const cards=[...d.querySelectorAll('.de-home-featured .de-fde-panel-link')];
+  if(cards.length!==7||d.querySelector('.de-home-featured button'))fail(path+': incorrect featured programme list');
+  if(d.querySelector('.de-home-featured h2')?.textContent!=='Seven programs, one for the platform you work on'||d.querySelectorAll('.de-home-featured .de-fde-panel-link img').length!==7)fail(path+': missing programme-panel heading or logos');
+  const links=[...d.querySelectorAll('.de-home-featured .de-fde-panel-link')].map(a=>a.getAttribute('href'));
   {
    for(const p of programmes)if(!links.includes('/fde-'+p.id))fail(path+': missing reviewed 2027 FDE '+p.id);
    if(cards.some(card=>!card.textContent.includes('Forward Deployed AI Engineer')))fail(path+': featured panel contains a non-FDE programme');

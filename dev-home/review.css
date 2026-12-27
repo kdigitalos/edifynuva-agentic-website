@@ -57,16 +57,6 @@ body[data-de-course-layout] .de-course-topics{max-width:900px}
  body[data-de-course-layout] .de-home-testimonials{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
 @media(min-width:1800px){body[data-de-course-layout] .de-course-container,body[data-de-course-layout] [data-site-lower] .de-home-container{max-width:1600px!important}}
-/* Give featured programme names the full text column on small screens. */
-@media(max-width:600px){
- .de-home-featured [data-de-feature]{grid-template-columns:34px minmax(0,1fr) 26px!important;gap:8px!important}
- .de-home-featured [data-de-feature]>span:first-child{grid-column:1;grid-row:1}
- .de-home-featured [data-de-feature]>span:nth-child(2){grid-column:2;grid-row:1}
- .de-home-featured [data-de-feature]>span:nth-child(2)>span:last-child{white-space:normal!important;line-height:1.4}
- .de-home-featured [data-de-feature]>span:last-child{display:contents!important}
- .de-home-featured [data-de-feature]>span:last-child>span:last-child{grid-column:3;grid-row:1}
- .de-home-featured [data-de-feature]>span:last-child>span:not(:last-child){grid-column:2;grid-row:2;justify-self:start}
-}
 @media(max-width:767px){
  body[data-de-course-layout] .de-course-container,body[data-de-course-layout] [data-site-lower] .de-home-container{padding-left:24px!important;padding-right:24px!important}
  body[data-de-course-layout] .de-course-modules{padding:0 8px 16px 16px!important}
@@ -75,4 +65,26 @@ body[data-de-course-layout] .de-course-topics{max-width:900px}
  body[data-de-course-layout] #curriculum [data-de-disclosure="module"]{grid-template-columns:24px minmax(0,1fr) 20px!important;gap:8px!important;padding:12px!important}
  body[data-de-course-layout] #curriculum [data-de-disclosure="module"]>span:nth-child(3){grid-column:2;grid-row:2;justify-self:start}
  body[data-de-course-layout] #curriculum [data-de-disclosure="module"]>span:last-child{grid-column:3;grid-row:1}
+}
+
+/* Homepage programme panel, matching the supplied seven-platform reference. */
+body[data-page="index"] .de-fde-panel{scroll-margin-top:96px;box-sizing:border-box;min-width:0;width:100%;max-width:640px;justify-self:end;background:#fff;border:1px solid #e2e1e8;border-radius:18px;padding:28px 30px 14px;box-shadow:none}
+body[data-page="index"] .de-fde-panel h2{margin:0;font-size:20px;font-weight:700;line-height:1.2;letter-spacing:-.02em;padding-bottom:16px;border-bottom:1px solid #0e0a14;color:#0e0a14;text-wrap:pretty}
+body[data-page="index"] .de-fde-panel ul{list-style:none;display:block;margin:0;padding:0}
+body[data-page="index"] .de-fde-panel li{margin:0;padding:0;border-bottom:1px solid #e2e1e8}
+body[data-page="index"] .de-fde-panel li:last-child{border-bottom:0}
+body[data-page="index"] .de-fde-panel-link{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 16px;align-items:center;padding:11px 10px;margin-inline:-10px;border-radius:10px;text-decoration:none;line-height:1.35;color:#0e0a14}
+body[data-page="index"] .de-fde-panel-link img{grid-column:1;grid-row:1/span 2;width:40px;height:32px;object-fit:contain}
+body[data-page="index"] .de-fde-panel-link b{grid-column:2;min-width:0;font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.35}
+body[data-page="index"] .de-fde-panel-link span{grid-column:2;min-width:0;font-size:15.5px;line-height:1.35;color:#55505f}
+body[data-page="index"] .de-fde-panel-link:hover{background:#eef1fc;color:#0e0a14}
+body[data-page="index"] .de-fde-panel-link:hover b{color:#1f3fcf}
+body[data-page="index"] .de-fde-panel-link:focus-visible{outline:2px solid #1f3fcf;outline-offset:2px;background:#eef1fc}
+@media(max-width:600px){
+ body[data-page="index"] .de-fde-panel{padding:22px 20px 10px;border-radius:18px}
+ body[data-page="index"] .de-fde-panel h2{font-size:20px}
+ body[data-page="index"] .de-fde-panel-link{grid-template-columns:34px minmax(0,1fr);column-gap:12px;padding-block:12px}
+ body[data-page="index"] .de-fde-panel-link img{width:34px;height:30px}
+ body[data-page="index"] .de-fde-panel-link b{font-size:17px}
+ body[data-page="index"] .de-fde-panel-link span{font-size:14.5px}
 }
