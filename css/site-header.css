@@ -244,3 +244,22 @@ de-resource-header{display:block;position:sticky;top:0;z-index:11000}
 @media(max-width:390px){.r-site-header .r-brand strong{font-size:20px}.r-site-header .r-brand img{width:36px;height:36px}.r-site-header .r-nav-actions{gap:10px}.r-site-header .r-nav-actions .r-btn{padding:11px 18px}}
 
 @media(max-width:1100px){.r-site-header .r-program-dropdown{max-height:none}}
+
+/* Revamp learning and resource menus, enabled by the Dev build marker. */
+.r-site-header .r-revamp-menu{position:relative}
+.r-site-header .r-revamp-menu .r-program-dropdown{position:absolute;top:100%;left:-12px;right:auto;width:330px;min-height:0;max-height:calc(100dvh - 110px);padding:16px 0 0;display:block;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;overflow-y:auto;transition:opacity .12s,visibility .12s}
+.r-site-header .r-revamp-menu.open .r-program-dropdown{transform:none}
+.r-site-header .r-revamp-menu-list{list-style:none;margin:0;padding:10px;background:#fff;border:1px solid #e2e1e8;border-radius:12px;box-shadow:0 18px 40px rgba(14,10,20,.1);display:grid}
+.r-site-header .r-revamp-menu-list li{margin:0;padding:0}
+.r-site-header .r-revamp-menu-list a{display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 14px;padding:10px 12px;border-radius:8px;color:#0e0a14;text-decoration:none;font:400 17px/1.35 'Inter Tight',Arial,sans-serif}
+.r-site-header .r-revamp-menu-list a:hover,.r-site-header .r-revamp-menu-list a:focus-visible{background:#eef1fc;outline-offset:-2px}
+.r-site-header .r-revamp-menu-list a>*{grid-column:2}
+.r-site-header .r-revamp-menu-list a>.fi{grid-column:1;grid-row:1/span 2;width:26px;height:26px;margin-top:2px;fill:currentColor;color:#1f3fcf}
+.r-site-header .r-revamp-menu-list .fi .t{fill:#c7197a;opacity:.2}
+.r-site-header .r-revamp-menu-list b{display:block;font-weight:600}
+.r-site-header .r-revamp-menu-list span{font-size:14.5px;color:#55505f}
+@media(max-width:1100px){
+ .r-site-header .r-revamp-menu .r-program-dropdown{position:static;width:100%;max-height:none;padding:0;display:none;overflow:visible}
+ .r-site-header .r-revamp-menu.open .r-program-dropdown{display:block;width:100%;transform:none}
+ .r-site-header .r-revamp-menu-list{border:0;border-radius:0;box-shadow:none;padding:4px 0 12px;background:transparent}
+}

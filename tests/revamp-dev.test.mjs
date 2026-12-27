@@ -1,0 +1,35 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {JSDOM} from 'jsdom';
+const root=new URL('../',import.meta.url);
+const read=p=>readFileSync(new URL(p,root),'utf8');
+const manifest=JSON.parse(read('data/revamp-reference/manifest.json'));
+test('Dev menus match the six reference destinations in their original order',()=>{
+ const dom=new JSDOM('<body data-base="/" data-revamp-navigation="true" data-no-breadcrumbs><de-resource-header></de-resource-header></body>',{url:'https://edifynuva-admissions-website-dev.vercel.app/',runScripts:'outside-only'});
+ dom.window.matchMedia=()=>({matches:false});dom.window.eval(read('js/resources.js'));
+ for(const key of ['learning','resources']){
+  const links=[...dom.window.document.querySelectorAll('.r-'+key+'-menu .r-revamp-menu-list a')];
+  assert.deepEqual(links.map(a=>({href:a.getAttribute('href'),label:a.querySelector('b').textContent,description:a.querySelector('span').textContent})),manifest.menus[key].map(({href,label,description})=>({href,label,description})));
+ }
+ assert.equal(dom.window.document.querySelectorAll('.r-fde-programs a').length,7);dom.window.close();
+});
+test('Alumni filters retain all 22 profiles and show the matching reference group',()=>{
+ const record=JSON.parse(read('data/revamp-reference/alumni.json'));
+ const dom=new JSDOM('<body data-revamp-page>'+record.main+'</body>',{url:'https://example.test/alumni',runScripts:'outside-only'}),d=dom.window.document;
+ dom.window.eval(read('js/revamp-pages.js'));assert.equal(d.querySelectorAll('#alumni-list>li').length,22);
+ const buttons=[...d.querySelectorAll('[data-filter] button')];
+ for(const b of buttons){b.click();const key=b.dataset.k;assert.equal(d.querySelectorAll('#alumni-list>li:not([hidden])').length,[...d.querySelectorAll('#alumni-list>li')].filter(li=>!key||li.dataset.k===key).length);assert.equal(b.getAttribute('aria-pressed'),'true');}
+ dom.window.close();
+});
+test('Free-class enquiries preserve selected 2027 interest, retry identity and separate consent',async()=>{
+ const record=JSON.parse(read('data/revamp-reference/free-fde-class-hyderabad.json'));
+ const dom=new JSDOM('<body data-revamp-page>'+record.main.replaceAll('data-lead','data-revamp-lead')+'</body>',{url:'https://example.test/free-fde-class-hyderabad',runScripts:'outside-only'}),w=dom.window,d=w.document;
+ const calls=[];let fail=true;
+ w.fetch=async(url,options)=>{if(url==='/data/program-catalog.json')return {ok:true,json:async()=>({programs:[]})};calls.push(JSON.parse(options.body));return {ok:!fail,json:async()=>fail?{ok:false}:{ok:true,number:'LEAD-TEST'}};};
+ w.eval(read('js/revamp-pages.js'));
+ const form=d.querySelector('form[data-revamp-lead]');form.elements.name.value='Synthetic Student';form.elements.phone.value='9000000000';
+ async function submit(){form.dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await new Promise(resolve=>setImmediate(resolve));}
+ await submit();assert.equal(calls.length,1);fail=false;await submit();assert.equal(calls.length,2);assert.equal(calls[0].submissionId,calls[1].submissionId);
+ assert.equal(calls[1].formType,'general');assert.equal(calls[1].phone,'+91 9000000000');assert.ok(calls[1].sourceLabel.includes('Forward Deployed'));assert.equal(calls[1].programName,undefined);assert.equal(calls[1].consent,undefined);assert.equal(calls[1].communicationPreferences,undefined);assert.match(form.querySelector('.lf-st').textContent,/LEAD-TEST/);w.close();
+});

@@ -19,11 +19,6 @@
       "permanent": false
     },
     {
-      "source": "/resources",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
       "source": "/resources/fde",
       "destination": "/fde-hub",
       "permanent": true

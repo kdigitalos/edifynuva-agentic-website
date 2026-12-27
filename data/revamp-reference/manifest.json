@@ -1,0 +1,647 @@
+{
+  "source": "https://edifynuva-website-revamp.vercel.app",
+  "retrievedAt": "2026-12-27T11:22:57.809Z",
+  "pages": [
+    {
+      "path": "/fde-course-hyderabad",
+      "file": "fde-course-hyderabad.json",
+      "title": "FDE Course in Hyderabad, In Person at Gachibowli Campus"
+    },
+    {
+      "path": "/online-fde-course",
+      "file": "online-fde-course.json",
+      "title": "Forward Deployed Engineer Course Online, Taught Live"
+    },
+    {
+      "path": "/free-fde-class-hyderabad",
+      "file": "free-fde-class-hyderabad.json",
+      "title": "Free AI Class in Hyderabad Every Saturday | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-for-students",
+      "file": "fde-course-for-students.json",
+      "title": "FDE Course for Students and Freshers, Hyderabad | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-for-career-switchers",
+      "file": "fde-course-for-career-switchers.json",
+      "title": "Career Switch to AI: FDE Course for Switchers | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-for-working-professionals",
+      "file": "fde-course-for-working-professionals.json",
+      "title": "AI Upskilling Course for Working Professionals | Edify Nuva"
+    },
+    {
+      "path": "/what-is-a-forward-deployed-ai-engineer",
+      "file": "what-is-a-forward-deployed-ai-engineer.json",
+      "title": "What Is a Forward Deployed Engineer? Meaning and Role"
+    },
+    {
+      "path": "/career-guidance",
+      "file": "career-guidance.json",
+      "title": "Forward Deployed Engineer Career Path: Guides | Edify Nuva"
+    },
+    {
+      "path": "/forward-deployed-engineer-salary",
+      "file": "forward-deployed-engineer-salary.json",
+      "title": "Forward Deployed Engineer Salary in India and the US, 2026"
+    },
+    {
+      "path": "/fde-interview-questions",
+      "file": "fde-interview-questions.json",
+      "title": "FDE Interview Questions with Model Answers | Edify Nuva"
+    },
+    {
+      "path": "/blog",
+      "file": "blog.json",
+      "title": "Forward Deployed Engineering Blog: MCP, Evals | Edify Nuva"
+    },
+    {
+      "path": "/fde-news",
+      "file": "fde-news.json",
+      "title": "FDE News 2026: Forward Deployed Engineering Updates"
+    },
+    {
+      "path": "/resources",
+      "file": "resources.json",
+      "title": "Free AI Learning Resources and FDE Guides | Edify Nuva"
+    },
+    {
+      "path": "/alumni",
+      "file": "alumni.json",
+      "title": "Edify Nuva Alumni: Graduates, Roles and Employers by Name"
+    },
+    {
+      "path": "/about",
+      "file": "about.json",
+      "title": "About Edify Nuva: AI Training Institute in Hyderabad"
+    },
+    {
+      "path": "/fde-course-gachibowli",
+      "file": "fde-course-gachibowli.json",
+      "title": "AI and FDE Course in Gachibowli, Hyderabad | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-hitec-city",
+      "file": "fde-course-hitec-city.json",
+      "title": "AI Course Near HITEC City, Hyderabad: FDE | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-jubilee-hills",
+      "file": "fde-course-jubilee-hills.json",
+      "title": "AI Course Near Jubilee Hills, Hyderabad: FDE | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-banjara-hills",
+      "file": "fde-course-banjara-hills.json",
+      "title": "AI Course Near Banjara Hills, Hyderabad: FDE | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-madhapur",
+      "file": "fde-course-madhapur.json",
+      "title": "FDE and AI Course Near Madhapur, Hyderabad | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-kondapur",
+      "file": "fde-course-kondapur.json",
+      "title": "FDE and AI Course Near Kondapur, Hyderabad | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-financial-district",
+      "file": "fde-course-financial-district.json",
+      "title": "AI Course Near Financial District, Hyderabad | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-kukatpally",
+      "file": "fde-course-kukatpally.json",
+      "title": "FDE and AI Course Near Kukatpally, KPHB | Edify Nuva"
+    },
+    {
+      "path": "/fde-course-ameerpet",
+      "file": "fde-course-ameerpet.json",
+      "title": "FDE Course Near Ameerpet, Hyderabad | Edify Nuva"
+    },
+    {
+      "path": "/online-fde-course-india",
+      "file": "online-fde-course-india.json",
+      "title": "Forward Deployed Engineer Course in India, Live Online"
+    },
+    {
+      "path": "/online-fde-course-usa",
+      "file": "online-fde-course-usa.json",
+      "title": "Forward Deployed Engineer Bootcamp, Live Online in the USA"
+    },
+    {
+      "path": "/online-fde-course-uk",
+      "file": "online-fde-course-uk.json",
+      "title": "AI Engineer Course for the UK: Live Online FDE Training"
+    },
+    {
+      "path": "/online-fde-course-uae",
+      "file": "online-fde-course-uae.json",
+      "title": "AI Course in Dubai and the UAE: Live Online FDE Training"
+    },
+    {
+      "path": "/career-guidance/switch-from-support-or-testing-to-fde",
+      "file": "career-guidance--switch-from-support-or-testing-to-fde.json",
+      "title": "Career Switch to FDE From Support or Testing | Edify Nuva"
+    },
+    {
+      "path": "/career-guidance/fde-roadmap-for-final-year-students",
+      "file": "career-guidance--fde-roadmap-for-final-year-students.json",
+      "title": "FDE for Freshers: Roadmap for Final Year B.Tech and MCA"
+    },
+    {
+      "path": "/career-guidance/fde-resume-and-linkedin",
+      "file": "career-guidance--fde-resume-and-linkedin.json",
+      "title": "FDE Resume and LinkedIn Profile: Format and Example"
+    },
+    {
+      "path": "/career-guidance/first-90-days-as-an-fde",
+      "file": "career-guidance--first-90-days-as-an-fde.json",
+      "title": "First 90 Days as a Forward Deployed Engineer: What to Ship"
+    },
+    {
+      "path": "/career-guidance/is-fde-right-for-you",
+      "file": "career-guidance--is-fde-right-for-you.json",
+      "title": "Forward Deployed Engineer Pros and Cons: 10 Questions"
+    },
+    {
+      "path": "/career-guidance/salesforce-developer-to-salesforce-fde",
+      "file": "career-guidance--salesforce-developer-to-salesforce-fde.json",
+      "title": "Salesforce FDE Career: How Salesforce Developers Switch"
+    },
+    {
+      "path": "/career-guidance/servicenow-developer-to-servicenow-fde",
+      "file": "career-guidance--servicenow-developer-to-servicenow-fde.json",
+      "title": "ServiceNow Forward Deployed Engineer: How Developers Switch"
+    },
+    {
+      "path": "/blog/agentforce-vs-now-assist-for-fde",
+      "file": "blog--agentforce-vs-now-assist-for-fde.json",
+      "title": "Agentforce vs Now Assist: Comparing Enterprise AI Agents"
+    },
+    {
+      "path": "/blog/evals-for-enterprise-ai-agents",
+      "file": "blog--evals-for-enterprise-ai-agents.json",
+      "title": "AI Agent Evaluation: How FDEs Test Agents | Edify Nuva"
+    },
+    {
+      "path": "/blog/hyderabad-gcc-boom-and-fde-jobs",
+      "file": "blog--hyderabad-gcc-boom-and-fde-jobs.json",
+      "title": "FDE Jobs in Hyderabad GCCs: Where the Roles Sit | Edify Nuva"
+    },
+    {
+      "path": "/blog/fde-week-in-the-life",
+      "file": "blog--fde-week-in-the-life.json",
+      "title": "What Does a Forward Deployed Engineer Do? A Week in the Life"
+    },
+    {
+      "path": "/blog/mcp-explained-for-forward-deployed-engineers",
+      "file": "blog--mcp-explained-for-forward-deployed-engineers.json",
+      "title": "What Is MCP? Model Context Protocol Explained for FDEs"
+    },
+    {
+      "path": "/blog/why-every-ai-company-is-hiring-forward-deployed-engineers",
+      "file": "blog--why-every-ai-company-is-hiring-forward-deployed-engineers.json",
+      "title": "Why Companies Hire Forward Deployed Engineers in 2026"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/images/revamp/images/stock/class-india.webp",
+      "sha256": "20e326147a99f4bb6873d0a9833c0395c0eb571947898ba74895db7935f60d9e"
+    },
+    {
+      "path": "/images/revamp/images/brand/edify-nuva-logo.png",
+      "sha256": "cc8b94e5c26fe956ef2db581efa2e3f6a2f91042dac31bc27414b4066437739d"
+    },
+    {
+      "path": "/images/revamp/images/logos/salesforce.webp",
+      "sha256": "d79ccdd866ec7554df670d46ad4f8a15aa794b6ce68b4065d743efb5715e1f22"
+    },
+    {
+      "path": "/images/revamp/images/logos/servicenow.webp",
+      "sha256": "d0a6501ecb0535cd657cff98a4dfe0665df24a93e72773ca7e6c18f001194c87"
+    },
+    {
+      "path": "/images/revamp/images/logos/workday.svg",
+      "sha256": "a8b0f008b8fe8c95ded884747b570fcdb80bc7ac7108354785142aa48c4022cf"
+    },
+    {
+      "path": "/images/revamp/images/logos/snowflake.svg",
+      "sha256": "ffba0ab5ce4e2f222c3fdacc42e2d7de763b39d525ea0948566cb02614ee7908"
+    },
+    {
+      "path": "/images/revamp/images/logos/databricks.svg",
+      "sha256": "cdb01580e2098562d976473baead2a72c56e1b052dd86070e091e6a7e2b10a49"
+    },
+    {
+      "path": "/images/revamp/images/logos/fabric.svg",
+      "sha256": "e880169a1e4db38a55dfe4aae1bee1881884ac3df375ad46dbbb1020547c8b7b"
+    },
+    {
+      "path": "/images/revamp/images/campus/w11a.webp",
+      "sha256": "9dac4e7c752bd515a45e5084fd3ec12578005e31af0d1650e002377bd0cc8fde"
+    },
+    {
+      "path": "/images/revamp/images/campus/w15.webp",
+      "sha256": "dccd6b54d906c650e1caf5489600529722e763f4a4b8308e34549d5dd1ebee79"
+    },
+    {
+      "path": "/images/revamp/images/campus/w09.webp",
+      "sha256": "5764c9a532383a9d216691e434eaa3e67bfd1e5cc32e088db02441a12c3046f9"
+    },
+    {
+      "path": "/images/revamp/images/campus/summit-1.webp",
+      "sha256": "95671cfaf3d7249a757c810eefc73b9fa6b693a2cf33681cf27d81ce41730f78"
+    },
+    {
+      "path": "/images/revamp/images/campus/summit-2.webp",
+      "sha256": "501e64342c61445b17efb684bcfc06acbb22e62cd7b072dfd7b79adaffa171c6"
+    },
+    {
+      "path": "/images/revamp/images/campus/building.webp",
+      "sha256": "2cff17d8b7e7bdfe2a910e1b16fcc4a237bb7e4667264c525c1107c9e3145196"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/sadhan-reddy-maddula.webp",
+      "sha256": "94216cceec040613be7ed3cb5b997c826490d4bc456c94fc4b12a4b2f98c8de3"
+    },
+    {
+      "path": "/images/revamp/images/companies/optum.svg",
+      "sha256": "d82c34840c0c3e7abc73efcbaf3b0913041d3b7dd87a48ea75ab817d49b90201"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/krupa-varma.webp",
+      "sha256": "5747845ddbef12a6233f6af0afee5568560979c3486cee3a2fbbd6096ca43d65"
+    },
+    {
+      "path": "/images/revamp/images/companies/accenture.svg",
+      "sha256": "dd07846b73b0d863c1a1f6d2514700fa001d652548138ba36a335471798df52e"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/bhargav-kumar-murala.webp",
+      "sha256": "359497c40d6ce78d44a017b70581d43e42e7ea3e8e10bf0ec3b56d1ae90ff03a"
+    },
+    {
+      "path": "/images/revamp/images/companies/hcltech.svg",
+      "sha256": "e5a6bb37fc12843b38050e06aab2a2504b26abf841877eb08d7bf72450878cad"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/shivani-singh.webp",
+      "sha256": "791bdf8b0d443384d8aa678a7e7d230583d21b5f67b47f373a6d60aeba907d17"
+    },
+    {
+      "path": "/images/revamp/images/companies/infosys.svg",
+      "sha256": "73973d6963f885c2ece50c53314fc111c36b3d51fa2ad0e78227aac97adddd04"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/shaik-sibash-pasha.webp",
+      "sha256": "43c00f6e852e50ab5d6051a402e3abd71045447e64cfc6dff4599cd62d93b4bf"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/suman-kulkarni.webp",
+      "sha256": "5da7ac4893b540902cc433af2d22d581cc3cc289df1a1b3c57870f371ebb2b7b"
+    },
+    {
+      "path": "/images/revamp/images/companies/wipro.svg",
+      "sha256": "9fa7d34690087e45513db589cdb589e24f9625457532c65755a4e2ede8b9c907"
+    },
+    {
+      "path": "/images/revamp/images/companies/microsoft.svg",
+      "sha256": "2b6954b90fbdb4d0f1bc5f150af44c8dfe250ea0c6973d13f220208ec56e7880"
+    },
+    {
+      "path": "/images/revamp/images/companies/amazon.svg",
+      "sha256": "6ee57d343f9e1caf51061574158b92e85c88024df3e176e501b145b1258dce62"
+    },
+    {
+      "path": "/images/revamp/images/companies/salesforce.svg",
+      "sha256": "33102101c818e80a6ce97edbf7504ec42ee2d7cf00effdec03defc44dc2ad0ad"
+    },
+    {
+      "path": "/images/revamp/images/companies/servicenow.svg",
+      "sha256": "99ee1fdf5a82642ea8e7977c6136edc7e0415a8ef1fdc9bd965236e0764678e1"
+    },
+    {
+      "path": "/images/revamp/images/companies/deloitte.svg",
+      "sha256": "d03e158f9d2c11d7775fd9ab93505334b4623cc4c5fc1d5995acd75d89613042"
+    },
+    {
+      "path": "/images/revamp/images/companies/adobe.svg",
+      "sha256": "13d1f8d549b3e21d56de3ead0f8a5489ebd0dfa75d70871dd23a5f1888b5a385"
+    },
+    {
+      "path": "/images/revamp/images/companies/pepsico.svg",
+      "sha256": "80a730395c0e6bd6b0fd13e492e7aa3518732b17c5871839a71c4390a845b461"
+    },
+    {
+      "path": "/images/revamp/images/companies/cognizant.svg",
+      "sha256": "2e47968d8fd85f314c63ebacd798e338183d763c5210b002c27e3fd7c159d752"
+    },
+    {
+      "path": "/images/revamp/images/companies/tcs.svg",
+      "sha256": "7b8b9042cc13298eb072513c6ada84ef4272dbd3382ebae3d27d6b06b5aaa860"
+    },
+    {
+      "path": "/images/revamp/images/companies/capgemini.svg",
+      "sha256": "bbdc76f2b8934f0b05e136d5505f7052bc8b8956ea3116dd574efa6c8c6e671c"
+    },
+    {
+      "path": "/images/revamp/images/companies/techmahindra.svg",
+      "sha256": "efee1510899d585c89c7cd55268a9a8407be2a6e49b0749707bb930555fd1908"
+    },
+    {
+      "path": "/images/revamp/images/companies/ltimindtree.svg",
+      "sha256": "5f27e550cceae078b2608a52bb1eb3f95c037d2f49085424d43417cbad96125a"
+    },
+    {
+      "path": "/images/revamp/images/companies/mphasis.png",
+      "sha256": "e4e046659dde1e7023471879c36cf37a7a6f940d0656058f18ba29c846cfdae0"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/sai-krishna-u.webp",
+      "sha256": "b7e7ac50ecb3ceb7a96da11b600d5cdb26cf9703a2e4f9fbfa40d747d3a45520"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/sahithi-mathe.webp",
+      "sha256": "919d30235577c5ff6913cc80e59a48595d4aa141b97da986cf14a9d9a672bc25"
+    },
+    {
+      "path": "/images/revamp/images/companies/uhg.svg",
+      "sha256": "971b1aac5296b27aa8c4372238c6094cb87ccc8b7d46d1eb396ce152dd4ad3b8"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/vineet-upadhyay.webp",
+      "sha256": "10ebd0b7b959b6c748666add93e7b60d73393c98a079a0b73d80574eafc48be4"
+    },
+    {
+      "path": "/images/revamp/images/companies/citco.svg",
+      "sha256": "27688aaabf1fb94ca681d35318a557b6d635b2e8b78e7bbb2fb247ea3059d8dc"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/phani-priya.webp",
+      "sha256": "2fc6010a697df7a1257291fd0f705a21105a232d2191d7286b0bab3dbef17529"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/ravikiran-garimella.webp",
+      "sha256": "7407274ae5c2380532312179d4dc6256fa05bbcc2f82a829edb5f7bae513cd85"
+    },
+    {
+      "path": "/images/revamp/images/companies/sandoz.svg",
+      "sha256": "1a94cbb4e876d5b258357bb8bae4056d8a7bd09697e2def31e16fd6084a95a4c"
+    },
+    {
+      "path": "/images/revamp/images/stock/student-india-class.webp",
+      "sha256": "9a4e6732ec2d062ee78d00d003fde81840463cbc2307fdfdbad07bffc9048245"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/bala-venkata-bharadwaj-morla.webp",
+      "sha256": "5060b7ce4176fd1505a0d335de57ef10859ac7f79aba26221e734dde9a08f6bc"
+    },
+    {
+      "path": "/images/revamp/images/companies/tcpwave.svg",
+      "sha256": "132214da436828c9165f4b7b2437f9caaab3a0ccab7e8f9dea9443355f8e37a7"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/vinod-kumar-nakka.webp",
+      "sha256": "db258f2c80f2d596250c16d5e0d73edbe17e68282ec7697919a32ba8b02ed170"
+    },
+    {
+      "path": "/images/revamp/images/companies/intelmor.png",
+      "sha256": "9c41fa876d91592d5d46ca05eeca7e12e0ceb15ca09889863155c80c02e7dd3f"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/abhisek-mishra.webp",
+      "sha256": "eb738176b0dafb6a6a57cdc4e26da24ff50dc88091bbceabfdbe31dbb13955f7"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/gopi-neelam.webp",
+      "sha256": "6c95e39d185a41e86fb3c7a92d1cae73ce20e0015bc5245674b7feb16b5c7df7"
+    },
+    {
+      "path": "/images/revamp/images/companies/virtusa.svg",
+      "sha256": "5aec082056037741393a321036bab6b830d5538d639eb52988d2461b54d06c0b"
+    },
+    {
+      "path": "/images/revamp/images/stock/support-india.webp",
+      "sha256": "13b9341663c6806e6c90e48170d5264bcff794eaf7d8b3b03bb9225ef9221b0e"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/sukanya-umbarkar.webp",
+      "sha256": "d07bf3599dae10395267a685480fa235e441a53542b7a9f251b0b7b03fc6610d"
+    },
+    {
+      "path": "/images/revamp/images/stock/team-us-meeting.webp",
+      "sha256": "aa5d8460625825809373ce44a0f0aec9fe79ae608fa0aa7dacf3138b8ce60d84"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/satish-korlapati.webp",
+      "sha256": "077c01eb1b0a6df2390899d939201675e80e445315849f51e60d594942f3e27d"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/srikanth-anantharam.webp",
+      "sha256": "01cdbdc0755ff5091e10dc08e93543318f983b6205d287a901db48976c1e008b"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/deekshitha-gowravaram.webp",
+      "sha256": "eb0eca5ffe45ee860b52dc1d5997f55d49d22d7b7a75a93e7032e4bd86b48f50"
+    },
+    {
+      "path": "/images/revamp/images/companies/voltuswave.svg",
+      "sha256": "8eb89f0dcca705bb5bf3ffe305e5cd845540499f51a5a88aecf2194c6b9e860b"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/manjala-anilkumar.webp",
+      "sha256": "583395a17374e20dd0c040b73f5a6f9c08d528f974c6f71310b16ece2169a0e8"
+    },
+    {
+      "path": "/images/revamp/images/companies/searce.svg",
+      "sha256": "663a14cab248e9a251e584ed2eff69733667974f7add8efc2a485ec91f6e6e5d"
+    },
+    {
+      "path": "/images/revamp/images/stock/pair-office.webp",
+      "sha256": "ce71271b73be631bf1ba85c8fa566dd7364fb0746b9e8d5f2109ca69514c05ee"
+    },
+    {
+      "path": "/images/revamp/images/stock/student-us-laptop.webp",
+      "sha256": "115b0a51e9e1405d52bcaa72e9b1b5eab5bac19468433876544a79a1cd6a1bc3"
+    },
+    {
+      "path": "/images/revamp/images/stock/pro-india-woman.webp",
+      "sha256": "a598468095688dda2c439653811eb60a3f5c72aac6651fd3b3efe8bed4a5f65f"
+    },
+    {
+      "path": "/images/revamp/images/stock/students-india-group.webp",
+      "sha256": "cac2943c8c5dbf573e7eebde367cccc93ac060322cc9f47bf4bbb0a43e5049d4"
+    },
+    {
+      "path": "/images/revamp/images/stock/team-us-mixed.webp",
+      "sha256": "bdeee98a081ffc625381bc986db6bed6b0212cd4be5c6dfff1703e5e9037c767"
+    },
+    {
+      "path": "/images/revamp/images/stock/trainer-screen.webp",
+      "sha256": "52b473b46f556902b7356fe43cdf23cd1cfd1b6f882f1e2f7ed09d8b53bcea3e"
+    },
+    {
+      "path": "/images/revamp/images/stock/dev-india-code.webp",
+      "sha256": "1279c4d17278a9fc03191c6e6f73f1072d9461e96e78dff1748e38f417bb42c4"
+    },
+    {
+      "path": "/images/revamp/images/stock/dev-india.webp",
+      "sha256": "08e084f6d9394d1da4d09d435d370db9eacc9d1ada296e0a4bb8dc94161dff15"
+    },
+    {
+      "path": "/images/revamp/images/stock/student-india-steps.webp",
+      "sha256": "9d4baf0deea801b402ad459bade9005cd94d04755f58ecbdb2a9303eb8c26102"
+    },
+    {
+      "path": "/images/revamp/images/stock/team-us-office.webp",
+      "sha256": "8a1555a0bd9cb098f50ba895fceeff6467ada4775abe62c30778c3788b33ce6d"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/jagadeesh-samatham.webp",
+      "sha256": "c02051213eb464f6717094792a130001d04c9524a42bba219dff4a23b0ab675f"
+    },
+    {
+      "path": "/images/revamp/images/companies/focalcxm.png",
+      "sha256": "d0086549ca7b1291a6b604316059572f65b47a5e632c6615de9afee214105318"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/meghna-basak.webp",
+      "sha256": "fe74efe3e2c48bef00995a8abf908c7d480a8d5fddc327256b0e8f2a88260921"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/rahul-paniyala.webp",
+      "sha256": "533896db02e244cffbe6ed51d1d5bacaa2ce9b4c6fa1c4b2aba1a43de02ad1b5"
+    },
+    {
+      "path": "/images/revamp/images/companies/atlassian.svg",
+      "sha256": "e1f13e6a30927be3fb61d6ee767717c2c5af33981f71b25700bbde592b8c92f7"
+    },
+    {
+      "path": "/images/revamp/images/people/manikanta-kona.png",
+      "sha256": "1626abb86b92490678f1273d79343d5720821eca5a4f9dfb098c40214545d8e3"
+    },
+    {
+      "path": "/images/revamp/images/people/ravi-krishna.png",
+      "sha256": "5eb0e5959c03d25ddfa75b68624f17f9914eb644afb7cccc3f60d07b6c551cf9"
+    },
+    {
+      "path": "/images/revamp/images/campus/tv5-summit-frame.png",
+      "sha256": "0f12a2c04776e6fa2251175c4c9d07a098b14f7b31fdcb87131fdb45e43f2350"
+    },
+    {
+      "path": "/images/revamp/images/campus/summit-3.webp",
+      "sha256": "1f85250850762d8e945f79ab414423bcb77fe7aaf11ffcf9ba589fe15cfaf03d"
+    },
+    {
+      "path": "/images/revamp/images/stock/team-city.webp",
+      "sha256": "d6dda1db83d0daa6727f618c67127b0248525c52de4e76abbcd414905f8c50c3"
+    },
+    {
+      "path": "/images/revamp/images/logos/sap.svg",
+      "sha256": "3c308900c4fadd5e6a43ed304d698f2db9a8f4ecd43827760a4461cb0309052f"
+    },
+    {
+      "path": "/images/revamp/images/stock/dev-india-home.webp",
+      "sha256": "5455feb1f86d79766c0390e9f00eaf52348ff471bf537f2cadcde76082208405"
+    },
+    {
+      "path": "/images/revamp/images/stock/students-india-pair.webp",
+      "sha256": "490871074273474b9fdef1aec72f415e04fdfd2602241c5c0ee524d7624ed8e2"
+    },
+    {
+      "path": "/images/revamp/images/stock/video-grid.webp",
+      "sha256": "d368c95fe50b9fb9dbd03061c0cfccd913407c4e61a92f69706b6e86ad017297"
+    },
+    {
+      "path": "/images/revamp/images/stock/team-us-table.webp",
+      "sha256": "b34d4fd286a9c1a28ab0c913dd007f133a67e60d81f4e5b0b4f3247c99e675da"
+    },
+    {
+      "path": "/images/revamp/images/alumni/portrait/dinesh-chilupuri.webp",
+      "sha256": "dc469f85ba5341e3af0971818fca71512c7654d47508815c0a15534d66c1b7a0"
+    }
+  ],
+  "menus": {
+    "learning": [
+      {
+        "href": "/fde-course-hyderabad",
+        "label": "In person in Hyderabad",
+        "description": "Meenakshi Tech Park, Gachibowli",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M128,24a80,80,0,0,0-80,80c0,72,80,128,80,128s80-56,80-128A80,80,0,0,0,128,24Zm0,112a32,32,0,1,1,32-32A32,32,0,0,1,128,136Z\" class=\"t\"></path><path d=\"M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z\"></path></svg>"
+      },
+      {
+        "href": "/online-fde-course",
+        "label": "Live online",
+        "description": "India, USA, UK and the Gulf",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M200,72V184a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V72a8,8,0,0,1,8-8H192A8,8,0,0,1,200,72Z\" class=\"t\"></path><path d=\"M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z\"></path></svg>"
+      },
+      {
+        "href": "/free-fde-class-hyderabad",
+        "label": "Free Saturday class",
+        "description": "On campus, every Saturday afternoon",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M216,48V88H40V48a8,8,0,0,1,8-8H208A8,8,0,0,1,216,48Z\" class=\"t\"></path><path d=\"M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-38.34-85.66a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35A8,8,0,0,1,169.66,122.34Z\"></path></svg>"
+      },
+      {
+        "href": "/fde-course-for-students",
+        "label": "For students",
+        "description": "Final year and fresh graduates",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M216,113.07v53.22a8,8,0,0,1-2,5.31c-11.3,12.59-38.9,36.4-86,36.4s-74.68-23.81-86-36.4a8,8,0,0,1-2-5.31V113.07L128,160Z\" class=\"t\"></path><path d=\"M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z\"></path></svg>"
+      },
+      {
+        "href": "/fde-course-for-career-switchers",
+        "label": "For career switchers",
+        "description": "From support, testing or non-IT",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M208,80v96H48V80Z\" class=\"t\"></path><path d=\"M213.66,181.66l-32,32a8,8,0,0,1-11.32-11.32L188.69,184H48a8,8,0,0,1,0-16H188.69l-18.35-18.34a8,8,0,0,1,11.32-11.32l32,32A8,8,0,0,1,213.66,181.66Zm-139.32-64a8,8,0,0,0,11.32-11.32L67.31,88H208a8,8,0,0,0,0-16H67.31L85.66,53.66A8,8,0,0,0,74.34,42.34l-32,32a8,8,0,0,0,0,11.32Z\"></path></svg>"
+      },
+      {
+        "href": "/fde-course-for-working-professionals",
+        "label": "For working professionals",
+        "description": "Evening and weekend batches",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M224,118.31V200a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V118.31h0A191.14,191.14,0,0,0,128,144,191.08,191.08,0,0,0,224,118.31Z\" class=\"t\"></path><path d=\"M104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112ZM232,72V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56H80V48a24,24,0,0,1,24-24h48a24,24,0,0,1,24,24v8h40A16,16,0,0,1,232,72ZM96,56h64V48a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8ZM40,72v41.62A184.07,184.07,0,0,0,128,136a184,184,0,0,0,88-22.39V72ZM216,200V131.63A200.25,200.25,0,0,1,128,152a200.19,200.19,0,0,1-88-20.36V200H216Z\"></path></svg>"
+      }
+    ],
+    "resources": [
+      {
+        "href": "/what-is-a-forward-deployed-ai-engineer",
+        "label": "What is an FDE?",
+        "description": "The role explained",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z\" class=\"t\"></path><path d=\"M140,180a12,12,0,1,1-12-12A12,12,0,0,1,140,180ZM128,72c-22.06,0-40,16.15-40,36v4a8,8,0,0,0,16,0v-4c0-11,10.77-20,24-20s24,9,24,20-10.77,20-24,20a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-.72c18.24-3.35,32-17.9,32-35.28C168,88.15,150.06,72,128,72Zm104,56A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z\"></path></svg>"
+      },
+      {
+        "href": "/career-guidance",
+        "label": "Career guidance",
+        "description": "Roadmaps by background",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M128,32a96,96,0,1,0,96,96A96,96,0,0,0,128,32Zm16,112L80,176l32-64,64-32Z\" class=\"t\"></path><path d=\"M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM172.42,72.84l-64,32a8.05,8.05,0,0,0-3.58,3.58l-32,64A8,8,0,0,0,80,184a8.1,8.1,0,0,0,3.58-.84l64-32a8.05,8.05,0,0,0,3.58-3.58l32-64a8,8,0,0,0-10.74-10.74ZM138,138,97.89,158.11,118,118l40.15-20.07Z\"></path></svg>"
+      },
+      {
+        "href": "/forward-deployed-engineer-salary",
+        "label": "Salary guide",
+        "description": "India and global ranges, sourced",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z\" class=\"t\"></path><path d=\"M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm40-68a28,28,0,0,1-28,28h-4v8a8,8,0,0,1-16,0v-8H104a8,8,0,0,1,0-16h36a12,12,0,0,0,0-24H116a28,28,0,0,1,0-56h4V72a8,8,0,0,1,16,0v8h16a8,8,0,0,1,0,16H116a12,12,0,0,0,0,24h24A28,28,0,0,1,168,148Z\"></path></svg>"
+      },
+      {
+        "href": "/fde-interview-questions",
+        "label": "Interview questions",
+        "description": "With model answers",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M231.66,213.73a8,8,0,0,1-9.93,9.93L194,215.5A72.05,72.05,0,0,1,92.06,175.89h0c1.31.07,2.62.11,3.94.11a72,72,0,0,0,67.93-95.88h0A72,72,0,0,1,223.5,186Z\" class=\"t\"></path><path d=\"M232.07,186.76a80,80,0,0,0-62.5-114.17A80,80,0,1,0,23.93,138.76l-7.27,24.71a16,16,0,0,0,19.87,19.87l24.71-7.27a80.39,80.39,0,0,0,25.18,7.35,80,80,0,0,0,108.34,40.65l24.71,7.27a16,16,0,0,0,19.87-19.86ZM62,159.5a8.28,8.28,0,0,0-2.26.32L32,168l8.17-27.76a8,8,0,0,0-.63-6,64,64,0,1,1,26.26,26.26A8,8,0,0,0,62,159.5Zm153.79,28.73L224,216l-27.76-8.17a8,8,0,0,0-6,.63,64.05,64.05,0,0,1-85.87-24.88A79.93,79.93,0,0,0,174.7,89.71a64,64,0,0,1,41.75,92.48A8,8,0,0,0,215.82,188.23Z\"></path></svg>"
+      },
+      {
+        "href": "/blog",
+        "label": "Blog",
+        "description": "Practice, platforms and careers",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M232,56V200H160a32,32,0,0,0-32,32V88a32,32,0,0,1,32-32Z\" class=\"t\"></path><path d=\"M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64ZM160,88h40a8,8,0,0,1,0,16H160a8,8,0,0,1,0-16Zm48,40a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,128Zm0,32a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,160Z\"></path></svg>"
+      },
+      {
+        "href": "/fde-news",
+        "label": "FDE news",
+        "description": "What changed this year",
+        "icon": "<svg class=\"fi\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M224,64V184a16,16,0,0,1-16,16H32a16,16,0,0,0,16-16V64a8,8,0,0,1,8-8H216A8,8,0,0,1,224,64Z\" class=\"t\"></path><path d=\"M88,112a8,8,0,0,1,8-8h80a8,8,0,0,1,0,16H96A8,8,0,0,1,88,112Zm8,40h80a8,8,0,0,0,0-16H96a8,8,0,0,0,0,16ZM232,64V184a24,24,0,0,1-24,24H32A24,24,0,0,1,8,184.11V88a8,8,0,0,1,16,0v96a8,8,0,0,0,16,0V64A16,16,0,0,1,56,48H216A16,16,0,0,1,232,64Zm-16,0H56V184a23.84,23.84,0,0,1-1.37,8H208a8,8,0,0,0,8-8Z\"></path></svg>"
+      }
+    ]
+  }
+}

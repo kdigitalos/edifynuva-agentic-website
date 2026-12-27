@@ -83,7 +83,9 @@ for(const item of legacy){
  if(!d.body.textContent.includes('curriculum'))fail(item.route+': retained curriculum is missing');
  d.defaultView.close();
 }
-if(corpus.length!==catalog.programs.filter(p=>p.status==='active').length+2+programmes.length||corpus.some(x=>!x.text||x.text.includes('{{')||!x.url.startsWith(origin+'/')))fail('Public MCP corpus does not match the static pages');
+const revampPages=production?[]:JSON.parse(readFileSync('data/revamp-reference/manifest.json','utf8')).pages;
+for(const p of revampPages)if(!corpus.some(x=>x.id===p.path&&x.title===p.title&&x.metadata.type==='resource'))fail(p.path+': missing revamp resource in public corpus');
+if(corpus.length!==catalog.programs.filter(p=>p.status==='active').length+2+programmes.length+revampPages.length||corpus.some(x=>!x.text||x.text.includes('{{')||!x.url.startsWith(origin+'/')))fail('Public MCP corpus does not match the static pages');
 const comparison=new JSDOM(readFileSync('dist/fde-syllabus.html','utf8')).window.document;
 if(comparison.querySelector('link[rel=canonical]')?.href!==origin+'/fde-syllabus'||comparison.querySelector('meta[name=robots]')?.content!==(production?'index,follow':'noindex,nofollow,noarchive'))fail('Comparison page environment metadata mismatch');
 comparison.defaultView.close();
