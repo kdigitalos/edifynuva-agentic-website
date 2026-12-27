@@ -12,7 +12,9 @@ test('Dev menus match the six reference destinations in their original order',()
   const links=[...dom.window.document.querySelectorAll('.r-'+key+'-menu .r-revamp-menu-list a')];
   assert.deepEqual(links.map(a=>({href:a.getAttribute('href'),label:a.querySelector('b').textContent,description:a.querySelector('span').textContent})),manifest.menus[key].map(({href,label,description})=>({href,label,description})));
  }
- assert.equal(dom.window.document.querySelectorAll('.r-fde-programs a').length,7);dom.window.close();
+ const fdeLinks=[...dom.window.document.querySelectorAll('.r-fde-menu .r-revamp-menu-list a')];
+ assert.deepEqual(fdeLinks.map(a=>a.querySelector('b').textContent),['Forward Deployed AI Engineer','Salesforce FDE','ServiceNow FDE','Workday FDE','Snowflake FDE','Databricks FDE','Microsoft Fabric FDE','Compare all seven']);
+ assert.deepEqual(fdeLinks.map(a=>a.getAttribute('href')),['/fde-ai-engineer','/fde-salesforce','/fde-servicenow','/fde-workday','/fde-snowflake','/fde-databricks','/fde-microsoft-fabric','/fde-syllabus']);dom.window.close();
 });
 test('Alumni filters retain all 22 profiles and show the matching reference group',()=>{
  const record=JSON.parse(read('data/revamp-reference/alumni.json'));

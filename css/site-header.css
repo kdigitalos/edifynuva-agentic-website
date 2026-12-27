@@ -263,3 +263,17 @@ de-resource-header{display:block;position:sticky;top:0;z-index:11000}
  .r-site-header .r-revamp-menu.open .r-program-dropdown{display:block;width:100%;transform:none}
  .r-site-header .r-revamp-menu-list{border:0;border-radius:0;box-shadow:none;padding:4px 0 12px;background:transparent}
 }
+
+/* The reference FDE menu uses seven platform entries and one comparison link. */
+.r-site-header .r-fde-menu.r-revamp-menu .r-program-dropdown,
+.r-site-header .r-fde-menu.r-revamp-menu .r-program-dropdown:not(:has(.r-fde-programs>a:nth-child(4))){position:absolute;top:100%;left:-12px;right:auto;width:640px;min-height:0;max-height:calc(100dvh - var(--r-fde-menu-top,80px) - 12px);padding:16px 0 0;display:block;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none}
+.r-site-header .r-fde-menu.r-revamp-menu:not(.open) .r-program-dropdown{transform:none}
+.r-site-header .r-fde-menu.r-revamp-menu .r-revamp-menu-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.r-site-header .r-revamp-menu-list a>img{grid-column:1;grid-row:1/span 2;width:26px;height:26px;object-fit:contain;margin-top:2px}
+@media(max-width:1100px){
+ .r-site-header .r-fde-menu.r-revamp-menu .r-program-dropdown,
+ .r-site-header .r-fde-menu.r-revamp-menu .r-program-dropdown:not(:has(.r-fde-programs>a:nth-child(4))){position:static;top:auto;left:auto;width:100%;max-height:none;padding:0;display:none}
+ .r-site-header .r-fde-menu.r-revamp-menu.open .r-program-dropdown,
+ .r-site-header .r-fde-menu.r-revamp-menu.open .r-program-dropdown:not(:has(.r-fde-programs>a:nth-child(4))){display:block}
+ .r-site-header .r-fde-menu.r-revamp-menu .r-revamp-menu-list{grid-template-columns:1fr}
+}
