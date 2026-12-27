@@ -76,7 +76,7 @@ body[data-page="index"] .de-fde-panel li:last-child{border-bottom:0}
 body[data-page="index"] .de-fde-panel-link{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 16px;align-items:center;padding:11px 10px;margin-inline:-10px;border-radius:10px;text-decoration:none;line-height:1.35;color:#0e0a14}
 body[data-page="index"] .de-fde-panel-link img{grid-column:1;grid-row:1/span 2;width:40px;height:32px;object-fit:contain}
 body[data-page="index"] .de-fde-panel-link b{grid-column:2;min-width:0;font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.35}
-body[data-page="index"] .de-fde-panel-link span{grid-column:2;min-width:0;font-size:15.5px;line-height:1.35;color:#55505f}
+body[data-page="index"] .de-fde-panel-link>span{grid-column:2;min-width:0;font-size:15.5px;line-height:1.35;color:#55505f}
 body[data-page="index"] .de-fde-panel-link:hover{background:#eef1fc;color:#0e0a14}
 body[data-page="index"] .de-fde-panel-link:hover b{color:#1f3fcf}
 body[data-page="index"] .de-fde-panel-link:focus-visible{outline:2px solid #1f3fcf;outline-offset:2px;background:#eef1fc}
@@ -86,5 +86,5 @@ body[data-page="index"] .de-fde-panel-link:focus-visible{outline:2px solid #1f3f
  body[data-page="index"] .de-fde-panel-link{grid-template-columns:34px minmax(0,1fr);column-gap:12px;padding-block:12px}
  body[data-page="index"] .de-fde-panel-link img{width:34px;height:30px}
  body[data-page="index"] .de-fde-panel-link b{font-size:17px}
- body[data-page="index"] .de-fde-panel-link span{font-size:14.5px}
+ body[data-page="index"] .de-fde-panel-link>span{font-size:14.5px}
 }
