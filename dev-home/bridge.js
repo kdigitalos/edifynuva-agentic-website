@@ -25,6 +25,11 @@
       formType: 'general',
       pageUrl: location.href
     };
+    var byWhatsApp = values.get('replyWhatsApp') === 'on', byEmail = values.get('replyEmail') === 'on';
+    if (byWhatsApp || byEmail) {
+      payload.consent = true;
+      payload.communicationPreferences = { version: 1, responseChannels: (byWhatsApp ? ['whatsapp'] : []).concat(byEmail ? ['email'] : []), marketing: { email: byEmail, whatsapp: byWhatsApp } };
+    }
     var fingerprint = JSON.stringify(payload);
     if (component._homeFingerprint !== fingerprint) {
       component._homeFingerprint = fingerprint;

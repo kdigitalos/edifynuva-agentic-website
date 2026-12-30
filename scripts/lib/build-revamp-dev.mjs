@@ -6,6 +6,10 @@ import {versionAssetUrls} from './public-asset-version.mjs';
 
 // Only the dedicated Dev entry point calls this adapter. The source snapshot is
 // checked in, so a deployment never depends on the reference host being online.
+/** Optional and unticked: the CRM may reply automatically only on a channel the visitor chose. */
+export const contactChoice='<fieldset class="lf-choice" style="border:0;margin:0;padding:0"><legend style="padding:0;margin-bottom:8px;font-weight:600">Also contact me by (optional)</legend>'
+ +[['replyWhatsApp','WhatsApp'],['replyEmail','Email']].map(([name,label])=>'<label style="display:flex;flex-direction:row;gap:10px;align-items:center;min-height:32px;margin:0 0 4px;font-weight:400"><input name="'+name+'" type="checkbox" style="width:20px;height:20px;min-height:0;margin:0;padding:0;flex:none"><span>'+label+': a reply and follow-ups about this enquiry</span></label>').join('')
+ +'<small>You can stop at any time: reply STOP on WhatsApp or use the link in the email.</small></fieldset>';
 export async function buildRevampDev(root){
  const origin='https://edifynuva-admissions-website-dev.vercel.app';
  const manifest=JSON.parse(await readFile(resolve(root,'data/revamp-reference/manifest.json'),'utf8'));
@@ -31,6 +35,7 @@ export async function buildRevampDev(root){
   }
   for(const form of d.querySelectorAll('form[data-lead]')){
    form.dataset.revampLead='';form.removeAttribute('data-lead');
+   if(!form.elements.replyWhatsApp)form.querySelector('[type=submit]').insertAdjacentHTML('beforebegin',contactChoice);
    // The existing intake accepts a catalogue identity or an enquiry without one.
    // Preserve 2027 programme/mode interests in the source label when no identity exists.
   }

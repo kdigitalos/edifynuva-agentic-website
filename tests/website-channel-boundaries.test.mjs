@@ -34,9 +34,24 @@ test('all enquiry forms defer communication consent including the advisor handof
    const doc=dom.window.document;
    for(const name of ['responseChannel','marketingEmail','marketingWhatsApp','consent'])assert.equal(doc.querySelector('[name='+name+']'),null);
    assert.doesNotMatch(doc.body.textContent,/How should we respond|Optional program updates|I request a response/);
-   if(file.includes('intake'))assert.match(doc.querySelector('#de_intake_form').textContent,/Communication consent is captured separately/);
+   if(file.includes('intake')){const boxes=[...doc.querySelectorAll('#de_intake_form input[type=checkbox]')];assert.deepEqual(boxes.map(b=>[b.name,b.checked,b.required]),[['replyWhatsApp',false,false],['replyEmail',false,false]]);}
   }finally{dom.window.close();}
  }
+});
+test('the enquiry form sends permission only for ticked boxes',async()=>{
+ const dom=new JSDOM('<!doctype html><body></body>',{url:'https://www.edifynuva.com/',runScripts:'outside-only',pretendToBeVisual:true}),sent=[];
+ try{
+  dom.window.fetch=async(url,options)=>{if(options)sent.push(JSON.parse(options.body));return {ok:!options,json:async()=>url.includes('program-catalog')?{programs:[]}:{enquiries:true}};};
+  dom.window.crypto.randomUUID??=()=>'3f0f6d0e-6c43-4b27-9a55-0f4f4b7c1a11';
+  dom.window.eval(readFileSync(new URL('../js/de-intake-form.js',import.meta.url),'utf8'));await new Promise(r=>dom.window.addEventListener('load',r,{once:true}));await new Promise(r=>setImmediate(r));
+  const form=dom.window.document.querySelector('#de_intake_form'),send=async()=>{form.dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,20));};
+  form.elements.name.value='Synthetic';form.elements.phone.value='2025550139';
+  await send();assert.equal('communicationPreferences' in sent[0],false);
+  form.elements.replyEmail.checked=true;await send();assert.equal(sent.length,1,'an email address is needed first');
+  form.elements.replyEmail.checked=false;form.elements.replyWhatsApp.checked=true;await send();
+  assert.deepEqual(sent[1].communicationPreferences,{version:1,responseChannels:['whatsapp'],marketing:{email:false,whatsapp:true}});
+  assert.ok(parseCommunicationPreferences(sent[1].communicationPreferences,{email:'',phone:'+1 2025550139',contactRequested:sent[1].consent===true}));
+ }finally{dom.window.close();}
 });
 test('Dev WhatsApp links reconcile static and injected CTAs without opening any sender or weakening other Dev restrictions',async()=>{
  const dom=new JSDOM('<!doctype html><body><a id="old" href="https://wa.me/12563887766">Old WhatsApp</a><a id="payment" href="https://rzp.io/example">Payment</a></body>',{url:'https://edifynuva-admissions-website-dev.vercel.app/',runScripts:'outside-only'});

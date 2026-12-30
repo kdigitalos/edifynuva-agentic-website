@@ -35,3 +35,17 @@ test('Free-class enquiries preserve selected 2027 interest, retry identity and s
  await submit();assert.equal(calls.length,1);fail=false;await submit();assert.equal(calls.length,2);assert.equal(calls[0].submissionId,calls[1].submissionId);
  assert.equal(calls[1].formType,'general');assert.equal(calls[1].phone,'+91 9000000000');assert.ok(calls[1].sourceLabel.includes('Forward Deployed'));assert.equal(calls[1].programName,undefined);assert.equal(calls[1].consent,undefined);assert.equal(calls[1].communicationPreferences,undefined);assert.match(form.querySelector('.lf-st').textContent,/LEAD-TEST/);w.close();
 });
+test('Free-class forms send permission only for ticked channels',async()=>{
+ const {contactChoice}=await import('../scripts/lib/build-revamp-dev.mjs');
+ const record=JSON.parse(read('data/revamp-reference/free-fde-class-hyderabad.json'));
+ const dom=new JSDOM('<body data-revamp-page>'+record.main.replaceAll('data-lead','data-revamp-lead')+'</body>',{url:'https://example.test/free-fde-class-hyderabad',runScripts:'outside-only'}),w=dom.window,d=w.document,calls=[];
+ w.fetch=async(url,options)=>{if(url==='/data/program-catalog.json')return {ok:true,json:async()=>({programs:[]})};calls.push(JSON.parse(options.body));return {ok:true,json:async()=>({ok:true,number:'LEAD-TEST'})};};
+ w.eval(read('js/revamp-pages.js'));
+ const form=d.querySelector('form[data-revamp-lead]');form.querySelector('[type=submit]').insertAdjacentHTML('beforebegin',contactChoice);
+ assert.deepEqual([...form.querySelectorAll('[type=checkbox]')].map(b=>[b.name,b.checked,b.required]),[['replyWhatsApp',false,false],['replyEmail',false,false]]);
+ async function submit(){form.dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await new Promise(resolve=>setImmediate(resolve));}
+ form.elements.name.value='Synthetic Student';form.elements.phone.value='9000000000';form.elements.replyEmail.checked=true;
+ await submit();assert.equal(calls.length,0);assert.match(form.querySelector('.lf-st').textContent,/add your email/);
+ form.elements.replyEmail.checked=false;form.elements.replyWhatsApp.checked=true;await submit();
+ assert.deepEqual(calls[0].communicationPreferences,{version:1,responseChannels:['whatsapp'],marketing:{email:false,whatsapp:true}});w.close();
+});

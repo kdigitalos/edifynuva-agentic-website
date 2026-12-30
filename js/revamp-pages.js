@@ -24,12 +24,15 @@
    if(!get('name')){error('Please add your name.');form.elements.name.focus();return;}
    if(!/^[0-9 ()-]{6,15}$/.test(get('phone'))){error('Please enter a valid mobile number.');form.elements.phone.focus();return;}
    if(get('email')&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(get('email'))){error('Please enter a valid email.');return;}
+   var byWhatsApp=get('replyWhatsApp')==='on',byEmail=get('replyEmail')==='on';
+   if(byEmail&&!get('email')){error('Please add your email, or untick Email.');form.elements.email.focus();return;}
    button.disabled=true;status.textContent='Sending...';status.className='lf-st';
    try{
     if(!catalogue)catalogue=fetch('/data/program-catalog.json').then(function(r){if(!r.ok)throw Error('Catalogue unavailable');return r.json();}).catch(function(e){catalogue=null;throw e;});
     var approved=(await catalogue).programs.some(function(p){return p.status==='active'&&p.name===get('programName');});
     var payload={name:get('name'),email:get('email'),phone:get('cc')+' '+get('phone'),phoneCountryCode:get('cc'),formType:'general',source:'web',sourceLabel:['Edify Nuva',form.dataset.source||'Free class',get('programName'),get('mode')].filter(Boolean).join(' · '),pageUrl:location.href};
     if(approved)payload.programName=get('programName');
+    if(byWhatsApp||byEmail){payload.consent=true;payload.communicationPreferences={version:1,responseChannels:(byWhatsApp?['whatsapp']:[]).concat(byEmail?['email']:[]),marketing:{email:byEmail,whatsapp:byWhatsApp}};}
     var signature=JSON.stringify(payload);if(!submission||submission.signature!==signature)submission={signature:signature,id:crypto.randomUUID()};payload.submissionId=submission.id;
     var response=await fetch('/api/intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}),result=await response.json();
     if(!response.ok||!result.ok)throw Error('Enquiry failed');

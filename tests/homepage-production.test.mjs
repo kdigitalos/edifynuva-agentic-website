@@ -59,3 +59,15 @@ test('Production course brochure requests preserve the selected course instead o
   assert.equal(component.state.reference,'LEAD-99903');
  }finally{dom.window.close();}
 });
+test('Homepage brochure requests carry permission only for the channels a visitor ticked',async()=>{
+ const {dom,event,component}=fixture('www.edifynuva.com');try{
+  event.currentTarget.insertAdjacentHTML('beforeend','<input name="replyWhatsApp" type="checkbox" checked><input name="replyEmail" type="checkbox">');
+  let payload;dom.window.fetch=async(url,request)=>{payload=JSON.parse(request.body);return {ok:true,json:async()=>({ok:true,number:'LEAD-99903'})};};
+  await dom.window.deHomepageSubmitBrochure(event,component);
+  assert.equal(payload.consent,true);assert.deepEqual(payload.communicationPreferences,{version:1,responseChannels:['whatsapp'],marketing:{email:false,whatsapp:true}});
+ }finally{dom.window.close();}
+});
+test('The homepage form offers both channels, optional and unticked',()=>{
+ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8'),form=html.slice(html.indexOf('aria-label="Request FDE brochure"')).split('</form>')[0];
+ for(const name of ['replyWhatsApp','replyEmail']){const tag=form.match(new RegExp('<input name="'+name+'"[^>]*>'))[0];assert.match(tag,/type="checkbox"/);assert.doesNotMatch(tag,/checked|required/);}
+});

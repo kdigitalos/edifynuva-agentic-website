@@ -82,6 +82,9 @@
     '#de_intake_status{font-size:13px;min-height:18px;margin-top:2px;line-height:1.4}',
     '#de_intake_status.ok{color:var(--en-success,#147A58)}',
     '#de_intake_status.err{color:var(--en-error,#B42335)}',
+    '#de_intake_form .tick{flex-direction:row;align-items:center;gap:10px;font-weight:400;margin-top:0;min-height:44px}',
+    '#de_intake_form .tick input{width:20px;height:20px;flex:none;margin:0}',
+    '#de_intake_form small{display:block;margin-top:6px;font-size:12px}',
     '#de_intake_form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}'
   ].join('');
 
@@ -115,7 +118,12 @@
     +   '<label class="hp" aria-hidden="true">'
     +     'Referral hint <input name="de_referral_hint" type="text" tabindex="-1" autocomplete="new-password" />'
     +   '</label>'
-    +   '<p style="font-size:12px;line-height:1.5;margin:0">We use your details to record this enquiry. Communication consent is captured separately. <a href="/privacy.html">Privacy notice</a>.</p>'
+    // Both start unticked. Nothing is required to send the enquiry.
+    +   '<fieldset style="border:0;margin:0;padding:0"><legend style="font-size:13px;font-weight:600;padding:0">Also contact me by (optional)</legend>'
+    +     '<label class="tick"><input name="replyWhatsApp" type="checkbox"><span>WhatsApp: a reply and follow-ups about this enquiry</span></label>'
+    +     '<label class="tick"><input name="replyEmail" type="checkbox"><span>Email: a reply and follow-ups about this enquiry</span></label>'
+    +     '<small>You can stop at any time: reply STOP on WhatsApp or use the link in the email.</small></fieldset>'
+    +   '<p style="font-size:12px;line-height:1.5;margin:0">We use your details to record this enquiry. <a href="/privacy.html">Privacy notice</a>.</p>'
     +   '<button type="submit">Submit enquiry</button>'
     +   '<div id="de_intake_status" role="status" aria-live="polite"></div>'
     + '</form>';
@@ -234,6 +242,8 @@
 
       var email=String(data.get('email') || '').trim();
       if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='Please enter a valid email.';status.className='err';return;}
+      var byWhatsApp = data.get('replyWhatsApp') === 'on', byEmail = data.get('replyEmail') === 'on';
+      if (byEmail && !email) { status.textContent = 'Please add your email, or untick Email.'; status.className = 'err'; return; }
       var payload = {
         email: email,
         programName: String(data.get('programName') || ''),
@@ -245,6 +255,10 @@
         sourceLabel: cfg.sourceLabel,
         pageUrl: window.location.href
       };
+      if (byWhatsApp || byEmail) {
+        payload.consent = true;
+        payload.communicationPreferences = { version: 1, responseChannels: (byWhatsApp ? ['whatsapp'] : []).concat(byEmail ? ['email'] : []), marketing: { email: byEmail, whatsapp: byWhatsApp } };
+      }
       var signature = JSON.stringify(payload);
       if (!submission || submission.signature !== signature) submission = {signature:signature,id:crypto.randomUUID()};
       payload.submissionId = submission.id;
