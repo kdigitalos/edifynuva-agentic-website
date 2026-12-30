@@ -484,8 +484,9 @@ function ensureDeIntakeLoaded() {
   window.__deIntakeScriptTag = true;
   var s = document.createElement('script');
   // Compute path relative to this main.js so it works from /, /programs/, /courses/, /demos/.
-  var mainScript = document.currentScript || document.querySelector('script[src*="js/main.js"]');
-  var base = mainScript && mainScript.src ? mainScript.src.replace(/main\.js.*$/, '') : 'js/';
+  // The build stamps a version on asset names, also inside this file, so compare the path only.
+  var mainScript = Array.prototype.find.call(document.scripts, function (tag) { return /\/main\.js(\?|$)/.test(tag.src); });
+  var base = mainScript ? mainScript.src.replace(/main\.js.*$/, '') : '/js/';
   s.src = base + 'de-intake-form.js?v=20261004-admissions-dev-v1';
   s.async = true;
   document.head.appendChild(s);
