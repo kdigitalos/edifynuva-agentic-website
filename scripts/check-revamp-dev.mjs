@@ -7,6 +7,12 @@ for(const item of manifest.pages){
  const record=JSON.parse(readFileSync('data/revamp-reference/'+item.file,'utf8'));
  const expected=new JSDOM(record.main),actual=new JSDOM(readFileSync('dist'+item.path+'.html','utf8'));
  const d=actual.window.document;
+ // The contact choice is the only addition to the reference: one per form, both boxes unticked.
+ for(const form of d.querySelectorAll('form[data-revamp-lead]')){
+  const choice=form.querySelectorAll('.lf-choice');
+  if(choice.length!==1||[...choice[0].querySelectorAll('input')].map(i=>i.name+i.type+i.checked).join()!=='replyWhatsAppcheckboxfalse,replyEmailcheckboxfalse')throw Error(item.path+': contact choice differs');
+  choice[0].remove();
+ }
  if(normalize(d.querySelector('main').textContent)!==normalize(expected.window.document.querySelector('main').textContent))throw Error(item.path+': reference text differs');
  if(d.querySelectorAll('h1').length!==1||d.querySelector('main script'))throw Error(item.path+': invalid main content');
  if(d.querySelector('link[rel=canonical]').href!=='https://edifynuva-admissions-website-dev.vercel.app'+item.path||!d.querySelector('meta[name=robots]').content.includes('noindex'))throw Error(item.path+': invalid Dev metadata');
