@@ -36,8 +36,8 @@ test('Dev homepage acknowledges only a saved CRM request and never claims brochu
   assert.equal(payload.programName,'Forward Deployed AI Engineer');assert.equal(payload.phoneCountryCode,'+1');
   assert.equal(payload.phone,'+1 2025550142');
   assert.match(payload.phone,/^\+\d{1,4} [0-9 ()-]{6,15}$/);
-  assert.equal('consent' in payload,false);assert.equal('consentChannels' in payload,false);
-  assert.equal('communicationPreferences' in payload,false);
+  assert.equal(payload.consent,true);assert.deepEqual(payload.communicationPreferences,{version:1,responseChannels:['whatsapp','email'],marketing:{email:false,whatsapp:false}});assert.equal('consentChannels' in payload,false);
+  assert.equal(payload.communicationPreferences.version,1);
  }finally{dom.window.close();}
 });
 test('failed homepage request retains an idempotency reference; changed details get a new one',async()=>{

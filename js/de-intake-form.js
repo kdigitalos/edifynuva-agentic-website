@@ -82,6 +82,8 @@
     '#de_intake_status{font-size:13px;min-height:18px;margin-top:2px;line-height:1.4}',
     '#de_intake_status.ok{color:var(--en-success,#147A58)}',
     '#de_intake_status.err{color:var(--en-error,#B42335)}',
+    '#de_intake_form .tick{flex-direction:row;align-items:center;gap:10px;font-weight:400;margin-top:0;min-height:44px}',
+    '#de_intake_form .tick input{width:20px;height:20px;flex:none;margin:0}',
     '#de_intake_form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}'
   ].join('');
 
@@ -115,7 +117,8 @@
     +   '<label class="hp" aria-hidden="true">'
     +     'Referral hint <input name="de_referral_hint" type="text" tabindex="-1" autocomplete="new-password" />'
     +   '</label>'
-    +   '<p style="font-size:12px;line-height:1.5;margin:0">We use your details to record this enquiry. Communication consent is captured separately. <a href="/privacy.html">Privacy notice</a>.</p>'
+    +   '<p style="font-size:12px;line-height:1.5;margin:0">When you submit, we reply about this enquiry on WhatsApp and email. Reply STOP or use the link in the email to stop. <a href="/privacy.html">Privacy notice</a>.</p>'
+    +   '<label class="tick"><input name="followUps" type="checkbox"><span>Also send me follow-ups about this program (optional)</span></label>'
     +   '<button type="submit">Submit enquiry</button>'
     +   '<div id="de_intake_status" role="status" aria-live="polite"></div>'
     + '</form>';
@@ -245,6 +248,10 @@
         sourceLabel: cfg.sourceLabel,
         pageUrl: window.location.href
       };
+      // The form says we reply on WhatsApp and email. Follow-ups need the tick.
+      var followUps = data.get('followUps') === 'on';
+      payload.consent = true;
+      payload.communicationPreferences = { version: 1, responseChannels: ['whatsapp'].concat(email ? ['email'] : []), marketing: { email: followUps && !!email, whatsapp: followUps } };
       var signature = JSON.stringify(payload);
       if (!submission || submission.signature !== signature) submission = {signature:signature,id:crypto.randomUUID()};
       payload.submissionId = submission.id;

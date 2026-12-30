@@ -30,7 +30,7 @@ test('Production brochure requests use the existing visitor intake and acknowled
    dom.window.fetch=async(url,request)=>{
     assert.equal(url,'/api/intake');const payload=JSON.parse(request.body);
     assert.equal(payload.phone,'+1 2025550171');assert.equal(payload.sourceLabel,'Homepage brochure request');
-    assert.equal(payload.programName,'Forward Deployed AI Engineer');assert.equal('consent' in payload,false);
+    assert.equal(payload.programName,'Forward Deployed AI Engineer');assert.equal(payload.consent,true);assert.deepEqual(payload.communicationPreferences,{version:1,responseChannels:['whatsapp','email'],marketing:{email:false,whatsapp:false}});
     assert.notEqual(component.state.sent,true);return {ok:true,json:async()=>({ok:true,number:'LEAD-99902'})};
    };
    await dom.window.deHomepageSubmitBrochure(event,component);assert.equal(component.state.reference,'LEAD-99902');

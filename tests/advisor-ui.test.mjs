@@ -143,8 +143,8 @@ test('enquiry form retains its reference after failure and uses a new one when d
     await submit();await submit();
     assert.equal(requests.length,2);
     assert.equal(requests[0].formType,'general');
-    assert.equal('consent' in requests[0],false);
-    assert.equal('communicationPreferences' in requests[0],false);
+    assert.equal(requests[0].consent,true);
+    assert.equal(requests[0].communicationPreferences.responseChannels[0],'whatsapp');assert.deepEqual(requests[0].communicationPreferences.marketing,{email:false,whatsapp:false});
     assert.match(requests[0].submissionId,/^[0-9a-f-]{36}$/i);
     assert.equal(requests[0].submissionId,requests[1].submissionId);
     form.elements.namedItem('name').value='Different synthetic learner';
@@ -278,8 +278,8 @@ test('course guidance carries approved page interest into an explicit request wh
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(requests.length, 1);
     assert.equal(requests[0].programInterest, '/programs/datascience-ai-course');
-    assert.equal('communicationPreferences' in requests[0], false);
-    assert.equal('consent' in requests[0], false);
+    assert.equal(requests[0].communicationPreferences.responseChannels[0],'whatsapp');assert.deepEqual(requests[0].communicationPreferences.marketing,{email:false,whatsapp:false});
+    assert.equal(requests[0].consent,true);
     assert.ok(events.some(e => e.event === 'widget_enquiry_saved'));
     assert.doesNotMatch(JSON.stringify(events), /Synthetic Widget Learner|0000000000|widget-test|utm_source|LEAD-/);
   } finally { dom.window.close(); }
@@ -304,8 +304,8 @@ test('video consultation opens a request and saves its purpose only after explic
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(requests.length, 1);
     assert.match(requests[0].advisorQuestion, /^Video consultation requested\./);
-    assert.equal('communicationPreferences' in requests[0], false);
-    assert.equal('consent' in requests[0], false);
+    assert.equal(requests[0].communicationPreferences.responseChannels[0],'whatsapp');assert.deepEqual(requests[0].communicationPreferences.marketing,{email:false,whatsapp:false});
+    assert.equal(requests[0].consent,true);
     assert.match(doc.querySelector('.de-agent-messages').textContent, /video consultation request is saved/);
   } finally { dom.window.close(); }
 });

@@ -279,6 +279,8 @@
       + '<option value="+91">🇮🇳 +91</option><option value="+1">🇺🇸 +1</option><option value="+44">🇬🇧 +44</option>'
       + '<option value="+61">🇦🇺 +61</option><option value="+65">🇸🇬 +65</option><option value="+971">🇦🇪 +971</option>'
       + '</select><input id="de-agent-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" required></div>'
+      + '<label class="de-agent-tick" style="display:flex;gap:10px;align-items:center;min-height:44px;font-weight:400"><input name="followUps" type="checkbox" style="width:20px;height:20px;flex:none;margin:0"><span>Also send me follow-ups about this program (optional)</span></label>'
+      + '<p style="font-size:12px;line-height:1.5;margin:0">When you submit, we reply about this enquiry on WhatsApp and email. Reply STOP or use the link in the email to stop. <a href="/privacy.html">Privacy notice</a>.</p>'
       + '<button class="de-agent-submit" type="submit">Request advisor guidance</button>';
     form.querySelector('.de-agent-form-interest').textContent = currentProgram ? 'Program interest: ' + currentProgram.name : '';
     if (requestKind === 'video') prepareVideoRequest(form);
@@ -323,6 +325,10 @@
       advisorRecommendation:latestAssistantMessage ? latestAssistantMessage.content : '',
       referrer:document.referrer,utmSource:query.get('utm_source') || '',utmMedium:query.get('utm_medium') || '',utmCampaign:query.get('utm_campaign') || ''
     };
+    // The form says we reply on WhatsApp and email. Follow-ups need the tick.
+    var followUps = data.get('followUps') === 'on';
+    payload.consent = true;
+    payload.communicationPreferences = { version:1,responseChannels:['whatsapp'].concat(payload.email ? ['email'] : []),marketing:{email:followUps && !!payload.email,whatsapp:followUps} };
     var signature=JSON.stringify(payload);
     if (!form._submission || form._submission.signature !== signature) form._submission={signature:signature,id:crypto.randomUUID()};
     payload.submissionId=form._submission.id;

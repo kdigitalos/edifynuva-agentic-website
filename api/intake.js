@@ -131,8 +131,7 @@ export default async function handler(req, res) {
   const email = String(body.email || '').trim().toLowerCase();
   if (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return respond(res, 400, {ok:false,error:'Please enter a valid email.'});
   if (!isWebsiteEmail && (!phone.startsWith(phoneCountryCode + ' ') || !/^\+[1-9]\d{7,14}$/.test(phone.replace(/[ ()-]/g,'')))) return respond(res,400,{ok:false,error:'Please check the country code and mobile number.'});
-  // Enquiry and advisor forms defer communication consent to a separate process.
-  // Preserve explicitly supplied legacy preferences without inferring opt-ins.
+  // The forms say we reply on WhatsApp and email. Follow-ups are sent only when ticked.
   const emailSubject=String(body.subject || '').trim(),emailMessage=String(body.message || '').trim();
   if(isWebsiteEmail && (!email || !body.submissionId || !emailSubject || emailSubject.length>160 || /[\r\n]/.test(emailSubject+name) || !emailMessage || emailMessage.length>2000 || ['to','cc','bcc','bodyHtml','communicationPreferences','consent'].some(key=>body[key]!==undefined)))return respond(res,400,{ok:false,error:'Please enter your name, a valid email address, subject and message.'});
   let preferences;

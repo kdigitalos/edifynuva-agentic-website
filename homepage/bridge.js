@@ -25,6 +25,10 @@
       formType: 'general',
       pageUrl: location.href
     };
+    // The form says we reply on WhatsApp and email. Follow-ups need the tick.
+    var followUps = values.get('followUps') === 'on';
+    payload.consent = true;
+    payload.communicationPreferences = { version: 1, responseChannels: ['whatsapp'].concat(payload.email ? ['email'] : []), marketing: { email: followUps && !!payload.email, whatsapp: followUps } };
     var fingerprint = JSON.stringify(payload);
     if (component._homeFingerprint !== fingerprint) {
       component._homeFingerprint = fingerprint;
