@@ -69,3 +69,12 @@ test('Contact page WhatsApp card and search descriptions agree with the Dev rout
  const html=readFileSync(new URL('../contact.html',import.meta.url),'utf8');
  assert.ok(!html.includes('WhatsApp +1 256 388 7766'));assert.ok(html.includes('<ul><li>+91 9515175554</li><li>Course questions</li>'));
 });
+
+test('both homepage sources tell the visitor about replies before sending that permission', async () => {
+  const { readFile } = await import('node:fs/promises');
+  for (const file of ['../index.html', '../dev-home/lower.dc.html']) {
+    const page = await readFile(new URL(file, import.meta.url), 'utf8');
+    assert.match(page, /name="followUps" type="checkbox" style/, file);
+    assert.match(page, /we reply about this enquiry on WhatsApp and email/, file);
+  }
+});
