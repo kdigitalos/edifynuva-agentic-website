@@ -261,13 +261,26 @@
       var originalLabel = submit.textContent;
       submit.textContent = 'Submitting…';
 
-      fetch(cfg.endpoint, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify(payload)
-      })
+      // The reference in the enquiry means a second try can never save it twice.
+      var waits = [4000, 10000];
+      function send() {
+        function again(result) {
+          if (!waits.length) return result();
+          status.textContent = 'Still sending. Please keep this page open.';
+          status.className = '';
+          return new Promise(function (done) { setTimeout(done, waits.shift()); }).then(send);
+        }
+        return fetch(cfg.endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        }).then(function (r) {
+          return [502, 503, 504].indexOf(r.status) < 0 ? r : again(function () { return r; });
+        }, function (error) { return again(function () { throw error; }); });
+      }
+      send()
         .then(function (r) {
           return r.json().catch(function () { return {}; }).then(function (j) {
             return { r: r, j: j };
@@ -294,7 +307,7 @@
           }
         })
         .catch(function () {
-          status.textContent = 'Network error. Please try again.';
+          status.textContent = 'We could not send this. Check your connection and try again, or call +91 9963571616.';
           status.className = 'err';
           submit.disabled = false;
           submit.textContent = originalLabel;

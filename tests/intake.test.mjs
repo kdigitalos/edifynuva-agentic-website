@@ -211,3 +211,24 @@ test('visit details reach the CRM cleaned, and anything unexpected is dropped', 
     assert.ok(JSON.stringify((await send({firstPage:'/'+'a'.repeat(9000),pages:Array(500).fill('/'+'b'.repeat(900)),referrer:'c'.repeat(9000)})).visit||{}).length<3000);
   }finally{globalThis.fetch=previous.fetch;if(previous.key)process.env.CRM_INTAKE_KEY=previous.key;else delete process.env.CRM_INTAKE_KEY;}
 });
+
+test('an enquiry sent while the CRM restarts is tried again with the same reference, and only when that is safe', async () => {
+  const previousKey = process.env.CRM_INTAKE_KEY, previousFetch = globalThis.fetch, previousTimer = globalThis.setTimeout;
+  process.env.CRM_INTAKE_KEY = 'test-crm-key-not-sent';
+  const waits = []; globalThis.setTimeout = (run, ms) => { waits.push(ms); queueMicrotask(run); return 0; };
+  const answer = (status, body = {}) => ({ ok: status < 400, status, json: async () => body }), saved = answer(200, { ok: true, number: 'LEAD-77' });
+  const send = async (replies, over = {}) => {
+    const sent = []; globalThis.fetch = async (_url, options) => { sent.push(options.body); const next = replies[Math.min(sent.length, replies.length) - 1]; if (next instanceof Error) throw next; return next; };
+    const res = response(); await handler(request({ formType: 'general', name: 'Test Person', phone: '+91 9876543210', phoneCountryCode: '+91', submissionId: '11111111-2222-4333-8444-555555555555', consent: true, ...over }), res);
+    return { sent, res };
+  };
+  try {
+    const back = await send([answer(502), new TypeError('connect refused'), saved]);
+    assert.equal(back.res.statusCode, 200); assert.equal(back.res.body.number, 'LEAD-77'); assert.equal(back.sent.length, 3); assert.equal(new Set(back.sent).size, 1, 'exactly the same enquiry each time'); assert.deepEqual(waits, [1500, 4000]);
+    const down = await send([answer(503)]); assert.equal(down.res.statusCode, 502); assert.equal(down.sent.length, 4, 'then the page is told');
+    assert.equal((await send([answer(400)])).sent.length, 1, 'a refusal is final'); assert.equal((await send([answer(409)])).res.statusCode, 409);
+    assert.equal((await send([answer(502)], { submissionId: undefined })).sent.length, 1, 'without a reference it could be saved twice');
+    const mail = await send([answer(502)], { formType: 'website_email', email: 'test@example.test', subject: 'Hello', message: 'A question', phone: undefined, phoneCountryCode: undefined, consent: undefined });
+    assert.equal(mail.sent.length, 1, 'an email is never sent twice');
+  } finally { globalThis.fetch = previousFetch; globalThis.setTimeout = previousTimer; if (previousKey === undefined) delete process.env.CRM_INTAKE_KEY; else process.env.CRM_INTAKE_KEY = previousKey; }
+});

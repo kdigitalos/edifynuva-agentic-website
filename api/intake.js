@@ -55,6 +55,20 @@ function requestIsSameOrigin(req) {
   }
 }
 
+/** The CRM may be restarting for a few seconds. A saved reference makes sending the same enquiry again safe: it is stored once. */
+const RETRY_WAITS_MS = [1500, 4000, 7000], RETRY_WINDOW_MS = 22000;
+async function sendToCrm(url, options, retry) {
+  const until = Date.now() + RETRY_WINDOW_MS;
+  for (let attempt = 0; ; attempt++) {
+    let response = null, failure = null;
+    try { response = await fetch(url, { ...options, signal: AbortSignal.timeout(retry ? 10000 : 40000) }); } catch (error) { failure = error; }
+    if (response && ![502, 503, 504].includes(response.status)) return response;
+    const wait = RETRY_WAITS_MS[attempt];
+    if (!retry || wait === undefined || Date.now() + wait >= until) { if (failure) throw failure; return response; }
+    await new Promise(done => setTimeout(done, wait));
+  }
+}
+
 function parseBody(req) {
   if (typeof req.body === 'string') return JSON.parse(req.body);
   return req.body || {};
@@ -218,21 +232,19 @@ export default async function handler(req, res) {
     });
   }
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), isWebsiteEmail ? 40000 : 10000);
   const apiBase = crmApiBase();
   if (!apiBase) return respond(res, 503, { ok: false, error: 'The enquiry service is temporarily unavailable.' });
 
   try {
-    const upstream = await fetch(`${apiBase}/leads/intake`, {
+    // An email from the site is sent out by the CRM, so it is never tried twice here.
+    const upstream = await sendToCrm(`${apiBase}/leads/intake`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'X-Intake-Key': intakeKey
       },
-      body: JSON.stringify(upstreamPayload),
-      signal: controller.signal
-    });
+      body: JSON.stringify(upstreamPayload)
+    }, !isWebsiteEmail && !!body.submissionId);
 
     const result = await upstream.json().catch(() => ({}));
     if (!upstream.ok || !result.ok || typeof result.number !== 'string' || !/^LEAD-\d+$/.test(result.number)) {
@@ -247,9 +259,7 @@ export default async function handler(req, res) {
     const emailDelivery=isWebsiteEmail?{status:['accepted','needs_review','unavailable','rate_limited'].includes(result.emailDelivery?.status)?result.emailDelivery.status:'unavailable'}:null;
     return respond(res, 200, { ok: true, number: result.number, replayed:result.replayed === true,...(emailDelivery?{emailDelivery}:{}), ...(webChat && webChat.token ? { webChat } : {}) });
   } catch (error) {
-    console.error('CRM intake request failed:', error && error.name === 'AbortError' ? 'timeout' : 'network error');
+    console.error('CRM intake request failed:', error && ['AbortError','TimeoutError'].includes(error.name) ? 'timeout' : 'network error');
     return respond(res, 502, { ok: false, error: 'Unable to submit right now. Please try again.' });
-  } finally {
-    clearTimeout(timeout);
   }
 }
