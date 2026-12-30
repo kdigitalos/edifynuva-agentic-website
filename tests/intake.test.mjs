@@ -198,3 +198,16 @@ test('website email proxy accepts email-only enquiries and forwards a fixed deli
   assert.equal(calls,1);
  }finally{globalThis.fetch=oldFetch;if(oldKey===undefined)delete process.env.CRM_INTAKE_KEY;else process.env.CRM_INTAKE_KEY=oldKey;}
 });
+
+test('visit details reach the CRM cleaned, and anything unexpected is dropped', async () => {
+  const previous={key:process.env.CRM_INTAKE_KEY,fetch:globalThis.fetch};process.env.CRM_INTAKE_KEY='synthetic';let payload;
+  globalThis.fetch=async(_url,options)=>{payload=JSON.parse(options.body);return {ok:true,status:200,json:async()=>({ok:true,number:'LEAD-126'})};};
+  try{
+    const body={name:'Synthetic',phone:'+91 9876543210',phoneCountryCode:'+91',pageUrl:'https://www.edifynuva.com/contact',consent:true};
+    const send=async visit=>{const r=response();await handler(request({...body,visit}),r);assert.equal(r.statusCode,200);return payload.metadata;};
+    const good=await send({firstPage:'/programs/workday-payroll-course',referrer:'www.google.com/search?q=private',pages:['/','/contact','javascript:alert(1)',5],utm_source:'google',gclid:'abc',extra:'x'});
+    assert.deepEqual(good.visit,{firstPage:'/programs/workday-payroll-course',referrer:'www.google.com/search',pages:['/','/contact'],utm_source:'google',gclid:'abc'});assert.equal(good.utm_source,'google');
+    for(const bad of [undefined,null,'text',[],{},{firstPage:'<script>'}])assert.equal('visit' in await send(bad),false);
+    assert.ok(JSON.stringify((await send({firstPage:'/'+'a'.repeat(9000),pages:Array(500).fill('/'+'b'.repeat(900)),referrer:'c'.repeat(9000)})).visit||{}).length<3000);
+  }finally{globalThis.fetch=previous.fetch;if(previous.key)process.env.CRM_INTAKE_KEY=previous.key;else delete process.env.CRM_INTAKE_KEY;}
+});

@@ -60,6 +60,16 @@ function parseBody(req) {
   return req.body || {};
 }
 
+/** The visit details a page sends: short plain text only, and nothing we did not ask for. */
+function cleanVisit(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  const text = (item, max) => typeof item === 'string' ? item.replace(/[\u0000-\u001f\u007f<>]/g, ' ').trim().slice(0, max) : '';
+  const path = item => { const clean = text(item, 120); return /^\/[\w./-]*$/.test(clean) ? clean : ''; };
+  const visit = { firstPage: path(value.firstPage), referrer: text(value.referrer, 200).split(/[?#]/)[0], pages: (Array.isArray(value.pages) ? value.pages : []).slice(0, 12).map(path).filter(Boolean) };
+  for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid']) { const item = text(value[key], 160); if (item) visit[key] = item; }
+  return visit.firstPage || visit.referrer || visit.pages.length ? visit : null;
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
@@ -151,6 +161,8 @@ export default async function handler(req, res) {
   for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']) {
     try { attribution[key] = new URL(pageUrl).searchParams.get(key)?.slice(0,160) || ''; } catch {}
   }
+  const visit = cleanVisit(body.visit);
+  if (visit) for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']) if (!attribution[key] && visit[key]) attribution[key] = visit[key];
   const upstreamPayload = {
     ...(body.submissionId ? {submissionId:body.submissionId} : {}),
     name,
@@ -158,7 +170,7 @@ export default async function handler(req, res) {
     ...(program ? {programName:program.name} : {}),
     consentChannels,
     ...(preferences?{communicationPreferences:preferences}:{}),
-    metadata: {environment:process.env.WEBSITE_DEV_ENV === '1' ? 'admissions-cloud-dev' : 'website', contactRequested:body.consent === true, marketingConsent:consentChannels.length>0, ...attribution},
+    metadata: {environment:process.env.WEBSITE_DEV_ENV === '1' ? 'admissions-cloud-dev' : 'website', contactRequested:body.consent === true, marketingConsent:consentChannels.length>0, ...attribution, ...(visit?{visit}:{})},
     phone,
     phoneCountryCode,
     source: 'web',

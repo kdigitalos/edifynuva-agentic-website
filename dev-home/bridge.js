@@ -29,8 +29,10 @@
     if (component._homeFingerprint !== fingerprint) {
       component._homeFingerprint = fingerprint;
       component._homeSubmissionId = crypto.randomUUID();
+      component._homeVisit = window.deVisit && window.deVisit();
     }
     payload.submissionId = component._homeSubmissionId;
+    if (component._homeVisit) payload.visit = component._homeVisit;
     component._homeSubmitting = true;
     component.setState({ busy: true, error: '' });
     var controller = new AbortController();

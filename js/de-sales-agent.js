@@ -330,8 +330,9 @@
     payload.consent = true;
     payload.communicationPreferences = { version:1,responseChannels:['whatsapp'].concat(payload.email ? ['email'] : []),marketing:{email:followUps && !!payload.email,whatsapp:followUps} };
     var signature=JSON.stringify(payload);
-    if (!form._submission || form._submission.signature !== signature) form._submission={signature:signature,id:crypto.randomUUID()};
+    if (!form._submission || form._submission.signature !== signature) form._submission={signature:signature,id:crypto.randomUUID(),visit:window.deVisit && window.deVisit()};
     payload.submissionId=form._submission.id;
+    if(form._submission.visit)payload.visit=form._submission.visit;
     trackWidget('widget_enquiry_submit', requestIntent);
     fetch(intakeEndpoint, {
       method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)

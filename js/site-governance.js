@@ -26,11 +26,41 @@
     },true);
   }
 
+  // How this visit started and which pages were seen. It stays in this browser tab and is sent
+  // only together with an enquiry form that the visitor submits. Never the visitor's search words.
+  var visitKey='edify_visit',visit=null;
+  function visitText(value,max){return String(value||'').replace(/[\u0000-\u001f<>]/g,' ').trim().slice(0,max);}
+  try {
+    visit=JSON.parse(sessionStorage.getItem(visitKey)||'null');
+    if(!visit||!Array.isArray(visit.pages)){
+      var from='';try{var origin=new URL(document.referrer);if(origin.hostname!==location.hostname)from=visitText(origin.hostname+(origin.pathname==='/'?'':origin.pathname),200);}catch(_){}
+      visit={firstPage:visitText(location.pathname,200),referrer:from,pages:[]};
+      var landing=new URLSearchParams(location.search);
+      ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid'].forEach(function(key){var value=visitText(landing.get(key),160);if(value)visit[key]=value;});
+    }
+    var here=visitText(location.pathname,120);
+    if(visit.pages[visit.pages.length-1]!==here)visit.pages.push(here);
+    // Keep where they started and the latest pages.
+    if(visit.pages.length>12)visit.pages=[visit.pages[0]].concat(visit.pages.slice(-11));
+    sessionStorage.setItem(visitKey,JSON.stringify(visit));
+  } catch(_) {}
+  window.deVisit=function(){try{return visit?JSON.parse(JSON.stringify(visit)):undefined;}catch(_){return undefined;}};
+
+  // On a course page the WhatsApp message names the course, so the reply can be about it.
+  var courseName='';
+  function whatsAppText(){return isAdmissionsDev?'Edify Nuva Dev enquiry test only.':courseName?'Hi Edify Nuva, please tell me about the '+courseName+' program.':'Hi Edify Nuva, I would like to know about your programs.';}
+  if (/^\/(programs|courses)\//.test(location.pathname) && window.fetch) {
+    fetch('/data/program-catalog.json').then(function(r){return r.ok?r.json():null;}).then(function(catalog){
+      var path=location.pathname.replace(/\.html$/,''),program=catalog&&catalog.programs.find(function(p){return p.status==='active'&&p.route===path;});
+      if(program){courseName=program.name;reconcileWhatsAppLinks(document);}
+    }).catch(function(){});
+  }
+
   function reconcileWhatsAppLinks(root) {
     var links=root.querySelectorAll ? Array.from(root.querySelectorAll('a[href*="wa.me"],a[href*="api.whatsapp.com"]')) : [];
     if(root.matches && root.matches('a[href*="wa.me"],a[href*="api.whatsapp.com"]'))links.push(root);
     links.forEach(function(a){
-      a.href='https://wa.me/919515175554'+(isAdmissionsDev?'?text='+encodeURIComponent('Edify Nuva Dev enquiry test only.'): '');
+      a.href='https://wa.me/919515175554?text='+encodeURIComponent(whatsAppText());
       a.setAttribute('aria-label',(isAdmissionsDev?'Dev WhatsApp test: ':'WhatsApp Edify Nuva: ')+'+91 9515175554');
       var label=(isAdmissionsDev?'Dev WhatsApp · ':'WhatsApp · ')+'+91 9515175554';
       if(!a.classList.contains('btn_whatsapp')&&!a.classList.contains('de-agent-contact')&&a.textContent!==label)a.textContent=label;

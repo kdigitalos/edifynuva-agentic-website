@@ -253,8 +253,9 @@
       payload.consent = true;
       payload.communicationPreferences = { version: 1, responseChannels: ['whatsapp'].concat(email ? ['email'] : []), marketing: { email: followUps && !!email, whatsapp: followUps } };
       var signature = JSON.stringify(payload);
-      if (!submission || submission.signature !== signature) submission = {signature:signature,id:crypto.randomUUID()};
+      if (!submission || submission.signature !== signature) submission = {signature:signature,id:crypto.randomUUID(),visit:window.deVisit && window.deVisit()};
       payload.submissionId = submission.id;
+      if (submission.visit) payload.visit = submission.visit;
 
       submit.disabled = true;
       var originalLabel = submit.textContent;
