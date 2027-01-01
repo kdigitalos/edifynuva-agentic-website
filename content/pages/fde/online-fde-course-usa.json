@@ -1,0 +1,197 @@
+{
+  "path": "/online-fde-course-usa",
+  "title": "Forward Deployed Engineer Bootcamp, Live Online in the USA",
+  "description": "A live online forward deployed engineer bootcamp for the United States. Pacific Time batches, a US phone line and seven programs by platform.",
+  "course": {
+    "name": "Forward Deployed AI Engineer, live online, United States",
+    "description": "A live online forward deployed engineer course for learners in the United States. Pacific Time batches, a US phone line and seven platform programs.",
+    "modes": [
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Live online",
+          "href": "/online-fde-course"
+        },
+        {
+          "label": "United States"
+        }
+      ],
+      "title": "Live online forward deployed engineer bootcamp for the US",
+      "lead": [
+        "Learn forward deployed engineering live with a trainer, on a batch that runs on Pacific Time. Keep your job, or prepare while you look for the next one."
+      ],
+      "ctas": [
+        {
+          "label": "Ask for the class times",
+          "href": "#apply"
+        },
+        {
+          "label": "Join the free live class",
+          "href": "#demo",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Classes",
+          "value": "Live with a trainer"
+        },
+        {
+          "label": "Batches",
+          "value": "Evening and weekend, PST"
+        },
+        {
+          "label": "US phone",
+          "value": "[+1 256 388 7766](tel:+12563887766)"
+        },
+        {
+          "label": "Programs",
+          "value": "All seven FDE programs"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "newYork",
+        "alt": "The New York skyline across the water"
+      }
+    },
+    {
+      "type": "table",
+      "title": "The free Saturday class in US time",
+      "lead": "The class runs at 11:00 AM on Saturday in India, which is Friday night on the West Coast.",
+      "columns": [
+        "Time zone",
+        "Winter, standard time",
+        "Summer, daylight time"
+      ],
+      "rows": [
+        [
+          "Pacific",
+          "Friday, 9:30 PM",
+          "Friday, 10:30 PM"
+        ],
+        [
+          "Mountain",
+          "Friday, 10:30 PM",
+          "Friday, 11:30 PM"
+        ],
+        [
+          "Central",
+          "Friday, 11:30 PM",
+          "Saturday, 12:30 AM"
+        ],
+        [
+          "Eastern",
+          "Saturday, 12:30 AM",
+          "Saturday, 1:30 AM"
+        ]
+      ],
+      "note": "Too late for you? Ask for a callback and an advisor will suggest another live session."
+    },
+    {
+      "type": "programs",
+      "title": "Seven programs, all taught live"
+    },
+    {
+      "type": "split",
+      "title": "Employers in the US are naming the role",
+      "body": [
+        "CNBC reported more than 7,300 US job postings for forward deployed engineers in the first nine months of 2026, against about 1,200 in all of 2025, using Lightcast data ([CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)).",
+        "Postings usually ask for client work and code in the same person. The program trains both, on the platform you already know."
+      ],
+      "list": [
+        "Consultants on Salesforce, ServiceNow or Workday projects",
+        "Data engineers on Snowflake, Databricks or Fabric",
+        "Graduates who want a client-style project to show"
+      ],
+      "media": {
+        "src": "homeWoman",
+        "alt": "A woman smiling at her laptop at a kitchen counter"
+      }
+    },
+    {
+      "type": "steps",
+      "title": "What a live online class is like",
+      "items": [
+        {
+          "title": "A trainer teaches every class",
+          "text": "The trainer builds in front of you and stops when someone is stuck."
+        },
+        {
+          "title": "You share your screen",
+          "text": "When your build breaks, the trainer looks at it with you in class."
+        },
+        {
+          "title": "You practice between classes",
+          "text": "Guided labs move your own project forward on your own laptop."
+        },
+        {
+          "title": "You get your work reviewed",
+          "text": "A mentor goes through your code and write-ups one to one."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from learners in the US",
+      "items": [
+        {
+          "q": "Are classes held in US time zones?",
+          "a": "Yes. We run evening and weekend batches on Pacific Time. An advisor checks your city and working hours before you enroll."
+        },
+        {
+          "q": "Can I pay and enroll from the US?",
+          "a": "Yes. Call +1 256 388 7766 or request a callback, and an advisor sends the current fee and options in writing."
+        },
+        {
+          "q": "Does the course help with work authorization?",
+          "a": "No. Edify Nuva is a training institute and does not sponsor visas or give immigration advice."
+        },
+        {
+          "q": "Do you guarantee a job?",
+          "a": "Edify Nuva does not guarantee an interview, offer, salary, employer or timeline. We do help with your resume, portfolio and mock interviews."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "demo",
+      "title": "Join a free live class on Saturday",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "Your time",
+          "value": "Friday, 9:30 PM Pacific in winter"
+        },
+        {
+          "label": "India time",
+          "value": "Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free online class, United States page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

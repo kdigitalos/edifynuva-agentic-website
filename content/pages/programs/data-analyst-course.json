@@ -1,0 +1,752 @@
+{
+ "path": "/programs/data-analyst-course",
+ "title": "Data Analyst Course in Hyderabad and Online | Edify Nuva",
+ "description": "A data analyst course with AI: SQL, Excel, Power BI, Tableau, Python and dbt semantic layers, with AI copilots for trusted analysis. Hyderabad campus or online.",
+ "course": {
+  "name": "Data Analyst & AI",
+  "modes": [
+   "Onsite",
+   "Online"
+  ]
+ },
+ "family": "AI and data",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Programs",
+     "href": "/programs"
+    },
+    {
+     "label": "Data Analyst & AI"
+    }
+   ],
+   "badge": "SQL, Power BI, Tableau, AI copilots",
+   "title": "Data Analyst and AI course in Hyderabad and online",
+   "lead": "A hands-on program: SQL, Excel, Power BI and Tableau foundations, then Python, dbt semantic layers and AI copilots for trusted, agentic analytics.",
+   "ctas": [
+    {
+     "label": "Apply or request a callback",
+     "href": "#apply"
+    },
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ],
+   "aside": {
+    "type": "included",
+    "title": "What is included",
+    "items": [
+     "**12 curriculum sections**, from foundations to a portfolio project",
+     "**Hero project:** Executive analytics workspace with LLM copilot",
+     "Edify Nuva **Agent-Ready Data Analyst** certificate",
+     "Resume, LinkedIn and **mock interview** support",
+     "Learn **on campus in Gachibowli** or **live online**"
+    ],
+    "cta": {
+     "label": "Get the brochure",
+     "href": "#apply"
+    }
+   }
+  },
+  {
+   "type": "logos",
+   "title": "Where our Data Analyst alumni work",
+   "rows": [
+    [
+     {
+      "name": "Microsoft",
+      "src": "/assets/images/logos/microsoft.webp"
+     },
+     {
+      "name": "Amazon",
+      "src": "/assets/images/logos/amazon.webp"
+     },
+     {
+      "name": "Salesforce",
+      "src": "/assets/images/logos/salesforce.webp"
+     },
+     {
+      "name": "ServiceNow",
+      "src": "/assets/images/logos/servicenow.webp"
+     },
+     {
+      "name": "Deloitte",
+      "src": "/assets/images/logos/deloitte.webp"
+     },
+     {
+      "name": "Accenture",
+      "src": "/assets/images/logos/accenture.svg"
+     },
+     {
+      "name": "Adobe",
+      "src": "/assets/images/logos/adobe.webp"
+     },
+     {
+      "name": "PepsiCo",
+      "src": "/assets/images/logos/pepsico.png"
+     },
+     {
+      "name": "Cognizant",
+      "src": "/assets/images/logos/cognizant.png"
+     }
+    ],
+    [
+     {
+      "name": "Infosys",
+      "src": "/assets/images/logos/infosys.svg"
+     },
+     {
+      "name": "TCS",
+      "src": "/assets/images/logos/tcs.svg"
+     },
+     {
+      "name": "Wipro",
+      "src": "/assets/images/logos/wipro.svg"
+     },
+     {
+      "name": "Capgemini",
+      "src": "/assets/images/logos/capgemini.png"
+     },
+     {
+      "name": "HCLTech",
+      "src": "/assets/images/logos/hcl.webp"
+     },
+     {
+      "name": "Tech Mahindra",
+      "src": "/assets/images/logos/techmahindra.png"
+     },
+     {
+      "name": "LTIMindtree",
+      "src": "/assets/images/logos/ltimindtree.webp"
+     },
+     {
+      "name": "Mphasis",
+      "src": "/assets/images/logos/mphasis.webp"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "tint",
+   "kicker": "In short",
+   "title": "What is the Data Analyst & AI program?",
+   "body": [
+    "A data analyst turns business questions into trusted answers, querying and modeling the data, building the dashboards and metrics people rely on, and now directing the AI copilots and analytics agents that do the first pass.",
+    "Most analyst courses end at a dashboard. This program ends only when you have shipped a governed metrics layer, a dashboard suite stakeholders use, an agentic self-serve analytics experience with guardrails, and a presented business recommendation."
+   ],
+   "points": [
+    {
+     "icon": "check",
+     "title": "Ask & acquire",
+     "text": "Business question, metric & hypothesis; SQL across warehouses & sources; Excel & Power Query for fast analysis; Data quality, lineage & definitions"
+    },
+    {
+     "icon": "check",
+     "title": "Model & analyze",
+     "text": "dbt models & semantic layers; Statistics, cohorts, funnels & A/B tests; Python for analysts, pandas & Polars; AI copilots for exploration & code"
+    },
+    {
+     "icon": "check",
+     "title": "Deliver & automate",
+     "text": "Power BI & Tableau dashboards that get used; Agentic analytics, text-to-SQL & insight agents; Insight narratives & recommendations; Governance, refresh & monitoring"
+    }
+   ]
+  },
+  {
+   "type": "curriculum",
+   "id": "curriculum",
+   "kicker": "Curriculum",
+   "title": "Data Analyst & AI curriculum",
+   "sections": [
+    {
+     "title": "Fundamentals of Data & Analytics",
+     "meta": "4 modules",
+     "summary": "How analytics works in an organization, the modern data stack and where AI copilots fit.",
+     "modules": [
+      {
+       "title": "The Analytics Landscape in 2026",
+       "text": "Analyst, analytics engineer, data scientist and BI developer roles; Descriptive, diagnostic, predictive and generative analytics; The modern data stack, warehouse, dbt, BI, copilots; Career pathways and certifications"
+      },
+      {
+       "title": "Thinking Like an Analyst",
+       "text": "From business question to metric to analysis plan; Hypotheses, assumptions and bias; Data literacy and common pitfalls; Documenting analysis"
+      },
+      {
+       "title": "Data Sources, Types & Quality",
+       "text": "Structured, semi-structured and unstructured data; Relational models, keys and grain; Data quality dimensions and profiling; Lineage and definitions"
+      },
+      {
+       "title": "Environment Setup & AI Copilots",
+       "text": "PostgreSQL, DBeaver, Excel, Power BI and Tableau setup; Python and Jupyter for analysts; ChatGPT, Claude and Copilot as analysis partners; Verifying AI-generated work"
+      }
+     ]
+    },
+    {
+     "title": "SQL for Analysts",
+     "meta": "5 modules",
+     "summary": "The core skill, from first SELECT to analytical patterns on warehouses.",
+     "modules": [
+      {
+       "title": "SQL Fundamentals",
+       "text": "SELECT, WHERE, ORDER BY and LIMIT; Aggregations and GROUP BY; Joins and set operations; NULL handling"
+      },
+      {
+       "title": "Intermediate SQL",
+       "text": "Subqueries and CTEs; CASE logic and conditional aggregation; Date and string functions; Views"
+      },
+      {
+       "title": "Window Functions & Analytical SQL",
+       "text": "Ranking, running totals and moving averages; LAG / LEAD and period-over-period; Cohort, retention and funnel queries; Sessionization"
+      },
+      {
+       "title": "Data Modeling & Performance",
+       "text": "Star schemas, facts and dimensions; Slowly changing dimensions; Indexes, EXPLAIN and query tuning; Warehouse SQL dialects, Snowflake, BigQuery"
+      },
+      {
+       "title": "SQL with AI Copilots",
+       "text": "Generating and reviewing SQL with ChatGPT, Claude and Copilot; Text-to-SQL accuracy and validation; Prompting with schema context; Debugging generated queries"
+      }
+     ]
+    },
+    {
+     "title": "Excel & Spreadsheet Analytics",
+     "meta": "4 modules",
+     "summary": "Still the fastest tool for many business questions, used properly.",
+     "modules": [
+      {
+       "title": "Excel Essentials for Analysts",
+       "text": "Tables, formulas and lookups, XLOOKUP, INDEX / MATCH; Conditional logic and text functions; Data validation and error handling; Keyboard-first workflows"
+      },
+      {
+       "title": "Power Query & Data Modeling in Excel",
+       "text": "Importing and cleaning with Power Query; Merges, appends and transformations; Data model and relationships; Refreshable reports"
+      },
+      {
+       "title": "Pivot Tables, Charts & Dashboards",
+       "text": "Pivot tables and slicers; Chart selection and formatting; Dashboard layouts in Excel; Sharing and protecting workbooks"
+      },
+      {
+       "title": "Excel Copilot & Python in Excel",
+       "text": "Copilot for formulas, analysis and charts; Python in Excel for advanced analysis; Verifying AI suggestions; When to move to SQL or BI"
+      }
+     ]
+    },
+    {
+     "title": "Statistics & Experimentation for Analysts",
+     "meta": "4 modules",
+     "summary": "The reasoning behind trustworthy conclusions.",
+     "modules": [
+      {
+       "title": "Descriptive Statistics & Distributions",
+       "text": "Central tendency, spread and shape; Outliers and missing data; Percentiles and segments; Summarizing with visuals"
+      },
+      {
+       "title": "Probability & Inference",
+       "text": "Probability basics; Sampling and confidence intervals; Hypothesis tests and p-values; Common misinterpretations"
+      },
+      {
+       "title": "A/B Testing & Experimentation",
+       "text": "Experiment design and sample size; Metrics and guardrails; Analyzing and reporting results; Sequential testing basics"
+      },
+      {
+       "title": "Correlation, Regression & Forecasting Basics",
+       "text": "Correlation vs causation; Simple and multiple regression; Trend and seasonality forecasting; Explaining models to stakeholders"
+      }
+     ]
+    },
+    {
+     "title": "Python for Data Analysts",
+     "meta": "5 modules",
+     "summary": "Enough Python to analyze anything, and to work with AI coding assistants.",
+     "modules": [
+      {
+       "title": "Python Fundamentals",
+       "text": "Variables, types, control flow and functions; Lists, dictionaries and comprehensions; Files, CSV and JSON; Environments and notebooks"
+      },
+      {
+       "title": "pandas & Polars for Analysis",
+       "text": "DataFrames, filtering and joins; Group-by, pivots and reshaping; Time series and dates; Polars and DuckDB for larger data"
+      },
+      {
+       "title": "Visualization with Python",
+       "text": "Matplotlib, Seaborn and Plotly; Chart design principles; Interactive charts and Streamlit apps; Exporting for reports"
+      },
+      {
+       "title": "Automating Analysis & Reporting",
+       "text": "Scheduled scripts and notebooks; Connecting to warehouses and APIs; Automated Excel and email reports; Version control with Git"
+      },
+      {
+       "title": "Python with AI Coding Assistants",
+       "text": "Claude Code, Cursor and Copilot for analysis code; Generating, testing and reviewing pandas code; Avoiding silent errors in generated code; Documentation with AI"
+      }
+     ]
+    },
+    {
+     "title": "Power BI",
+     "meta": "6 modules",
+     "summary": "Microsoft's BI platform end to end, modeling, DAX, design, governance and Copilot.",
+     "modules": [
+      {
+       "title": "Power BI Fundamentals & Power Query",
+       "text": "Desktop, Service and workspaces; Connecting and transforming data; Data types and query folding; Refresh and gateways"
+      },
+      {
+       "title": "Data Modeling & Relationships",
+       "text": "Star schema in Power BI; Relationships, cardinality and direction; Calculated columns vs measures; Model optimization"
+      },
+      {
+       "title": "DAX Essentials",
+       "text": "Measures, CALCULATE and filter context; Time intelligence; Iterators and variables; Common patterns"
+      },
+      {
+       "title": "Report Design & Visuals",
+       "text": "Visual selection and layout; Interactions, bookmarks and drill-through; Accessibility and mobile layouts; Performance Analyzer"
+      },
+      {
+       "title": "Publishing, Security & Governance",
+       "text": "Workspaces, apps and sharing; Row-level security; Deployment pipelines; Semantic models and certified datasets"
+      },
+      {
+       "title": "Power BI Copilot & Fabric",
+       "text": "Copilot for DAX, visuals and narratives; Microsoft Fabric overview, OneLake, Lakehouse; Copilot-ready semantic models; Verifying Copilot output"
+      }
+     ]
+    },
+    {
+     "title": "Tableau & Visual Analytics",
+     "meta": "4 modules",
+     "summary": "Tableau for exploration, storytelling and the new Tableau Next.",
+     "modules": [
+      {
+       "title": "Tableau Fundamentals",
+       "text": "Connecting data and the Tableau data model; Dimensions, measures and marks; Filters, sorting and groups; Calculated fields"
+      },
+      {
+       "title": "Advanced Tableau",
+       "text": "Level of detail expressions; Table calculations and parameters; Sets, actions and dashboards; Performance"
+      },
+      {
+       "title": "Dashboard Design & Data Storytelling",
+       "text": "Design principles and visual hierarchy; Story points and narratives; Mobile and accessibility; Publishing to Cloud and Server"
+      },
+      {
+       "title": "Tableau Next, Tableau Agent & Tableau Knowledge",
+       "text": "Tableau Next on the Salesforce platform; Tableau Agent for natural-language analysis; Tableau Knowledge as a semantic layer; Slackforce Surfaces for sharing insights"
+      }
+     ]
+    },
+    {
+     "title": "Modern Data Stack, dbt & Semantic Layers",
+     "meta": "4 modules",
+     "summary": "Own the definitions dashboards, copilots and agents all reuse.",
+     "modules": [
+      {
+       "title": "Cloud Warehouses, Snowflake, BigQuery & Databricks",
+       "text": "Warehouse concepts and architecture; Loading and querying data; Cost and performance basics; Sharing and governance"
+      },
+      {
+       "title": "dbt for Analysts",
+       "text": "Models, sources and refs; Tests and documentation; Incremental models and snapshots; dbt Cloud and CI"
+      },
+      {
+       "title": "Semantic Layers & Metrics",
+       "text": "Why metrics need one definition; dbt Semantic Layer and MetricFlow; Power BI semantic models and Tableau Knowledge; Metrics for copilots and agents"
+      },
+      {
+       "title": "Data Quality, Contracts & Lineage",
+       "text": "Tests, freshness and anomaly detection; Data contracts; Lineage and impact analysis; Incident handling for broken dashboards"
+      }
+     ]
+    },
+    {
+     "title": "AI Copilots & Agentic Analytics",
+     "meta": "6 modules",
+     "summary": "Direct the AI that does the first pass, and build the agents stakeholders will use.",
+     "modules": [
+      {
+       "title": "AI Copilots for Analysts",
+       "text": "ChatGPT, Claude, Gemini and Copilot workflows; Prompting for analysis, code and narratives; Data privacy when using AI tools; Verification habits"
+      },
+      {
+       "title": "LLM Fundamentals for Analysts",
+       "text": "How LLMs work at an intuition level; Structured outputs and tool calling; Hallucination and its consequences; Cost and model choice"
+      },
+      {
+       "title": "Text & Unstructured Data Analysis with LLMs",
+       "text": "Classifying and summarizing text at scale; Sentiment and theme extraction; Embeddings and semantic search basics; Evaluating LLM outputs"
+      },
+      {
+       "title": "Agentic Analytics Platforms",
+       "text": "Databricks Genie, Snowflake Cortex Analyst and ThoughtSpot; Power BI Copilot and Tableau Agent as agents; Semantic layers as the accuracy foundation; Governance and access"
+      },
+      {
+       "title": "Building a Text-to-SQL & Insight Agent",
+       "text": "Schema and semantic-layer grounding; Guardrails, read-only, validation, approvals; Evaluating accuracy with golden questions; Deploying in Slack or a web app"
+      },
+      {
+       "title": "MCP & Connecting Agents to Data",
+       "text": "Model Context Protocol basics for analysts; Connecting Claude and Cursor to warehouses and dbt; Enterprise MCP, Salesforce, ServiceNow, Snowflake; Security and permissions"
+      }
+     ]
+    },
+    {
+     "title": "Product, Marketing & Business Analytics",
+     "meta": "4 modules",
+     "summary": "The analyzes businesses ask for most, and how to run them.",
+     "modules": [
+      {
+       "title": "Product Analytics, Funnels, Cohorts & Retention",
+       "text": "Event data and tracking plans; Funnels, cohorts and retention curves; Amplitude, Mixpanel and GA4; Warehouse-native product analytics"
+      },
+      {
+       "title": "Marketing & Customer Analytics",
+       "text": "Attribution and channel analysis; Segmentation and RFM; Campaign measurement; Customer lifetime value"
+      },
+      {
+       "title": "Financial & Operations Analytics",
+       "text": "Revenue, margin and unit economics; Forecasting and variance analysis; Operational KPIs and SLAs; Scenario modeling"
+      },
+      {
+       "title": "KPI Design & Metric Trees",
+       "text": "North-star metrics and metric trees; Leading vs lagging indicators; Metric definitions and ownership; Avoiding vanity metrics"
+      }
+     ]
+    },
+    {
+     "title": "Storytelling, Communication & Governance",
+     "meta": "3 modules",
+     "summary": "Turn analysis into decisions, and keep it trustworthy.",
+     "modules": [
+      {
+       "title": "Data Storytelling & Presentation",
+       "text": "Structuring an insight narrative; Executive summaries and one-pagers; Presenting uncertainty and caveats; Handling questions and pushback"
+      },
+      {
+       "title": "Stakeholder Management & Requirements",
+       "text": "Intake, scoping and prioritization; Requirements for dashboards and metrics; Managing expectations; Self-serve enablement"
+      },
+      {
+       "title": "Data Governance, Privacy & Responsible AI",
+       "text": "PII, GDPR and DPDP in analytics; Access control and row-level security; Responsible use of AI-generated insights; EU AI Act awareness"
+      }
+     ]
+    },
+    {
+     "title": "Capstone, Portfolio & Career",
+     "meta": "3 modules",
+     "summary": "A governed metrics layer, a dashboard suite and an agentic analytics experience, verifiable by employers.",
+     "modules": [
+      {
+       "title": "Capstone, End-to-End Analytics Platform",
+       "text": "Business framing and tracking plan; dbt models and semantic layer on a warehouse; Power BI and Tableau dashboard suite with RLS; Public verification URL"
+      },
+      {
+       "title": "Capstone, Agentic Self-Serve Analytics",
+       "text": "Text-to-SQL and insight agent on the semantic layer; Guardrails and golden-question evaluation; Slack or web delivery; Demo and write-up"
+      },
+      {
+       "title": "Portfolio, Resume & Interviews",
+       "text": "Portfolio of dashboards, analyzes and agent demos; Resume rewrite around business impact; Analyst interview practice, SQL, case studies, presentations; Introductions to employers where your role fits"
+      }
+     ]
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Download the full syllabus",
+     "href": "#apply"
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "tint",
+   "kicker": "Real-time projects",
+   "title": "Projects you build in class",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Executive analytics workspace with LLM copilot",
+     "text": "Ship a full executive analytics workspace, a dbt-modeled warehouse, a Tableau / Power BI dashboard suite, and a Hex/Mode LLM copilot that lets execs ask analyst questions in plain English and get back the SQL, the rows, and the chart."
+    },
+    {
+     "icon": "layers",
+     "title": "Funnel + cohort analytics",
+     "text": "Build a product analytics workspace, event taxonomy, GA4/Amplitude/Mixpanel pipelines, retention & cohort dashboards, an LLM that explains drops in plain English."
+    },
+    {
+     "icon": "plug",
+     "title": "Real-time finance dashboard",
+     "text": "Stream order events into a near-real-time Power BI dashboard, automate variance flagging with a Python notebook + LLM commentary on every refresh."
+    },
+    {
+     "icon": "code",
+     "title": "Your AI analyst workspace in a controlled project environment",
+     "text": "Pick a partner business problem. Ship a dbt-modeled warehouse, a Tableau / Power BI dashboard suite, and a Hex/Mode LLM copilot, into a partner team that's running it for users."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "kicker": "Tools you'll master",
+   "title": "Tools you work with",
+   "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+   "items": [
+    "SQL",
+    "PostgreSQL",
+    "MSSQL",
+    "BigQuery",
+    "Snowflake",
+    "Excel",
+    "Google Sheets",
+    "Tableau",
+    "Power BI",
+    "Looker",
+    "Mode",
+    "Hex",
+    "Metabase",
+    "DAX",
+    "Python",
+    "Pandas",
+    "Polars",
+    "NumPy",
+    "Matplotlib",
+    "Seaborn",
+    "Plotly",
+    "Streamlit",
+    "dbt",
+    "OpenAI",
+    "Claude",
+    "LangChain",
+    "Cursor AI",
+    "GA4",
+    "Mixpanel",
+    "Amplitude",
+    "Segment",
+    "GitHub"
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Careers",
+   "title": "Roles this course prepares you for",
+   "items": [
+    {
+     "icon": "rise",
+     "title": "Data Analyst",
+     "text": "Answer business questions with SQL, BI and statistics."
+    },
+    {
+     "icon": "rise",
+     "title": "Business Intelligence Developer",
+     "text": "Build and govern Power BI and Tableau dashboards and semantic models."
+    },
+    {
+     "icon": "rise",
+     "title": "Analytics Engineer",
+     "text": "Own dbt models, metrics and data quality on the warehouse."
+    },
+    {
+     "icon": "rise",
+     "title": "Product Analyst",
+     "text": "Funnels, cohorts, retention and experimentation for product teams."
+    },
+    {
+     "icon": "rise",
+     "title": "Marketing / Growth Analyst",
+     "text": "Attribution, campaign measurement and customer analytics."
+    },
+    {
+     "icon": "rise",
+     "title": "Financial / Operations Analyst",
+     "text": "Revenue, margin, forecasting and operational KPIs."
+    },
+    {
+     "icon": "rise",
+     "title": "AI-Enabled Analyst / Analytics Copilot Specialist",
+     "text": "Direct AI copilots and build agentic self-serve analytics."
+    },
+    {
+     "icon": "rise",
+     "title": "Reporting & MIS Analyst (upgraded)",
+     "text": "Move from spreadsheets to governed BI and automation."
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "navy",
+   "kicker": "Certification",
+   "title": "Agent-Ready Data Analyst certificate",
+   "body": "For the successful design, build, and shipping of a production analytics workspace, dbt-modeled warehouse, dashboard suite, and an LLM copilot, evaluated against the Tableau Desktop Specialist, PL-300 (Power BI Data Analyst), and dbt Analytics Engineer credential rubrics.",
+   "points": [
+    {
+     "icon": "shield",
+     "title": "Mapped to known credentials",
+     "text": "The course work is mapped to Tableau Desktop Specialist and PL-300 (Power BI Data Analyst) credentials. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+    },
+    {
+     "icon": "shield",
+     "title": "Project artifact included",
+     "text": "Every certificate carries your shipped project, dbt warehouse, Tableau/Power BI dashboard suite, LLM copilot, with a link to the live partner-org deployment. Proof, not a promise."
+    },
+    {
+     "icon": "shield",
+     "title": "Enhanced skill validation",
+     "text": "Graded against the 2026 Agent-Ready rubric: SQL, dbt models, dashboards, LLM copilots, self-serve enablement. No pass/fail, a level 1-5 band."
+    },
+    {
+     "icon": "shield",
+     "title": "Verifiable on a public URL",
+     "text": "Each credential has a public verification page recruiters can check in 10 seconds, no PDF back-and-forth."
+    }
+   ]
+  },
+  {
+   "type": "modes",
+   "kicker": "Two ways to learn",
+   "title": "On campus in Gachibowli, or live online",
+   "lead": "Same curriculum, same mentors, same project. Only the schedule changes.",
+   "items": [
+    {
+     "tag": "Hyderabad campus",
+     "title": "On campus at Meenakshi Tech Park",
+     "body": "Learn in person with mentors in the room. Visit first at the free Saturday afternoon class.",
+     "list": [
+      "Weekday and weekend batches",
+      "Live code and configuration reviews",
+      "Free class every Saturday afternoon"
+     ],
+     "ctas": [
+      {
+       "label": "Book a Saturday seat",
+       "href": "/free-fde-class-hyderabad"
+      }
+     ]
+    },
+    {
+     "tag": "Live online",
+     "visual": "zones",
+     "title": "Live online, on IST and PST",
+     "body": "Evening and weekend live classes with 1:1 mentoring and a trainer in every class.",
+     "list": [
+      "A trainer teaches every class",
+      "IST and PST batches"
+     ],
+     "ctas": [
+      {
+       "label": "Talk to an advisor",
+       "href": "#apply"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "theme": "tint",
+   "quotes": true,
+   "kicker": "Your instructors",
+   "title": "Who teaches the course",
+   "items": [
+    {
+     "name": "Manikanta Kona",
+     "photo": "/assets/images/people/manikanta-kona.png",
+     "role": "Founder, Edify",
+     "quote": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning."
+    },
+    {
+     "name": "Ravi Krishna",
+     "photo": "/assets/images/people/ravi-krishna.png",
+     "role": "Chief Technologist, Edify",
+     "quote": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions."
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "kicker": "Career support",
+   "title": "Career support that comes with the course",
+   "lead": "Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "doc",
+     "title": "Portfolio",
+     "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+    },
+    {
+     "icon": "user",
+     "title": "Resume",
+     "text": "A one-page resume rebuilt around the systems you built, your course project and its business outcome."
+    },
+    {
+     "icon": "handshake",
+     "title": "LinkedIn and introductions",
+     "text": "LinkedIn profile work, plus introductions to employers where your background fits the role."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about this course",
+   "lead": "Something missing? Book a 20‑minute advisor call.",
+   "open": true,
+   "items": [
+    {
+     "q": "Do I need a CS background or prior SQL experience?",
+     "a": "No on both counts. Learners also come from non-CS streams, commerce, finance, engineering, BCom, BBA, and first-time data folks. The opening modules cover the SQL fundamentals, data modeling, and dashboard craft from scratch. What you do need is consistency and regular practice."
+    },
+    {
+     "q": "Will I prep for AIPMM Data Analyst and Pragmatic Lead Data Analyst certs?",
+     "a": "Yes. The curriculum is mapped to the AIPMM Data Analyst track and the Pragmatic Lead Data Analyst credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+    },
+    {
+     "q": "How is the learning workload structured?",
+     "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+    },
+    {
+     "q": "Is placement support really 1:1, and which companies hire data analysts?",
+     "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+    },
+    {
+     "q": "Online, weekend, or on-campus?",
+     "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project, dbt warehouse, dashboard suite, LLM copilot, self-serve app, only the schedule changes."
+    },
+    {
+     "q": "What if I fall behind, or can't continue mid-class?",
+     "a": "Freeze your seat for up to 90 days and rejoin the next class, no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "See the classroom before you decide",
+   "body": "Join a free class at our Gachibowli campus any Saturday afternoon, or book a 20-minute call with an advisor from anywhere.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Request a callback",
+     "href": "#apply",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

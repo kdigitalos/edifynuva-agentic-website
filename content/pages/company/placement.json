@@ -1,0 +1,201 @@
+{
+  "path": "/placement",
+  "title": "AI Course With Placement Assistance, Hyderabad | Edify Nuva",
+  "description": "An AI course with placement assistance in Hyderabad: a rebuilt GitHub portfolio, resume and LinkedIn, mock interviews and introductions where you fit the role.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Placement"
+        }
+      ],
+      "badge": "Career support, From your first project to your first offer",
+      "title": "Placement assistance that comes with your AI course",
+      "lead": "Edify Nuva placement support rebuilds your GitHub, resume and LinkedIn around the project you shipped, drills you in mock interviews, then makes introductions where your role fit is confirmed. Our placement team works your search like an account, not a helpdesk.",
+      "ctas": [
+        {
+          "label": "Talk to placement",
+          "href": "#apply"
+        },
+        {
+          "label": "See the process",
+          "href": "#process",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Preparation",
+          "value": "Four blocks, same for every program"
+        },
+        {
+          "label": "Guidance",
+          "value": "1:1, based on experience, target role, location and readiness"
+        },
+        {
+          "label": "Fee",
+          "value": "None. Bundled into tuition, no income share"
+        },
+        {
+          "label": "Who",
+          "value": "Campus and online learners alike"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "handshake",
+        "alt": "A handshake across a desk"
+      }
+    },
+    {
+      "type": "numbers",
+      "title": "Companies our alumni work at"
+    },
+    {
+      "type": "steps",
+      "id": "process",
+      "kicker": "The placement process",
+      "title": "What placement support includes",
+      "items": [
+        {
+          "title": "GitHub profile and portfolio",
+          "text": "Your project code, your agent deployments and your README voice, reviewed 1:1 rather than from a template. Three pinned repositories, live demo links and architecture diagrams."
+        },
+        {
+          "title": "Resume: rewrite, do not proofread",
+          "text": "Rebuilt around the project you shipped, the agent you deployed and the business outcome. One page, outcome-led bullets and an ATS-clean format."
+        },
+        {
+          "title": "LinkedIn and introductions",
+          "text": "Headline and banner rewritten, recruiter contacts set up and outreach scripts written, then direct warm introductions to hiring partners where your role fit is confirmed."
+        },
+        {
+          "title": "Interview prep: mocks until it is muscle memory",
+          "text": "Weekly live mock interviews with system design and agent design rounds, take-home reviews and a salary negotiation walkthrough."
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "theme": "tint",
+      "kicker": "Hiring fairs and partner pipelines",
+      "title": "Fairs, showcases and direct introductions",
+      "lead": "Three routes from the classroom to a recruiter. Ask your advisor for the next dates.",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "calendar",
+          "title": "Edify Hiring Fair",
+          "text": "Every first Friday, on campus or virtual. Graduates of live classes pitch their project to recruiters in five-minute windows."
+        },
+        {
+          "icon": "spark",
+          "title": "Agent-Builders Showcase",
+          "text": "Quarterly and invite only. The strongest projects are presented to enterprise hiring partners for a direct shortlist, with no resume round."
+        },
+        {
+          "icon": "route",
+          "title": "Partner introduction pipeline",
+          "text": "Always on, starting the week of your project defense. Your placement lead sends warm introductions each week, matched to your stack and target geography, and tracks every reply."
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "theme": "navy",
+      "kicker": "Outcomes",
+      "title": "Four graduates, four different routes in",
+      "lead": "Alumni, named, with the program each one took. The project is the equalizer: recruiters care about what you shipped last month, not what you did three years ago.",
+      "items": [
+        {
+          "name": "Suman Kulkarni",
+          "photo": "/assets/images/alumni/suman-kulkarni.webp",
+          "role": "Lead Administrator",
+          "company": "Wipro",
+          "program": "Multi Cloud DevOps & AI"
+        },
+        {
+          "name": "Sukanya Umbarkar",
+          "photo": "/assets/images/alumni/sukanya-umbarkar.webp",
+          "role": "Associate Business Intelligence",
+          "company": "Tech Mahindra",
+          "program": "Power BI & AI Agents"
+        },
+        {
+          "name": "Vineet Upadhyay",
+          "photo": "/assets/images/alumni/vineet-upadhyay.webp",
+          "role": "Software Development Engineer",
+          "company": "The Citco Group Limited",
+          "program": "FullStack & AI Agents"
+        },
+        {
+          "name": "Phani Priya",
+          "photo": "/assets/images/alumni/phani-priya.webp",
+          "role": "DevOps Engineer",
+          "company": "Capgemini",
+          "program": "Multi Cloud DevOps & AI"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Meet more alumni",
+          "href": "/alumni"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Six honest answers about placement",
+      "open": true,
+      "items": [
+        {
+          "q": "Is placement guaranteed?",
+          "a": "No. Edify Nuva provides placement preparation and access to relevant opportunities, but employment is not guaranteed. Hiring decisions remain with employers and depend on role fit, experience, location, interview performance and market conditions. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+        },
+        {
+          "q": "What if I am changing careers?",
+          "a": "Many learners are. The project is the equalizer, and your past role becomes part of your interview story. See the [course for career switchers](/fde-course-for-career-switchers)."
+        },
+        {
+          "q": "Do I have to relocate to Hyderabad?",
+          "a": "No. Online learners receive the same preparation process. Available roles may be onsite, hybrid or remote depending on the employer and location."
+        },
+        {
+          "q": "How long does placement take?",
+          "a": "There is no fixed timeline. It varies by readiness, prior experience, target role, location, interview performance and current hiring demand."
+        },
+        {
+          "q": "Is there a placement fee?",
+          "a": "No. Placement support is bundled into program tuition. We do not take a cut of your salary and we do not sign income share agreements."
+        },
+        {
+          "q": "What if I do not receive an offer quickly?",
+          "a": "Your advisor helps identify portfolio, interview or role-fit gaps and explains the continuing support available under your enrolled program. This support does not promise an interview or offer."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Talk to the placement team before you enroll",
+      "body": "Bring your resume to a 20-minute call. We tell you honestly which gaps to close first and which program closes them. Recruiters hiring from our classes can email [placements@edifynuva.com](mailto:placements@edifynuva.com).",
+      "ctas": [
+        {
+          "label": "Request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

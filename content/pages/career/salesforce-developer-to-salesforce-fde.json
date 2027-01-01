@@ -1,0 +1,287 @@
+{
+ "path": "/career-guidance/salesforce-developer-to-salesforce-fde",
+ "title": "Salesforce FDE Career: How Salesforce Developers Switch",
+ "description": "Start a Salesforce FDE career from an admin or developer role: what changes when you move into Agentforce deployment work and the six skills to add.",
+ "card": {
+  "category": "Career guidance",
+  "date": "2026-11-22",
+  "summary": "How Salesforce admin and developer work changes when you own an Agentforce deployment end to end, and which skills to add first.",
+  "read": "7 min",
+  "topic": "Salesforce"
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Career guidance",
+     "href": "/career-guidance"
+    },
+    {
+     "label": "Salesforce developer to Salesforce FDE"
+    }
+   ],
+   "badge": "Career guidance, Salesforce",
+   "title": "Salesforce FDE career: how to move from developer to FDE",
+   "lead": "A Salesforce forward deployed engineer owns an Agentforce deployment from the sponsor's first problem statement to an agent people use in production, not only the Flows and Apex inside it. The move from admin or developer work is less about new syntax and more about owning scope, grounding, evaluation and adoption, plus enough Python and API work to debug outside the org."
+  },
+  {
+   "type": "stats",
+   "kicker": "Why now",
+   "title": "Salesforce is building FDE capacity around Agentforce",
+   "items": [
+    {
+     "value": "30+",
+     "label": "Firms in the Salesforce FDE Partner Network at launch in April 2026, including Accenture, Deloitte, Capgemini, Cognizant, IBM Consulting and Tata Consultancy Services.",
+     "source": {
+      "name": "Salesforce Newsroom",
+      "date": "Apr 2026",
+      "url": "https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/"
+     }
+    },
+    {
+     "value": "One third",
+     "label": "Of all successful Agentforce implementations were driven by firms in that network, according to Salesforce.",
+     "source": {
+      "name": "Salesforce Newsroom",
+      "date": "Apr 2026",
+      "url": "https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/"
+     }
+    },
+    {
+     "value": "2 + 1",
+     "label": "Salesforce's own FDE pods: two forward deployed engineers and one Deployment Strategist per project.",
+     "source": {
+      "name": "Salesforce Blog",
+      "date": "Nov 2025",
+      "url": "https://www.salesforce.com/blog/fdes-back-to-build-agentforce/"
+     }
+    },
+    {
+     "value": "₹7.4 to 8.2 LPA",
+     "label": "Salesforce developer pay in Hyderabad, from 10.4k reported salaries, the largest city sample in India. This is where most developers start the move.",
+     "source": {
+      "name": "AmbitionBox",
+      "date": "Nov 2026",
+      "url": "https://www.ambitionbox.com/profile/salesforce-developer-salary"
+     }
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "theme": "tint",
+   "kicker": "Side by side",
+   "title": "Admin, developer and Salesforce FDE: what actually changes",
+   "columns": [
+    "",
+    "Admin",
+    "Developer",
+    "Salesforce FDE"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Work starts from",
+      "A setup request or user story",
+      "A technical spec",
+      "A sponsor's business problem with no spec yet"
+     ]
+    },
+    {
+     "cells": [
+      "Main tools",
+      "Setup, Flow, permission sets",
+      "Apex, LWC, SOQL, Flow",
+      "Agent Builder topics and actions, Agent Script, Prompt Builder, Data 360, Testing Center, with Flow and Apex as actions"
+     ]
+    },
+    {
+     "cells": [
+      "Talks to",
+      "Users and the platform owner",
+      "Tech lead and architect",
+      "Sponsor, process owners, security, end users and the Salesforce product team"
+     ]
+    },
+    {
+     "cells": [
+      "Done means",
+      "Configured and tested",
+      "Deployed and tests pass",
+      "Agent live, evaluation thresholds met, adoption measured at a value review"
+     ]
+    },
+    {
+     "cells": [
+      "What can go wrong",
+      "A user sees a field they should not",
+      "A governor limit in production",
+      "The agent answers from the wrong data, takes an action it should not, or costs more in Flex Credits than it saves"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "kicker": "What you keep",
+   "title": "Your platform knowledge is the hard part already done",
+   "body": [
+    "Agents inherit everything underneath them. Developers who learned the platform properly start the FDE move ahead of people who only know prompts.",
+    "The sharing model decides what an agent can see. Data quality decides how well it is grounded. Flow and invocable Apex are how most agent actions get built. Governor limits still apply when an agent calls your code all day."
+   ],
+   "list": [
+    "Security model: profiles, permission sets, sharing and the agent user",
+    "Data model and duplicate rules, the base of every grounding decision",
+    "Flow and Apex, now written as contracts an agent can call safely",
+    "Release discipline, now with a rollback plan for agent behavior"
+   ]
+  },
+  {
+   "type": "steps",
+   "theme": "tint",
+   "kicker": "What to add",
+   "title": "Six skills a Salesforce developer adds to become an FDE",
+   "items": [
+    {
+     "title": "Topic and action design",
+     "text": "Scope topics tightly, write instructions, and give every Flow or Apex action clear inputs, outputs and guardrails before an agent can call it."
+    },
+    {
+     "title": "Agent Script for predictable behavior",
+     "text": "Use scripted control flow where the business needs the same answer every time, and leave reasoning to the model only where variation is acceptable."
+    },
+    {
+     "title": "Grounding in Data 360",
+     "text": "Retrievers, Data Library and unified profiles. Most wrong answers trace back to grounding, not to the model."
+    },
+    {
+     "title": "Evaluation in Testing Center",
+     "text": "A test set built with the process owner, red-team cases, and a threshold agreed before launch, rerun after every change."
+    },
+    {
+     "title": "Trust and cost",
+     "text": "Trust Layer masking and audit, agent user permissions, and the Flex Credit cost of each conversation set against the value it creates."
+    },
+    {
+     "title": "Engineering outside the org",
+     "text": "Python, REST APIs and MCP, so you can debug an integration end to end and talk to engineers who never open Setup."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Your first move",
+   "title": "How to start the move in your current job",
+   "items": [
+    {
+     "icon": "search",
+     "title": "Volunteer for discovery",
+     "text": "Ask to join the next requirement workshop for an Agentforce use case and write the problem statement."
+    },
+    {
+     "icon": "target",
+     "title": "Measure one baseline",
+     "text": "Before any agent ships, record the number it is meant to move, such as case handling time."
+    },
+    {
+     "icon": "shield",
+     "title": "Own the test set",
+     "text": "Offer to build and run the evaluation set. Few teams have an owner for it."
+    },
+    {
+     "icon": "doc",
+     "title": "Write the value review",
+     "text": "Thirty days after launch, report what changed against the baseline. That document is your FDE evidence."
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "theme": "tint",
+   "kicker": "Alumni",
+   "title": "Alumni at firms in the Salesforce FDE Partner Network",
+   "lead": "Edify Nuva alumni with their current role and the program each completed. Accenture, Deloitte and Capgemini are named in the network; HCLTech is where our Salesforce program alumnus works.",
+   "items": [
+    {
+     "name": "Bhargav Kumar Murala",
+     "photo": "/assets/images/alumni/bhargav-kumar-murala.webp",
+     "role": "Associate Consultant",
+     "company": "HCLTech",
+     "program": "Salesforce BA / Consultant"
+    },
+    {
+     "name": "Krupa Varma",
+     "photo": "/assets/images/alumni/krupa-varma.webp",
+     "role": "Senior Software Analyst",
+     "company": "Accenture",
+     "program": "FullStack & AI Agents"
+    },
+    {
+     "name": "Sai Krishna U",
+     "photo": "/assets/images/alumni/sai-krishna-u.webp",
+     "role": "DevOps and Cloud Engineer",
+     "company": "Deloitte",
+     "program": "Multi Cloud DevOps & AI"
+    },
+    {
+     "name": "Phani Priya",
+     "photo": "/assets/images/alumni/phani-priya.webp",
+     "role": "DevOps Engineer",
+     "company": "Capgemini",
+     "program": "Multi Cloud DevOps & AI"
+    }
+   ],
+   "note": "We list current roles only and do not claim these alumni work on Agentforce. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+  },
+  {
+   "type": "faq",
+   "title": "Questions Salesforce professionals ask",
+   "open": true,
+   "items": [
+    {
+     "q": "Can a Salesforce admin become a Salesforce FDE, or only developers?",
+     "a": "Admins can, but the gap is larger. FDE work needs code: Apex or Flow actions, APIs and some Python. An admin usually moves to developer work first, or learns both in the same plan."
+    },
+    {
+     "q": "Which certifications help?",
+     "a": "Platform Developer I and the Agentforce Specialist exam cover the platform and agent basics. They help you get shortlisted. The interview then tests whether you can scope, ground and evaluate an agent, which no exam covers."
+    },
+    {
+     "q": "How many Agentforce jobs are there in India?",
+     "a": "On 20 November 2026 a Glassdoor India search for \"agentforce\" returned [453 jobs](https://www.glassdoor.co.in/Job/india-agentforce-jobs-SRCH_IL.0,5_IN115_KO6,16.htm). It is a keyword count that changes daily and includes near matches."
+    },
+    {
+     "q": "Does Salesforce hire FDEs in India?",
+     "a": "Salesforce runs its own FDE organization and a partner network whose members, such as Accenture, Deloitte and Tata Consultancy Services, hire heavily in India. Search for Agentforce delivery roles at partner firms as well as at Salesforce."
+    },
+    {
+     "q": "Where can I learn this with a mentor?",
+     "a": "The [Salesforce Forward Deployed AI Engineer course](/programs/salesforce-forward-deployed-ai-engineer-course) teaches these skills on your own Developer Edition org, on campus in Gachibowli or live online. You can see a class first in the [free online demo](/online-fde-course#demo)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "See an Agentforce agent scoped, built and tested",
+   "body": "In Hyderabad, come to the free Saturday afternoon class at our Gachibowli campus and bring an Agentforce use case from your project. Outside Hyderabad, join the free online demo every Saturday at 11:00 AM IST.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Join the online demo",
+     "href": "/online-fde-course#demo",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

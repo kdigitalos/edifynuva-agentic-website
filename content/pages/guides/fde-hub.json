@@ -1,0 +1,767 @@
+{
+  "path": "/fde-hub",
+  "title": "FDE Hub: Forward Deployed Engineering Explained | Edify Nuva",
+  "description": "What forward deployed engineering is, the delivery loop, skills matrix, levels, pay and interview prep, in one hub. Start here before you pick an FDE path.",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "FDE Hub: Forward Deployed Engineering",
+      "url": "https://www.edifynuva.com/fde-hub",
+      "dateModified": "2026-11-20",
+      "publisher": {
+        "@id": "https://www.edifynuva.com/#org"
+      },
+      "hasPart": [
+        {
+          "@type": "Article",
+          "name": "What is a forward deployed AI engineer?",
+          "url": "https://www.edifynuva.com/what-is-a-forward-deployed-ai-engineer"
+        },
+        {
+          "@type": "Article",
+          "name": "How to become an FDE in India",
+          "url": "https://www.edifynuva.com/how-to-become-fde-india"
+        },
+        {
+          "@type": "Article",
+          "name": "FDE skills and portfolio checklist",
+          "url": "https://www.edifynuva.com/fde-skills-portfolio-checklist"
+        },
+        {
+          "@type": "Article",
+          "name": "FDE interview questions",
+          "url": "https://www.edifynuva.com/fde-interview-questions"
+        },
+        {
+          "@type": "Article",
+          "name": "FDE vs forward deployed software engineer",
+          "url": "https://www.edifynuva.com/fde-vs-forward-deployed-software-engineer"
+        },
+        {
+          "@type": "Article",
+          "name": "FDE vs applied AI engineer",
+          "url": "https://www.edifynuva.com/fde-vs-applied-ai-engineer"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE Hub"
+        }
+      ],
+      "badge": "FDE Hub, Forward deployed engineering, Updated November 2026",
+      "title": "Forward deployed engineering, explained",
+      "lead": [
+        "Forward deployed engineering is the practice of embedding an engineer with a customer to own a problem end to end and turn a model, a platform or an agent into a working system people use. This hub explains the role as it exists in 2026, the skills it demands, what it pays and a credible route into it."
+      ],
+      "ctas": [
+        {
+          "label": "What an FDE does",
+          "href": "#role"
+        },
+        {
+          "label": "Explore FDE programs",
+          "href": "/forward-deployed-engineer-course",
+          "style": "ghost"
+        }
+      ],
+      "chips": [
+        {
+          "label": "Role",
+          "href": "#role"
+        },
+        {
+          "label": "Delivery loop",
+          "href": "#loop"
+        },
+        {
+          "label": "Skills",
+          "href": "#skills"
+        },
+        {
+          "label": "Where FDEs deploy",
+          "href": "#pods"
+        },
+        {
+          "label": "How it is measured",
+          "href": "#measure"
+        },
+        {
+          "label": "Market and pay",
+          "href": "#market"
+        },
+        {
+          "label": "Programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "90-day roadmap",
+          "href": "#roadmap"
+        },
+        {
+          "label": "Guides",
+          "href": "#resources"
+        },
+        {
+          "label": "FAQ",
+          "href": "#faq"
+        }
+      ],
+      "aside": {
+        "type": "film"
+      }
+    },
+    {
+      "type": "stats",
+      "kicker": "The market in 2026",
+      "title": "A small job title became a hiring category",
+      "items": [
+        {
+          "value": "7,300+",
+          "label": "US job postings for forward deployed engineers in the first nine months of 2026, against about 1,200 in all of 2025.",
+          "source": {
+            "name": "Lightcast data via CNBC",
+            "date": "Oct 2026",
+            "url": "https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html"
+          }
+        },
+        {
+          "value": "1,807%",
+          "label": "Year on year rise in FDE postings in India in June 2026, from a small base.",
+          "source": {
+            "name": "Indeed data via PTI",
+            "date": "Oct 2026",
+            "url": "https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770"
+          }
+        },
+        {
+          "value": "$225,000",
+          "label": "Median US total compensation reported for forward deployed engineers, 164 salaries.",
+          "source": {
+            "name": "Levels.fyi",
+            "date": "Nov 2026",
+            "url": "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer"
+          }
+        },
+        {
+          "value": "Roughly $9B",
+          "label": "Committed to forward deployed engineering by Anthropic, OpenAI, AWS, Microsoft and Google Cloud between 4 May and 15 July 2026.",
+          "source": {
+            "name": "Forrester",
+            "date": "Jul 2026",
+            "url": "https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/"
+          }
+        }
+      ],
+      "note": "Growth figures count postings, not hires. Forrester's total is its own estimate and includes outside investors' money."
+    },
+    {
+      "type": "split",
+      "id": "role",
+      "theme": "tint",
+      "kicker": "01, The role",
+      "title": "Half engineer, half product owner, on site",
+      "body": [
+        "**An FDE is deployed forward, into the customer's environment, to make an AI product deliver a measurable outcome.** Unlike a consultant, the FDE writes production code. Unlike a core engineer, the FDE owns the customer relationship and the result.",
+        "The role exists because frontier models and enterprise platforms are only valuable once someone wires them into data, permissions and workflows. Palantir coined the title. OpenAI, Anthropic, Databricks, Scale, Salesforce and ServiceNow made it a mainstream hiring category in 2025 and 2026."
+      ],
+      "points": [
+        {
+          "icon": "building",
+          "title": "Embeds with the customer",
+          "text": "For weeks or months, often on site."
+        },
+        {
+          "icon": "target",
+          "title": "Owns the whole arc",
+          "text": "Discovery, architecture, build, evaluation and launch."
+        },
+        {
+          "icon": "switch",
+          "title": "Feeds the product",
+          "text": "What breaks in the field goes back to the core product team."
+        },
+        {
+          "icon": "rise",
+          "title": "Measured on value",
+          "text": "Adoption and business value, not tickets closed."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Read the full role guide",
+          "href": "/what-is-a-forward-deployed-ai-engineer",
+          "style": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "journey",
+      "kicker": "A week in the role",
+      "title": "What the calendar actually looks like",
+      "lead": "The mix shifts with each engagement, but every FDE week contains discovery, code, evaluation and a conversation about value.",
+      "items": [
+        {
+          "when": "Monday",
+          "title": "Lock the use case",
+          "text": "Workshop with the customer's operations leads to lock the first agent use case and its success metric."
+        },
+        {
+          "when": "Tuesday",
+          "title": "Map the estate",
+          "text": "Map data sources, permissions and integration points. Write the architecture and risk memo."
+        },
+        {
+          "when": "Wednesday",
+          "title": "Build",
+          "text": "Agent, tools, retrieval and guardrails, pairing with the customer's engineers."
+        },
+        {
+          "when": "Thursday",
+          "title": "Prove",
+          "text": "Run the eval suite against golden cases, fix failure modes, review with security."
+        },
+        {
+          "when": "Friday",
+          "title": "Ship and report",
+          "text": "Ship to a pilot group, instrument adoption, write the field report for the product team."
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "theme": "tint",
+      "cols": 2,
+      "kicker": "Compared",
+      "title": "How is an FDE different from the roles next to it?",
+      "items": [
+        {
+          "icon": "code",
+          "title": "FDE vs core engineer: outcome over roadmap",
+          "text": "A core engineer owns a component of the product for every customer. An FDE owns one customer's result with the whole product, and ships the glue, configuration and custom code the roadmap will never contain."
+        },
+        {
+          "icon": "handshake",
+          "title": "FDE vs solutions engineer or consultant: production code over slides",
+          "text": "Solutions engineers demo and advise. FDEs stay after the sale, write and operate production systems, and are accountable when the pilot fails to reach adoption."
+        },
+        {
+          "icon": "spark",
+          "title": "FDE vs applied AI engineer: customer over model",
+          "text": "Applied AI engineers go deep on models, evals and inference. FDEs use that depth, but spend as much time on data access, change management and stakeholders as on the model.",
+          "href": "/fde-vs-applied-ai-engineer",
+          "more": "Full comparison"
+        },
+        {
+          "icon": "layers",
+          "title": "FDE vs forward deployed software engineer: AI-shaped problems",
+          "text": "The FDSE title, from the Palantir lineage, covers general software delivery in the field. The 2026 FDE wave is specifically about agents, retrieval, evaluation and AI governance inside enterprises.",
+          "href": "/fde-vs-forward-deployed-software-engineer",
+          "more": "Full comparison"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "loop",
+      "kicker": "02, Delivery loop",
+      "title": "Five stages, one accountable owner",
+      "lead": "The same loop applies whether the platform is a frontier model API, Agentforce or the ServiceNow AI Platform. Each stage produces an artifact an employer can inspect.",
+      "items": [
+        {
+          "title": "Discover",
+          "text": "Sit with users, map the workflow, quantify the pain, pick the first use case that is valuable and feasible, and lock the metric that defines success. **Artifact:** vision-lock memo, process map, success metric."
+        },
+        {
+          "title": "Build",
+          "text": "Agents, tools, retrieval and interfaces, with the customer's engineers pairing so the system survives your departure. **Artifact:** a working system in the customer's environment."
+        },
+        {
+          "title": "Integrate",
+          "text": "Connect to data, identity and systems of record through APIs, MCP servers and platform connectors, respecting permissions and residency. **Artifact:** integration map, MCP and connector inventory."
+        },
+        {
+          "title": "Prove",
+          "text": "Golden datasets, LLM-as-judge and human review; red-team for injection and data leakage; document cost, latency and accuracy against the bar. **Artifact:** eval report, risk register, security sign-off."
+        },
+        {
+          "title": "Launch and adopt",
+          "text": "Pilot, train champions, instrument usage, remove blockers, expand, then hand over runbooks and report value to the sponsor and the product team. **Artifact:** adoption dashboard, runbook, value report."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "id": "skills",
+      "theme": "tint",
+      "kicker": "03, Skills matrix",
+      "title": "Three levels, rising expectations",
+      "lead": "FDE job descriptions from OpenAI, Anthropic, Databricks, Salesforce and ServiceNow in 2026 converge on the same stack. Use the matrix to locate yourself, then go deeper with the [skills and portfolio checklist](/fde-skills-portfolio-checklist).",
+      "columns": [
+        "Capability",
+        "Entry FDE",
+        "Mid FDE",
+        "Senior or lead FDE"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "**Engineering foundation**: Python or TypeScript, APIs, SQL, cloud",
+            "Ships clean, tested services; comfortable in one cloud and one database",
+            "Designs integrations across systems; owns CI/CD, observability and cost",
+            "Sets architecture for multi-team, multi-system deployments; reviews others' code"
+          ]
+        },
+        {
+          "cells": [
+            "**AI engineering**: LLMs, RAG, agents, MCP",
+            "Builds a RAG pipeline and a tool-using agent with an SDK; understands context and cost",
+            "Designs multi-agent systems, MCP servers and memory; tunes retrieval and prompts from eval data",
+            "Chooses build or buy across model providers and platforms; designs for governance and scale"
+          ]
+        },
+        {
+          "cells": [
+            "**Evaluation and safety**: evals, guardrails, red-teaming",
+            "Writes golden datasets and runs eval suites; applies standard guardrails",
+            "Designs LLM-as-judge and trajectory evals; red-teams and remediates",
+            "Owns the AI risk register with security and legal; maps to the EU AI Act and NIST AI RMF"
+          ]
+        },
+        {
+          "cells": [
+            "**Platform depth**: Salesforce, ServiceNow, Databricks and others",
+            "Certified on one platform's core and its agent studio",
+            "Designs data, identity and agent architecture on the platform; knows its limits",
+            "Advises on platform roadmap fit; escalates product gaps with evidence"
+          ]
+        },
+        {
+          "cells": [
+            "**Customer and discovery**: workshops, stakeholders, value",
+            "Runs structured interviews; documents processes and requirements",
+            "Facilitates executive workshops; negotiates scope; writes the value case",
+            "Owns the account relationship; expands from pilot to program"
+          ]
+        },
+        {
+          "cells": [
+            "**Adoption and operations**: change, runbooks, support",
+            "Trains users; writes runbooks; monitors the pilot",
+            "Designs the champion network and adoption metrics; runs incident response",
+            "Builds the customer's own AI capability so the engagement ends well"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "id": "pods",
+      "cols": 3,
+      "kicker": "04, Where FDEs deploy",
+      "title": "Six domains, one anchor each",
+      "lead": "Vendors and service firms organize forward deployed teams into specialized pods. Each pod maps to an anchor discipline you can build first, then add the FDE loop on top.",
+      "items": [
+        {
+          "icon": "spark",
+          "title": "Pod 01, GenAI and agentic systems",
+          "text": [
+            "Agents, RAG, MCP tools, evaluation and guardrails on frontier models: the pod most FDE postings describe.",
+            "**Hired by:** OpenAI, Anthropic, Databricks, Scale, Sierra, Glean, AI practices at systems integrators."
+          ],
+          "href": "/programs/ai-agentic-engineer-course",
+          "more": "Anchor: AI Engineer"
+        },
+        {
+          "icon": "layers",
+          "title": "Pod 02, Salesforce and ServiceNow",
+          "text": [
+            "Agentforce, Now Assist and AI Agent Studio inside a customer's existing platform, with data, identity and governance already in place.",
+            "**Hired by:** Salesforce, ServiceNow, their partner ecosystems, Indian GCCs."
+          ],
+          "href": "/programs/salesforce-forward-deployed-ai-engineer-course",
+          "more": "Anchor: Salesforce or ServiceNow FDE"
+        },
+        {
+          "icon": "doc",
+          "title": "Pod 03, Data and analytics platforms",
+          "text": [
+            "Lakehouses, pipelines, semantic layers and the retrieval-ready data every agent depends on: Fabric, Databricks, Snowflake, BigQuery.",
+            "**Hired by:** Databricks, Snowflake, Microsoft partners, analytics consultancies."
+          ],
+          "href": "/programs/ai-data-engineering-course",
+          "more": "Anchor: Data Engineering and AI"
+        },
+        {
+          "icon": "shield",
+          "title": "Pod 04, Cloud, Kubernetes and DevSecOps",
+          "text": [
+            "Landing zones, CI/CD, Kubernetes, security hardening and AIOps: the platform an AI deployment runs on.",
+            "**Hired by:** AWS ProServe, Microsoft, cloud partners, platform teams in GCCs."
+          ],
+          "href": "/programs/multicloud-devops-ai-agents-course",
+          "more": "Anchor: Multi Cloud DevOps and AI"
+        },
+        {
+          "icon": "code",
+          "title": "Pod 05, Applications and integration",
+          "text": [
+            "APIs, microservices and AI-native interfaces that put agents in front of users, and modernization of the systems they must integrate with.",
+            "**Hired by:** product companies, systems integrators, enterprise IT modernization programs."
+          ],
+          "href": "/programs/fullstack-ai-agents-course",
+          "more": "Anchor: FullStack and AI Agents"
+        },
+        {
+          "icon": "rocket",
+          "title": "Pod 06, POCs, MVPs and rapid prototyping",
+          "text": [
+            "Validate an AI use case in weeks, from discovery to prototype, eval and decision, before the customer commits to a full build.",
+            "**Hired by:** innovation labs, AI centers of excellence, venture studios, vendor FDE teams."
+          ],
+          "href": "/programs/forward-deployed-ai-engineer-course",
+          "more": "Anchor: Forward Deployed AI Engineer"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "theme": "tint",
+      "kicker": "Across every pod",
+      "title": "Capabilities FDE postings ask for",
+      "body": "Whichever pod you join, the same fourteen capabilities recur. Your anchor covers a few of them deeply; the FDE loop asks you to be credible in the rest.",
+      "items": [
+        "Agent frameworks and MCP",
+        "RAG and retrieval quality",
+        "LLM evaluation and guardrails",
+        "Solution architecture",
+        "Cloud architecture",
+        "Integration and APIs",
+        "Data engineering",
+        "DevSecOps and automation",
+        "Security and compliance",
+        "Observability and reliability",
+        "Platform engineering",
+        "Rapid prototyping and POCs",
+        "Discovery and business advisory",
+        "Change enablement and training"
+      ]
+    },
+    {
+      "type": "features",
+      "id": "measure",
+      "cols": 3,
+      "kicker": "05, How an engagement is measured",
+      "title": "FDEs are measured on outcomes, not just output",
+      "lead": "FDE interviews often probe whether you can connect technical delivery with adoption, reliability, cost and business value. Know the five signals a strong engagement tracks, and the interview prompt each one invites.",
+      "items": [
+        {
+          "icon": "clock",
+          "title": "Time to value: from plan to evidence",
+          "text": [
+            "Track the time from kickoff to a useful system in the customer's environment. Reusable components and a narrow first use case reduce avoidable delay.",
+            "**Interview:** \"How would you plan a credible first deployment?\""
+          ]
+        },
+        {
+          "icon": "users",
+          "title": "Adoption: usage, not launch",
+          "text": [
+            "Weekly active users, tasks completed by the agent, containment or deflection rate, measured against the baseline captured in discovery.",
+            "**Interview:** \"The pilot shipped but nobody uses it. What do you do?\""
+          ]
+        },
+        {
+          "icon": "wallet",
+          "title": "Cost: efficiency delivered",
+          "text": [
+            "Hours removed, cost per task, tokens and infrastructure per outcome, within a budget the customer signed off.",
+            "**Interview:** \"How do you keep agent costs inside budget at scale?\""
+          ]
+        },
+        {
+          "icon": "shield",
+          "title": "Reliability: security and stability",
+          "text": [
+            "Eval pass rate on golden cases, incident count, permission boundaries respected, audit evidence produced for security and compliance.",
+            "**Interview:** \"Walk me through your eval and red-team process.\""
+          ]
+        },
+        {
+          "icon": "handshake",
+          "title": "Handover: knowledge transfer",
+          "text": [
+            "Pairing, live documentation and runbooks so the customer's team runs the system and dependency on you shrinks every sprint.",
+            "**Interview:** \"How do you make yourself unnecessary?\""
+          ]
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Practice with 18 FDE interview questions",
+          "href": "/fde-interview-questions",
+          "style": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "theme": "tint",
+      "kicker": "Engagement shapes",
+      "title": "Three ways an FDE engagement runs",
+      "items": [
+        {
+          "icon": "target",
+          "title": "Focused sprint: one narrow deployment",
+          "text": "One use case from discovery to pilot, with scope and timing agreed for the customer context."
+        },
+        {
+          "icon": "building",
+          "title": "Embedded engagement: several releases",
+          "text": "An FDE or pod works alongside the customer through multiple releases, adoption cycles and operational handover."
+        },
+        {
+          "icon": "rise",
+          "title": "Outcome-led: shared measures",
+          "text": "The customer and delivery team agree measurable goals such as velocity, cost, reliability, adoption or customer satisfaction."
+        }
+      ]
+    },
+    {
+      "type": "salary",
+      "id": "market",
+      "kicker": "06, Market and pay",
+      "title": "A growing role with wide variation",
+      "lead": "Pay and working patterns vary by employer, level and location. Use current postings and role-specific data, not a single headline number. US figures are not a salary guide for India.",
+      "groups": [
+        {
+          "title": "United States",
+          "items": [
+            {
+              "level": "25th percentile",
+              "note": "FDE total compensation",
+              "value": "$167,000",
+              "source": {
+                "name": "Levels.fyi",
+                "date": "Nov 2026",
+                "url": "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer"
+              }
+            },
+            {
+              "level": "Median",
+              "note": "Base, stock and bonus, 164 salaries",
+              "value": "$225,000",
+              "source": {
+                "name": "Levels.fyi",
+                "date": "Nov 2026",
+                "url": "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer"
+              }
+            },
+            {
+              "level": "75th percentile",
+              "note": "FDE total compensation",
+              "value": "$292,000",
+              "source": {
+                "name": "Levels.fyi",
+                "date": "Nov 2026",
+                "url": "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer"
+              }
+            }
+          ]
+        },
+        {
+          "title": "India",
+          "items": [
+            {
+              "level": "Average FDE salary",
+              "note": "52 salaries, mostly 1 to 3 years of experience",
+              "value": "₹14.6 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            },
+            {
+              "level": "Typical range",
+              "note": "25th to 75th percentile",
+              "value": "₹9.9 to 22.3 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            }
+          ]
+        }
+      ],
+      "note": "**What postings ask for:** customer discovery, architecture, production software delivery, iteration in the customer's environment and actionable product feedback ([OpenAI careers](https://openai.com/careers/search/?q=FDE)). **Travel and location:** patterns range from remote or hybrid to frequent on-site work during critical phases, so check every posting. **India context:** titles and pay vary across platform partners, services firms, product companies and GCCs; compare live postings for your city, experience and anchor platform. This is career guidance, not a compensation promise. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline. See the [FDE salary guide](/forward-deployed-engineer-salary)."
+    },
+    {
+      "type": "journey",
+      "id": "roadmap",
+      "theme": "tint",
+      "kicker": "08, 90-day roadmap",
+      "title": "From anchor skill to field-ready evidence",
+      "lead": "Start from an existing strength, software, data, cloud or an enterprise platform, and close the loop stage by stage. Each phase ends with something public. For routes by background and longer planning horizons, read [how to become an FDE in India](/how-to-become-fde-india).",
+      "items": [
+        {
+          "when": "Days 1 to 30",
+          "title": "Anchor and AI foundations",
+          "text": "Solidify one language (Python or TypeScript), SQL and one cloud. Build a RAG pipeline and a tool-using agent with one SDK. Learn MCP: consume a server, then build one for an API. Write your first golden dataset and eval loop. **Ship:** a deployed agent service with an eval report in its README."
+        },
+        {
+          "when": "Days 31 to 60",
+          "title": "Platform depth and integration",
+          "text": "Pick a platform (AWS, Salesforce, ServiceNow, Workday, Snowflake, Databricks or Fabric) and certify on its core. Integrate the agent with identity, permissions and a system of record. Add guardrails, tracing and cost budgets, then red-team it. Run a discovery workshop with an or simulated customer and write the vision-lock memo. **Ship:** an integrated agent in a customer-style environment with a risk register."
+        },
+        {
+          "when": "Days 61 to 90",
+          "title": "Launch, adopt, defend",
+          "text": "Pilot with users, instrument adoption and iterate from field failures. Write the runbook, the value report and the product feedback memo. Publish the case study with a verification URL. Practice FDE interviews: discovery, architecture, evals, security, adoption. **Ship:** a public case study employers can verify, and a rehearsed story for each loop stage."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "id": "resources",
+      "cols": true,
+      "kicker": "09, Guides",
+      "title": "Go deeper on each question",
+      "lead": "Written for people deciding whether, and how, to move into forward deployed engineering.",
+      "items": [
+        {
+          "icon": "search",
+          "title": "What is a forward deployed AI engineer?",
+          "text": "The role, what postings ask for, demand, pay and who gets hired.",
+          "meta": "Role guide",
+          "href": "/what-is-a-forward-deployed-ai-engineer"
+        },
+        {
+          "icon": "route",
+          "title": "How to become an FDE in India",
+          "text": "Anchor skills, routes by background, planning horizons and a portfolio project.",
+          "meta": "Roadmap",
+          "href": "/how-to-become-fde-india"
+        },
+        {
+          "icon": "check",
+          "title": "FDE skills and portfolio checklist",
+          "text": "Score yourself across ten capability domains and the evidence each needs.",
+          "meta": "Checklist",
+          "href": "/fde-skills-portfolio-checklist"
+        },
+        {
+          "icon": "mic",
+          "title": "FDE interview questions",
+          "text": "18 questions with model answers, two scenarios and a scoring rubric.",
+          "meta": "Interview prep",
+          "href": "/fde-interview-questions"
+        },
+        {
+          "icon": "switch",
+          "title": "FDE vs forward deployed software engineer",
+          "text": "Where software delivery depth overlaps with AI deployment, and where it differs.",
+          "meta": "Comparison",
+          "href": "/fde-vs-forward-deployed-software-engineer"
+        },
+        {
+          "icon": "switch",
+          "title": "FDE vs applied AI engineer",
+          "text": "Model and product depth against the customer deployment mandate.",
+          "meta": "Comparison",
+          "href": "/fde-vs-applied-ai-engineer"
+        },
+        {
+          "title": "FDE vs solutions engineer vs consultant",
+          "text": "Who joins when, and what each one is judged on.",
+          "meta": "Comparison",
+          "href": "/knowledge-base/fde-vs-solutions-engineer-vs-consultant"
+        },
+        {
+          "title": "PoC vs pilot",
+          "text": "What each stage proves, and the decision it leads to.",
+          "meta": "Knowledge base",
+          "href": "/knowledge-base/poc-vs-pilot"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "theme": "tint",
+      "kicker": "10, FAQ",
+      "title": "Straight answers",
+      "open": true,
+      "items": [
+        {
+          "q": "What is forward deployed engineering?",
+          "a": "It is the practice of placing an engineer inside a customer's environment to own a problem end to end: discovery, build, integration, evaluation and adoption. The engineer writes production code and is measured on whether the system creates value, not on tickets closed."
+        },
+        {
+          "q": "Do I need to be a strong software engineer to become an FDE?",
+          "a": "Production software ability is central to most FDE roles, and current postings commonly ask for programming, APIs, data and cloud experience. Platform-track FDEs can start from deep Salesforce or ServiceNow experience, then add scripting, integration and evaluation skills."
+        },
+        {
+          "q": "Is FDE a junior role?",
+          "a": "Usually not. In a [review of 1,000 FDE postings](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/), 60% of those stating an experience level asked for 3 to 5 years and 12% for 0 to 2 years. Entry paths often begin in platform delivery, implementation or applied AI roles before growing into broader FDE responsibilities."
+        },
+        {
+          "q": "How much travel is involved?",
+          "a": "It varies from remote or hybrid work to frequent on-site delivery during critical phases. Some frontier lab postings ask for substantial travel, so check each employer's posting before you apply."
+        },
+        {
+          "q": "Which platform track should I choose?",
+          "a": "Follow your existing context. Salesforce or ServiceNow admins and developers should stay on their platform and add agent delivery. Software and data engineers usually fit the general FDE program or a data platform program. An advisor can map this in one call."
+        },
+        {
+          "q": "What does a hiring manager look for in a portfolio?",
+          "a": "A deployed system, an eval report with failure modes fixed, an integration into identity and a system of record, evidence of user adoption, and a clear write-up of the customer problem and the value delivered, with a verification URL."
+        },
+        {
+          "q": "How fast is an FDE expected to show results?",
+          "a": "Timelines depend on scope, access, security review and the customer's environment. Interviewers look for candidates who can define a narrow first outcome, expose dependencies early and plan measurable iterations."
+        },
+        {
+          "q": "What does knowledge transfer look like in practice?",
+          "a": "It is built into every sprint, not left to the close-out: pairing with the customer's engineers, documenting as you build, running enablement sessions and leaving runbooks. A good FDE engagement ends with the customer able to operate and extend the system without you."
+        },
+        {
+          "q": "How is this different from an AI consultant or solutions engineer?",
+          "a": "FDE roles typically combine customer discovery with hands-on production delivery and post-launch iteration. The exact boundary with consulting, solutions engineering and customer engineering varies by employer."
+        },
+        {
+          "q": "Where did the FDE Knowledge Hub go?",
+          "a": "The older FDE Knowledge Hub page has moved here. Every guide it listed is linked above, with updated market figures."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Not sure which FDE program fits your background?",
+      "body": "An advisor can map your current skills to a starting point, explain the evidence each path expects and set a realistic timeline.",
+      "ctas": [
+        {
+          "label": "Talk to an advisor",
+          "href": "#apply"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

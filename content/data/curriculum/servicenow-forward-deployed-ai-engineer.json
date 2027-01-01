@@ -1,0 +1,278 @@
+[
+ {
+  "title": "ServiceNow AI Platform & the 2026 Stack",
+  "meta": "4 modules",
+  "summary": "What the ServiceNow AI Platform is after the Zurich release, how it differs from a ticketing tool, and where the forward deployed AI engineer works in it.",
+  "modules": [
+   {
+    "title": "Enterprise Workflow Platforms & the Now Platform",
+    "text": "SaaS, PaaS and enterprise workflow platforms; Now Platform architecture and the current capability map; Workflows, Technology, Employee, Customer, Creator and Industry; Release cadence, Store apps and entitlement awareness"
+   },
+   {
+    "title": "The ServiceNow AI Platform Stack",
+    "text": "Now Assist and Now LLM, the generative layer; AI Agent Studio, Orchestrator and the Autonomous Workforce; AI Agent Fabric, MCP and Workflow Data Fabric; AI Control Tower and Now Assist Guardian, the governance layer"
+   },
+   {
+    "title": "Instances, PDIs & Production-Shaped Labs",
+    "text": "Personal Developer Instance setup and Now Assist / Agent Studio plugins; Customer instance stacks, dev, test, prod and clones; Production-shaped lab data and separation of duties; Navigating Zurich: Next Experience, workspaces and Studio"
+   },
+   {
+    "title": "The Forward Deployed AI Engineer Role",
+    "text": "FDE vs developer vs consultant vs architect; Customer-embedded delivery and mission ownership; Working with sponsors, platform owners and partner teams; Career path and the certification map, CSA, CAD, Now Assist, AI agents"
+   }
+  ]
+ },
+ {
+  "title": "Platform Administration Essentials",
+  "meta": "4 modules",
+  "summary": "The configuration every AI solution inherits, tables, forms, security and data.",
+  "modules": [
+   {
+    "title": "Tables, Forms, Lists & Data Model",
+    "text": "Tables, extensions and dictionary; Forms, form designer, UI policies and client scripts (overview); Lists, filters and reference fields; Task table hierarchy and CMDB basics"
+   },
+   {
+    "title": "Users, Groups, Roles & ACLs",
+    "text": "Users, groups and roles; Access control rules and evaluation order; Scoped applications and cross-scope access; Security implications for agents and Now Assist"
+   },
+   {
+    "title": "Import Sets, Transform Maps & Data Quality",
+    "text": "Import sets and transform maps; Coalescing and data sources; Data quality and stewardship for AI grounding; Performance Analytics and reporting basics"
+   },
+   {
+    "title": "Update Sets, Scoped Apps & Instance Hygiene",
+    "text": "Update sets and application scope; Moving configuration between instances; Upgrade readiness and Instance Scan; Documentation and change discipline"
+   }
+  ]
+ },
+ {
+  "title": "Scripting & Flow Designer",
+  "meta": "4 modules",
+  "summary": "Enough code to build tools agents call and to review what the platform generates.",
+  "modules": [
+   {
+    "title": "JavaScript for the Now Platform",
+    "text": "ES modules and ECMAScript 2021 mode; GlideRecord, GlideSystem and GlideAjax; Client vs server scripting; Debugging and logging"
+   },
+   {
+    "title": "Business Rules, Script Includes & Scheduled Jobs",
+    "text": "Business rules and execution order; Script includes and reusable APIs; Scheduled jobs and events; Performance and best practice"
+   },
+   {
+    "title": "Flow Designer & IntegrationHub",
+    "text": "Flows, subflows and actions; IntegrationHub spokes and REST steps; Decision tables and error handling; Flows as tools for AI agents"
+   },
+   {
+    "title": "Build Agent & AI-Assisted Development",
+    "text": "Build Agent, describing apps and flows in natural language; Now Assist for Creator, code generation and explanation; Reviewing, hardening and testing generated artefacts; Guardrails for AI-assisted development"
+   }
+  ]
+ },
+ {
+  "title": "ITSM Process Foundations",
+  "meta": "4 modules",
+  "summary": "The domain most AI use cases live in, know the processes before you automate them.",
+  "modules": [
+   {
+    "title": "Incident, Problem & Change",
+    "text": "Incident lifecycle, assignment and major incident; Problem management and known errors; Change models, CAB and risk assessment; ITIL 4 alignment"
+   },
+   {
+    "title": "Request, Catalog & Knowledge",
+    "text": "Service catalog, items and variables; Request fulfilment and approvals; Knowledge management and article lifecycle; Employee Center and portals"
+   },
+   {
+    "title": "CMDB, SLAs & Service Operations Workspace",
+    "text": "CMDB and CSDM basics; SLA definitions and Performance Analytics; Service Operations Workspace and agent workspaces; Where Now Assist and agents plug in"
+   },
+   {
+    "title": "Now Create & Implementation Methodology",
+    "text": "Now Create phases and deliverables; Vision-lock and success criteria; OOB-first design decisions; Partner delivery models"
+   }
+  ]
+ },
+ {
+  "title": "Now Assist & Generative AI Skills",
+  "meta": "4 modules",
+  "summary": "Configure, extend and build Now Assist skills with the right model and the right guardrails.",
+  "modules": [
+   {
+    "title": "Now Assist Across Workflows",
+    "text": "Now Assist for ITSM, HRSD, CSM, SecOps and Creator; Summarization, resolution notes, knowledge drafting; AI Search and Now Assist in Virtual Agent; Assist units and consumption"
+   },
+   {
+    "title": "Now LLM, Bring-Your-Own-Model & Model Choice",
+    "text": "Now LLM service and domain-specific models; Bring-your-own-model, Azure OpenAI, Google, Anthropic and others; Model choice, latency, cost and data residency; Generative AI Controller"
+   },
+   {
+    "title": "Now Assist Skill Kit & Prompt Design",
+    "text": "Creating custom skills with Skill Kit; Prompt engineering, grounding and output schemas; Testing skills with sample data; Publishing and versioning skills"
+   },
+   {
+    "title": "Now Assist Guardian & Responsible AI",
+    "text": "Prompt injection and offensiveness protection; Data masking and sensitive data handling; Responsible AI principles applied to skills; Documenting controls for AI Control Tower"
+   }
+  ]
+ },
+ {
+  "title": "AI Agent Studio & Orchestration",
+  "meta": "5 modules",
+  "summary": "Build agents that do work, with tools, triggers, memory and teams.",
+  "modules": [
+   {
+    "title": "AI Agent Fundamentals",
+    "text": "Agents vs skills vs flows, when to use each; Agent anatomy, role, instructions, tools, triggers; Planning, reasoning and memory; Human-in-the-loop patterns"
+   },
+   {
+    "title": "Building Agents in AI Agent Studio",
+    "text": "Creating agents and defining instructions; Tools, flows, scripts, record operations, web APIs; Triggers and conversational entry points; Testing and tracing in Studio"
+   },
+   {
+    "title": "Multi-Agent Orchestration",
+    "text": "AI Agent Orchestrator and agent teams; Task decomposition and handoffs; Use-case libraries and out-of-the-box agents; Failure handling and fallbacks"
+   },
+   {
+    "title": "Autonomous Workforce, Otto & EmployeeWorks",
+    "text": "Otto and the assistive-to-autonomous spectrum; Autonomous Workforce concepts and controls; Employee and customer experiences with agents; Designing for trust and adoption"
+   },
+   {
+    "title": "Agent Design Patterns for ITSM",
+    "text": "Triage and categorisation agents; Remediation and self-healing agents; Change risk and knowledge agents; Escalation and closure patterns"
+   }
+  ]
+ },
+ {
+  "title": "Data, Integrations & Workflow Data Fabric",
+  "meta": "4 modules",
+  "summary": "Ground agents in the truth and connect them to the customer's estate.",
+  "modules": [
+   {
+    "title": "Workflow Data Fabric & Zero Copy",
+    "text": "Workflow Data Fabric architecture on RaptorDB; Zero-copy connectors, Snowflake, Databricks, BigQuery; data.world governance and catalog; Grounding agents in federated data"
+   },
+   {
+    "title": "REST, Scripted APIs & IntegrationHub Spokes",
+    "text": "Inbound REST and Scripted REST APIs; Outbound REST, credentials and MID Server; IntegrationHub spokes and custom spokes; Error handling and observability"
+   },
+   {
+    "title": "Knowledge, Search & Retrieval for AI",
+    "text": "AI Search configuration and indexing; Knowledge grounding for Now Assist and agents; Document intelligence; Measuring retrieval quality"
+   },
+   {
+    "title": "Enterprise Integration Patterns for AI",
+    "text": "Event-driven and API-led patterns; Integrating with ITOM, SecOps and HR systems; Identity, SSO and API security; Testing integrations end to end"
+   }
+  ]
+ },
+ {
+  "title": "AI Agent Fabric, MCP & Interoperability",
+  "meta": "4 modules",
+  "summary": "Make ServiceNow agents work with everyone else's, safely.",
+  "modules": [
+   {
+    "title": "AI Agent Fabric",
+    "text": "AI Agent Fabric architecture and partners, Microsoft, Google, Anthropic, NVIDIA; Registering and connecting third-party agents; Agent-to-agent protocols and A2A; Governance across agent boundaries"
+   },
+   {
+    "title": "MCP on the Now Platform",
+    "text": "ServiceNow MCP server, exposing governed actions; Building MCP tools from flows and APIs; Consuming external MCP servers from ServiceNow agents; Security, scopes and auditing MCP calls"
+   },
+   {
+    "title": "External Coding Agents & Copilots",
+    "text": "Claude Code, GitHub Copilot and Cursor with the MCP server; Microsoft Copilot and Google Agentspace interoperability; Guardrails for external agents acting on ServiceNow; Developer productivity patterns"
+   },
+   {
+    "title": "Cross-Platform Use Cases",
+    "text": "ServiceNow + Salesforce Agentforce handoffs; ServiceNow + Workday employee journeys; ITSM + SecOps + ITOM multi-agent flows; Designing shared value metrics"
+   }
+  ]
+ },
+ {
+  "title": "Evaluation, Testing & Observability",
+  "meta": "4 modules",
+  "summary": "Prove it works before the customer finds out it does not.",
+  "modules": [
+   {
+    "title": "Evaluation Strategy for AI Solutions",
+    "text": "Golden datasets and evaluation sets; Accuracy, safety, latency and cost metrics; Offline vs online evaluation; Acceptance criteria for skills and agents"
+   },
+   {
+    "title": "Red-Teaming & Safety Testing",
+    "text": "Prompt injection and jailbreak testing; Data leakage and permission bypass tests; Bias and harmful output checks; Documenting findings and fixes"
+   },
+   {
+    "title": "ATF, Regression & Release Testing",
+    "text": "Automated Test Framework for platform changes; Regression testing agents across releases; Test data management; Release gates"
+   },
+   {
+    "title": "Observability, Tracing & Cost Monitoring",
+    "text": "Agent traces, logs and analytics; Assist-unit consumption monitoring; Performance Analytics for AI KPIs; Alerting and incident response for AI"
+   }
+  ]
+ },
+ {
+  "title": "AI Control Tower & Governance",
+  "meta": "4 modules",
+  "summary": "The layer customers audit against, learn the controls and the evidence.",
+  "modules": [
+   {
+    "title": "AI Control Tower",
+    "text": "AI asset inventory, ServiceNow and third-party; Risk, compliance and policy management; Value and performance metrics; Workflows for approvals and exceptions"
+   },
+   {
+    "title": "Responsible AI, Risk & Compliance",
+    "text": "EU AI Act, NIST AI RMF and ISO 42001 basics; Integrated Risk Management for AI; Data privacy and residency; Audit evidence packs"
+   },
+   {
+    "title": "Security Operations & Agent Security",
+    "text": "Securing agents, tools and credentials; Vault, secrets and least privilege; SecOps integration for AI incidents; Access reviews for non-human identities"
+   },
+   {
+    "title": "Governance Operating Model",
+    "text": "AI governance board and decision rights; Policies for building and buying agents; Working with the platform owner and CoE; Reporting to leadership"
+   }
+  ]
+ },
+ {
+  "title": "Forward Deployed Delivery, Vision-Lock to Production",
+  "meta": "4 modules",
+  "summary": "The engagement model, how you embed, deliver and hand over.",
+  "modules": [
+   {
+    "title": "Discovery, Use-Case Scoring & Vision-Lock",
+    "text": "Sponsor and stakeholder discovery; AI readiness assessment and use-case scoring; Assist-unit economics and business case; Vision-lock document and success metrics"
+   },
+   {
+    "title": "Agile Delivery, Backlog & UAT",
+    "text": "Epics, stories and acceptance criteria for AI features; Sprint planning and WSJF prioritisation; UAT design for agents; Demo and feedback loops"
+   },
+   {
+    "title": "Deployment, Rollback & Go-Live",
+    "text": "Update sets, app repo and pipelines; Feature flags and staged rollouts; Rollback plans and hypercare; Go-live communications and training"
+   },
+   {
+    "title": "Adoption, Value Realisation & 90-Day Review",
+    "text": "Adoption metrics and OCM; Value dashboards and KPIs; 90-day review and next-wave backlog; Handover to run teams"
+   }
+  ]
+ },
+ {
+  "title": "Capstone, Certifications & Career",
+  "meta": "3 modules",
+  "summary": "One customer-embedded AI mission, shipped to a production-shaped instance with evidence.",
+  "modules": [
+   {
+    "title": "Capstone, Customer-Embedded AI Mission",
+    "text": "Vision-lock pack with use-case scoring and guardrails; Now Assist skills and multi-agent solution in AI Agent Studio grounded via Workflow Data Fabric; MCP exposure to an external coding agent and Agent Fabric interoperability; Evaluation, red-team results, AI Control Tower registration and a value dashboard with a public verification URL"
+   },
+   {
+    "title": "Certification Preparation",
+    "text": "Certified System Administrator (CSA); Certified Application Developer (CAD); Now Assist and AI Agents micro-certifications; ITSM Implementation Specialist (stretch)"
+   },
+   {
+    "title": "Portfolio, Resume & Interviews",
+    "text": "Portfolio of agents, evaluations and delivery artefacts; Resume rewrite around shipped AI outcomes; FDE and Applied AI interview practice; Warm introductions to ServiceNow Elite Partners"
+   }
+  ]
+ }
+]

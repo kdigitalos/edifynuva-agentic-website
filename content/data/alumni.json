@@ -1,0 +1,291 @@
+[
+ {
+  "slug": "deekshitha-gowravaram",
+  "name": "Deekshitha Gowravaram",
+  "role": "Senior Software Engineer",
+  "company": "VoltusWave",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/deekshitha-gowravaram-977771145/",
+  "photo": "/assets/images/alumni/portrait/deekshitha-gowravaram.webp"
+ },
+ {
+  "slug": "sahithi-mathe",
+  "name": "Sahithi Mathe",
+  "role": "Senior Analyst",
+  "company": "UnitedHealth Group",
+  "program": "Modern Business Analyst with GenAI",
+  "programHref": "/programs/business-analyst-course",
+  "track": "Business & Product",
+  "linkedin": "https://www.linkedin.com/in/sahithi-mathe-72b7ba62/",
+  "photo": "/assets/images/alumni/portrait/sahithi-mathe.webp"
+ },
+ {
+  "slug": "suman-kulkarni",
+  "name": "Suman Kulkarni",
+  "role": "Lead Administrator",
+  "company": "Wipro",
+  "program": "Multi Cloud DevOps and AI",
+  "programHref": "/programs/multicloud-devops-ai-agents-course",
+  "track": "DevOps & Cloud",
+  "linkedin": "https://www.linkedin.com/in/suman-kulkarni-0a721263/",
+  "photo": "/assets/images/alumni/portrait/suman-kulkarni.webp"
+ },
+ {
+  "slug": "ravikiran-garimella",
+  "name": "Ravikiran Garimella",
+  "role": "Manager",
+  "company": "Sandoz",
+  "program": "AI Product Manager",
+  "programHref": "/programs/ai-product-manager-course",
+  "track": "Business & Product",
+  "linkedin": "https://www.linkedin.com/in/ravikirangarimella/",
+  "photo": "/assets/images/alumni/portrait/ravikiran-garimella.webp"
+ },
+ {
+  "slug": "sai-krishna-u",
+  "name": "Sai Krishna U",
+  "role": "DevOps and Cloud Engineer",
+  "company": "Deloitte",
+  "program": "Multi Cloud DevOps and AI",
+  "programHref": "/programs/multicloud-devops-ai-agents-course",
+  "track": "DevOps & Cloud",
+  "linkedin": "https://www.linkedin.com/in/sai-krishna-u-b7a444150/",
+  "photo": "/assets/images/alumni/portrait/sai-krishna-u.webp"
+ },
+ {
+  "slug": "shivani-singh",
+  "name": "Shivani Singh",
+  "role": "Senior Analyst Data Scientist",
+  "company": "Infosys",
+  "program": "AI and Data Science",
+  "programHref": "/programs#ai-and-data",
+  "track": "Data & AI",
+  "linkedin": "https://www.linkedin.com/in/shivani-singh-30/",
+  "photo": "/assets/images/alumni/portrait/shivani-singh.webp"
+ },
+ {
+  "slug": "gopi-neelam",
+  "name": "Gopi Neelam",
+  "role": "Android Developer",
+  "company": "Virtusa",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/gopi-neelam-27196570/",
+  "photo": "/assets/images/alumni/portrait/gopi-neelam.webp"
+ },
+ {
+  "slug": "jagadeesh-samatham",
+  "name": "Jagadeesh Samatham",
+  "role": "Senior Software Engineer",
+  "company": "FocalCXM",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/jagadeesh-samatham-5053b584/",
+  "photo": "/assets/images/alumni/portrait/jagadeesh-samatham.webp"
+ },
+ {
+  "slug": "meghna-basak",
+  "name": "Meghna Basak",
+  "role": "UI/UX Design Lead",
+  "company": "IGT",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/meghna-basak-aaa50891/",
+  "photo": "/assets/images/alumni/portrait/meghna-basak.webp"
+ },
+ {
+  "slug": "sukanya-umbarkar",
+  "name": "Sukanya Umbarkar",
+  "role": "Associate Business Intelligence",
+  "company": "Tech Mahindra",
+  "program": "Power BI and AI Agents",
+  "programHref": "/programs/power-bi-course",
+  "track": "Data & AI",
+  "linkedin": "https://www.linkedin.com/in/sukanya-umbarkar-117b78229/",
+  "photo": "/assets/images/alumni/portrait/sukanya-umbarkar.webp"
+ },
+ {
+  "slug": "abhisek-mishra",
+  "name": "Abhisek Mishra",
+  "role": "DevOps Engineer",
+  "company": "TCS",
+  "program": "Multi Cloud DevOps and AI",
+  "programHref": "/programs/multicloud-devops-ai-agents-course",
+  "track": "DevOps & Cloud",
+  "linkedin": "https://www.linkedin.com/in/abhisek-mishra-69b27717b/",
+  "photo": "/assets/images/alumni/portrait/abhisek-mishra.webp"
+ },
+ {
+  "slug": "phani-priya",
+  "name": "Phani Priya",
+  "role": "DevOps Engineer",
+  "company": "Capgemini",
+  "program": "Multi Cloud DevOps and AI",
+  "programHref": "/programs/multicloud-devops-ai-agents-course",
+  "track": "DevOps & Cloud",
+  "linkedin": "https://www.linkedin.com/in/phani-priya-57696114b/",
+  "photo": "/assets/images/alumni/portrait/phani-priya.webp"
+ },
+ {
+  "slug": "vineet-upadhyay",
+  "name": "Vineet Upadhyay",
+  "role": "Software Development Engineer",
+  "company": "The Citco Group Limited",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/vineet-upadhyay/",
+  "photo": "/assets/images/alumni/portrait/vineet-upadhyay.webp"
+ },
+ {
+  "slug": "manjala-anilkumar",
+  "name": "Manjala Anilkumar",
+  "role": "Senior DevOps Engineer",
+  "company": "Searce",
+  "program": "Multi Cloud DevOps and AI",
+  "programHref": "/programs/multicloud-devops-ai-agents-course",
+  "track": "DevOps & Cloud",
+  "linkedin": "https://www.linkedin.com/in/manjala-anilkumar-devops/",
+  "photo": "/assets/images/alumni/portrait/manjala-anilkumar.webp"
+ },
+ {
+  "slug": "rahul-paniyala",
+  "name": "Rahul Paniyala",
+  "role": "Senior DevOps Engineer",
+  "company": "Wipro",
+  "program": "Multi Cloud DevOps and AI",
+  "programHref": "/programs/multicloud-devops-ai-agents-course",
+  "track": "DevOps & Cloud",
+  "linkedin": "https://www.linkedin.com/in/rahul-paniyala-18b1a4109/",
+  "photo": "/assets/images/alumni/portrait/rahul-paniyala.webp"
+ },
+ {
+  "slug": "sadhan-reddy-maddula",
+  "name": "Sadhan Reddy Maddula",
+  "role": "Lead Software Engineer",
+  "company": "Optum",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/sadhan-reddy-maddula-572837158/",
+  "photo": "/assets/images/alumni/portrait/sadhan-reddy-maddula.webp"
+ },
+ {
+  "slug": "satish-korlapati",
+  "name": "Satish Korlapati",
+  "role": "Technology Lead",
+  "company": "Infosys",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/satish-korlapati-184665125/",
+  "photo": "/assets/images/alumni/portrait/satish-korlapati.webp"
+ },
+ {
+  "slug": "krupa-varma",
+  "name": "Krupa Varma",
+  "role": "Senior Software Analyst",
+  "company": "Accenture",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/krupa-varma-299637108/",
+  "photo": "/assets/images/alumni/portrait/krupa-varma.webp"
+ },
+ {
+  "slug": "bala-venkata-bharadwaj-morla",
+  "name": "Bala Venkata Bharadwaj Morla",
+  "role": "Software Engineer",
+  "company": "TCPWave",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/bala-venkata-bharadwaj-morla-06602820a/",
+  "photo": "/assets/images/alumni/portrait/bala-venkata-bharadwaj-morla.webp"
+ },
+ {
+  "slug": "bhargav-kumar-murala",
+  "name": "Bhargav Kumar Murala",
+  "role": "Associate Consultant",
+  "company": "HCLTech",
+  "program": "Salesforce BA / Consultant",
+  "programHref": "/programs/salesforce-masters-course",
+  "track": "Salesforce & ServiceNow",
+  "linkedin": "https://www.linkedin.com/in/bhargav-kumar-murala/",
+  "photo": "/assets/images/alumni/portrait/bhargav-kumar-murala.webp"
+ },
+ {
+  "slug": "srikanth-anantharam",
+  "name": "Srikanth Anantharam",
+  "role": "Senior Software Engineer",
+  "company": "Wipro",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/srikanth-anantharam-8a5b35129/",
+  "photo": "/assets/images/alumni/portrait/srikanth-anantharam.webp"
+ },
+ {
+  "slug": "vinod-kumar-nakka",
+  "name": "Vinod Kumar Nakka",
+  "role": "Software Developer",
+  "company": "Intelmor",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/vinod-kumar-nakka-8378b8218/",
+  "photo": "/assets/images/alumni/portrait/vinod-kumar-nakka.webp"
+ },
+ {
+  "slug": "dinesh-chilupuri",
+  "name": "Dinesh Chilupuri",
+  "role": "DevOps Engineer",
+  "program": "Multi Cloud DevOps and AI",
+  "programHref": "/programs/multicloud-devops-ai-agents-course",
+  "track": "DevOps & Cloud",
+  "linkedin": "https://www.linkedin.com/in/dineshchilupuri/",
+  "photo": "/assets/images/alumni/portrait/dinesh-chilupuri.webp"
+ },
+ {
+  "slug": "sahil-patnaik",
+  "name": "Sahil Patnaik",
+  "linkedin": "https://www.linkedin.com/in/sahil-patnaik-520b4726a/",
+  "photo": "/assets/images/alumni/portrait/sahil-patnaik.webp"
+ },
+ {
+  "slug": "mani-kumar",
+  "name": "Mani Kumar",
+  "linkedin": "https://www.linkedin.com/in/mani-kumar-971094221/",
+  "photo": "/assets/images/alumni/portrait/mani-kumar.webp"
+ },
+ {
+  "slug": "amarendra-varma",
+  "name": "Amarendra Varma",
+  "role": "Senior Software Engineer",
+  "program": "FullStack and AI Agents",
+  "programHref": "/programs/fullstack-ai-agents-course",
+  "track": "Software & Full Stack",
+  "linkedin": "https://www.linkedin.com/in/amarendra-varma-6281101a5/"
+ },
+ {
+  "slug": "abdul-kabeer",
+  "name": "Abdul Kabeer",
+  "linkedin": "https://www.linkedin.com/in/abdul-kabeer/",
+  "photo": "/assets/images/alumni/portrait/abdul-kabeer.webp"
+ },
+ {
+  "slug": "shaik-sibash-pasha",
+  "name": "Shaik Sibash Pasha",
+  "role": "AI Engineer",
+  "program": "AI Engineer, GenAI and Agentic",
+  "programHref": "/programs/ai-agentic-engineer-course",
+  "track": "Data & AI",
+  "linkedin": "https://www.linkedin.com/in/shaik-sibash-pasha/",
+  "photo": "/assets/images/alumni/portrait/shaik-sibash-pasha.webp"
+ }
+]

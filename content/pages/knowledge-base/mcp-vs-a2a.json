@@ -1,0 +1,166 @@
+{
+  "path": "/knowledge-base/mcp-vs-a2a",
+  "title": "MCP vs A2A: Agent Protocols Compared | Edify Nuva",
+  "description": "MCP connects an AI agent to tools and data. A2A connects one agent to another agent, even across companies. Compare both and see how they work together.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "MCP connects an AI agent to tools and data.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "MCP vs A2A: tools or other agents?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "MCP vs A2A: tools or other agents?",
+      "lead": "MCP connects an agent to its tools and data. A2A, the Agent2Agent protocol, connects an agent to other agents. They solve different problems, and a larger system often uses both.",
+      "aside": {
+        "type": "photo",
+        "src": "switch",
+        "alt": "Cables plugged into a network switch"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "MCP",
+              "A2A"
+            ],
+            [
+              "Connects an agent to",
+              "Tools, files, databases",
+              "Other agents"
+            ],
+            [
+              "The other side",
+              "Does what it is told",
+              "Decides how to do the work"
+            ],
+            [
+              "Typical exchange",
+              "One call, one result",
+              "A task that may take several messages"
+            ],
+            [
+              "Example",
+              "Look up stock levels",
+              "Ask a supplier's agent for a delivery date"
+            ]
+          ]
+        },
+        "The A2A documentation calls MCP vertical, because it adds depth to one agent, and A2A horizontal, because it reaches agents run by other teams or companies ([A2A](https://a2a-protocol.org/latest/topics/a2a-and-mcp/)).",
+        {
+          "h2": "How they fit together"
+        },
+        {
+          "flow": [
+            [
+              "Customer",
+              "Books a repair"
+            ],
+            [
+              "Service agent",
+              "Checks the diary through MCP"
+            ],
+            [
+              "Parts agent",
+              "Is asked for a price through A2A"
+            ],
+            [
+              "Service agent",
+              "Confirms the date and cost"
+            ]
+          ]
+        },
+        "The service agent does not need to know how the parts agent works, or which model it uses. It needs an answer it can trust, so agree in advance on identity, permissions and what gets logged.",
+        {
+          "h2": "Which one to learn first"
+        },
+        "Learn MCP first. Nearly every agent needs tools, while many projects never involve a second agent. Splitting work between agents also adds places to fail, so do it when separate teams own the parts, or when one agent has too many jobs to do well.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "A2A Protocol: A2A and MCP",
+              "https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+            ],
+            [
+              "A2A Protocol documentation",
+              "https://a2a-protocol.org/latest/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Who runs the A2A protocol?",
+          "a": "It is an open protocol under the Linux Foundation, published under the Apache 2.0 license."
+        },
+        {
+          "q": "Can one agent use both protocols?",
+          "a": "Yes. It can use MCP for its own tools and A2A to hand a task to another agent."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "MCP vs API: what is the difference?",
+          "text": "An API lets one program call another.",
+          "href": "/knowledge-base/mcp-vs-api"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "LangGraph vs LangChain: which should you use?",
+          "text": "LangChain gets an AI agent running quickly.",
+          "href": "/knowledge-base/langgraph-vs-langchain"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

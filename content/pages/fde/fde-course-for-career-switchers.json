@@ -1,0 +1,329 @@
+{
+  "path": "/fde-course-for-career-switchers",
+  "title": "Career Switch to AI: FDE Course for Switchers | Edify Nuva",
+  "description": "Career switch into AI as a forward deployed engineer from support, testing, operations or non-IT work, without quitting. Hyderabad weekend batches or online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE course",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "For career switchers"
+        }
+      ],
+      "badge": "For people moving from support, testing, operations, sales and non-IT roles",
+      "title": "Switch careers into AI through the role that values your past",
+      "lead": [
+        "You can change careers into forward deployed engineering from support, testing, operations, sales or a non-IT job. It is one of the few engineering roles where years spent with customers and processes count in your favor. What you must add is the ability to write production code, and that is where this course spends its effort.",
+        "Evening and weekend batches let you keep earning while you switch."
+      ],
+      "ctas": [
+        {
+          "label": "Map my switch with an advisor",
+          "href": "#apply"
+        },
+        {
+          "label": "Try a free Saturday class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "supportWoman",
+        "alt": "A support agent with a headset in an office"
+      }
+    },
+    {
+      "type": "table",
+      "kicker": "Where you start",
+      "title": "What you already have, and what to add first",
+      "lead": "Every background brings part of the FDE job. Find yours, then look at the gap you need to close.",
+      "columns": [
+        "You come from",
+        "What already transfers",
+        "What you add first",
+        "Track to consider"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "IT support or helpdesk",
+            "Ticket triage, escalation paths, knowing what users actually complain about",
+            "Python, APIs and scripting, then agents that resolve tickets",
+            "[ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course)"
+          ]
+        },
+        {
+          "cells": [
+            "Manual testing or QA",
+            "Test cases, acceptance criteria, finding the edge case nobody planned for",
+            "Writing code, not just testing it. Your testing habit becomes eval design.",
+            "[Forward Deployed AI Engineer](/programs/forward-deployed-ai-engineer-course)"
+          ]
+        },
+        {
+          "cells": [
+            "Business analyst or operations",
+            "Process mapping, requirements, stakeholder meetings",
+            "Programming foundations, data and integration",
+            "Forward Deployed AI Engineer"
+          ]
+        },
+        {
+          "cells": [
+            "CRM, sales operations or customer success",
+            "Pipelines, customer records, how a sales or service team works",
+            "Platform basics, Flow and Apex, then Agentforce",
+            "[Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course)"
+          ]
+        },
+        {
+          "cells": [
+            "Non-IT graduate, BCom, BBA or similar",
+            "Domain knowledge from finance, retail, healthcare or wherever you worked",
+            "Everything technical, from Python upward, with steady weekly practice",
+            "Forward Deployed AI Engineer, or a platform track for a defined first role"
+          ]
+        }
+      ],
+      "note": "These are starting points, not rules. An advisor maps your actual experience on a 20-minute call."
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "The honest part",
+      "title": "You still have to become an engineer",
+      "body": [
+        "FDE is an engineering job first. A [review of 1,000 FDE job postings](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/) found production coding is what employers ask for before anything else. In our experience it is easier to teach an engineer to work with customers than to teach a customer-facing professional to ship production code, so that is the gap to close.",
+        "So a switch takes regular coding practice every week, not just attending class. The program rebuilds Python, APIs, SQL and cloud basics from the start, then moves to agents, integration and evals. Your past work becomes an advantage once the code is there."
+      ],
+      "list": [
+        "Expect to code most weeks outside class time",
+        "If life gets in the way, freeze your seat for up to 90 days and rejoin the next class"
+      ]
+    },
+    {
+      "type": "journey",
+      "theme": "navy",
+      "kicker": "How the switch happens",
+      "title": "Switching without quitting first",
+      "lead": "The order matters more than the speed. Each step ends with something you can show.",
+      "items": [
+        {
+          "when": "Step 1",
+          "title": "Keep your job and pick a batch",
+          "text": "Evening batches online or weekend batches on campus, chosen around your shifts."
+        },
+        {
+          "when": "Step 2",
+          "title": "Build the foundations",
+          "text": "Python, FastAPI, SQL, Git and Docker until you can deploy a small service on your own."
+        },
+        {
+          "when": "Step 3",
+          "title": "Solve a problem you know",
+          "text": "Build your first agent around a workflow from your current or previous job, where you already know what good looks like."
+        },
+        {
+          "when": "Step 4",
+          "title": "Discovery is where you shine",
+          "text": "Stakeholder interviews and process maps come naturally to people who have done the work. Use that."
+        },
+        {
+          "when": "Step 5",
+          "title": "Run the practicum",
+          "text": "A customer-style engagement from brief to launch, with evals and a governance pack, reviewed by a sponsor."
+        },
+        {
+          "when": "Step 6",
+          "title": "Retell your career",
+          "text": "Rewrite your resume around shipped outcomes and apply to FDE and neighboring titles such as AI deployment engineer, applied AI engineer, AI solutions engineer and GenAI implementation engineer."
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "kicker": "Batches",
+      "title": "Which batch fits a career switcher",
+      "cols": 2,
+      "items": [
+        {
+          "icon": "laptop",
+          "title": "Still employed, outside Hyderabad",
+          "text": "The [live online course](/online-fde-course), in an evening or weekend batch on IST or PST. A trainer teaches every class live."
+        },
+        {
+          "icon": "building",
+          "title": "Still employed, in Hyderabad",
+          "text": "The weekend batch at our Gachibowli campus, so you get in-person mentoring without missing work."
+        },
+        {
+          "icon": "calendar",
+          "title": "Between jobs in Hyderabad",
+          "text": "The weekday campus batch gives you the most time with mentors in the room."
+        },
+        {
+          "icon": "switch",
+          "title": "Not sure you can commit yet",
+          "text": "Sit in a free Saturday class first, on campus or online, and decide after you have seen a session."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "theme": "tint",
+      "side": true,
+      "kicker": "What employers check",
+      "title": "What hiring managers want from a career switcher",
+      "lead": "Interviewers know you are new to engineering. They want proof the switch is genuine.",
+      "items": [
+        {
+          "icon": "code",
+          "title": "Code you wrote yourself",
+          "text": "A repository with tests and a deployed system, and the ability to walk through it line by line."
+        },
+        {
+          "icon": "target",
+          "title": "A domain story",
+          "text": "A project built around a problem from your old field, with a baseline and a measured result."
+        },
+        {
+          "icon": "handshake",
+          "title": "Customer judgment",
+          "text": "Examples of handling a difficult stakeholder or an unclear request. You have more of these than most engineers."
+        },
+        {
+          "icon": "shield",
+          "title": "Evidence of testing",
+          "text": "An eval report that shows you found failures and fixed them before launch."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "kicker": "Pay in Hyderabad",
+      "title": "Where a switch can lead, in Hyderabad numbers",
+      "lead": "A first technical role often sits closer to platform developer pay. FDE pay is where the extra customer and delivery skills can take you.",
+      "items": [
+        {
+          "value": "₹9.9 to 22.3 LPA",
+          "label": "Typical forward deployed engineer pay in India, 25th to 75th percentile, from 52 salaries skewed to 1 to 3 years of experience.",
+          "source": {
+            "name": "Glassdoor India",
+            "date": "Nov 2026",
+            "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+          }
+        },
+        {
+          "value": "₹7.4 to 8.2 LPA",
+          "label": "Salesforce developer pay in Hyderabad, from 10.4k reported salaries, the largest city sample in India.",
+          "source": {
+            "name": "AmbitionBox",
+            "date": "Nov 2026",
+            "url": "https://www.ambitionbox.com/profile/salesforce-developer-salary"
+          }
+        },
+        {
+          "value": "₹7.1 to 7.8 LPA",
+          "label": "ServiceNow developer pay in Hyderabad, from 7.3k reported salaries, also the largest city sample in India.",
+          "source": {
+            "name": "AmbitionBox",
+            "date": "Nov 2026",
+            "url": "https://www.ambitionbox.com/profile/servicenow-developer-salary"
+          }
+        }
+      ],
+      "note": "Samples are self-reported and change month to month. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline. See the [FDE salary guide](/forward-deployed-engineer-salary)."
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "kicker": "Alumni",
+      "title": "Alumni who came through analyst, consultant and operations programs",
+      "lead": "Edify Nuva alumni, their roles today and the program each one completed.",
+      "items": [
+        {
+          "name": "Sahithi Mathe",
+          "photo": "/assets/images/alumni/sahithi-mathe.webp",
+          "role": "Senior Analyst",
+          "company": "UnitedHealth Group",
+          "program": "Modern Business Analyst with GenAI"
+        },
+        {
+          "name": "Bhargav Kumar Murala",
+          "photo": "/assets/images/alumni/bhargav-kumar-murala.webp",
+          "role": "Associate Consultant",
+          "company": "HCLTech",
+          "program": "Salesforce BA and Consultant"
+        },
+        {
+          "name": "Sukanya Umbarkar",
+          "photo": "/assets/images/alumni/sukanya-umbarkar.webp",
+          "role": "Associate, Business Intelligence",
+          "company": "Tech Mahindra",
+          "program": "Power BI and AI Agents"
+        },
+        {
+          "name": "Suman Kulkarni",
+          "photo": "/assets/images/alumni/suman-kulkarni.webp",
+          "role": "Lead Administrator",
+          "company": "Wipro",
+          "program": "Multi Cloud DevOps and AI"
+        }
+      ],
+      "note": "More on the [alumni page](/alumni)."
+    },
+    {
+      "type": "faq",
+      "title": "Questions career switchers ask us",
+      "open": true,
+      "items": [
+        {
+          "q": "Can I switch to AI engineering from a non-technical job?",
+          "a": "Yes, if you are prepared to code regularly. The program starts with Python, APIs and SQL, and a short readiness check confirms you can keep up. Your non-technical experience helps most in discovery and client work, which is half of the FDE role."
+        },
+        {
+          "q": "How long does a career change into FDE take?",
+          "a": "It depends on where you start and how many hours you can practise each week, so we do not quote one number. An advisor maps your background to a realistic plan and shares the current batch schedule."
+        },
+        {
+          "q": "I work in IT support. Which track fits me?",
+          "a": "Usually [ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course), because many enterprise service desks run on ServiceNow and you already know the ticket flow its AI agents automate. If your company runs Salesforce Service Cloud, consider [Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course)."
+        },
+        {
+          "q": "Will employers count my previous experience?",
+          "a": "For FDE roles, often yes, because the role mixes engineering with customer work. Present it as domain and stakeholder experience, backed by a project you built in that domain."
+        },
+        {
+          "q": "Is there a job guarantee for career switchers?",
+          "a": "No. Career support covers your resume, portfolio, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Test the switch before you commit",
+      "body": "In Hyderabad, sit in our free Saturday afternoon class at the Gachibowli campus. Everywhere else, start with the live online course and its free Saturday demo.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "See the online course",
+          "href": "/online-fde-course",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "path": "/programs/salesforce-forward-deployed-ai-engineer-course",
+  "title": "Salesforce Forward Deployed Engineer Course | Edify Nuva",
+  "description": "Salesforce FDE training with Agentforce, Data 360, Apex and AIforce: 65 Salesforce modules plus business and AI. In person in Hyderabad or live online.",
+  "program": "Salesforce Forward Deployed AI Engineer",
+  "course": {
+    "name": "Salesforce Forward Deployed AI Engineer course",
+    "description": "Salesforce FDE training with Agentforce, Data 360, Apex and AIforce: 65 Salesforce modules plus business and AI. In person in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Salesforce FDE"
+        }
+      ],
+      "logo": "/assets/images/logos/salesforce.webp",
+      "title": "Salesforce Forward Deployed AI Engineer course",
+      "lead": [
+        "Learn to scope a client problem, build the agent with Agentforce and Data 360, and release it safely in a Salesforce org.",
+        "For Salesforce admins, developers and consultants. Administration starts from the basics, so newcomers can join too."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "85: 65 platform, 10 AI, 10 business"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "You build",
+          "value": "A verified practice org"
+        },
+        {
+          "label": "Suits",
+          "value": "Salesforce admins, developers and consultants"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "officeHuddle",
+        "alt": "A team gathered around a laptop in an office"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What does a Salesforce forward deployed engineer do?",
+      "body": [
+        "A Salesforce FDE takes a sales, service or marketing problem and solves it inside the client’s own org: the data model, the automation, the agent and the permissions around it.",
+        "The work goes beyond configuration. You decide whether an agent should act at all, check what it can see and prove that the result improved."
+      ],
+      "points": [
+        {
+          "title": "Configure and code",
+          "text": "Flow, Apex and Lightning Web Components, with tests that hold up in bulk."
+        },
+        {
+          "title": "Ground the agent",
+          "text": "Data 360 for one customer profile, Agentforce for answers and actions, AIforce for outside AI tools."
+        },
+        {
+          "title": "Go deep in a cloud",
+          "text": "Sales, Service, Marketing, Revenue, Financial Services and Health Cloud, five modules each."
+        }
+      ]
+    },
+    {
+      "type": "layers",
+      "tone": "gray",
+      "id": "curriculum",
+      "program": "salesforce",
+      "title": "85 modules, and 20 of them are shared by every FDE program",
+      "lead": "The Business and Product and AI and Data modules are the same for every learner. The Salesforce modules are yours."
+    },
+    {
+      "type": "curriculum",
+      "title": "Every Salesforce module, track by track",
+      "lead": "Taught against Salesforce Winter ’27, API 68.0.",
+      "sections": [
+        {
+          "title": "Administration",
+          "meta": "10 modules",
+          "summary": "Model, protect, automate and report. Follow a record through its lifecycle, then decide who sees it.",
+          "modules": [
+            "Salesforce fundamentals and user setup",
+            "Standard objects and the CRM lifecycle",
+            "Fields, record types and validation",
+            "Relationships and roll-up summaries",
+            "Permissions, sharing and access control",
+            "Record-triggered and screen flows",
+            "Approvals, queues and escalation",
+            "Data import, quality and recovery",
+            "Reports, dashboards and subscriptions",
+            "Change management and release readiness"
+          ]
+        },
+        {
+          "title": "Development",
+          "meta": "10 modules",
+          "summary": "Code that is safe in bulk, secure and tested, ending with integrations.",
+          "modules": [
+            "Apex syntax, types and collections",
+            "Queries, search and reusable methods",
+            "Data changes and unit testing",
+            "Bulk-safe triggers and execution order",
+            "Custom metadata and custom settings",
+            "Asynchronous and scheduled Apex",
+            "Sharing and data security in Apex",
+            "Lightning Web Component fundamentals",
+            "Component tests and deployment checks",
+            "Salesforce integrations"
+          ]
+        },
+        {
+          "title": "Data 360",
+          "meta": "5 modules",
+          "summary": "Trace how a unified customer profile is built.",
+          "modules": [
+            "Data streams, ingestion and federation",
+            "Data model objects and relationships",
+            "Identity matching and reconciliation",
+            "Calculated insights by unified profile",
+            "Segment filters, consent and exclusions"
+          ]
+        },
+        {
+          "title": "Agentforce",
+          "meta": "5 modules",
+          "summary": "Teach an agent to ground its answers, act with permission and hand off to a person.",
+          "modules": [
+            "Generative AI and agent fundamentals",
+            "Subagents, instructions and routing",
+            "Actions, prompts and controlled execution",
+            "Grounding, privacy and response evaluation",
+            "Testing, monitoring and human handoff"
+          ]
+        },
+        {
+          "title": "AIforce",
+          "meta": "5 modules",
+          "summary": "Check how an outside AI tool asks for Salesforce data, under the right identity.",
+          "modules": [
+            "AIforce and the Headless Toolkit",
+            "Tool discovery and delegated access",
+            "Schema discovery and filtered queries",
+            "Custom tools and controlled changes",
+            "Audit evidence and uncertain outcomes"
+          ]
+        },
+        {
+          "title": "Sales Cloud",
+          "meta": "5 modules",
+          "summary": "Follow the records behind a sales forecast.",
+          "modules": [
+            "Lead qualification and conversion",
+            "Contact roles and opportunity stages",
+            "Products, price books and line totals",
+            "Open pipeline and close date changes",
+            "Forecast categories and quota progress"
+          ]
+        },
+        {
+          "title": "Service Cloud",
+          "meta": "5 modules",
+          "summary": "Route, resolve and close cases on time.",
+          "modules": [
+            "Case intake and priority decisions",
+            "Queue routing with Enhanced Omni-Channel",
+            "Entitlements and milestone deadlines",
+            "Knowledge articles and case resolution",
+            "Case closure, reopening and backlog"
+          ]
+        },
+        {
+          "title": "Marketing Cloud",
+          "meta": "5 modules",
+          "summary": "Choose an audience, respect consent and measure the campaign.",
+          "modules": [
+            "Marketing Cloud Next and Data 360",
+            "Email subscriptions and consent checks",
+            "Segment flows and decision branches",
+            "Email personalization and preview checks",
+            "Delivery and unique click measurement"
+          ]
+        },
+        {
+          "title": "Revenue Cloud",
+          "meta": "5 modules",
+          "summary": "Explain every line on a quote.",
+          "modules": [
+            "Catalog structure and product attributes",
+            "Bundle options and configuration rules",
+            "Quote pricing and volume discounts",
+            "Quote, contract and order comparisons",
+            "Asset changes and subscription renewals"
+          ]
+        },
+        {
+          "title": "Financial Services Cloud",
+          "meta": "5 modules",
+          "summary": "Model clients, households and financial roles with access boundaries intact.",
+          "modules": [
+            "Individual and business client records",
+            "Household membership and relationships",
+            "Financial accounts and party roles",
+            "Action plan templates for onboarding",
+            "Interaction summaries and note access"
+          ]
+        },
+        {
+          "title": "Health Cloud",
+          "meta": "5 modules",
+          "summary": "Coordinate care while keeping health records restricted.",
+          "modules": [
+            "Patient and member identity records",
+            "Administrative assessments and responses",
+            "Care plan goals and coordination tasks",
+            "Care team roles and record permissions",
+            "FHIR identifiers and record matching"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The business modules, applied to Salesforce",
+      "lead": "From the fourth module on, every Business and Product lesson has a task on your own platform.",
+      "columns": [
+        "Business module",
+        "Your task on Salesforce"
+      ],
+      "rows": [
+        [
+          "Process redesign, data and baselines",
+          "Map each step to objects, record owners and Flow automations, and mark which steps an agent could take"
+        ],
+        [
+          "Priorities, business case and AI cost",
+          "Price the licenses and AI credits a Salesforce helper would use, and check the client’s current contract"
+        ],
+        [
+          "Requirements that can be tested",
+          "Map requirements to objects, fields, validation rules, Flow, agent topics and actions"
+        ],
+        [
+          "Designing AI solutions and prototypes",
+          "Build the helper inside the record page with an agent topic, read-only actions and a draft for the user to approve"
+        ],
+        [
+          "Evals, responsible AI and data protection",
+          "Check sharing rules and field security for the helper’s user, and test with records from another account"
+        ],
+        [
+          "Proposal, go-live, adoption and enablement",
+          "Move the helper from sandbox to production with the client’s release process, and give admins the change guide"
+        ],
+        [
+          "Measure, operate and expand",
+          "Build the results and operations dashboard on Salesforce reporting"
+        ]
+      ]
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "How you learn to run a client project",
+      "lead": "Four stages, each closed by evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "split",
+      "title": "What you build, and how it is checked",
+      "body": [
+        "**The build.** Verified configuration, code, integrations and agents in a Salesforce practice org.",
+        "**The finish.** A practical assessment scored out of 260 points, with 195 suggested to pass and at least half in every track.",
+        "**The AI layer.** You also build one admissions agent for CampusBridge, a fictional education company, in ten stages, and then harden, deploy and defend it.",
+        "**The business layer.** It closes with a mock FDE interview: a client case, a pilot cut to its minimum and a five-minute pitch to an executive."
+      ],
+      "media": {
+        "src": "clientTalk",
+        "alt": "A consultant and a client talking over a laptop"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "The AI modules add FastAPI, LangGraph, the Claude Agent SDK, MCP, Neo4j, Langfuse and promptfoo.",
+      "items": [
+        "Flow",
+        "Apex",
+        "Lightning Web Components",
+        "Bulk API 2.0",
+        "Data 360",
+        "Agentforce Builder",
+        "AIforce MCP tools",
+        "Marketing Cloud",
+        "Revenue Cloud"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "Administration starts from the basics. If you can filter and sort a spreadsheet, you can start here.",
+        "The AI modules use Python, SQL, HTML, CSS and JavaScript. Preparation videos and a readiness test get you ready before the first live class."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same program taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the Salesforce FDE course",
+      "items": [
+        {
+          "q": "What is a Salesforce forward deployed engineer?",
+          "a": "An engineer who works with one client to solve a business problem inside their Salesforce org, usually with Agentforce, Data 360 and custom code, and stays until people use it."
+        },
+        {
+          "q": "Does the course cover Agentforce and Data 360?",
+          "a": "Yes. Both have their own five-module track. Data 360 covers ingestion, identity matching, insights and segments. Agentforce covers subagents, actions, grounding, testing and handing off to a person."
+        },
+        {
+          "q": "Is this different from a Salesforce Admin course?",
+          "a": "Yes. The [Salesforce Admin course](/courses/salesforce-admin-course) starts from the admin role. This program adds nine cloud and AI tracks, and the business and AI modules an FDE needs."
+        },
+        {
+          "q": "How is the Salesforce track assessed?",
+          "a": "By practical work scored out of 260 points. The suggested pass is 195, with at least half the points in every track."
+        },
+        {
+          "q": "Can I study in person in Hyderabad?",
+          "a": "Yes, at our campus in Meenakshi Tech Park, Gachibowli. Learners outside Hyderabad join live online classes with a trainer, on IST and PST batches."
+        },
+        {
+          "q": "Do I get placement support?",
+          "a": "Yes: resume and portfolio work, LinkedIn profile help, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "An advisor shares the current fee in writing before you pay anything. [Request a callback](#apply) and we send it with the next batch dates."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free class, Salesforce FDE page",
+        "button": "Reserve my seat"
+      }
+    },
+    {
+      "type": "programs",
+      "title": "Compare the other FDE programs",
+      "except": "salesforce",
+      "ctas": [
+        {
+          "label": "See all seven side by side",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

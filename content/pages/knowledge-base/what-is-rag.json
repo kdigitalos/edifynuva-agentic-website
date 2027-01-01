@@ -1,0 +1,148 @@
+{
+  "path": "/knowledge-base/what-is-rag",
+  "title": "What Is RAG in AI and How Does It Work? | Edify Nuva",
+  "description": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers. See the steps and where it fails.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is RAG, and how does it work?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What is RAG, and how does it work?",
+      "lead": "RAG, short for retrieval augmented generation, is a way to answer questions from your own documents. The system searches those documents first, passes the best passages to a language model, and the model writes an answer based on them.",
+      "aside": {
+        "type": "photo",
+        "src": "analystMan",
+        "alt": "An analyst looking at a chart on a laptop"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "How a RAG system answers a question"
+        },
+        {
+          "flow": [
+            [
+              "Question",
+              "How many days of paternity leave do I get?"
+            ],
+            [
+              "Search",
+              "Find the closest passages in the HR policy"
+            ],
+            [
+              "Add",
+              "Put those passages in the prompt"
+            ],
+            [
+              "Answer",
+              "The model replies and links the policy"
+            ]
+          ]
+        },
+        "Before any of that, documents are split into short passages, turned into numbers called embeddings and stored in an index. The term comes from a 2020 paper by Lewis and colleagues, which paired a language model with a searchable index of Wikipedia ([Lewis et al.](https://arxiv.org/abs/2005.11401)).",
+        {
+          "h2": "Why companies use it"
+        },
+        {
+          "ul": [
+            "**It can stay current.** Update a document, reindex it, and the next answer can use it.",
+            "**It can show its source.** People can open the passage and check.",
+            "**It can respect permissions.** Search only what the person asking is allowed to read."
+          ]
+        },
+        {
+          "h2": "Where it goes wrong"
+        },
+        "Most bad answers begin in the search step. The right passage was never found, was cut in half when the document was split, or was out of date. So measure retrieval on its own: for 50 known questions, was the correct passage in the results? Fix that before changing the prompt or the model.",
+        "RAG also struggles with questions about a whole collection, such as \"what themes run through these 400 complaints?\" No single passage holds that answer.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Lewis et al.: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+              "https://arxiv.org/abs/2005.11401"
+            ],
+            [
+              "AWS: Comparing RAG and fine-tuning",
+              "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Does RAG stop hallucinations?",
+          "a": "It lowers the risk. The model can still misread a passage or fill a gap, so ask it to say when the documents do not contain the answer, and test for that."
+        },
+        {
+          "q": "Do I need a vector database for RAG?",
+          "a": "Not always. Keyword search, a search service or a PostgreSQL extension can be enough. The choice depends on how much you index and how people phrase their questions."
+        },
+        {
+          "q": "Is RAG still useful with long context windows?",
+          "a": "Yes. Sending every document with every question is slow and costly, and retrieval also lets you enforce who may see what."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "RAG vs fine-tuning: which one do you need?",
+          "text": "Use RAG when answers depend on documents that change.",
+          "href": "/knowledge-base/rag-vs-fine-tuning"
+        },
+        {
+          "title": "What is a vector database?",
+          "text": "A vector database stores text and images as numbers so you can search by meaning.",
+          "href": "/knowledge-base/what-is-a-vector-database"
+        },
+        {
+          "title": "What is GraphRAG, and when is it worth it?",
+          "text": "GraphRAG builds a map of people, places and topics from your documents, then uses it to answer questions that span many files.",
+          "href": "/knowledge-base/what-is-graphrag"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

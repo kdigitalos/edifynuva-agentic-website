@@ -1,0 +1,247 @@
+{
+  "path": "/fde-course-kondapur",
+  "title": "FDE and AI Course Near Kondapur, Hyderabad | Edify Nuva",
+  "description": "Forward deployed engineer and AI courses near Kondapur. Drive or ride straight into Gachibowli for in-person classes at Meenakshi Tech Park, any day.",
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Kondapur"
+        }
+      ],
+      "title": "FDE and AI courses near Kondapur",
+      "lead": [
+        "Kondapur and Gachibowli are neighbors, so the campus is a drive or bus ride with no metro change. Study in person and be home for dinner."
+      ],
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Getting here",
+          "value": "By road through Kothaguda junction"
+        },
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Hours",
+          "value": "Every day, 7 AM to 9 PM"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hydOffices",
+        "alt": "Office towers beside a wide road in Hyderabad"
+      }
+    },
+    {
+      "type": "split",
+      "title": "Close enough to come in more often",
+      "body": [
+        "Living nearby changes how you learn. You can stay after class to finish a build, ask a trainer to look at your screen and come back for a Saturday session.",
+        "That suits people who are preparing for a first job, returning to work after a break or changing fields."
+      ],
+      "list": [
+        "New graduates: a weekday batch gives you the fastest routine",
+        "Parents returning to work: daytime classes and short travel",
+        "Career switchers: Saturday sessions help you catch up"
+      ],
+      "media": {
+        "src": "studentWall",
+        "alt": "A student with a laptop and a backpack"
+      }
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven programs close to Kondapur",
+      "lead": "Not sure which platform to choose? Sit in a free class first."
+    },
+    {
+      "type": "location",
+      "title": "Kondapur to Meenakshi Tech Park",
+      "body": [
+        "There is no metro station in Kondapur today, so most learners come by road through Kothaguda junction and Gachibowli."
+      ],
+      "routesTitle": "Ways to get here",
+      "routes": [
+        {
+          "from": "By road",
+          "how": "Take the main road from Kondapur through Kothaguda junction toward Gachibowli. The map link opens the exact building."
+        },
+        {
+          "from": "By auto or cab",
+          "how": "Ask for Meenakshi Tech Park, B-Block, and come to the 11th floor."
+        }
+      ],
+      "photo": {
+        "src": "/assets/images/campus/building.webp",
+        "alt": "Meenakshi Tech Park, Gachibowli"
+      }
+    },
+    {
+      "type": "people",
+      "title": "Alumni of our Hyderabad classes",
+      "items": [
+        {
+          "name": "Deekshitha Gowravaram",
+          "photo": "/assets/images/alumni/deekshitha-gowravaram.webp",
+          "role": "Senior Software Engineer",
+          "company": "VoltusWave",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Sahithi Mathe",
+          "photo": "/assets/images/alumni/sahithi-mathe.webp",
+          "role": "Senior Analyst",
+          "company": "UnitedHealth Group",
+          "program": "Modern Business Analyst with GenAI"
+        },
+        {
+          "name": "Meghna Basak",
+          "photo": "/assets/images/alumni/meghna-basak.webp",
+          "role": "UI/UX Design Lead",
+          "company": "IGT",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Vinod Kumar Nakka",
+          "photo": "/assets/images/alumni/vinod-kumar-nakka.webp",
+          "role": "Software Developer",
+          "company": "Intelmor",
+          "program": "FullStack and AI Agents"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+    },
+    {
+      "type": "courses",
+      "title": "Other courses people from Kondapur take",
+      "groups": [
+        {
+          "title": "Full stack",
+          "items": [
+            [
+              "Full Stack and AI Agents",
+              "/programs/fullstack-ai-agents-course"
+            ],
+            [
+              "Full Stack Java",
+              "/programs/full-stack-java-course"
+            ],
+            [
+              "Python and AI Agents",
+              "/programs/python-ai-agents-course"
+            ]
+          ]
+        },
+        {
+          "title": "AI and data",
+          "items": [
+            [
+              "AI Engineer: GenAI and Agentic",
+              "/programs/ai-agentic-engineer-course"
+            ],
+            [
+              "Data Engineering and AI",
+              "/programs/ai-data-engineering-course"
+            ],
+            [
+              "Power BI and AI Agents",
+              "/programs/power-bi-course"
+            ]
+          ]
+        },
+        {
+          "title": "Salesforce",
+          "items": [
+            [
+              "Salesforce Admin",
+              "/courses/salesforce-admin-course"
+            ],
+            [
+              "Salesforce Developer",
+              "/programs/salesforce-development-course"
+            ],
+            [
+              "Salesforce, all clouds",
+              "/programs/salesforce-all-clouds-masters-course"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from Kondapur",
+      "items": [
+        {
+          "q": "How far is the campus from Kondapur?",
+          "a": "Kondapur borders Gachibowli. Travel time depends on traffic at Kothaguda junction, so check the map before your first visit."
+        },
+        {
+          "q": "Can I visit before joining?",
+          "a": "Yes. The campus is open every day from 7 AM to 9 PM. Call +91 99635 71616 first so someone is free to meet you."
+        },
+        {
+          "q": "Do you teach full stack and Salesforce too?",
+          "a": "Yes. See [all courses](/programs), including full stack, Salesforce, ServiceNow and Workday."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Saturday class, Kondapur page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

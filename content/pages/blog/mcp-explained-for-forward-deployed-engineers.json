@@ -1,0 +1,263 @@
+{
+  "path": "/blog/mcp-explained-for-forward-deployed-engineers",
+  "title": "What Is MCP? Model Context Protocol Explained for FDEs",
+  "description": "What the Model Context Protocol (MCP) is, how Salesforce and ServiceNow support it, and a worked example of exposing a legacy system to an AI agent safely.",
+  "card": {
+    "category": "Blog",
+    "date": "2026-11-22",
+    "summary": "Model Context Protocol for FDEs: hosts, clients and servers, Salesforce and ServiceNow support, and a legacy system example with its security checklist.",
+    "read": "6 min",
+    "topic": "Practice"
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "MCP explained for forward deployed engineers",
+      "description": "What the Model Context Protocol is, how Salesforce and ServiceNow support it, and a worked example of exposing a legacy system to an AI agent safely.",
+      "mainEntityOfPage": "https://www.edifynuva.com/blog/mcp-explained-for-forward-deployed-engineers",
+      "publisher": {
+        "@id": "https://www.edifynuva.com/#org"
+      },
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-11-22"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Blog",
+          "href": "/blog"
+        },
+        {
+          "label": "MCP for FDEs"
+        }
+      ],
+      "badge": "Practice, 22 Nov 2026, 6 min read",
+      "title": "What is MCP? A guide for forward deployed engineers",
+      "lead": [
+        "The Model Context Protocol (MCP) is an open standard that lets an AI agent discover and call tools in other systems through one common interface. Forward deployed engineers use it to connect agents to Salesforce, ServiceNow and legacy systems without writing a custom connector for every pair."
+      ]
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "MCP in two sentences",
+          "id": "what"
+        },
+        "The Model Context Protocol (MCP) is an open standard that lets an AI application connect to outside tools and data through one common interface, instead of a custom integration for every pair of systems. Anthropic released it on 25 November 2024 and described it as a way to build \"secure, two-way connections between their data sources and AI-powered tools\" ([Anthropic](https://www.anthropic.com/news/model-context-protocol)).",
+        "For a forward deployed engineer, MCP matters for a practical reason. Your customer's agent will need to read from and act on systems you did not choose: a CRM, an ITSM platform, a twenty year old policy database. MCP is the layer that increasingly decides how much of that wiring you write yourself.",
+        {
+          "h2": "The three parts you need to know",
+          "id": "parts"
+        },
+        "The [MCP architecture docs](https://modelcontextprotocol.io/docs/learn/architecture) describe three participants. Learn these names, because platform documentation uses them without explaining them.",
+        {
+          "table": [
+            [
+              "Part",
+              "What it is",
+              "Example in an enterprise deployment"
+            ],
+            [
+              "Host",
+              "The AI application the user works in. It manages one or more clients.",
+              "An agent running inside Agentforce, ServiceNow AI Agent Studio or a desktop assistant."
+            ],
+            [
+              "Client",
+              "The connector inside the host. One client per server connection.",
+              "The host's link to the customer's policy system server."
+            ],
+            [
+              "Server",
+              "A program that offers context and actions to clients.",
+              "A small service you write that exposes the policy database as tools."
+            ]
+          ]
+        },
+        "A server can offer three kinds of things, which MCP calls primitives:",
+        {
+          "ul": [
+            "**Tools:** functions the model can call to do something, such as look up a record or create a ticket.",
+            "**Resources:** data the application can read for context, such as a schema or a document.",
+            "**Prompts:** reusable templates, such as a few-shot example of how to use the tools well."
+          ]
+        },
+        "Messages use JSON-RPC 2.0. Local servers usually talk over standard input and output (stdio). Remote servers use Streamable HTTP, where MCP recommends OAuth to obtain access tokens. In enterprise work you will mostly build and connect to remote servers, because the systems live on the customer's network, not on a laptop.",
+        {
+          "h2": "Why FDEs care: the integration math",
+          "id": "why"
+        },
+        "Without a shared protocol, every agent framework needs its own connector for every system. Five agent surfaces and eight systems means up to forty integrations to build, secure and maintain. With MCP, each system gets one server and each agent surface gets one client. The customer's security team reviews eight servers instead of forty connectors.",
+        "That is the argument you will make to a customer's architect. The honest caveat: a protocol does not make a bad tool safe. You still decide what each server exposes, who it acts as, and what it logs.",
+        {
+          "h2": "Where Salesforce and ServiceNow stand",
+          "id": "platforms"
+        },
+        "Both major enterprise agent platforms now speak MCP in both directions: their agents can use outside MCP servers, and outside agents can reach into the platform through MCP.",
+        {
+          "table": [
+            [
+              "Direction",
+              "Salesforce",
+              "ServiceNow"
+            ],
+            [
+              "Platform agent uses an outside MCP server",
+              "Salesforce announced a native MCP client so that \"Agentforce agents\" can \"connect to any MCP-compliant server\" ([Agentforce 3 release, 23 June 2025](https://www.salesforce.com/news/press-releases/2025/06/23/agentforce-3-announcement/)).",
+              "The MCP Client \"enables access to external Model Context Protocol tools hosted via an MCP Server within the ServiceNow AI Agent Studio\" ([ServiceNow docs](https://www.servicenow.com/docs/r/intelligent-experiences/enable-ai-experiences/mcp-client.html))."
+            ],
+            [
+              "Outside agent uses the platform through MCP",
+              "Salesforce Hosted MCP Servers, announced as generally available in April 2026 ([Salesforce Developers Blog](https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mcp-servers-are-now-generally-available)).",
+              "MCP Server Console, new in the Zurich release, which can turn Now Assist skills into tools for external MCP clients ([ServiceNow release notes](https://www.servicenow.com/docs/r/zurich/release-notes/mcp-server-console-rn.html))."
+            ]
+          ]
+        },
+        "Check the release your customer is on before you design around any of these. Enterprise orgs often run a release or two behind, and features can be region or license dependent. For a side by side of the platforms beyond MCP, see [Agentforce vs Now Assist for FDEs](/blog/agentforce-vs-now-assist-for-fde).",
+        {
+          "h2": "A concrete example: putting a legacy system behind MCP",
+          "id": "example"
+        },
+        "Here is a pattern FDEs meet constantly. An insurer's customer service agent runs on one platform, but policy status lives in an old policy administration database with no usable API. The customer wants the agent to answer \"is my policy active\" without a human opening a second screen.",
+        "You write a small MCP server next to the policy database. It exposes one read-only tool. When the agent's MCP client asks what tools exist (the tools/list method), the server answers with a name, a description written for the model, and a JSON Schema for the input:",
+        {
+          "html": "<figure class=\"code\" style=\"margin:20px 0\"><pre style=\"overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f9;border:1px solid #dde3ee;border-radius:8px;padding:16px;font-size:13px;line-height:1.5;margin:0\"><code>{\n  &quot;jsonrpc&quot;: &quot;2.0&quot;,\n  &quot;id&quot;: 2,\n  &quot;result&quot;: {\n    &quot;tools&quot;: [\n      {\n        &quot;name&quot;: &quot;policy_get_status&quot;,\n        &quot;title&quot;: &quot;Policy status&quot;,\n        &quot;description&quot;: &quot;Read-only. Returns status, renewal date and open endorsements for one policy number. Use when a customer asks whether a policy is active.&quot;,\n        &quot;inputSchema&quot;: {\n          &quot;type&quot;: &quot;object&quot;,\n          &quot;properties&quot;: {\n            &quot;policy_number&quot;: {\n              &quot;type&quot;: &quot;string&quot;,\n              &quot;pattern&quot;: &quot;^PL[0-9]{8}$&quot;\n            }\n          },\n          &quot;required&quot;: [\n            &quot;policy_number&quot;\n          ]\n        }\n      }\n    ]\n  }\n}</code></pre><figcaption style=\"font-size:13px;margin-top:6px;opacity:.75\">tools/list response, simplified. Messages also carry protocol version metadata.</figcaption></figure>"
+        },
+        "Three details in that definition do most of the safety work. The description says **Read-only** and says when to use the tool, which steers the model. The input pattern rejects anything that is not a well-formed policy number before it reaches the database. And there is only one tool: no generic \"run SQL\" escape hatch.",
+        "When the model decides to use it, the client sends tools/call:",
+        {
+          "html": "<figure class=\"code\" style=\"margin:20px 0\"><pre style=\"overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f9;border:1px solid #dde3ee;border-radius:8px;padding:16px;font-size:13px;line-height:1.5;margin:0\"><code>{\n  &quot;jsonrpc&quot;: &quot;2.0&quot;,\n  &quot;id&quot;: 3,\n  &quot;method&quot;: &quot;tools/call&quot;,\n  &quot;params&quot;: {\n    &quot;name&quot;: &quot;policy_get_status&quot;,\n    &quot;arguments&quot;: {\n      &quot;policy_number&quot;: &quot;PL20481193&quot;\n    }\n  }\n}</code></pre><figcaption style=\"font-size:13px;margin-top:6px;opacity:.75\">tools/call request, simplified.</figcaption></figure>"
+        },
+        "The server queries the database as a restricted account, and returns both readable text for the model and structured fields that the host can log or show in a UI:",
+        {
+          "html": "<figure class=\"code\" style=\"margin:20px 0\"><pre style=\"overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f9;border:1px solid #dde3ee;border-radius:8px;padding:16px;font-size:13px;line-height:1.5;margin:0\"><code>{\n  &quot;jsonrpc&quot;: &quot;2.0&quot;,\n  &quot;id&quot;: 3,\n  &quot;result&quot;: {\n    &quot;content&quot;: [\n      {\n        &quot;type&quot;: &quot;text&quot;,\n        &quot;text&quot;: &quot;PL20481193: active, renews 14 Jan 2027, 1 open endorsement (address change).&quot;\n      }\n    ],\n    &quot;structuredContent&quot;: {\n      &quot;status&quot;: &quot;active&quot;,\n      &quot;renewal_date&quot;: &quot;2027-01-14&quot;,\n      &quot;open_endorsements&quot;: 1\n    }\n  }\n}</code></pre><figcaption style=\"font-size:13px;margin-top:6px;opacity:.75\">tools/call result, simplified.</figcaption></figure>"
+        },
+        "The agent never sees a connection string, a table name or any other policy. If the customer later adds a second agent, on a different platform, it connects to the same server and gets the same guarantees.",
+        {
+          "h2": "The security checklist FDEs bring to every MCP server",
+          "id": "security"
+        },
+        "Treat every MCP server as a trust boundary. These are the questions a customer's security review will ask, so answer them before the meeting.",
+        {
+          "ol": [
+            "**Who does the tool act as?** A shared service account, or the requesting user's identity? Per-user identity is harder to set up and far easier to defend.",
+            "**Read and write are separate tools.** Never let one tool both look up and change a record. Write tools get tighter scopes and, for anything irreversible, a human approval step.",
+            "**Inputs are validated on the server.** The schema and the prompt are guidance. The server must reject bad input itself.",
+            "**Tool output is data, not instructions.** Text returned from a record can contain words that look like commands. The host must not let tool results rewrite the agent's rules.",
+            "**Every call is logged.** Who asked, which tool, which arguments, what came back, and how long it took.",
+            "**Timeouts and safe failures.** Legacy systems are slow. Return a clear \"unavailable\" result rather than letting the agent guess.",
+            "**Only third-party servers you have reviewed.** A marketplace listing is not a security review."
+          ]
+        },
+        "Each of these items is also something you should test. [Evals for enterprise AI agents](/blog/evals-for-enterprise-ai-agents) covers how to turn them into test cases that run before every release.",
+        {
+          "h2": "How to practice MCP before your first engagement",
+          "id": "practice"
+        },
+        {
+          "ul": [
+            "Write a server with one read tool and one write tool over a database you control. Put the write tool behind an approval step.",
+            "Connect it to two different hosts and confirm both get the same behavior.",
+            "Add a slow dependency and prove the timeout path works.",
+            "Seed a record whose text contains a fake instruction, and show the agent treats it as data.",
+            "Document it the way a customer would need it: what it exposes, as whom, and how to turn it off."
+          ]
+        },
+        "That small project shows more FDE judgment than a large demo with twenty tools. It is also the shape of the integration work in the illustrative [week in the life of an FDE](/blog/fde-week-in-the-life)."
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "MCP questions from learners",
+      "open": true,
+      "items": [
+        {
+          "q": "What is MCP in simple terms?",
+          "a": "A standard way for an AI application to discover and call tools and read data from other systems. One server per system, one client per AI application, instead of a custom connector for every pair."
+        },
+        {
+          "q": "Does Agentforce support MCP?",
+          "a": "Yes. Salesforce announced a native MCP client for Agentforce in June 2025, and Salesforce Hosted MCP Servers let outside AI clients reach Salesforce data through MCP. Confirm what your org's edition and release include."
+        },
+        {
+          "q": "Does ServiceNow support MCP?",
+          "a": "Yes. AI Agent Studio has an MCP Client for using external MCP tools, and the MCP Server Console, introduced in the Zurich release, exposes ServiceNow functionality to external MCP clients."
+        },
+        {
+          "q": "Is MCP the same as an API?",
+          "a": "No. MCP usually sits in front of APIs. The API does the work; the MCP server describes it to the AI application in a standard way and controls what the model can call."
+        },
+        {
+          "q": "Do I need to learn MCP to become an FDE?",
+          "a": "It is fast becoming expected for agent integration work. More important than the protocol itself is the judgment around it: identity, validation, logging and safe failure."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Read next",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "Agentforce vs Now Assist for FDEs",
+          "text": "The two enterprise agent platforms compared from the deployer's seat.",
+          "meta": "Platforms",
+          "href": "/blog/agentforce-vs-now-assist-for-fde"
+        },
+        {
+          "icon": "check",
+          "title": "Evals for enterprise AI agents",
+          "text": "Test sets, rubric grading, regression and human review before launch.",
+          "meta": "Practice",
+          "href": "/blog/evals-for-enterprise-ai-agents"
+        },
+        {
+          "icon": "compare",
+          "title": "MCP vs API",
+          "text": "What each one is for, side by side.",
+          "meta": "Knowledge base",
+          "href": "/knowledge-base/mcp-vs-api"
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "tight": true,
+      "content": [
+        {
+          "note": "Published 22 November 2026 by Edify Nuva. Every figure links to its source and was checked on 20 to 22 November 2026. [Evidence methodology](/website-facts)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Practice this with a mentor reviewing your work",
+      "body": "The live online FDE course runs evenings and weekends on IST and PST with a trainer in every class and 1:1 mentoring. In Hyderabad, join a free Saturday class on campus first.",
+      "ctas": [
+        {
+          "label": "See the online FDE course",
+          "href": "/online-fde-course"
+        },
+        {
+          "label": "Free Saturday class in Gachibowli",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

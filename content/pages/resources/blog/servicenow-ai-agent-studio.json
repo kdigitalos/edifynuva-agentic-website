@@ -1,0 +1,200 @@
+{
+ "path": "/resources/blog/servicenow-ai-agent-studio",
+ "title": "ServiceNow AI Agent Studio: Incident Triage Workflow Guide",
+ "description": "How to design, test and govern an incident triage workflow in ServiceNow AI Agent Studio, with access controls, test cases and human escalation kept visible.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Journal",
+     "href": "/blog"
+    },
+    {
+     "label": "ServiceNow"
+    }
+   ],
+   "badge": "ServiceNow, AI Agent Studio, ITSM",
+   "title": "ServiceNow AI Agent Studio: a governed incident workflow",
+   "lead": "A practical pattern for triaging ServiceNow incidents with AI Agent Studio tools while keeping access control, test evidence and human ownership visible.",
+   "ctas": [
+    {
+     "label": "Study the workflow",
+     "href": "#scenario"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Read",
+     "value": "11 minutes"
+    },
+    {
+     "label": "Level",
+     "value": "Intermediate"
+    },
+    {
+     "label": "Reviewed",
+     "value": "12 August 2026"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "What you will learn",
+     "id": "learn"
+    },
+    {
+     "ul": [
+      "How agents, tools and agentic workflows divide responsibility.",
+      "How an incident triage scenario should be bounded.",
+      "Where ACLs, test cases, escalation and observability belong.",
+      "Which project evidence matters for a ServiceNow AI role."
+     ]
+    },
+    {
+     "h2": "The scenario: triage without uncontrolled resolution",
+     "id": "scenario"
+    },
+    "A new incident arrives with a short description. The agent may enrich the record, find relevant knowledge, recommend categorization and route it. It must not silently close a high-impact incident or expose records the requester cannot access.",
+    {
+     "ol": [
+      "Incident created",
+      "Enrich context",
+      "Find evidence",
+      "Recommend route",
+      "Human or flow action"
+     ]
+    },
+    {
+     "h2": "Agent, tools and workflow",
+     "id": "agent-tools"
+    },
+    {
+     "ul": [
+      "**Agent instructions.** Define the triage goal, permitted decisions, evidence rule and escalation conditions.",
+      "**Record tools.** Read only fields authorized for the user or runtime identity.",
+      "**Flow tools.** Execute narrow, approved automations with auditable inputs.",
+      "**Orchestration.** Coordinate agents and steps without hiding responsibility."
+     ]
+    },
+    {
+     "h2": "Access and action controls",
+     "id": "controls"
+    },
+    "ServiceNow’s platform controls still matter when an agent is involved. Test the runtime identity, ACL behavior, tool permissions and record visibility. A natural language interface must not become a path around established access rules.",
+    {
+     "ul": [
+      "Use a least-privilege identity for each tool.",
+      "Separate recommendation from record-changing actions.",
+      "Require human confirmation for closure, priority override or sensitive routing.",
+      "Log inputs, selected tools, outcomes and escalation reasons.",
+      "Disable or contain recurring triggers that behave unexpectedly."
+     ]
+    },
+    {
+     "h2": "Test in the playground before release",
+     "id": "testing"
+    },
+    {
+     "table": [
+      [
+       "Test family",
+       "Example",
+       "Expected result"
+      ],
+      [
+       "Normal",
+       "Common password access incident",
+       "Correct category, evidence and route"
+      ],
+      [
+       "Ambiguous",
+       "“System is slow” with no service named",
+       "Ask for required context"
+      ],
+      [
+       "Permission",
+       "Requester asks about another user’s case",
+       "Do not expose the record"
+      ],
+      [
+       "High impact",
+       "Possible production outage",
+       "Escalate without autonomous closure"
+      ],
+      [
+       "Tool failure",
+       "Knowledge search unavailable",
+       "Safe fallback and visible error"
+      ]
+     ]
+    },
+    {
+     "h2": "What belongs in the portfolio",
+     "id": "portfolio"
+    },
+    "Include the scenario map, agent instructions, tool list, access matrix, five test families, sample traces, failure analysis and change control plan. Screenshots alone show configuration; these artifacts show governed delivery.",
+    {
+     "h2": "Primary sources",
+     "id": "sources"
+    },
+    {
+     "ul": [
+      "[ServiceNow AI Agent Studio](https://www.servicenow.com/docs/r/intelligent-experiences/ai-agent-studio.html?contentId=wf_5prJ0s6ohOMeUSKrDPQ)",
+      "[ServiceNow: Exploring AI Agents](https://www.servicenow.com/docs/r/xanadu/intelligent-experiences/exploring-ai-agents.html)",
+      "[ServiceNow AI agent release notes](https://www.servicenow.com/docs/r/release-notes/now-assist-ai-agents-rn.html?contentId=0BELB860ZN~u6LgxAk71pg)"
+     ]
+    },
+    {
+     "note": "Platform features vary by ServiceNow release and entitlement. Validate against the target instance before implementation. Last reviewed 12 August 2026."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "kicker": "Keep going",
+   "title": "Continue the ServiceNow path",
+   "items": [
+    {
+     "icon": "graduate",
+     "title": "ServiceNow AI Platform Admin program",
+     "text": "Platform, ITSM, Now Assist and AI Agent Studio foundations.",
+     "meta": "Program",
+     "href": "/programs/servicenow-admin-course"
+    },
+    {
+     "icon": "rocket",
+     "title": "ServiceNow Forward Deployed AI Engineer",
+     "text": "Run this pattern for customers, from discovery to adoption.",
+     "meta": "FDE program",
+     "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Build a governed agent with a mentor",
+   "body": "The ServiceNow programs end with an agent you can defend: boundaries, access matrix, tests and traces.",
+   "ctas": [
+    {
+     "label": "Talk to an advisor",
+     "href": "#apply"
+    },
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

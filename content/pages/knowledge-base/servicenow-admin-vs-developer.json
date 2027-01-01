@@ -1,0 +1,154 @@
+{
+  "path": "/knowledge-base/servicenow-admin-vs-developer",
+  "title": "ServiceNow Admin vs Developer: Which Path? | Edify Nuva",
+  "description": "ServiceNow admins keep the platform running. Developers build apps and scripts on it. Compare daily tasks, skills and the first certification for each path.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Platform careers",
+    "date": "2026-12-30",
+    "summary": "ServiceNow admins keep the platform running.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "ServiceNow admin vs developer: which path fits you?"
+        }
+      ],
+      "badge": "Platform careers",
+      "title": "ServiceNow admin vs developer: which path fits you?",
+      "lead": "A ServiceNow admin looks after users, forms, catalogs, upgrades and daily requests. A ServiceNow developer builds applications, scripts and integrations on the platform. Most careers begin with administration, because the developer path assumes you know it.",
+      "aside": {
+        "type": "photo",
+        "src": "officeDevs",
+        "alt": "A software team at work by the window"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Admin",
+              "Developer"
+            ],
+            [
+              "Main tools",
+              "Users and roles, catalog, Flow Designer",
+              "JavaScript, scoped apps, IntegrationHub"
+            ],
+            [
+              "Typical task",
+              "Add an onboarding request with approvals",
+              "Link ServiceNow to a monitoring tool"
+            ],
+            [
+              "Coding",
+              "Light, for small scripts",
+              "JavaScript most days"
+            ],
+            [
+              "Must know",
+              "Tables, access controls, update sets",
+              "All of that, plus testing and APIs"
+            ],
+            [
+              "First certification",
+              "Certified System Administrator",
+              "Certified Application Developer"
+            ]
+          ]
+        },
+        "ServiceNow University lists these as separate career journeys, now named AI System Administrator and AI Application Developer. It also has paths for implementers and platform owners ([ServiceNow University](https://www.servicenow.com/university/training-and-certification.html)).",
+        {
+          "h2": "The third option: implementer"
+        },
+        "Consulting firms hire implementers, who set up a product such as ITSM, HRSD or CSM for a client. The job mixes configuration, workshops and testing. It suits people who like working with customers more than writing code.",
+        {
+          "h2": "Practice before you decide"
+        },
+        {
+          "ol": [
+            "Request a free Personal Developer Instance from the ServiceNow developer site.",
+            "Build a catalog item with an approval. That is admin work.",
+            "Write a business rule that sets a field on save. That is developer work.",
+            "Notice which one you wanted to keep going with."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "ServiceNow University: Training and certification",
+              "https://www.servicenow.com/university/training-and-certification.html"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Do I need JavaScript for ServiceNow administration?",
+          "a": "Not to begin. Being able to read and adjust a short script makes you more useful within your first year."
+        },
+        {
+          "q": "Is an ITIL certificate required?",
+          "a": "No. Understanding incidents, problems and changes is needed for ITSM work, and an ITIL Foundation course is one way to learn it."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is ServiceNow Otto, and what happened to Now Assist?",
+          "text": "ServiceNow Otto is the AI assistant that replaces Now Assist and Moveworks.",
+          "href": "/knowledge-base/what-is-servicenow-otto"
+        },
+        {
+          "title": "What is ServiceNow AI Control Tower?",
+          "text": "AI Control Tower, now called Super Intelligence Control Tower, lists and governs every AI agent and model a company runs.",
+          "href": "/knowledge-base/servicenow-ai-control-tower"
+        },
+        {
+          "title": "Salesforce admin vs developer: which path fits you?",
+          "text": "Salesforce admins configure the platform with clicks.",
+          "href": "/knowledge-base/salesforce-admin-vs-developer"
+        },
+        {
+          "title": "ServiceNow Platform Admin course",
+          "text": "Platform administration and ITSM, with AI features.",
+          "href": "/programs/servicenow-admin-course"
+        }
+      ]
+    }
+  ]
+}

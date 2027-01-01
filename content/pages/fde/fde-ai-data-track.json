@@ -1,0 +1,175 @@
+{
+  "path": "/fde-ai-data-track",
+  "title": "RAG and MCP Course: FDE AI and Data Track | Edify Nuva",
+  "description": "A RAG and MCP course in ten modules: take one AI agent from a first API to production with GraphRAG, LangGraph, A2A, evals and guardrails. Live online too.",
+  "course": {
+    "name": "AI and Data track",
+    "description": "Ten modules that take one AI agent from a first API to production: RAG, GraphRAG, LangGraph, MCP, A2A, evals and guardrails. Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "AI and Data track"
+        }
+      ],
+      "title": "RAG and MCP course: build one agent, end to end",
+      "lead": [
+        "Ten modules every FDE learner takes. You build an admissions agent for CampusBridge, a fictional education company, one stage per module, and finish by running it unattended."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "See the seven programs",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "10, the same in every program"
+        },
+        {
+          "label": "Format",
+          "value": "Three sessions a module, each ending in a build"
+        },
+        {
+          "label": "You need",
+          "value": "Python, SQL, HTML, CSS and JavaScript"
+        },
+        {
+          "label": "Ends with",
+          "value": "A capstone on unseen cases"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "homeStudio",
+        "alt": "A person working at a desk by a window at home"
+      }
+    },
+    {
+      "type": "features",
+      "title": "The ten modules and their tools",
+      "items": [
+        {
+          "title": "ML, deep learning and LLM foundations",
+          "text": "How models learn and generate, and when to use rules, ML or an LLM. Tools: scikit-learn, PyTorch, Ollama, MLflow."
+        },
+        {
+          "title": "FastAPI and LLM application engineering",
+          "text": "A typed, tested API with model fallback and streaming. Tools: FastAPI, Pydantic, Claude API, OpenAI API, LiteLLM."
+        },
+        {
+          "title": "Data engineering essentials for AI",
+          "text": "Governed, tested data on PostgreSQL and Databricks. Tools: PostgreSQL, dlt, dbt, Databricks."
+        },
+        {
+          "title": "RAG and knowledge retrieval",
+          "text": "Cited, access-controlled answers, with retrieval quality measured. Tools: Docling, pgvector, Ragas."
+        },
+        {
+          "title": "Ontology, knowledge graphs and GraphRAG",
+          "text": "The business domain as a graph that grounds answers and actions. Tools: Neo4j, Neo4j GraphRAG."
+        },
+        {
+          "title": "Agent foundations: workflows and LangGraph",
+          "text": "A stateful agent with memory, approval steps and resume. Tools: LangChain, LangGraph."
+        },
+        {
+          "title": "Tools and protocols: MCP, Agent Skills, Claude Agent SDK",
+          "text": "An MCP server, an agent skill and coding agents. Tools: FastMCP, MCP Inspector, Claude Agent SDK, Claude Code."
+        },
+        {
+          "title": "Multi-agent systems, A2A and n8n",
+          "text": "Agents across frameworks, started by business events. Tools: LangGraph, A2A SDK, CrewAI, n8n."
+        },
+        {
+          "title": "Evals, guardrails and observability",
+          "text": "Measure quality and block unsafe behavior. Tools: Langfuse, promptfoo, Guardrails AI, Presidio."
+        },
+        {
+          "title": "Autonomous agents in production",
+          "text": "Shipped through a gated pipeline and run unattended. Tools: Docker, GitHub Actions, Databricks Apps."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Who goes deepest here",
+      "body": [
+        "Developers, data engineers and AI engineers make this their main track.",
+        "New to code? Preparation videos cover Python, SQL, HTML, CSS and JavaScript, and a readiness test tells you when to begin the live classes."
+      ],
+      "media": {
+        "src": "codeLap",
+        "alt": "Hands typing code on a laptop"
+      }
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "The four stages every module fits into",
+      "lead": "Each stage ends with evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "programs",
+      "title": "Choose the program it belongs to"
+    },
+    {
+      "type": "faq",
+      "title": "Questions about this track",
+      "items": [
+        {
+          "q": "Which agent frameworks do I learn?",
+          "a": "LangGraph first, then the Claude Agent SDK, CrewAI and n8n, connected through MCP and A2A."
+        },
+        {
+          "q": "Is RAG covered?",
+          "a": "Yes. You build retrieval with pgvector and measure it with Ragas, then ground answers in a knowledge graph with Neo4j."
+        },
+        {
+          "q": "How do I learn to test an agent?",
+          "a": "One module is about evals, guardrails and observability, using Langfuse, promptfoo, Guardrails AI and Presidio."
+        },
+        {
+          "q": "What is the capstone?",
+          "a": "You harden, deploy and defend your agent on cases you have not seen before."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ask which program fits you",
+      "body": "Tell an advisor what you do today. We will suggest a program and a batch.",
+      "ctas": [
+        {
+          "label": "Request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

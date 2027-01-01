@@ -1,0 +1,788 @@
+{
+ "path": "/programs/python-ai-agents-course",
+ "title": "Python and AI Agents Course in Hyderabad | Edify Nuva",
+ "description": "A Python course with AI agents: Python, SQL, FastAPI and automation, then LLM apps and agents wired to tools through MCP and evals. Hyderabad campus or online.",
+ "course": {
+  "name": "Python & AI Agents",
+  "modes": [
+   "Onsite",
+   "Online"
+  ]
+ },
+ "family": "Software and cloud",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Programs",
+     "href": "/programs"
+    },
+    {
+     "label": "Python & AI Agents"
+    }
+   ],
+   "badge": "Python, FastAPI, Automation, MCP",
+   "title": "Python and AI Agents course in Hyderabad and online",
+   "lead": "A code-first program: Python, SQL, FastAPI and automation, then AI agents wired to tools through MCP and shipped with evals.",
+   "ctas": [
+    {
+     "label": "Apply or request a callback",
+     "href": "#apply"
+    },
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ],
+   "aside": {
+    "type": "included",
+    "title": "What is included",
+    "items": [
+     "**12 curriculum sections**, from foundations to a portfolio project",
+     "**Hero project:** Production multi-agent backend on LangGraph + FastAPI",
+     "Edify Nuva **Agent-Ready Python Engineer** certificate",
+     "Resume, LinkedIn and **mock interview** support",
+     "Learn **on campus in Gachibowli** or **live online**"
+    ],
+    "cta": {
+     "label": "Get the brochure",
+     "href": "#apply"
+    }
+   }
+  },
+  {
+   "type": "logos",
+   "title": "Where our Python & AI alumni work",
+   "rows": [
+    [
+     {
+      "name": "Microsoft",
+      "src": "/assets/images/logos/microsoft.webp"
+     },
+     {
+      "name": "Amazon",
+      "src": "/assets/images/logos/amazon.webp"
+     },
+     {
+      "name": "Salesforce",
+      "src": "/assets/images/logos/salesforce.webp"
+     },
+     {
+      "name": "ServiceNow",
+      "src": "/assets/images/logos/servicenow.webp"
+     },
+     {
+      "name": "Deloitte",
+      "src": "/assets/images/logos/deloitte.webp"
+     },
+     {
+      "name": "Accenture",
+      "src": "/assets/images/logos/accenture.svg"
+     },
+     {
+      "name": "Adobe",
+      "src": "/assets/images/logos/adobe.webp"
+     },
+     {
+      "name": "PepsiCo",
+      "src": "/assets/images/logos/pepsico.png"
+     },
+     {
+      "name": "Cognizant",
+      "src": "/assets/images/logos/cognizant.png"
+     }
+    ],
+    [
+     {
+      "name": "Infosys",
+      "src": "/assets/images/logos/infosys.svg"
+     },
+     {
+      "name": "TCS",
+      "src": "/assets/images/logos/tcs.svg"
+     },
+     {
+      "name": "Wipro",
+      "src": "/assets/images/logos/wipro.svg"
+     },
+     {
+      "name": "Capgemini",
+      "src": "/assets/images/logos/capgemini.png"
+     },
+     {
+      "name": "HCLTech",
+      "src": "/assets/images/logos/hcl.webp"
+     },
+     {
+      "name": "Tech Mahindra",
+      "src": "/assets/images/logos/techmahindra.png"
+     },
+     {
+      "name": "LTIMindtree",
+      "src": "/assets/images/logos/ltimindtree.webp"
+     },
+     {
+      "name": "Mphasis",
+      "src": "/assets/images/logos/mphasis.webp"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "tint",
+   "kicker": "In short",
+   "title": "What is the Python & AI Agents program?",
+   "body": [
+    "A Python engineer writes the code behind automation, back-end services and AI, and now the agents that reason, call tools and act on systems.",
+    "Most Python courses end at scripts and a Flask app; most AI courses end at a chatbot. This program ends only when you have shipped a FastAPI service with agents built on the Claude Agent SDK or LangGraph, MCP tools you wrote, RAG grounding, an eval harness, guardrails and tracing, deployed and used by people."
+   ],
+   "points": [
+    {
+     "icon": "check",
+     "title": "Foundations",
+     "text": "Python syntax, OOP, typing & async; SQL, SQLAlchemy & PostgreSQL; pytest, Ruff, uv & packaging; Automation, CLIs & scraping"
+    },
+    {
+     "icon": "check",
+     "title": "Build",
+     "text": "FastAPI services, auth & Docker; LLM engineering, structured outputs & tools; RAG with pgvector & embeddings; Agents with Claude Agent SDK, OpenAI Agents SDK & LangGraph"
+    },
+    {
+     "icon": "check",
+     "title": "Ship",
+     "text": "MCP servers with FastMCP; Evals, guardrails & tracing; CI/CD & cloud deployment; Coding-agent workflows with Claude Code & Cursor"
+    }
+   ]
+  },
+  {
+   "type": "curriculum",
+   "id": "curriculum",
+   "kicker": "Curriculum",
+   "title": "Python & AI Agents curriculum",
+   "sections": [
+    {
+     "title": "Fundamentals of IT & AI",
+     "meta": "5 modules",
+     "summary": "How software and AI systems fit together, and where a Python engineer works in the 2026 stack.",
+     "modules": [
+      {
+       "title": "How Software & the Web Work",
+       "text": "Client-server, HTTP, REST and JSON; Operating systems, terminals and Git; Databases and cloud basics; How Python fits in backend and AI systems"
+      },
+      {
+       "title": "The AI Landscape in 2026",
+       "text": "Frontier models, Claude, GPT, Gemini, and open weights; From chatbots to agents: tool use and reasoning; MCP and agent interoperability; Python as the language of AI tooling"
+      },
+      {
+       "title": "How LLMs Work",
+       "text": "Tokens, context windows and cost; Non-determinism and its engineering consequences; Structured outputs and tool calling at a glance; What LLMs can and cannot do"
+      },
+      {
+       "title": "Developer Environment & Coding Agents",
+       "text": "Python 3.12+, uv and VS Code; Git and GitHub workflows; Claude Code, Cursor and Copilot for Python; Reviewing AI-generated code"
+      },
+      {
+       "title": "Responsible AI & Security Basics",
+       "text": "Privacy and PII; Prompt injection and AI-specific risks; EU AI Act and NIST AI RMF overview; Secure-by-default habits"
+      }
+     ]
+    },
+    {
+     "title": "Python Fundamentals",
+     "meta": "6 modules",
+     "summary": "The language from first principles, written the modern way.",
+     "modules": [
+      {
+       "title": "Syntax, Types & Control Flow",
+       "text": "Variables, numbers, strings and booleans; Conditionals and loops; Functions and scope; Modules and the standard library"
+      },
+      {
+       "title": "Collections & Comprehensions",
+       "text": "Lists, tuples, sets and dictionaries; Slicing and iteration; Comprehensions and generators; Sorting and built-ins"
+      },
+      {
+       "title": "Files, JSON & Errors",
+       "text": "Reading and writing files; JSON and CSV; Exceptions and error handling; Logging"
+      },
+      {
+       "title": "Object-Oriented Python",
+       "text": "Classes, attributes and methods; Inheritance, protocols and dunder methods; Dataclasses and enums; Design for readability"
+      },
+      {
+       "title": "Functional Python & Iterators",
+       "text": "Lambdas, map, filter and functools; Iterators and generators; Decorators and context managers; Functional patterns"
+      },
+      {
+       "title": "Modern Python Tooling",
+       "text": "uv, virtual environments and pyproject; Ruff formatting and linting; Type hints and pyright / mypy; Project structure and packaging"
+      }
+     ]
+    },
+    {
+     "title": "Intermediate & Advanced Python",
+     "meta": "5 modules",
+     "summary": "The depth interviewers and production codebases expect.",
+     "modules": [
+      {
+       "title": "Typing & Pydantic",
+       "text": "Type hints, generics and Protocols; Pydantic models and validation; Settings management; Schemas for LLM structured outputs"
+      },
+      {
+       "title": "Async Python & Concurrency",
+       "text": "asyncio, tasks and gather; Async HTTP with httpx; Threads, processes and the GIL; Concurrency patterns for LLM calls"
+      },
+      {
+       "title": "Testing with pytest",
+       "text": "Tests, fixtures and parametrization; Mocking and patching; Coverage and TDD; Testing with coding agents"
+      },
+      {
+       "title": "Performance, Debugging & Profiling",
+       "text": "Debugging tools; Profiling and optimization; Caching and memoization; Common performance pitfalls"
+      },
+      {
+       "title": "Python Internals & Design Patterns",
+       "text": "Memory model and object lifecycle; Common design patterns in Python; Clean architecture for services; Refactoring with AI assistance"
+      }
+     ]
+    },
+    {
+     "title": "SQL & Data Access",
+     "meta": "4 modules",
+     "summary": "Relational data, the foundation of every backend and most AI features.",
+     "modules": [
+      {
+       "title": "SQL Fundamentals",
+       "text": "SELECT, JOIN, GROUP BY and set operations; Subqueries and CTEs; Data types and constraints; PostgreSQL"
+      },
+      {
+       "title": "Advanced SQL & Performance",
+       "text": "Window functions; Indexes and query plans; Transactions and isolation; Query tuning"
+      },
+      {
+       "title": "SQLAlchemy & Migrations",
+       "text": "SQLAlchemy 2.0 ORM and Core; Alembic migrations; Repository patterns; pgvector for embeddings"
+      },
+      {
+       "title": "Data Handling with pandas & Polars",
+       "text": "DataFrames, cleaning and joins; Polars and DuckDB for larger data; Parquet and Arrow; Preparing data for RAG and evals"
+      }
+     ]
+    },
+    {
+     "title": "FastAPI & Backend Engineering",
+     "meta": "6 modules",
+     "summary": "Wrap logic, models and agents in services people can call.",
+     "modules": [
+      {
+       "title": "FastAPI Fundamentals",
+       "text": "Routes, request and response models; Dependency injection; Validation and error handling; OpenAPI docs"
+      },
+      {
+       "title": "Streaming, Background Jobs & WebSockets",
+       "text": "Server-sent events for token streaming; Background tasks and queues, Celery, arq; WebSockets for agent UIs; Long-running agent runs"
+      },
+      {
+       "title": "Auth, Security & Rate Limiting",
+       "text": "API keys, OAuth2 and JWT; CORS and input validation; Rate limiting and abuse protection; Secrets management"
+      },
+      {
+       "title": "Docker & Deployment",
+       "text": "Dockerfiles and compose; Deploying to Railway, Fly.io, AWS or GCP; Environment configuration; Health checks and logging"
+      },
+      {
+       "title": "Django & Other Frameworks (Overview)",
+       "text": "Django and Django REST Framework; Flask; Choosing a framework; Migrating between frameworks"
+      },
+      {
+       "title": "Frontends for Python Apps",
+       "text": "Streamlit and Gradio for prototypes; HTMX and Jinja templates; Chat UIs for agents (overview); Human-in-the-loop interfaces"
+      }
+     ]
+    },
+    {
+     "title": "Automation & Scripting with Python",
+     "meta": "4 modules",
+     "summary": "The everyday superpower, automate anything, then hand it to an agent.",
+     "modules": [
+      {
+       "title": "Scripting & CLI Tools",
+       "text": "argparse and Typer; Rich terminal output; Packaging CLIs; Scheduling scripts"
+      },
+      {
+       "title": "Web Scraping & APIs",
+       "text": "requests, httpx and BeautifulSoup; Playwright for browser automation; Working with REST and GraphQL APIs; Rate limits and ethics"
+      },
+      {
+       "title": "Files, Office & Workflow Automation",
+       "text": "Excel, PDF and document automation; Email and Slack automation; Cron, GitHub Actions and n8n; Error handling and notifications"
+      },
+      {
+       "title": "From Scripts to Agent Tools",
+       "text": "Turning scripts into callable tools; Input and output contracts; Safety and idempotency; Exposing tools through MCP"
+      }
+     ]
+    },
+    {
+     "title": "LLM Engineering",
+     "meta": "5 modules",
+     "summary": "Work with models as an engineer, reliably, cheaply and safely.",
+     "modules": [
+      {
+       "title": "Model APIs, Anthropic, OpenAI, Google & Open Weights",
+       "text": "Messages and Responses APIs; System prompts and multi-turn; Model selection, quality, cost, latency; Running open-weight models with Ollama and vLLM"
+      },
+      {
+       "title": "Prompt & Context Engineering",
+       "text": "Instruction design and examples; Context engineering, what goes in the window; Prompt caching and extended thinking; Prompt versioning"
+      },
+      {
+       "title": "Structured Outputs & Tool Calling",
+       "text": "JSON schema and Pydantic outputs; Function and tool calling patterns; Parallel tools and error handling; Computer use and browser tools (overview)"
+      },
+      {
+       "title": "Multimodal, Vision, Audio & Documents",
+       "text": "Image and PDF understanding; Speech-to-text and text-to-speech; Document extraction pipelines; Multimodal evaluation"
+      },
+      {
+       "title": "Fine-Tuning, Cost & Caching",
+       "text": "When to fine-tune vs prompt vs RAG; LoRA and provider fine-tuning; Token accounting and budgets; Caching, batching and routing"
+      }
+     ]
+    },
+    {
+     "title": "RAG & Knowledge Systems",
+     "meta": "5 modules",
+     "summary": "Ground models in your data, and prove the retrieval works.",
+     "modules": [
+      {
+       "title": "Embeddings & Vector Search",
+       "text": "Embedding models; pgvector, Qdrant, Pinecone and Chroma; Similarity search and filtering; Indexing at scale"
+      },
+      {
+       "title": "Document Processing & Chunking",
+       "text": "Parsing PDFs, HTML and office docs; Chunking strategies and metadata; Incremental ingestion; Permission-aware retrieval"
+      },
+      {
+       "title": "Advanced RAG",
+       "text": "Hybrid search and reranking; Query rewriting; Agentic and graph RAG; Citations and grounding verification"
+      },
+      {
+       "title": "Memory & Long-Term Context",
+       "text": "Short-term vs long-term memory; Memory stores and summarization; User and session memory; Privacy in memory systems"
+      },
+      {
+       "title": "Evaluating Retrieval",
+       "text": "Retrieval metrics; RAGAS and custom eval frameworks; Golden datasets; Iterating on quality"
+      }
+     ]
+    },
+    {
+     "title": "Agentic AI, Frameworks & Patterns",
+     "meta": "6 modules",
+     "summary": "Build agents that finish the job, with the Python frameworks teams use.",
+     "modules": [
+      {
+       "title": "Agent Architectures",
+       "text": "The agent loop, perceive, reason, act; ReAct, plan-and-execute and reflection; Single vs multi-agent; When not to build an agent"
+      },
+      {
+       "title": "Claude Agent SDK",
+       "text": "Agent loop, built-in tools and subagents; Hooks, skills and memory; Building a research and operations agent; Deployment patterns"
+      },
+      {
+       "title": "OpenAI Agents SDK & Responses API",
+       "text": "Agents, tools, handoffs and guardrails; Responses API and built-in tools; Sessions and tracing; Building a support agent"
+      },
+      {
+       "title": "LangGraph & Stateful Workflows",
+       "text": "Graphs, nodes, edges and state; Persistence and checkpoints; Human-in-the-loop interrupts; LangGraph Platform"
+      },
+      {
+       "title": "Pydantic AI, Google ADK & CrewAI",
+       "text": "Pydantic AI and type-safe agents; Google Agent Development Kit; CrewAI and role-based teams; Choosing a framework"
+      },
+      {
+       "title": "Multi-Agent Orchestration",
+       "text": "Supervisor and swarm patterns; Handoffs and shared state; Approval gates and escalation; Failure handling and fallbacks"
+      }
+     ]
+    },
+    {
+     "title": "MCP & Tool Engineering",
+     "meta": "4 modules",
+     "summary": "Connect agents to tools and data, safely and reusably.",
+     "modules": [
+      {
+       "title": "Model Context Protocol Fundamentals",
+       "text": "Hosts, clients, servers, tools, resources and prompts; Transports and auth; The MCP ecosystem; Security model"
+      },
+      {
+       "title": "Building MCP Servers in Python",
+       "text": "The Python MCP SDK and FastMCP; Exposing APIs, databases and scripts as tools; Tool contracts agents understand; Testing and publishing"
+      },
+      {
+       "title": "Tool Design & Reliability",
+       "text": "Idempotent, safe tool design; Error contracts and retries; Confirmation and approval patterns; Tool evaluation"
+      },
+      {
+       "title": "Enterprise MCP & Interoperability",
+       "text": "Salesforce, ServiceNow, GitHub and Slack MCP servers; A2A and agent skills; Connecting Claude and Cursor to your tools; Permissions across boundaries"
+      }
+     ]
+    },
+    {
+     "title": "Evals, Guardrails, Observability & Deployment",
+     "meta": "6 modules",
+     "summary": "The discipline that separates demos from production, and how to ship.",
+     "modules": [
+      {
+       "title": "Evaluation Fundamentals",
+       "text": "What to measure and why; Golden datasets and rubrics; Offline vs online evaluation; Evals in CI"
+      },
+      {
+       "title": "LLM-as-Judge & Agent Evals",
+       "text": "Judge design and calibration; Trajectory and tool-use evals; Braintrust, LangSmith, Langfuse and promptfoo; Regression suites"
+      },
+      {
+       "title": "Guardrails & Safety Engineering",
+       "text": "Input and output guardrails; Prompt injection and jailbreak defense; PII and content filtering; Permission boundaries for tools"
+      },
+      {
+       "title": "Observability, Tracing & Cost",
+       "text": "OpenTelemetry for LLM apps; Traces and token accounting; Dashboards and alerts; Debugging agent failures"
+      },
+      {
+       "title": "CI/CD & Production Deployment",
+       "text": "GitHub Actions pipelines; Docker and cloud deployment; Environments and secrets; Monitoring and incident response"
+      },
+      {
+       "title": "Coding Agents & AI-Native Python Development",
+       "text": "Claude Code workflows, CLAUDE.md and skills; Cursor and Codex; Spec-first and test-first with agents; Code review of AI-generated code"
+      }
+     ]
+    },
+    {
+     "title": "Capstone, Portfolio & Career",
+     "meta": "4 modules",
+     "summary": "A production Python agent system with MCP tools, evals and users, verifiable by employers.",
+     "modules": [
+      {
+       "title": "Capstone, Production AI Agent Service",
+       "text": "FastAPI service with auth, PostgreSQL and pgvector; Agents with Claude Agent SDK or LangGraph, MCP tools and RAG; Eval harness, guardrails and tracing; Deployment with a public verification URL"
+      },
+      {
+       "title": "Automation & MCP Project",
+       "text": "Automate a workflow with Python; Expose it as an MCP server; Use it from Claude and Cursor; Demo and write-up"
+      },
+      {
+       "title": "Certification Preparation",
+       "text": "PCEP and PCAP Python certifications; Cloud practitioner or developer associate (optional); Practice exams; Study plan"
+      },
+      {
+       "title": "Portfolio, Resume & Interviews",
+       "text": "GitHub portfolio with READMEs and demos; Resume rewrite around shipped systems; Python interview practice, DSA, system design, live coding; Introductions to employers where your role fits"
+      }
+     ]
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Download the full syllabus",
+     "href": "#apply"
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "tint",
+   "kicker": "Real-time projects",
+   "title": "Projects you build in class",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Production multi-agent backend on LangGraph + FastAPI",
+     "text": "Build an end-to-end Python & AI agent backend, typed FastAPI service, a LangGraph multi-agent topology, a hybrid RAG layer, and an MCP server exposing your agents as tools to Claude and ChatGPT desktop."
+    },
+    {
+     "icon": "layers",
+     "title": "Async pipeline + eval harness",
+     "text": "Build a Celery/Temporal-driven async agent pipeline with a Prefect orchestrator, a golden-dataset eval suite, regression tests on every PR, and a dashboard tracking hallucination + cost guardrails."
+    },
+    {
+     "icon": "plug",
+     "title": "RAG service auto-tuner",
+     "text": "Stand up a self-tuning RAG service: hybrid retrieval, automatic chunk size + embedding model A/B testing, latency/cost SLOs, and an autonomous agent that picks the best config per workspace."
+    },
+    {
+     "icon": "code",
+     "title": "Your AI Python agent in a controlled project environment",
+     "text": "Pick a partner workflow. Deploy a production Python + LangGraph agent service with MCP tooling, evaluation, and observability, into a partner team that's running it for users."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "kicker": "Tools you'll master",
+   "title": "Tools you work with",
+   "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+   "items": [
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "SQLAlchemy",
+    "PostgreSQL",
+    "Redis",
+    "Celery",
+    "Pandas",
+    "NumPy",
+    "OpenAI",
+    "Anthropic",
+    "Hugging Face",
+    "LangChain",
+    "LangGraph",
+    "LangSmith",
+    "MCP",
+    "Pinecone",
+    "Chroma",
+    "Weaviate",
+    "Pydantic AI",
+    "n8n",
+    "Temporal",
+    "Prefect",
+    "Ray",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "AWS",
+    "GitHub",
+    "GitHub Actions",
+    "pytest",
+    "Cursor AI"
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Careers",
+   "title": "Roles this course prepares you for",
+   "items": [
+    {
+     "icon": "rise",
+     "title": "Python Developer",
+     "text": "Back-end services, automation and integrations in Python."
+    },
+    {
+     "icon": "rise",
+     "title": "AI Engineer (Python)",
+     "text": "LLM features, RAG and agents shipped as services."
+    },
+    {
+     "icon": "rise",
+     "title": "Agentic AI Engineer",
+     "text": "Multi-agent systems with MCP tools and evals."
+    },
+    {
+     "icon": "rise",
+     "title": "Backend Engineer (FastAPI / Django)",
+     "text": "APIs, data and agent services behind products."
+    },
+    {
+     "icon": "rise",
+     "title": "Automation Engineer",
+     "text": "Scripts, workflows and agent tools that remove manual work."
+    },
+    {
+     "icon": "rise",
+     "title": "MCP / Integration Engineer",
+     "text": "MCP servers and tool integrations for agents."
+    },
+    {
+     "icon": "rise",
+     "title": "AI Quality & Evaluation Engineer",
+     "text": "Eval harnesses, red-teaming and guardrails."
+    },
+    {
+     "icon": "rise",
+     "title": "Data / Analytics Engineer (Python)",
+     "text": "Pipelines and data tooling with pandas, Polars and SQL."
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "navy",
+   "kicker": "Certification",
+   "title": "Agent-Ready Python Engineer certificate",
+   "body": "For the successful design, build, and production deployment of a Python AI agent service, FastAPI backend, LangGraph topology, and an eval harness, evaluated against the LangChain Academy badges and Pragmatic AI Engineer credential rubrics.",
+   "points": [
+    {
+     "icon": "shield",
+     "title": "Mapped to known credentials",
+     "text": "The course work is mapped to LangChain Academy and Pragmatic AI Engineer credentials. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+    },
+    {
+     "icon": "shield",
+     "title": "Project artifact included",
+     "text": "Every certificate carries your shipped project, FastAPI agent service, MCP server, and eval harness, with a link to the live partner-org deployment. Proof, not a promise."
+    },
+    {
+     "icon": "shield",
+     "title": "Enhanced skill validation",
+     "text": "Graded against the 2026 Agent-Ready rubric: FastAPI services, LangGraph agents, MCP servers, eval harnesses, observability & cost guardrails. No pass/fail, a level 1-5 band."
+    },
+    {
+     "icon": "shield",
+     "title": "Verifiable on a public URL",
+     "text": "Each credential has a public verification page recruiters can check in 10 seconds, no PDF back-and-forth."
+    }
+   ]
+  },
+  {
+   "type": "modes",
+   "kicker": "Two ways to learn",
+   "title": "On campus in Gachibowli, or live online",
+   "lead": "Same curriculum, same mentors, same project. Only the schedule changes.",
+   "items": [
+    {
+     "tag": "Hyderabad campus",
+     "title": "On campus at Meenakshi Tech Park",
+     "body": "Learn in person with mentors in the room. Visit first at the free Saturday afternoon class.",
+     "list": [
+      "Weekday and weekend batches",
+      "Live code and configuration reviews",
+      "Free class every Saturday afternoon"
+     ],
+     "ctas": [
+      {
+       "label": "Book a Saturday seat",
+       "href": "/free-fde-class-hyderabad"
+      }
+     ]
+    },
+    {
+     "tag": "Live online",
+     "visual": "zones",
+     "title": "Live online, on IST and PST",
+     "body": "Evening and weekend live classes with 1:1 mentoring and a trainer in every class.",
+     "list": [
+      "A trainer teaches every class",
+      "IST and PST batches"
+     ],
+     "ctas": [
+      {
+       "label": "Talk to an advisor",
+       "href": "#apply"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "theme": "tint",
+   "quotes": true,
+   "kicker": "Your instructors",
+   "title": "Who teaches the course",
+   "items": [
+    {
+     "name": "Manikanta Kona",
+     "photo": "/assets/images/people/manikanta-kona.png",
+     "role": "Founder, Edify",
+     "quote": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning."
+    },
+    {
+     "name": "Ravi Krishna",
+     "photo": "/assets/images/people/ravi-krishna.png",
+     "role": "Chief Technologist, Edify",
+     "quote": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions."
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "kicker": "Career support",
+   "title": "Career support that comes with the course",
+   "lead": "Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "doc",
+     "title": "Portfolio",
+     "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+    },
+    {
+     "icon": "user",
+     "title": "Resume",
+     "text": "A one-page resume rebuilt around the systems you built, your course project and its business outcome."
+    },
+    {
+     "icon": "handshake",
+     "title": "LinkedIn and introductions",
+     "text": "LinkedIn profile work, plus introductions to employers where your background fits the role."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about this course",
+   "lead": "Something missing? Book a 20‑minute advisor call.",
+   "open": true,
+   "items": [
+    {
+     "q": "Do I need a CS background or prior Python experience?",
+     "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom, BBA, and self-taught coders. The opening modules cover the Python fundamentals, FastAPI patterns, and agent design from scratch. What you do need is consistency and regular practice."
+    },
+    {
+     "q": "Will I actually build agents in production, or only do tutorials?",
+     "a": "You actually build. Every learner ships a working FastAPI + LangGraph backend wired to OpenAI/Anthropic, an MCP server with auth and rate-limit, and an eval harness with golden datasets. The project is a deployed agent service in a controlled project environment, not a tutorial repo."
+    },
+    {
+     "q": "Will I prep for AIPMM Python AI Engineer and Pragmatic Senior AI Backend Engineer certs?",
+     "a": "Yes. The curriculum is mapped to the AIPMM Python AI Engineer track and the Pragmatic Senior AI Backend Engineer credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+    },
+    {
+     "q": "How is the learning workload structured?",
+     "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+    },
+    {
+     "q": "Is placement support really 1:1, and which companies hire Python AI engineers?",
+     "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+    },
+    {
+     "q": "Online, weekend, or on-campus?",
+     "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project, FastAPI agent service, MCP server, eval harness, observability, only the schedule changes."
+    },
+    {
+     "q": "What if I fall behind, or can't continue mid-class?",
+     "a": "Freeze your seat for up to 90 days and rejoin the next class, no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "See the classroom before you decide",
+   "body": "Join a free class at our Gachibowli campus any Saturday afternoon, or book a 20-minute call with an advisor from anywhere.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Request a callback",
+     "href": "#apply",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

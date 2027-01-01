@@ -1,0 +1,494 @@
+{
+  "path": "/forward-deployed-engineer-salary",
+  "title": "Forward Deployed Engineer Salary in India and the US, 2026",
+  "description": "Forward deployed engineer salary in India and the US from Glassdoor, Levels.fyi and Lightcast, compared with platform developer pay, plus FDE jobs in Hyderabad.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE course",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "FDE salary and jobs"
+        }
+      ],
+      "badge": "Figures checked 20 November 2026, Every number links to its source",
+      "title": "Forward deployed engineer salary in India and the US",
+      "lead": [
+        "Forward deployed engineers in India report an average salary of ₹14.6 LPA, with a typical range of ₹9.9 to 22.3 LPA, from 52 salaries on Glassdoor India that lean toward 1 to 3 years of experience. In the US, median total compensation is $225,000 on Levels.fyi.",
+        "This guide sets out what the published data says, what it does not say, what drives pay and where the jobs are."
+      ],
+      "ctas": [
+        {
+          "label": "India figures",
+          "href": "#india"
+        },
+        {
+          "label": "How to get there",
+          "href": "#path",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "India average",
+          "value": "₹14.6 LPA"
+        },
+        {
+          "label": "US median total pay",
+          "value": "$225,000"
+        },
+        {
+          "label": "US median advertised",
+          "value": "$195,456"
+        },
+        {
+          "label": "Data checked",
+          "value": "20 Nov 2026"
+        }
+      ]
+    },
+    {
+      "type": "salary",
+      "id": "india",
+      "kicker": "India",
+      "title": "FDE salary in India",
+      "lead": "Glassdoor India is the only public source with a usable FDE figure for India today. The sample is small and most recent submissions come from people with 1 to 3 years of experience, so read it as an early career benchmark.",
+      "groups": [
+        {
+          "title": "Total pay",
+          "items": [
+            {
+              "level": "Average",
+              "note": "52 salaries",
+              "value": "₹14.6 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            },
+            {
+              "level": "Typical range",
+              "note": "25th to 75th percentile",
+              "value": "₹9.9 to 22.3 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            },
+            {
+              "level": "Top earners",
+              "note": "90th percentile",
+              "value": "₹34 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Base pay",
+          "items": [
+            {
+              "level": "Average base pay",
+              "note": "Before bonus and other pay",
+              "value": "₹12.6 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            },
+            {
+              "level": "Base pay range",
+              "note": "As shown by Glassdoor",
+              "value": "₹9 to 18 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "theme": "tint",
+      "kicker": "Comparison",
+      "title": "How FDE pay compares with platform developer pay",
+      "lead": "Salesforce and ServiceNow developers are the closest well-measured roles in India, and many FDE learners start from them. AmbitionBox has no FDE salary page, so the comparison mixes two sources.",
+      "columns": [
+        "Role",
+        "1 to 3 years",
+        "3 to 6 years",
+        "Hyderabad",
+        "Sample"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Salesforce developer",
+            "₹5.1 to 5.7 LPA",
+            "₹8.3 to 9.2 LPA",
+            "₹7.4 to 8.2 LPA",
+            "43.6k salaries, [AmbitionBox](https://www.ambitionbox.com/profile/salesforce-developer-salary)"
+          ]
+        },
+        {
+          "cells": [
+            "ServiceNow developer",
+            "₹5.1 to 5.6 LPA",
+            "₹7.5 to 8.3 LPA",
+            "₹7.1 to 7.8 LPA",
+            "18.3k salaries, [AmbitionBox](https://www.ambitionbox.com/profile/servicenow-developer-salary)"
+          ]
+        },
+        {
+          "highlight": true,
+          "cells": [
+            "Forward deployed engineer",
+            "Not split by experience",
+            "Not split by experience",
+            "Not published",
+            "52 salaries, [Glassdoor India](https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm), average ₹14.6 LPA"
+          ]
+        }
+      ],
+      "note": "AmbitionBox data updated 15 and 20 November 2026. Hyderabad has the largest reported salary sample of any Indian city for both platform roles, which measures reports, not total jobs."
+    },
+    {
+      "type": "salary",
+      "id": "us",
+      "kicker": "United States",
+      "title": "FDE salary in the US",
+      "lead": "US data is deeper, but sources measure different things. Levels.fyi reports total compensation including stock and bonus. Lightcast and Bloomberry read the salaries advertised in job postings.",
+      "groups": [
+        {
+          "title": "Total compensation",
+          "items": [
+            {
+              "level": "Median",
+              "note": "Base, stock and bonus, 164 salaries",
+              "value": "$225,000",
+              "source": {
+                "name": "Levels.fyi",
+                "date": "Nov 2026",
+                "url": "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer"
+              }
+            },
+            {
+              "level": "Typical range",
+              "note": "25th to 75th percentile",
+              "value": "$167K to $292K",
+              "source": {
+                "name": "Levels.fyi",
+                "date": "Nov 2026",
+                "url": "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer"
+              }
+            },
+            {
+              "level": "Top earners",
+              "note": "90th percentile",
+              "value": "$361,000",
+              "source": {
+                "name": "Levels.fyi",
+                "date": "Nov 2026",
+                "url": "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Advertised in job postings",
+          "items": [
+            {
+              "level": "Median advertised salary",
+              "note": "First nine months of 2026, up 40% from 2023 and more than three times the median for all US postings",
+              "value": "$195,456",
+              "source": {
+                "name": "Lightcast via CNBC",
+                "date": "Oct 2026",
+                "url": "https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html"
+              }
+            },
+            {
+              "level": "Median disclosed salary",
+              "note": "Postings that published a salary range",
+              "value": "$173,816",
+              "source": {
+                "name": "Bloomberry",
+                "date": "Jan 2026",
+                "url": "https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/"
+              }
+            },
+            {
+              "level": "Some Anthropic forward deployed roles",
+              "note": "Upper end reported",
+              "value": "Up to $400,000",
+              "source": {
+                "name": "Fortune",
+                "date": "Sep 2026",
+                "url": "https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/"
+              }
+            }
+          ]
+        }
+      ],
+      "note": "No credible public source splits US FDE pay into entry level and experienced bands yet."
+    },
+    {
+      "type": "features",
+      "theme": "navy",
+      "kicker": "What drives pay",
+      "title": "Four things that move the number",
+      "cols": 2,
+      "items": [
+        {
+          "icon": "rise",
+          "title": "Experience",
+          "text": "The India average above is an early career figure, because most of its submissions come from people with 1 to 3 years. In the US, total compensation runs from $167K at the 25th percentile to $361K at the 90th on [Levels.fyi](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer), a wide spread on a page that does not split pay by level."
+        },
+        {
+          "icon": "layers",
+          "title": "Platform depth",
+          "text": "Deep knowledge of an enterprise platform is paid for on its own. ServiceNow developer pay in India grew 13% over the last two years, according to [AmbitionBox](https://www.ambitionbox.com/profile/servicenow-developer-salary). Adding agent delivery on top of that platform is how you move toward FDE pay."
+        },
+        {
+          "icon": "handshake",
+          "title": "Client-facing skill",
+          "text": "The premium is for combining engineering with customer work. Lightcast data reported by [Fortune](https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/) put the median advertised FDE salary above $188,000, against roughly $145,000 for traditional software engineers."
+        },
+        {
+          "icon": "pin",
+          "title": "City and employer",
+          "text": "Indian FDE listings cluster in Bengaluru, Hyderabad, Chennai, New Delhi and Mumbai, plus remote roles, per [Indeed data via PTI](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770). City averages for FDE pay are not published yet; for platform developers, Hyderabad pay sits close to the national typical range."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "kicker": "Demand",
+      "title": "Why the pay is rising: demand outruns supply",
+      "lead": "Lightcast calls FDE [the fastest growing AI job](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job). These are the clearest demand numbers.",
+      "items": [
+        {
+          "value": "7,300+",
+          "label": "US FDE job postings in the first nine months of 2026, up from about 1,200 in all of 2025 and fewer than 200 in 2023.",
+          "source": {
+            "name": "Lightcast data via CNBC",
+            "date": "Oct 2026",
+            "url": "https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html"
+          }
+        },
+        {
+          "value": "1,807%",
+          "label": "Year on year rise in FDE postings in India in June 2026, nearly 19-fold, from a small base.",
+          "source": {
+            "name": "Indeed data via PTI",
+            "date": "Oct 2026",
+            "url": "https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770"
+          }
+        },
+        {
+          "value": "729%",
+          "label": "Year on year rise in FDE postings on Indeed in April 2026, measured as an index against January 2025, not a count of jobs.",
+          "source": {
+            "name": "Indeed data via Business Insider",
+            "date": "May 2026",
+            "url": "https://www.aol.com/articles/job-postings-tech-role-grown-185134000.html"
+          }
+        }
+      ],
+      "note": "Postings are not hires, and growth from a small base looks large. Use these as direction, not as a count of open roles."
+    },
+    {
+      "type": "rows",
+      "theme": "tint",
+      "kicker": "Who is hiring",
+      "title": "The companies building FDE teams",
+      "lead": "In 2026 the largest AI and cloud companies set up dedicated deployment units. Forrester counts [roughly $9 billion](https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/) committed between May and July alone.",
+      "items": [
+        {
+          "icon": "rocket",
+          "title": "OpenAI",
+          "text": "Launched the [OpenAI Deployment Company](https://www.constellationr.com/insights/news/openai-launches-openai-deployment-company-acquires-tomoro) in May 2026 with $4 billion from 19 backers, and agreed to buy Tomoro and its roughly 150 FDEs and deployment specialists."
+        },
+        {
+          "icon": "graduate",
+          "title": "Anthropic",
+          "text": "Committed $100 million to the [Claude Frontier Academy](https://anthropic.com/news/claude-frontier-academy) to train 10,000 Frontier Deployed Engineers by the end of 2027, starting with Accenture, Deloitte, Capgemini and McKinsey among others."
+        },
+        {
+          "icon": "building",
+          "title": "Microsoft",
+          "text": "Put $2.5 billion and 6,000 employees into [Microsoft Frontier Co.](https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html), its AI implementation subsidiary."
+        },
+        {
+          "icon": "layers",
+          "title": "AWS",
+          "text": "Created a [$1 billion Forward Deployed Engineering unit](https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html) in June 2026, starting with hundreds of engineers."
+        },
+        {
+          "icon": "plug",
+          "title": "Salesforce",
+          "text": "Runs its own FDE organization for Agentforce and an [FDE Partner Network](https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/) of more than 30 firms, including Accenture, Deloitte, Capgemini, Cognizant and TCS."
+        },
+        {
+          "icon": "search",
+          "title": "Google Cloud and Palantir",
+          "text": "Google Cloud's CEO said it is ramping up FDE hiring, per [Business Insider](https://www.aol.com/articles/job-postings-tech-role-grown-185134000.html). Palantir, which created the role, had around four dozen open forward deployed positions, per [Fortune](https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/)."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Jobs in Hyderabad",
+      "title": "Forward deployed engineer jobs in Hyderabad",
+      "body": [
+        "On 20 November 2026 a Glassdoor India search for \"forward deployed engineer\" returned [86 jobs in Hyderabad](https://www.glassdoor.co.in/Job/hyderabad-india-forward-deployed-engineer-jobs-SRCH_IL.0,15_IC2865319_KO16,41.htm) and [627 across India](https://www.glassdoor.co.in/Job/india-forward-deployed-engineer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm). These are keyword counts that change daily and include near matches.",
+        "The employer base is wide. Hyderabad has around 515 Global Capability Centres employing more than 3 lakh people, according to a FICCI and Anarock report covered by [Telangana Today](https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report). Many FDE-style roles carry other titles, so search for these too:"
+      ],
+      "list": [
+        "AI deployment engineer and forward deployed software engineer",
+        "Applied AI engineer and AI solutions engineer",
+        "Customer AI engineer and GenAI implementation engineer",
+        "Agentforce developer and ServiceNow AI agent developer",
+        "Technical deployment lead"
+      ],
+      "media": {
+        "src": "interviewTeam",
+        "alt": "An interview panel talking with a candidate"
+      }
+    },
+    {
+      "type": "prose",
+      "theme": "tint",
+      "content": [
+        {
+          "h2": "Figures we left out, and why"
+        },
+        "Search results for FDE salaries in India show much higher numbers than this page. We checked them and chose not to publish them:",
+        {
+          "ul": [
+            "A study from an FDE training company quotes medians far above Glassdoor's, with no sample size. It is a competitor's marketing, not independent data.",
+            "Some news reports quote an FDE base range without naming any data provider.",
+            "The Levels.fyi page for India FDE pay shows US data converted to rupees, so it is not an India figure.",
+            "AmbitionBox has no forward deployed engineer salary page, so any \"AmbitionBox FDE salary\" you see is from a different role.",
+            "No ranking source shows FDE as the highest paid tech job. a16z called it [the hottest job in startups](https://a16z.com/services-led-growth/), which is a description, not a measurement."
+          ]
+        },
+        {
+          "note": "Salary figures change month to month and depend on experience, employer, city and role fit. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "id": "path",
+      "theme": "navy",
+      "cols": true,
+      "kicker": "How to get there",
+      "title": "Build the skills these salaries pay for",
+      "lead": "Pick the program that matches the systems you know, then the page that matches where you are starting from.",
+      "items": [
+        {
+          "icon": "code",
+          "title": "Forward Deployed AI Engineer",
+          "text": "AWS, Kubernetes and AI security, for any stack",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "plug",
+          "title": "Salesforce FDE",
+          "text": "Agentforce, Data 360, Apex and AIforce",
+          "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "layers",
+          "title": "ServiceNow FDE",
+          "text": "AI agents, IntegrationHub, ITSM and SecOps",
+          "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+        },
+        {
+          "title": "Workday, Snowflake, Databricks and Fabric FDE",
+          "text": "Four more programs with the same business and AI modules",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "icon": "graduate",
+          "title": "For students and freshers",
+          "text": "What to learn first and a realistic first role.",
+          "href": "/fde-course-for-students"
+        },
+        {
+          "icon": "switch",
+          "title": "For career switchers",
+          "text": "Keep your job and add the engineering half.",
+          "href": "/fde-course-for-career-switchers"
+        },
+        {
+          "icon": "rise",
+          "title": "For working professionals",
+          "text": "From platform developer pay toward FDE pay.",
+          "href": "/fde-course-for-working-professionals"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "FDE salary questions",
+      "open": true,
+      "items": [
+        {
+          "q": "What is the salary of a forward deployed engineer in India?",
+          "a": "Glassdoor India shows an average of ₹14.6 LPA, a typical range of ₹9.9 to 22.3 LPA and ₹34 LPA at the 90th percentile, from 52 salaries checked on 20 November 2026. Most submissions come from people with 1 to 3 years of experience."
+        },
+        {
+          "q": "What is the forward deployed engineer salary in the US?",
+          "a": "Levels.fyi shows median total compensation of $225,000, with $167K to $292K as the typical range. Lightcast puts the median advertised salary in 2026 at $195,456."
+        },
+        {
+          "q": "Why are the India and US figures so far apart?",
+          "a": "They measure different markets and different pay. The US figure includes stock and bonus and is not split by experience. The India figure comes from a small sample that leans toward early career."
+        },
+        {
+          "q": "Do freshers earn ₹14.6 LPA as forward deployed engineers?",
+          "a": "There is no reliable public fresher figure. The ₹14.6 LPA average comes mostly from people with 1 to 3 years of experience, and most FDE postings ask for some experience."
+        },
+        {
+          "q": "How many forward deployed engineer jobs are there in Hyderabad?",
+          "a": "A Glassdoor India keyword search on 20 November 2026 showed 86 in Hyderabad and 627 across India. Counts change daily, and many similar roles use titles such as applied AI engineer or AI deployment engineer."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Talk through your target salary with an advisor",
+      "body": "Bring your current role and pay. An advisor maps the realistic next step and the track that fits. In Hyderabad, you can also visit the free Saturday afternoon class at our campus.",
+      "ctas": [
+        {
+          "label": "Request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

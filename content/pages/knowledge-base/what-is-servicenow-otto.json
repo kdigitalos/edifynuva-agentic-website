@@ -1,0 +1,167 @@
+{
+  "path": "/knowledge-base/what-is-servicenow-otto",
+  "title": "What Is ServiceNow Otto? Otto vs Now Assist | Edify Nuva",
+  "description": "ServiceNow Otto is the AI assistant that replaces Now Assist and Moveworks. See what changed, what stayed the same and what administrators should learn.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "ServiceNow Otto is the AI assistant that replaces Now Assist and Moveworks.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is ServiceNow Otto, and what happened to Now Assist?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What is ServiceNow Otto, and what happened to Now Assist?",
+      "lead": "ServiceNow Otto is the company's AI assistant for work. It combines Now Assist, Moveworks and AI Experience, and ServiceNow says it replaces Now Assist and Moveworks across its products.",
+      "aside": {
+        "type": "photo",
+        "src": "supportMan",
+        "alt": "A support agent with a headset, with his team behind him"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "What came from where"
+        },
+        {
+          "table": [
+            [
+              "Earlier product",
+              "What it brings to Otto"
+            ],
+            [
+              "Now Assist",
+              "AI skills inside ServiceNow workflows"
+            ],
+            [
+              "Moveworks",
+              "Search and requests across company systems"
+            ],
+            [
+              "AI Experience",
+              "Voice, chat and other ways to interact"
+            ]
+          ]
+        },
+        "ServiceNow describes Otto as drawing on a customer's AI agents, skills and workflows, handing a request to a person when judgment is needed, and logging each interaction ([ServiceNow](https://www.servicenow.com/platform/otto.html)).",
+        {
+          "h2": "A request from start to finish"
+        },
+        {
+          "flow": [
+            [
+              "Employee",
+              "\"I need a laptop for a new starter\""
+            ],
+            [
+              "Otto",
+              "Asks for the start date and role"
+            ],
+            [
+              "Workflow",
+              "Creates the request and seeks approval"
+            ],
+            [
+              "Person",
+              "Approves the cost"
+            ],
+            [
+              "Otto",
+              "Confirms the delivery date"
+            ]
+          ]
+        },
+        {
+          "h2": "What administrators should learn"
+        },
+        {
+          "ul": [
+            "**Skills and AI agents.** These still do the work behind the assistant.",
+            "**Knowledge quality.** An assistant repeats an outdated article as readily as a correct one.",
+            "**Access controls.** Otto acts on your data, so roles and rules matter more than before.",
+            "**Older terms.** Documentation, job ads and exams may still say Now Assist for some time."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "ServiceNow: Otto",
+              "https://www.servicenow.com/platform/otto.html"
+            ],
+            [
+              "ServiceNow Community: Otto vs Now Assist",
+              "https://www.servicenow.com/community/developer-advocate-blog/otto-vs-now-assist-what-actually-changed/ba-p/3594171"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is Now Assist discontinued?",
+          "a": "ServiceNow says Otto replaces it across products, channels and surfaces. What you see depends on your release and contract, so check both."
+        },
+        {
+          "q": "Do Now Assist skills transfer to Otto?",
+          "a": "Yes. Configuring skills, building AI agents and maintaining knowledge remain the core tasks."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is ServiceNow AI Control Tower?",
+          "text": "AI Control Tower, now called Super Intelligence Control Tower, lists and governs every AI agent and model a company runs.",
+          "href": "/knowledge-base/servicenow-ai-control-tower"
+        },
+        {
+          "title": "ServiceNow admin vs developer: which path fits you?",
+          "text": "ServiceNow admins keep the platform running.",
+          "href": "/knowledge-base/servicenow-admin-vs-developer"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "ServiceNow Platform Admin course",
+          "text": "Platform administration and ITSM, with AI features.",
+          "href": "/programs/servicenow-admin-course"
+        }
+      ]
+    }
+  ]
+}

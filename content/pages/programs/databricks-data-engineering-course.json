@@ -1,0 +1,338 @@
+{
+  "path": "/programs/databricks-data-engineering-course",
+  "title": "Databricks Training in Hyderabad and Online | Edify Nuva",
+  "description": "Databricks data engineering training: Spark, Delta Lake, Auto Loader, Lakeflow, Unity Catalog, Genie and MLflow. In person in Hyderabad or live online.",
+  "course": {
+    "name": "Databricks Data Engineering course",
+    "description": "Databricks data engineering training: Spark, Delta Lake, Auto Loader, Lakeflow, Unity Catalog, Genie and MLflow. In person in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Courses",
+          "href": "/programs"
+        },
+        {
+          "label": "Databricks Data Engineering"
+        }
+      ],
+      "logo": "/assets/images/logos/databricks.svg",
+      "title": "Databricks training in Hyderabad and online",
+      "lead": [
+        "Build a governed lakehouse from bronze to gold, publish reliable analytics, and deploy a project another engineer can run.",
+        "For engineers who know SQL and Python. Apache Spark is taught in the course."
+      ],
+      "ctas": [],
+      "facts": [
+        {
+          "label": "Curriculum",
+          "value": "10 modules, each with a lab"
+        },
+        {
+          "label": "You build",
+          "value": "One pipeline, from raw events to a governed answer"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "To finish",
+          "value": "75 of 100 points, with a result for every module"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "mlMan",
+        "alt": "A man smiling at a laptop, with diagrams on the wall behind him"
+      }
+    },
+    {
+      "type": "split",
+      "title": "Who is the Databricks data engineering course for?",
+      "body": [
+        "It suits SQL developers, ETL developers and Python programmers who have not worked with Spark yet and want to run production pipelines on Databricks.",
+        "Each module adds to one project and returns to one known answer, so you always know whether your pipeline is right."
+      ],
+      "points": [
+        {
+          "title": "Lakehouse foundations",
+          "text": "Workspaces, compute, Delta Lake, PySpark and bronze, silver and gold layers."
+        },
+        {
+          "title": "Pipelines in production",
+          "text": "Auto Loader, Lakeflow Connect, declarative pipelines, jobs and data quality."
+        },
+        {
+          "title": "Governance, analytics and AI",
+          "text": "Unity Catalog, Databricks SQL, Genie, MLflow and deployment bundles."
+        }
+      ]
+    },
+    {
+      "type": "curriculum",
+      "lead": "10 modules, each ending in a lab. Open a line to see the lessons.",
+      "sections": [
+        {
+          "title": "Architecture, compute and workspaces",
+          "meta": "Module 1",
+          "summary": "Run work with explicit identity, compute and storage boundaries.",
+          "modules": [
+            "Account, workspace, storage, compute and the metastore",
+            "A governed development catalog and schema",
+            "Serverless, classic compute and SQL warehouses",
+            "User, service principal and job identities kept distinct",
+            "A permitted query and a denied write"
+          ],
+          "lab": "An analyst queries approved gold tables but cannot write to bronze or read contact fields."
+        },
+        {
+          "title": "Delta Lake, PySpark and the medallion model",
+          "meta": "Module 2",
+          "summary": "Adapt SQL and Python to Spark and reliable Delta tables.",
+          "modules": [
+            "Bronze as evidence, silver as valid state, gold as measures",
+            "Spark DataFrames, Spark SQL and lazy plans",
+            "Delta tables with history",
+            "Duplicates removed before MERGE, with a conflict rule",
+            "SQL and PySpark results reconciled"
+          ],
+          "lab": "Silver holds one event per source key, and gold gives the known answer."
+        },
+        {
+          "title": "Ingestion: Auto Loader and Lakeflow Connect",
+          "meta": "Module 3",
+          "summary": "Load data with clear schema, checkpoint and replay rules.",
+          "modules": [
+            "Auto Loader, Lakeflow Connect and when to use each",
+            "Governed source paths, schema location and rescued data",
+            "File, event and ingestion time kept",
+            "Restart on the same checkpoint",
+            "Safe batch writes and watermarks"
+          ],
+          "lab": "Stop and restart the job, and recover the events with no duplicate state."
+        },
+        {
+          "title": "Declarative pipelines and data quality",
+          "meta": "Module 4",
+          "summary": "Build an incremental pipeline with explicit quality rules.",
+          "modules": [
+            "Streaming tables and materialized views",
+            "Expectations: keep, drop, fail or quarantine",
+            "Change data capture with a true sequence",
+            "Event logs and backfill",
+            "Schema changes and restarts"
+          ],
+          "lab": "Publish the same metric as the benchmark, with rejection counts you can explain."
+        },
+        {
+          "title": "Lakeflow Jobs, testing and orchestration",
+          "meta": "Module 5",
+          "summary": "Automate work with dependencies, retries and run identity.",
+          "modules": [
+            "Tasks for ingestion, pipeline, validation and publishing",
+            "Run identity, permissions, compute and libraries",
+            "Unit tests, Spark tests and Delta tests",
+            "Retries only where a repeat is safe",
+            "Failure, repair and alerts rehearsed"
+          ],
+          "lab": "Fail the validation step on purpose, repair the run and show that nothing doubled."
+        },
+        {
+          "title": "Unity Catalog governance and security",
+          "meta": "Module 6",
+          "summary": "Check protection across tables, files, jobs and users.",
+          "modules": [
+            "Stewardship, sensitivity and audiences for each layer",
+            "Minimum grants with no storage bypass",
+            "Row filters and column masks",
+            "Lineage, audit and sharing",
+            "Access tested, then revoked"
+          ],
+          "lab": "Each team sees only its own rows, and a copied table exposes nothing wider."
+        },
+        {
+          "title": "Performance, table layout and cost",
+          "meta": "Module 7",
+          "summary": "Tune measured workloads without changing the result.",
+          "modules": [
+            "Size, skew, joins, concurrency and cache state",
+            "Query profiles for shuffle, spill and scanning",
+            "Liquid clustering and predictive optimization",
+            "Serverless, classic and SQL compute compared on cost",
+            "System tables, tags and budgets"
+          ],
+          "lab": "Run a before-and-after benchmark with the same correct output and a usage alert."
+        },
+        {
+          "title": "Databricks SQL, dashboards and Genie",
+          "meta": "Module 8",
+          "summary": "Publish a metric and a plain-language view people can check.",
+          "modules": [
+            "Gold measures with grain, exclusions and freshness",
+            "Dashboards and who they run as",
+            "A Genie space with approved tables and reference queries",
+            "Generated SQL checked against reviewed SQL",
+            "Team scope, downloads and stale data"
+          ],
+          "lab": "Open the dashboard as a restricted user and confirm the scope and the definition hold."
+        },
+        {
+          "title": "MLflow, governed retrieval and applied AI",
+          "meta": "Module 9",
+          "summary": "Evaluate an agent with versioned sources, traces and review.",
+          "modules": [
+            "Genie, Agent Bricks, retrieval and MLflow told apart",
+            "A read-only assistant over gold metrics and guidance",
+            "Index scope and endpoint identity set first",
+            "MLflow traces and scorers with human review",
+            "30 test cases, including restricted and adversarial ones"
+          ],
+          "lab": "The assistant answers with evidence you can trace, and restricted content never appears."
+        },
+        {
+          "title": "Deployment, applications and handoff",
+          "meta": "Module 10",
+          "summary": "Deliver a project that deploys the same way twice.",
+          "modules": [
+            "Declarative Automation Bundles",
+            "Development and test targets",
+            "CI/CD to an isolated target",
+            "A dashboard or Databricks App tested by role",
+            "Regression, recovery and handover"
+          ],
+          "lab": "A second engineer deploys your project, gets the same result and follows your runbook."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "One project, checked at every module",
+      "body": [
+        "You build an Order Fulfillment Exception Workbench that answers one question: which orders are late, and why. Order and shipment events go in, and a governed dashboard with an optional read-only assistant comes out.",
+        "The practice data is made up and the correct answer is fixed, so a wrong join, a repeated file or a leaked row shows up at once.",
+        "**The final demo runs end to end:** source, ingestion, silver, gold measure, SQL dashboard, AI assistant.",
+        "To complete the course you need 75 of 100 points, a result for every module and an accepted final demo."
+      ],
+      "media": {
+        "src": "officeDevs",
+        "alt": "A software team at work by the window"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "You practice in a non-production workspace with synthetic data and a small, agreed budget.",
+      "items": [
+        "Databricks",
+        "Apache Spark",
+        "Python",
+        "Delta Lake",
+        "Auto Loader",
+        "Lakeflow Connect",
+        "Lakeflow Jobs",
+        "Unity Catalog",
+        "Databricks SQL",
+        "Genie",
+        "MLflow",
+        "Git"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "You need SQL joins, aggregation and window functions, Python functions, packages, exceptions and tests, and basic Git. Spark is taught, not assumed.",
+        "A short readiness exercise comes first: remove duplicates from a small event set, explain what a one-to-many join does to a count, and validate records in Python while keeping the rejected ones."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same course taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about Databricks training",
+      "items": [
+        {
+          "q": "Do I need to know Apache Spark before I join?",
+          "a": "No. The Databricks data engineering course teaches Spark DataFrames, Spark SQL and lazy execution from the second module. You do need working SQL and Python, because the lessons build on both from the first week."
+        },
+        {
+          "q": "Does the course cover Unity Catalog?",
+          "a": "Yes. Unity Catalog appears from the first module, and one full module covers grants, row filters, column masks, lineage and sharing. You test each rule by signing in as a restricted user and trying to get past it."
+        },
+        {
+          "q": "Does the course prepare me for Databricks certification?",
+          "a": "The Databricks data engineering course teaches the skills the job uses and follows its own assessment. It is not an exam preparation course. If certification is your goal, tell an advisor and we will suggest how to plan for it alongside the classes."
+        },
+        {
+          "q": "How is this different from the Databricks FDE program?",
+          "a": "The Databricks Data Engineering course covers the platform only: ten modules and one pipeline project. The [Databricks FDE program](/programs/databricks-forward-deployed-ai-engineer-course) adds ten business modules and ten AI modules, so you also learn to scope the client’s problem and build the agent on top."
+        },
+        {
+          "q": "Can I take the course online?",
+          "a": "Yes. The Databricks Data Engineering course runs in person in Gachibowli, Hyderabad, and live online on evening and weekend batches. Online learners join the same live lessons with a trainer, ask questions in class and have their labs reviewed."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "See a class before you decide",
+      "body": "Join a free class on any Saturday, or ask an advisor which batch fits your work.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

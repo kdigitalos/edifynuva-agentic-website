@@ -1,0 +1,776 @@
+{
+ "path": "/programs/ai-agentic-engineer-course",
+ "title": "Generative AI and Agentic AI Course in Hyderabad and Online",
+ "description": "An agentic AI engineer course: Python, FastAPI, RAG, agent SDKs, MCP, evals and guardrails, ending in a production project. Gachibowli, Hyderabad or online.",
+ "course": {
+  "name": "AI Engineer, GenAI & Agentic AI",
+  "modes": [
+   "Onsite",
+   "Online"
+  ]
+ },
+ "family": "AI and data",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Programs",
+     "href": "/programs"
+    },
+    {
+     "label": "AI Engineer, GenAI & Agentic AI"
+    }
+   ],
+   "badge": "GenAI, Agentic AI, Coding agents",
+   "title": "GenAI and Agentic AI course in Hyderabad and online",
+   "lead": "A career-focused, code-first program: Python, FastAPI and LLM foundations, then production agents with RAG, MCP and evals.",
+   "ctas": [
+    {
+     "label": "Apply or request a callback",
+     "href": "#apply"
+    },
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ],
+   "aside": {
+    "type": "included",
+    "title": "What is included",
+    "items": [
+     "**12 curriculum sections**, from foundations to a portfolio project",
+     "**Hero project:** Production agentic system on LangGraph + MCP + A2A",
+     "Edify Nuva **Agent-Ready AI Engineer** certificate",
+     "Resume, LinkedIn and **mock interview** support",
+     "Learn **on campus in Gachibowli** or **live online**"
+    ],
+    "cta": {
+     "label": "Get the brochure",
+     "href": "#apply"
+    }
+   }
+  },
+  {
+   "type": "logos",
+   "title": "Where our AI Engineer alumni work",
+   "rows": [
+    [
+     {
+      "name": "Microsoft",
+      "src": "/assets/images/logos/microsoft.webp"
+     },
+     {
+      "name": "Amazon",
+      "src": "/assets/images/logos/amazon.webp"
+     },
+     {
+      "name": "Salesforce",
+      "src": "/assets/images/logos/salesforce.webp"
+     },
+     {
+      "name": "ServiceNow",
+      "src": "/assets/images/logos/servicenow.webp"
+     },
+     {
+      "name": "Deloitte",
+      "src": "/assets/images/logos/deloitte.webp"
+     },
+     {
+      "name": "Accenture",
+      "src": "/assets/images/logos/accenture.svg"
+     },
+     {
+      "name": "Adobe",
+      "src": "/assets/images/logos/adobe.webp"
+     },
+     {
+      "name": "PepsiCo",
+      "src": "/assets/images/logos/pepsico.png"
+     },
+     {
+      "name": "Cognizant",
+      "src": "/assets/images/logos/cognizant.png"
+     }
+    ],
+    [
+     {
+      "name": "Infosys",
+      "src": "/assets/images/logos/infosys.svg"
+     },
+     {
+      "name": "TCS",
+      "src": "/assets/images/logos/tcs.svg"
+     },
+     {
+      "name": "Wipro",
+      "src": "/assets/images/logos/wipro.svg"
+     },
+     {
+      "name": "Capgemini",
+      "src": "/assets/images/logos/capgemini.png"
+     },
+     {
+      "name": "HCLTech",
+      "src": "/assets/images/logos/hcl.webp"
+     },
+     {
+      "name": "Tech Mahindra",
+      "src": "/assets/images/logos/techmahindra.png"
+     },
+     {
+      "name": "LTIMindtree",
+      "src": "/assets/images/logos/ltimindtree.webp"
+     },
+     {
+      "name": "Mphasis",
+      "src": "/assets/images/logos/mphasis.webp"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "tint",
+   "kicker": "In short",
+   "title": "What is the AI Engineer (GenAI & Agentic AI) program?",
+   "body": [
+    "An AI engineer builds software on top of frontier models, agents that reason, call tools, retrieve knowledge and act, and makes it reliable, safe and affordable in production.",
+    "Most AI courses end at a chatbot demo. This program ends only when you have shipped a multi-agent system with MCP tools, RAG grounding, an eval harness with regression tests, guardrails, tracing and a cost budget, deployed behind an API and used by people."
+   ],
+   "points": [
+    {
+     "icon": "check",
+     "title": "Foundations",
+     "text": "Python, typing, async & testing; SQL, data handling & Pydantic; FastAPI services, Docker & deployment; How LLMs work, tokens, context, cost"
+    },
+    {
+     "icon": "check",
+     "title": "Build",
+     "text": "Prompting, structured outputs & tool calling; RAG, embeddings & context engineering; Agents with Claude Agent SDK, OpenAI Agents SDK & LangGraph; MCP servers, clients & agent skills"
+    },
+    {
+     "icon": "check",
+     "title": "Ship",
+     "text": "Eval harnesses, datasets & LLM-as-judge; Guardrails, red-teaming & safety; Tracing, observability & cost control; CI/CD, deployment & coding-agent workflows"
+    }
+   ]
+  },
+  {
+   "type": "curriculum",
+   "id": "curriculum",
+   "kicker": "Curriculum",
+   "title": "AI Engineer, GenAI & Agentic AI curriculum",
+   "sections": [
+    {
+     "title": "Fundamentals of IT & AI",
+     "meta": "5 modules",
+     "summary": "How software, the web and AI systems fit together, the vocabulary and mental models everything else builds on.",
+     "modules": [
+      {
+       "title": "How Software & the Web Work",
+       "text": "Operating systems, terminals and the command line; Client-server, HTTP, REST and JSON; Git and GitHub fundamentals; Cloud basics, compute, storage, networking"
+      },
+      {
+       "title": "The AI Landscape in 2026",
+       "text": "Frontier models, Claude, GPT, Gemini, Grok, and open weights; From chatbots to agents: tool use, reasoning, computer use; MCP, A2A and agent interoperability; AI engineering as a discipline, build, evaluate, ship"
+      },
+      {
+       "title": "How LLMs Work",
+       "text": "Tokens, embeddings and transformers (intuition level); Context windows, attention and long context; Pre-training, post-training and reasoning modes; Hallucination, non-determinism and their engineering consequences"
+      },
+      {
+       "title": "Developer Environment Setup",
+       "text": "VS Code, Python, uv and virtual environments; API keys, secrets and .env hygiene; Claude Code and Codex CLI setup; Your first LLM API call"
+      },
+      {
+       "title": "Responsible AI & Governance Basics",
+       "text": "Safety, bias and privacy risks; EU AI Act, NIST AI RMF and ISO 42001 overview; Data handling and zero-retention options; What enterprises audit before deploying agents"
+      }
+     ]
+    },
+    {
+     "title": "Python for AI & Data",
+     "meta": "5 modules",
+     "summary": "Modern Python written the way AI teams write it.",
+     "modules": [
+      {
+       "title": "Python Fundamentals",
+       "text": "Variables, types, control flow and functions; Lists, dicts, sets and comprehensions; Modules, packages and the standard library; Error handling"
+      },
+      {
+       "title": "Object-Oriented & Functional Python",
+       "text": "Classes, dataclasses and inheritance; Protocols and typing; Decorators, generators and iterators; Functional patterns"
+      },
+      {
+       "title": "Typing, Pydantic & Data Validation",
+       "text": "Type hints and mypy / pyright; Pydantic models and validation; Settings management; Schemas for LLM structured outputs"
+      },
+      {
+       "title": "Async Python & Concurrency",
+       "text": "asyncio, tasks and gather; Async HTTP with httpx; Rate limiting and retries; Concurrency patterns for LLM calls"
+      },
+      {
+       "title": "Testing & Code Quality",
+       "text": "pytest, fixtures and mocking; Ruff, formatting and pre-commit; Test-driven development with coding agents; Project structure"
+      }
+     ]
+    },
+    {
+     "title": "SQL & Data for AI",
+     "meta": "4 modules",
+     "summary": "Data foundations, because every agent is only as good as the data it reads.",
+     "modules": [
+      {
+       "title": "SQL Fundamentals",
+       "text": "SELECT, WHERE, JOIN, GROUP BY; Subqueries and CTEs; Indexes and query performance; PostgreSQL and SQLite"
+      },
+      {
+       "title": "Data Handling with pandas & Polars",
+       "text": "DataFrames, cleaning and transformation; Working with CSV, JSON and Parquet; Exploratory analysis; Preparing datasets for RAG and evals"
+      },
+      {
+       "title": "Databases for AI Applications",
+       "text": "Relational vs document vs vector stores; SQLAlchemy and migrations; pgvector and hybrid storage; Data privacy and PII handling"
+      },
+      {
+       "title": "Text-to-SQL & Data Agents",
+       "text": "Schema-aware prompting; Text-to-SQL with validation and guardrails; Semantic layers for agents; Evaluating data agents"
+      }
+     ]
+    },
+    {
+     "title": "FastAPI & Production Services",
+     "meta": "5 modules",
+     "summary": "Wrap models and agents in services people can actually call.",
+     "modules": [
+      {
+       "title": "FastAPI Fundamentals",
+       "text": "Routes, request and response models; Dependency injection; Validation and error handling; OpenAPI docs"
+      },
+      {
+       "title": "Streaming, Background Jobs & WebSockets",
+       "text": "Server-sent events for token streaming; Background tasks and queues; WebSockets for agent UIs; Long-running agent runs"
+      },
+      {
+       "title": "Auth, Security & Rate Limiting",
+       "text": "API keys, OAuth and JWT; CORS and input validation; Rate limiting and abuse protection; Secrets management"
+      },
+      {
+       "title": "Docker & Deployment",
+       "text": "Dockerfiles and compose; Deploying to Railway, Fly.io, AWS or GCP; Environment configuration; Health checks and logging"
+      },
+      {
+       "title": "Frontends for AI Apps",
+       "text": "Streamlit and Gradio for prototypes; Next.js chat UIs (overview); Generative UI patterns; Human-in-the-loop interfaces"
+      }
+     ]
+    },
+    {
+     "title": "LLM Engineering",
+     "meta": "6 modules",
+     "summary": "Working with models as an engineer, reliably, cheaply and at scale.",
+     "modules": [
+      {
+       "title": "Model APIs, Anthropic, OpenAI, Google & Open Weights",
+       "text": "Messages API and Responses API; System prompts, roles and multi-turn; Model selection, quality, cost, latency; Running open-weight models with Ollama and vLLM"
+      },
+      {
+       "title": "Prompt Engineering & Context Engineering",
+       "text": "Instruction design, examples and reasoning prompts; Context engineering, what goes in the window and why; Prompt caching and extended thinking; Prompt versioning and management"
+      },
+      {
+       "title": "Structured Outputs & Tool Calling",
+       "text": "JSON schema and Pydantic structured outputs; Function / tool calling patterns; Parallel tools and error handling; Computer use and browser tools (overview)"
+      },
+      {
+       "title": "Multimodal, Vision, Audio & Documents",
+       "text": "Image and PDF understanding; Speech-to-text and text-to-speech; Document extraction pipelines; Multimodal evaluation"
+      },
+      {
+       "title": "Fine-Tuning & Distillation",
+       "text": "When to fine-tune vs prompt vs RAG; Supervised fine-tuning with open weights and provider APIs; Distillation and small models; Evaluating fine-tuned models"
+      },
+      {
+       "title": "Cost, Latency & Caching",
+       "text": "Token accounting and budgets; Caching, batching and routing; Latency optimization and streaming; Cost dashboards"
+      }
+     ]
+    },
+    {
+     "title": "RAG & Knowledge Systems",
+     "meta": "5 modules",
+     "summary": "Ground models in your data, and prove the retrieval works.",
+     "modules": [
+      {
+       "title": "Embeddings & Vector Search",
+       "text": "Embedding models and dimensions; Vector databases, pgvector, Qdrant, Pinecone, Chroma; Similarity search and filtering; Indexing at scale"
+      },
+      {
+       "title": "Document Processing & Chunking",
+       "text": "Parsing PDFs, HTML and office docs; Chunking strategies and metadata; Document intelligence and OCR; Incremental ingestion pipelines"
+      },
+      {
+       "title": "Advanced RAG",
+       "text": "Hybrid search and reranking; Query rewriting and HyDE; Agentic and graph RAG; Citations and grounding verification"
+      },
+      {
+       "title": "Memory & Long-Term Context",
+       "text": "Short-term vs long-term memory; Memory stores and summarization; User and session memory patterns; Privacy in memory systems"
+      },
+      {
+       "title": "Evaluating Retrieval",
+       "text": "Retrieval metrics, recall, precision, MRR; RAG eval frameworks, RAGAS and custom; Building golden datasets; Iterating on retrieval quality"
+      }
+     ]
+    },
+    {
+     "title": "Agentic AI Foundations",
+     "meta": "5 modules",
+     "summary": "What an agent is, how it loops, and how to design one that finishes the job.",
+     "modules": [
+      {
+       "title": "Agent Architectures",
+       "text": "The agent loop, perceive, reason, act; ReAct, plan-and-execute and reflection; Single vs multi-agent designs; When not to build an agent"
+      },
+      {
+       "title": "Claude Agent SDK",
+       "text": "Agent SDK fundamentals and the agent loop; Built-in tools, subagents and hooks; Agent skills and memory; Building a research and coding agent"
+      },
+      {
+       "title": "OpenAI Agents SDK & Responses API",
+       "text": "Agents, tools, handoffs and guardrails; Responses API and built-in tools; Sessions and tracing; Building a customer support agent"
+      },
+      {
+       "title": "LangGraph & Stateful Workflows",
+       "text": "Graphs, nodes, edges and state; Persistence, checkpoints and time travel; Human-in-the-loop interrupts; LangGraph Platform deployment"
+      },
+      {
+       "title": "Other Frameworks, Google ADK, Pydantic AI, CrewAI",
+       "text": "Google Agent Development Kit; Pydantic AI and type-safe agents; CrewAI and role-based teams; Choosing a framework"
+      }
+     ]
+    },
+    {
+     "title": "MCP & Tool Engineering",
+     "meta": "5 modules",
+     "summary": "Connect agents to the world, safely and reusably.",
+     "modules": [
+      {
+       "title": "Model Context Protocol Fundamentals",
+       "text": "MCP architecture, hosts, clients, servers; Tools, resources and prompts; Transports, stdio and streamable HTTP; The MCP ecosystem and registries"
+      },
+      {
+       "title": "Building MCP Servers",
+       "text": "Python and TypeScript MCP SDKs; Designing tool contracts agents understand; Auth, scopes and permissions; Testing and publishing servers"
+      },
+      {
+       "title": "Tool Design & Reliability",
+       "text": "Idempotent, bulk-safe tool design; Error contracts and retries; Confirmation and approval patterns; Tool evaluation"
+      },
+      {
+       "title": "Enterprise MCP, Salesforce, ServiceNow, GitHub & Slack",
+       "text": "Connecting agents to enterprise systems through MCP; Salesforce Headless Toolkit and ServiceNow MCP server; GitHub and Slack integrations; Governance across MCP boundaries"
+      },
+      {
+       "title": "Agent-to-Agent & Interoperability",
+       "text": "A2A protocol and agent cards; Agent skills and shared standards; Multi-vendor agent orchestration; Trust boundaries between agents"
+      }
+     ]
+    },
+    {
+     "title": "Multi-Agent Systems & Orchestration",
+     "meta": "5 modules",
+     "summary": "Coordinate agents that plan, delegate and recover.",
+     "modules": [
+      {
+       "title": "Multi-Agent Patterns",
+       "text": "Supervisor, swarm and hierarchical patterns; Handoffs and shared state; Parallelism and map-reduce agents; Failure handling and fallbacks"
+      },
+      {
+       "title": "Planning, Reflection & Self-Correction",
+       "text": "Planning strategies and task decomposition; Reflection and critique loops; Verification agents; Stopping criteria"
+      },
+      {
+       "title": "Human-in-the-Loop & Approvals",
+       "text": "Interrupts and approval gates; Escalation to humans; Feedback capture; UX for supervised agents"
+      },
+      {
+       "title": "Long-Running & Background Agents",
+       "text": "Durable execution and checkpoints; Queues, schedulers and workers; Resumability and idempotency; Monitoring background agents"
+      },
+      {
+       "title": "Agent Design Patterns for Business",
+       "text": "Support, research, sales and operations agents; Data and analytics agents; Workflow automation agents; Measuring business value"
+      }
+     ]
+    },
+    {
+     "title": "Evals, Guardrails & Observability",
+     "meta": "5 modules",
+     "summary": "The discipline that separates demos from production.",
+     "modules": [
+      {
+       "title": "Evaluation Fundamentals",
+       "text": "Why evals matter and what to measure; Golden datasets and rubric design; Offline vs online evaluation; Evals in CI"
+      },
+      {
+       "title": "LLM-as-Judge & Agent Evals",
+       "text": "LLM-as-judge design and calibration; Trajectory and tool-use evaluation; Task-completion evals for agents; Braintrust, LangSmith, Langfuse and promptfoo"
+      },
+      {
+       "title": "Guardrails & Safety Engineering",
+       "text": "Input and output guardrails; Prompt injection and jailbreak defense; PII detection and content filtering; Permission boundaries for tools"
+      },
+      {
+       "title": "Red-Teaming & Adversarial Testing",
+       "text": "Attack taxonomies; Automated red-teaming; Data exfiltration and tool abuse tests; Documenting findings and fixes"
+      },
+      {
+       "title": "Observability, Tracing & Cost Monitoring",
+       "text": "OpenTelemetry for LLM apps; Traces, spans and token accounting; Dashboards and alerts; Debugging agent failures"
+      }
+     ]
+    },
+    {
+     "title": "Coding Agents & AI-Native Development",
+     "meta": "4 modules",
+     "summary": "Work with the agents that write software, and build the ones your team will use.",
+     "modules": [
+      {
+       "title": "Claude Code Deep Dive",
+       "text": "Claude Code fundamentals and workflows; CLAUDE.md, skills and subagents; MCP servers in Claude Code; Spec-driven development"
+      },
+      {
+       "title": "Codex, Cursor & GitHub Copilot Agents",
+       "text": "Codex CLI and cloud agents; Cursor agent mode; GitHub Copilot coding agent and PR workflows; Choosing tools per task"
+      },
+      {
+       "title": "Building Your Own Coding Agent",
+       "text": "Repository understanding and file tools; Plan, edit, run, test loop; Sandboxing and safety; Evaluating coding agents with SWE-bench-style tasks"
+      },
+      {
+       "title": "AI-Native Engineering Practices",
+       "text": "Spec and test-first workflows with agents; Code review of AI-generated code; Team conventions and guardrails; Productivity measurement"
+      }
+     ]
+    },
+    {
+     "title": "Capstone, Portfolio & Career",
+     "meta": "3 modules",
+     "summary": "One production agent system, evaluated and deployed, plus a portfolio employers can verify.",
+     "modules": [
+      {
+       "title": "Capstone, Production Multi-Agent System",
+       "text": "Multi-agent system with Claude Agent SDK or LangGraph and MCP tools; RAG grounding, memory and FastAPI deployment; Eval harness with regression tests, guardrails and tracing; Cost budget, documentation and a public verification URL"
+      },
+      {
+       "title": "Coding Agent Project",
+       "text": "Build and evaluate a coding agent on a repository; Skills, MCP servers and CI integration; Safety and sandboxing; Demo and write-up"
+      },
+      {
+       "title": "Portfolio, GitHub & Interviews",
+       "text": "GitHub portfolio with READMEs and demos; Resume rewrite around shipped AI systems; AI engineer interview practice, system design and live coding; Introductions to employers where your role fits"
+      }
+     ]
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Download the full syllabus",
+     "href": "#apply"
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "tint",
+   "kicker": "Real-time projects",
+   "title": "Projects you build in class",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Production agentic system on LangGraph + MCP + A2A",
+     "text": "Build an end-to-end multi-agent platform, supervisor + specialist nodes coordinating over A2A, an MCP server fleet exposing your agents as tools, a hybrid RAG layer, and a full eval + safety harness."
+    },
+    {
+     "icon": "layers",
+     "title": "Multi-agent A2A workshop",
+     "text": "Build a 5-agent system that negotiates work via the A2A protocol, a supervisor, a researcher, a coder, a reviewer, and a deployer. Each agent runs as its own service with auth, telemetry, and replay."
+    },
+    {
+     "icon": "plug",
+     "title": "DSPy-optimized RAG service",
+     "text": "Build a self-tuning RAG service that uses DSPy to automatically optimize prompts and retrieval strategy against a golden dataset, with Arize-tracked drift monitoring."
+    },
+    {
+     "icon": "code",
+     "title": "Your AI agent system in a controlled project environment",
+     "text": "Pick a partner workflow. Deploy a production GenAI + agentic system, multi-agent topology, MCP-served tools, A2A coordination, production evals, into a partner team that's running it for users."
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "kicker": "Tools you'll master",
+   "title": "Tools you work with",
+   "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+   "items": [
+    "OpenAI",
+    "Anthropic",
+    "Gemini",
+    "Hugging Face",
+    "vLLM",
+    "Ollama",
+    "LangChain",
+    "LangGraph",
+    "LangSmith",
+    "LlamaIndex",
+    "MCP",
+    "A2A",
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "Pinecone",
+    "Chroma",
+    "Weaviate",
+    "Qdrant",
+    "Milvus",
+    "DSPy",
+    "Guardrails",
+    "Nemo Guardrails",
+    "Arize",
+    "Weights & Biases",
+    "MLflow",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "AWS",
+    "Azure",
+    "Cursor AI"
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Careers",
+   "title": "Roles this course prepares you for",
+   "items": [
+    {
+     "icon": "rise",
+     "title": "AI Engineer",
+     "text": "Build LLM applications and agents from prototype to production."
+    },
+    {
+     "icon": "rise",
+     "title": "Agentic AI Engineer",
+     "text": "Design and ship multi-agent systems with MCP tools and evals."
+    },
+    {
+     "icon": "rise",
+     "title": "GenAI Application Developer",
+     "text": "Build RAG, chat and copilot features into products."
+    },
+    {
+     "icon": "rise",
+     "title": "LLM / RAG Engineer",
+     "text": "Own retrieval pipelines, embeddings and grounding quality."
+    },
+    {
+     "icon": "rise",
+     "title": "AI Platform Engineer",
+     "text": "Build the eval, observability and deployment platform for AI teams."
+    },
+    {
+     "icon": "rise",
+     "title": "Forward Deployed AI Engineer",
+     "text": "Embed with customers to ship agents into their systems."
+    },
+    {
+     "icon": "rise",
+     "title": "AI Solutions Engineer",
+     "text": "Design, demo and integrate AI solutions for enterprise customers."
+    },
+    {
+     "icon": "rise",
+     "title": "MCP / Integration Engineer",
+     "text": "Build MCP servers and tools connecting agents to enterprise data."
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "navy",
+   "kicker": "Certification",
+   "title": "Agent-Ready AI Engineer certificate",
+   "body": "For the successful design, build, and production deployment of a multi-agent system, LangGraph topology, MCP server fleet, A2A coordination, and an eval harness, evaluated against the LangChain Academy badges, AWS ML Specialty, and Pragmatic AI Engineer credential rubrics.",
+   "points": [
+    {
+     "icon": "shield",
+     "title": "Mapped to known credentials",
+     "text": "The course work is mapped to LangChain Academy and Pragmatic AI Engineer credentials. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+    },
+    {
+     "icon": "shield",
+     "title": "Project artifact included",
+     "text": "Every certificate carries your shipped project, multi-agent system, MCP fleet, A2A coordination, eval harness, with a link to the live partner-org deployment. Proof, not a promise."
+    },
+    {
+     "icon": "shield",
+     "title": "Enhanced skill validation",
+     "text": "Graded against the 2026 Agent-Ready rubric: LangGraph topologies, MCP servers, A2A coordination, eval harnesses, drift monitoring & cost guardrails. No pass/fail, a level 1-5 band."
+    },
+    {
+     "icon": "shield",
+     "title": "Verifiable on a public URL",
+     "text": "Each credential has a public verification page recruiters can check in 10 seconds, no PDF back-and-forth."
+    }
+   ]
+  },
+  {
+   "type": "modes",
+   "kicker": "Two ways to learn",
+   "title": "On campus in Gachibowli, or live online",
+   "lead": "Same curriculum, same mentors, same project. Only the schedule changes.",
+   "items": [
+    {
+     "tag": "Hyderabad campus",
+     "title": "On campus at Meenakshi Tech Park",
+     "body": "Learn in person with mentors in the room. Visit first at the free Saturday afternoon class.",
+     "list": [
+      "Weekday and weekend batches",
+      "Live code and configuration reviews",
+      "Free class every Saturday afternoon"
+     ],
+     "ctas": [
+      {
+       "label": "Book a Saturday seat",
+       "href": "/free-fde-class-hyderabad"
+      }
+     ]
+    },
+    {
+     "tag": "Live online",
+     "visual": "zones",
+     "title": "Live online, on IST and PST",
+     "body": "Evening and weekend live classes with 1:1 mentoring and a trainer in every class.",
+     "list": [
+      "A trainer teaches every class",
+      "IST and PST batches"
+     ],
+     "ctas": [
+      {
+       "label": "Talk to an advisor",
+       "href": "#apply"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "theme": "tint",
+   "quotes": true,
+   "kicker": "Your instructors",
+   "title": "Who teaches the course",
+   "items": [
+    {
+     "name": "Manikanta Kona",
+     "photo": "/assets/images/people/manikanta-kona.png",
+     "role": "Founder, Edify",
+     "quote": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning."
+    },
+    {
+     "name": "Ravi Krishna",
+     "photo": "/assets/images/people/ravi-krishna.png",
+     "role": "Chief Technologist, Edify",
+     "quote": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions."
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "kicker": "Career support",
+   "title": "Career support that comes with the course",
+   "lead": "Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "doc",
+     "title": "Portfolio",
+     "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+    },
+    {
+     "icon": "user",
+     "title": "Resume",
+     "text": "A one-page resume rebuilt around the systems you built, your course project and its business outcome."
+    },
+    {
+     "icon": "handshake",
+     "title": "LinkedIn and introductions",
+     "text": "LinkedIn profile work, plus introductions to employers where your background fits the role."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about this course",
+   "lead": "Something missing? Book a 20‑minute advisor call.",
+   "open": true,
+   "items": [
+    {
+     "q": "Do I need a CS background or prior ML experience?",
+     "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom, BBA, and self-taught coders. The opening modules cover the GenAI fundamentals, LangGraph patterns, and agent design from scratch. What you do need is consistency and regular practice."
+    },
+    {
+     "q": "Will I actually ship production agents, or only build toy demos?",
+     "a": "You actually ship. Every learner deploys a working multi-agent system on LangGraph with MCP-served tools, A2A coordination between agents, and an eval harness with golden datasets, drift monitoring, and cost guardrails. The project runs in a controlled project environment, not a notebook."
+    },
+    {
+     "q": "Will I prep for AIPMM AI Engineer and Pragmatic Principal Engineer (Multi-Agent Systems) certs?",
+     "a": "Yes. The curriculum is mapped to the AIPMM AI Engineer track and the Pragmatic Principal Engineer (Multi-Agent Systems) credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+    },
+    {
+     "q": "How is the learning workload structured?",
+     "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+    },
+    {
+     "q": "Is placement support really 1:1, and which companies hire AI engineers?",
+     "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+    },
+    {
+     "q": "Online, weekend, or on-campus?",
+     "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same shipped project, multi-agent system, MCP fleet, A2A coordination, eval harness, only the schedule changes."
+    },
+    {
+     "q": "What if I fall behind, or can't continue mid-class?",
+     "a": "Freeze your seat for up to 90 days and rejoin the next class, no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "See the classroom before you decide",
+   "body": "Join a free class at our Gachibowli campus any Saturday afternoon, or book a 20-minute call with an advisor from anywhere.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Request a callback",
+     "href": "#apply",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

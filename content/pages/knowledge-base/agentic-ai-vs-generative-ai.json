@@ -1,0 +1,162 @@
+{
+  "path": "/knowledge-base/agentic-ai-vs-generative-ai",
+  "title": "Agentic AI vs Generative AI: The Difference | Edify Nuva",
+  "description": "Generative AI creates content when you ask. Agentic AI pursues a goal over several steps and takes action. Compare them side by side with one work example.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "Generative AI creates content when you ask.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "Agentic AI vs generative AI: what is the difference?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "Agentic AI vs generative AI: what is the difference?",
+      "lead": "Generative AI produces something new, such as text, images or code, in response to a prompt. Agentic AI works toward a goal: it plans, makes decisions and takes actions across several steps, usually with a generative model doing the reasoning inside it.",
+      "aside": {
+        "type": "photo",
+        "src": "presenter",
+        "alt": "A man presenting to his team"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Generative AI",
+              "Agentic AI"
+            ],
+            [
+              "You give it",
+              "A prompt",
+              "A goal and some limits"
+            ],
+            [
+              "You get back",
+              "Content",
+              "A finished task, or a request for approval"
+            ],
+            [
+              "Number of steps",
+              "Usually one",
+              "Several, chosen along the way"
+            ],
+            [
+              "Touches other systems",
+              "Not by itself",
+              "Yes, through tools and APIs"
+            ],
+            [
+              "How you test it",
+              "Is the output good?",
+              "Was the outcome right, and was each action allowed?"
+            ]
+          ]
+        },
+        "IBM describes the split in similar terms: generative AI creates content from a prompt, while agentic AI makes decisions and acts with varying levels of autonomy ([IBM](https://www.ibm.com/think/topics/agentic-ai-vs-generative-ai)).",
+        {
+          "h2": "The same request, both ways"
+        },
+        "A support manager wants help with overdue tickets.",
+        {
+          "ul": [
+            "**Generative AI** writes a polite update that the manager can paste into each ticket.",
+            "**Agentic AI** finds the overdue tickets, reads each history, drafts an update for each one, reassigns two that sit with the wrong team, and lists three that need a person."
+          ]
+        },
+        "The second version needs access to the ticket system, rules about what it may change and a log of what it did. That extra engineering is most of the work in an agentic project.",
+        {
+          "h2": "They are layers, so you learn both"
+        },
+        "Agentic systems are built on generative models. Learn prompting, retrieval and output checking first, then add tools, planning and evaluation. Skipping the first layer makes the second hard to debug.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "IBM: Agentic AI vs. generative AI",
+              "https://www.ibm.com/think/topics/agentic-ai-vs-generative-ai"
+            ],
+            [
+              "Anthropic: Building effective agents",
+              "https://www.anthropic.com/research/building-effective-agents"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is agentic AI replacing generative AI?",
+          "a": "No. An agent depends on a generative model to reason and write. The change is in what surrounds the model: tools, memory, limits and tests."
+        },
+        {
+          "q": "Is RAG generative or agentic?",
+          "a": "Plain RAG is generative: it searches once, then answers. It becomes agentic when the model decides whether to search, what to search for and when it has enough."
+        },
+        {
+          "q": "Which one should a beginner learn first?",
+          "a": "Generative AI. You need to be able to judge a single model response before you can judge a chain of them."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "What is RAG, and how does it work?",
+          "text": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers.",
+          "href": "/knowledge-base/what-is-rag"
+        },
+        {
+          "title": "What are AI guardrails?",
+          "text": "AI guardrails are checks that limit what an AI system can read, say and do.",
+          "href": "/knowledge-base/what-are-ai-guardrails"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

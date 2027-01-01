@@ -1,0 +1,151 @@
+{
+  "path": "/knowledge-base/what-is-workday-extend",
+  "title": "What Is Workday Extend? Uses and Skills | Edify Nuva",
+  "description": "Workday Extend lets you build custom apps and AI agents that run inside Workday, using its data and security. See examples and how it differs from Studio.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "Workday Extend lets you build custom apps and AI agents that run inside Workday, using its data and security.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is Workday Extend?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What is Workday Extend?",
+      "lead": "Workday Extend is the toolset for building your own apps, automations and AI agents on Workday. What you build uses Workday's data, security and look, so employees do not need another login or system.",
+      "aside": {
+        "type": "photo",
+        "src": "hrTalk",
+        "alt": "A people partner taking notes with a colleague"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "What people build with it"
+        },
+        {
+          "ul": [
+            "A form to request a company car, with approvals",
+            "A tracker for safety equipment issued to staff",
+            "A volunteering app linked to time off",
+            "An agent that checks whether a new hire's documents are complete"
+          ]
+        },
+        "These are small, specific needs that standard Workday does not cover and a separate product would overcomplicate.",
+        {
+          "h2": "Extend, Studio or EIB"
+        },
+        {
+          "table": [
+            [
+              "Tool",
+              "Use it to"
+            ],
+            [
+              "Extend",
+              "Build an app or agent that people use inside Workday"
+            ],
+            [
+              "Studio",
+              "Build a complex integration between Workday and another system"
+            ],
+            [
+              "EIB",
+              "Move data in or out with a simple file-based integration"
+            ]
+          ]
+        },
+        {
+          "h2": "What changed with AI"
+        },
+        "Workday now presents Extend as ready for agents. Its Developer Agent can write apps and orchestrations from a plain-language goal, and developers can work in tools such as Claude Code, Cursor or VS Code ([Workday](https://www.workday.com/en-us/products/platform-product-extensions/app-development.html)). Someone still has to define the business process, set the security and test the result.",
+        {
+          "h2": "Skills to build, in order"
+        },
+        {
+          "ol": [
+            "Workday business processes and security groups.",
+            "Reports and calculated fields, to know where data lives.",
+            "JSON, REST APIs and basic scripting.",
+            "App design in Extend, then orchestrations and agents."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Workday: App development with Extend",
+              "https://www.workday.com/en-us/products/platform-product-extensions/app-development.html"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Do I need to be a developer to use Workday Extend?",
+          "a": "Some coding knowledge helps. Workday's builder and AI tools lower the barrier, but scripting and API knowledge are needed for anything beyond a simple app."
+        },
+        {
+          "q": "Is Workday Extend included with Workday?",
+          "a": "It is licensed separately. Ask your Workday account team what your contract covers."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "What is Salesforce Agentforce?",
+          "text": "Agentforce is the Salesforce platform for building AI agents that work with your CRM data.",
+          "href": "/knowledge-base/what-is-agentforce"
+        },
+        {
+          "title": "MCP vs API: what is the difference?",
+          "text": "An API lets one program call another.",
+          "href": "/knowledge-base/mcp-vs-api"
+        },
+        {
+          "title": "Workday Integrations course",
+          "text": "EIB, Core Connectors, Studio, APIs, security and testing.",
+          "href": "/programs/workday-integrations-course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "path": "/knowledge-base/snowflake-vs-databricks",
+  "title": "Snowflake vs Databricks: Which to Learn First? | Edify Nuva",
+  "description": "Snowflake began as a SQL data warehouse and Databricks began with Apache Spark. Compare how they work, the jobs they suit and which one to learn first.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "Snowflake began as a SQL data warehouse and Databricks began with Apache Spark.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "Snowflake vs Databricks: which should you learn?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "Snowflake vs Databricks: which should you learn?",
+      "lead": "Learn Snowflake first if you work mainly in SQL and reporting. Learn Databricks first if you write Python and care about large pipelines or machine learning. The two now overlap a lot, so skills from one carry over to the other.",
+      "aside": {
+        "type": "photo",
+        "src": "devsDesks",
+        "alt": "Two engineers at work at their desks"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Snowflake",
+              "Databricks"
+            ],
+            [
+              "Started as",
+              "A cloud data warehouse",
+              "A platform built on Apache Spark"
+            ],
+            [
+              "Main language",
+              "SQL, with Python through Snowpark",
+              "Python and SQL, with Spark"
+            ],
+            [
+              "You manage",
+              "Virtual warehouses, sized by workload",
+              "Clusters or serverless compute"
+            ],
+            [
+              "Table formats",
+              "Its own format, plus Apache Iceberg",
+              "Delta Lake, plus Apache Iceberg"
+            ],
+            [
+              "AI features",
+              "Cortex",
+              "Genie, MLflow and agent tools"
+            ],
+            [
+              "Governance",
+              "Horizon Catalog",
+              "Unity Catalog"
+            ]
+          ]
+        },
+        "Snowflake runs as a self-managed service with separate storage, compute and cloud services layers ([Snowflake](https://docs.snowflake.com/en/user-guide/intro-key-concepts)). Databricks calls its approach a lakehouse, which puts warehouse features on top of files in your own cloud storage ([Databricks](https://docs.databricks.com/aws/en/lakehouse/)).",
+        {
+          "h2": "Pick by the work you want"
+        },
+        {
+          "ul": [
+            "**Analyst or analytics engineer:** Snowflake, then dbt and a BI tool.",
+            "**Data engineer:** either one. Search job ads in your city and count.",
+            "**Machine learning engineer:** Databricks, then MLflow.",
+            "**Consultant:** both, starting with whichever your clients use."
+          ]
+        },
+        {
+          "h2": "What carries over"
+        },
+        "SQL, data modeling, incremental loading, data quality tests, access control and cost tuning are the same ideas on both. Someone who has built one complete pipeline on Snowflake can usually read a Databricks project within a few weeks.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Snowflake: Key concepts and architecture",
+              "https://docs.snowflake.com/en/user-guide/intro-key-concepts"
+            ],
+            [
+              "Databricks: What is a data lakehouse?",
+              "https://docs.databricks.com/aws/en/lakehouse/"
+            ],
+            [
+              "Databricks: Introduction",
+              "https://docs.databricks.com/aws/en/introduction/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is Databricks harder to learn than Snowflake?",
+          "a": "It has more to learn at the start, because Spark and compute choices come early. A person with solid Python often finds it comfortable."
+        },
+        {
+          "q": "Do companies use both?",
+          "a": "Yes. Large companies often run machine learning on one and reporting on the other, and share tables between them."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is Snowflake Cortex?",
+          "text": "Snowflake Cortex is the set of AI features that run inside Snowflake, next to your data.",
+          "href": "/knowledge-base/what-is-snowflake-cortex"
+        },
+        {
+          "title": "What is Unity Catalog in Databricks?",
+          "text": "Unity Catalog controls who can use which data and AI assets in Databricks, and records how they connect.",
+          "href": "/knowledge-base/what-is-unity-catalog"
+        },
+        {
+          "title": "What are Microsoft Fabric and OneLake?",
+          "text": "Microsoft Fabric joins data engineering, warehousing and Power BI in one service.",
+          "href": "/knowledge-base/microsoft-fabric-and-onelake"
+        },
+        {
+          "title": "Databricks Data Engineering course",
+          "text": "Spark, Delta Lake, Lakeflow and Unity Catalog.",
+          "href": "/programs/databricks-data-engineering-course"
+        }
+      ]
+    }
+  ]
+}

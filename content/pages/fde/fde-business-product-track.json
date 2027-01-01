@@ -1,0 +1,175 @@
+{
+  "path": "/fde-business-product-track",
+  "title": "AI Consulting Skills: FDE Business and Product Track",
+  "description": "The AI consulting skills in every FDE program: discovery, process maps, business cases, testable requirements, evals, go-live and measured results.",
+  "course": {
+    "name": "Business and Product track",
+    "description": "Discovery, process maps, business cases, testable requirements, evals, go-live and measured results: the 10 business modules in every FDE program.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Business and Product track"
+        }
+      ],
+      "title": "AI consulting skills: find the problem, prove the result",
+      "lead": [
+        "Ten modules every FDE learner takes, whatever platform they choose. You learn to turn a client’s request into a measurable problem, a tested pilot and a result a finance team will accept."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "See the seven programs",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "10, the same in every program"
+        },
+        {
+          "label": "Practice",
+          "value": "16 projects with fictional clients"
+        },
+        {
+          "label": "Coding",
+          "value": "Not needed for this track"
+        },
+        {
+          "label": "Ends with",
+          "value": "A mock FDE interview"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "stickyBoard",
+        "alt": "A process map covered in sticky notes"
+      }
+    },
+    {
+      "type": "features",
+      "title": "The ten modules",
+      "items": [
+        {
+          "title": "Foundation for the FD AI Engineer",
+          "text": "Applications, business, enterprise systems, delivery and AI in one picture."
+        },
+        {
+          "title": "Delivery lifecycle, pod and role charter",
+          "text": "Four stages, evidence gates, the pod, a RACI and the weekly client update."
+        },
+        {
+          "title": "Problems, people and discovery",
+          "text": "From a request to a measurable problem, and the first 14 days on site."
+        },
+        {
+          "title": "Process redesign, data and baselines",
+          "text": "Map how work flows, split what the agent does from what a person does, fix the baseline."
+        },
+        {
+          "title": "Priorities, business case and AI cost",
+          "text": "Score the options, cost every AI task and test a worse case."
+        },
+        {
+          "title": "Requirements that can be tested",
+          "text": "Stories, acceptance criteria and thresholds for AI behavior."
+        },
+        {
+          "title": "Designing AI solutions and prototypes",
+          "text": "Choose the simplest design that works and prototype it in days."
+        },
+        {
+          "title": "Evals, responsible AI and data protection",
+          "text": "Eval sets, fairness, misuse tests, DPDP readiness and the release decision."
+        },
+        {
+          "title": "Proposal, go-live, adoption and enablement",
+          "text": "The five-minute pitch, the pilot, rollback, adoption and client enablement."
+        },
+        {
+          "title": "Measure, operate and expand",
+          "text": "The result against a control group, weekly operations and the next use case."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Who goes deepest here",
+      "body": [
+        "Senior business analysts, AI product managers and FDE analysts make this their main track, and learn enough of the other two to work in a delivery team.",
+        "From the fourth module on, each lesson has a task on your own platform, so a Salesforce learner prices AI credits while a Snowflake learner estimates warehouse compute."
+      ],
+      "media": {
+        "src": "csmTalk",
+        "alt": "Two people talking at a round table with a laptop"
+      }
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "The four stages every module fits into",
+      "lead": "Each stage ends with evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "programs",
+      "title": "Choose the program it belongs to"
+    },
+    {
+      "type": "faq",
+      "title": "Questions about this track",
+      "items": [
+        {
+          "q": "Do I need to code for the business modules?",
+          "a": "No. You use process maps, a business case model, eval sets and a no-code helper."
+        },
+        {
+          "q": "Why do engineers need business modules?",
+          "a": "Because the role is judged on the client’s result. An agent that works but solves the wrong problem does not get used."
+        },
+        {
+          "q": "What do I finish with?",
+          "a": "A complete engagement file for one client use case, from the discovery plan to the expansion pitch, and a mock FDE interview."
+        },
+        {
+          "q": "Is responsible AI covered?",
+          "a": "Yes. One module covers eval sets, fairness, misuse tests, readiness for India’s DPDP Act and the release decision."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ask which program fits you",
+      "body": "Tell an advisor what you do today. We will suggest a program and a batch.",
+      "ctas": [
+        {
+          "label": "Request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

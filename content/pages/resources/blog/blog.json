@@ -1,0 +1,100 @@
+{
+ "path": "/blog",
+ "title": "Forward Deployed Engineering Blog: MCP, Evals | Edify Nuva",
+ "description": "The forward deployed engineering blog from Edify Nuva: practice notes on MCP, evals, Agentforce vs Now Assist, Hyderabad GCC jobs and the 2026 market.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Blog"
+    }
+   ],
+   "badge": "Practice, Platforms, Careers",
+   "title": "Forward deployed engineering blog",
+   "lead": "How forward deployed engineers actually work, written from the classroom: discovery, MCP, evals, the platforms and the market.",
+   "ctas": []
+  },
+  {
+   "type": "feed",
+   "category": "Blog",
+   "limit": 20,
+   "id": "latest-posts"
+  },
+  {
+   "type": "rows",
+   "id": "latest",
+   "kicker": "From the archive",
+   "title": "Earlier guides",
+   "lead": "Source-backed guidance from instructors and curriculum teams, not generic AI commentary.",
+   "items": [
+    {
+     "icon": "layers",
+     "title": "A governed ITSM workflow in AI Agent Studio",
+     "text": "Agent tools, ACLs, testing, escalation and trace evidence in incident triage.",
+     "meta": "ServiceNow, AI Agents, 11 min read",
+     "href": "/resources/blog/servicenow-ai-agent-studio"
+    },
+    {
+     "icon": "code",
+     "title": "From prompt to production AI agent",
+     "text": "Scope, tools, context, guardrails, evaluation, deployment and monitoring.",
+     "meta": "AI Engineering, 12 min read",
+     "href": "/resources/blog/production-ai-agent-lifecycle"
+    },
+    {
+     "icon": "spark",
+     "title": "Why semantic models matter for AI analytics",
+     "text": "Business definitions, measures, metadata and access controls for trusted answers.",
+     "meta": "Power BI, Fabric, 10 min read",
+     "href": "/resources/blog/semantic-models-for-ai-analytics"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "cols": true,
+   "kicker": "Browse by type",
+   "title": "Find the resource for your next decision",
+   "lead": "The FDE hub and a free online class, across AI engineering, ServiceNow, Salesforce, data and FDE careers.",
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Forward Deployed AI Engineer hub",
+     "text": "Understand the role, assess skills, compare adjacent roles and choose a learning path.",
+     "meta": "Knowledge hub",
+     "href": "/fde-hub"
+    },
+    {
+     "icon": "calendar",
+     "title": "Free demo class",
+     "text": "Observe the teaching approach and ask what a current learning path includes.",
+     "meta": "Event",
+     "href": "/online-fde-course#demo"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Not sure which path fits?",
+   "body": "Book a 20\u2011minute advisor call. We will map your current role to the right program and show you a class project.",
+   "ctas": [
+    {
+     "label": "Book an advisor call",
+     "href": "#apply"
+    },
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

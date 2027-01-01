@@ -1,0 +1,484 @@
+{
+  "path": "/",
+  "title": "Forward Deployed Engineer Training in Hyderabad | Edify Nuva",
+  "description": "Forward deployed engineer training in Hyderabad and live online. Seven programs: general, Salesforce, ServiceNow, Workday, Snowflake, Databricks and Fabric.",
+  "blocks": [
+    {
+      "type": "homehero",
+      "title": "Become a ==Forward Deployed== AI Engineer",
+      "lead": [
+        "Learn to find the business problem, build the AI agent and get it working on the platform the client already runs.",
+        "Study in person at our Gachibowli campus in Hyderabad, or join the same classes live online from anywhere."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "Compare the programs",
+          "href": "#programs"
+        }
+      ],
+      "listTitle": "Seven exclusive programs",
+      "listNote": "One built for the platform you work on. Find yours."
+    },
+    {
+      "type": "numbers",
+      "title": "Companies our alumni work at"
+    },
+    {
+      "type": "ways",
+      "title": "In person in Hyderabad, live online everywhere else",
+      "items": [
+        {
+          "title": "In person in Gachibowli",
+          "body": "Classes at Meenakshi Tech Park, a short ride from HITEC City, Madhapur, Kondapur and the Financial District. Your trainer is in the room and checks your code with you.",
+          "photo": {
+            "src": "/assets/images/campus/gachibowli-class.webp",
+            "alt": "A trainer at a whiteboard with learners working on laptops"
+          },
+          "ctas": [
+            {
+              "label": "See the Hyderabad campus",
+              "href": "/fde-course-hyderabad"
+            }
+          ]
+        },
+        {
+          "title": "Live online on IST and PST",
+          "body": "The same trainers teach you live, on evening and weekend batches. You ask questions in class, share your screen and get your work reviewed. It is not a library of recorded videos.",
+          "photo": {
+            "src": "liveWave",
+            "alt": "A woman waving at the start of a video call"
+          },
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tracks",
+      "tone": "gray",
+      "id": "programs",
+      "title": "Three tracks, aligned to one client project",
+      "lead": "Pick a program. The platform changes and the way of working stays the same. Every stage ends at a gate, where the client decides to go, change or stop."
+    },
+    {
+      "type": "whatis",
+      "title": "What is a forward deployed AI engineer?",
+      "body": [
+        "An engineer who works inside a client’s business, finds a problem worth solving and builds an AI system the client’s people use every day.",
+        "A developer is judged on the code. A forward deployed engineer is judged on whether the client’s process got better, so the job runs from the first interview with the people doing the work to the numbers after launch."
+      ],
+      "ctas": [
+        {
+          "label": "Read the full guide",
+          "href": "/what-is-a-forward-deployed-ai-engineer",
+          "style": "line"
+        }
+      ],
+      "columns": [
+        "Part of the job",
+        "Software developer",
+        "Forward deployed AI engineer"
+      ],
+      "rows": [
+        [
+          "Where the work starts",
+          "A ticket or a specification",
+          "A conversation with the people doing the work"
+        ],
+        [
+          "What gets built",
+          "A feature",
+          "An AI agent connected to the client’s systems"
+        ],
+        [
+          "How quality is judged",
+          "Tests pass",
+          "Tests, evals and a before and after measure"
+        ],
+        [
+          "Who they talk to",
+          "The engineering team",
+          "Process owners, users, security and leadership"
+        ],
+        [
+          "When it is finished",
+          "The release ships",
+          "People use it and the result is measured"
+        ]
+      ]
+    },
+    {
+      "type": "alumni",
+      "title": "Alumni stories: where our graduates work now",
+      "lead": "Pick a name to see who they are, where they work and the program they took. Each one links to LinkedIn, so you can check it yourself.",
+      "people": [
+        "sahithi-mathe",
+        "sai-krishna-u",
+        "shivani-singh",
+        "sadhan-reddy-maddula",
+        "phani-priya",
+        "ravikiran-garimella",
+        "krupa-varma",
+        "sukanya-umbarkar"
+      ],
+      "items": [
+        {
+          "quote": "The project code was already running in a partner tenant. The interview was just defending what I'd shipped.",
+          "name": "Spandana Bala",
+          "role": "Senior Front-End Engineer",
+          "company": "Microsoft"
+        },
+        {
+          "quote": "Quote-revision agent went into a manufacturing client's CPQ org six weeks after I graduated.",
+          "name": "Mujahed Mohammed",
+          "role": "Salesforce Platform Engineer",
+          "company": "Deloitte"
+        },
+        {
+          "quote": "They built a portfolio that made companies write to me first. Different physics from a job board.",
+          "name": "Rahul Dhamma",
+          "role": "UX and UI Designer",
+          "company": "ServiceNow"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Meet all the alumni",
+          "href": "/alumni",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "audience",
+      "title": "Who joins, and what they start with",
+      "items": [
+        {
+          "title": "Students and new graduates",
+          "body": "You finish with a working project and a client case you can explain in an interview, beyond a certificate.",
+          "photo": {
+            "src": "studentsPink",
+            "alt": "Two students with a backpack and a laptop"
+          },
+          "cta": {
+            "label": "For students",
+            "href": "/fde-course-for-students"
+          }
+        },
+        {
+          "title": "Career switchers",
+          "body": "Support, testing, analysis and operations people already know how clients work. We teach the engineering from the ground up.",
+          "photo": {
+            "src": "interviewMan",
+            "alt": "A man listening in a meeting, his laptop open"
+          },
+          "cta": {
+            "label": "For career switchers",
+            "href": "/fde-course-for-career-switchers"
+          }
+        },
+        {
+          "title": "Working professionals",
+          "body": "Salesforce, ServiceNow, Workday and data engineers move from closing tickets to owning the outcome, on evening and weekend batches.",
+          "photo": {
+            "src": "devSmile",
+            "alt": "An engineer at a desk with several screens"
+          },
+          "cta": {
+            "label": "For professionals",
+            "href": "/fde-course-for-working-professionals"
+          }
+        }
+      ]
+    },
+    {
+      "type": "trainers",
+      "photo": {
+        "src": "boardHands",
+        "alt": "A system diagram being drawn on a whiteboard"
+      },
+      "tone": "gray",
+      "title": "The people behind the programs",
+      "lead": "An enterprise AI architect, a chief technologist and a Salesforce solution architect.",
+      "ctas": [
+        {
+          "label": "About Edify Nuva",
+          "href": "/about",
+          "style": "line"
+        }
+      ],
+      "items": [
+        {
+          "name": "Manikanta Kona",
+          "role": "Founder, Edify Nuva",
+          "text": "Enterprise AI architect and Purdue University alumnus. Leads enterprise modernization.",
+          "photo": "/assets/images/people/manikanta-kona.png",
+          "linkedin": "https://www.linkedin.com/in/manikanta-kona-4163925/"
+        },
+        {
+          "name": "Ravi Krishna",
+          "role": "Chief Technologist, Edify Nuva",
+          "text": "AI implementation strategist who works across AWS, Terraform, Docker and Kubernetes.",
+          "photo": "/assets/images/people/ravi-krishna.png",
+          "linkedin": "https://www.linkedin.com/in/ravi2krishna/"
+        },
+        {
+          "name": "Vijay Nalam",
+          "role": "Salesforce Solution Architect",
+          "text": "Osmania University graduate who designs Salesforce solutions.",
+          "photo": "/assets/images/people/vijay-nalam.webp",
+          "linkedin": "https://www.linkedin.com/in/vijay-nalam-1756a6124/"
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "photo": {
+        "src": "/assets/images/campus/classroom-session.webp",
+        "alt": "A trainer presenting to learners around a table"
+      },
+      "id": "free-class",
+      "title": "Come to a free class this Saturday",
+      "body": [
+        "Watch an AI agent get built in class, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "id": "home-form",
+        "title": "Reserve a seat",
+        "source": "Home free class",
+        "button": "Reserve my seat"
+      }
+    },
+    {
+      "type": "courses",
+      "title": "Other courses we teach",
+      "lead": "Prefer to go deep on one platform or stack? These run in person and live online too.",
+      "groups": [
+        {
+          "title": "Salesforce",
+          "items": [
+            [
+              "Salesforce Admin",
+              "/courses/salesforce-admin-course"
+            ],
+            [
+              "Salesforce Developer",
+              "/programs/salesforce-development-course"
+            ],
+            [
+              "Salesforce BA and Consultant",
+              "/programs/salesforce-masters-course"
+            ],
+            [
+              "Salesforce Data 360",
+              "/programs/salesforce-data-cloud-course"
+            ],
+            [
+              "Salesforce, all clouds",
+              "/programs/salesforce-all-clouds-masters-course"
+            ]
+          ]
+        },
+        {
+          "title": "ServiceNow",
+          "items": [
+            [
+              "ServiceNow Admin",
+              "/programs/servicenow-admin-course"
+            ],
+            [
+              "ServiceNow Developer",
+              "/programs/servicenow-development-course"
+            ],
+            [
+              "ServiceNow ITAM",
+              "/courses/servicenow-itam-course"
+            ],
+            [
+              "ServiceNow ITOM",
+              "/courses/servicenow-itom-course"
+            ],
+            [
+              "ServiceNow, all applications",
+              "/programs/servicenow-masters-course"
+            ]
+          ]
+        },
+        {
+          "title": "Full stack and cloud",
+          "items": [
+            [
+              "Full Stack and AI Agents",
+              "/programs/fullstack-ai-agents-course"
+            ],
+            [
+              "Full Stack Java",
+              "/programs/full-stack-java-course"
+            ],
+            [
+              "Python and AI Agents",
+              "/programs/python-ai-agents-course"
+            ],
+            [
+              "Multi Cloud DevOps and AI",
+              "/programs/multicloud-devops-ai-agents-course"
+            ]
+          ]
+        },
+        {
+          "title": "Data platforms",
+          "items": [
+            [
+              "Snowflake Data Engineering",
+              "/programs/snowflake-data-engineering-course"
+            ],
+            [
+              "Databricks Data Engineering",
+              "/programs/databricks-data-engineering-course"
+            ],
+            [
+              "Microsoft Fabric Data Engineering",
+              "/programs/microsoft-fabric-data-engineering-course"
+            ],
+            [
+              "Snowflake FDE",
+              "/programs/snowflake-forward-deployed-ai-engineer-course"
+            ],
+            [
+              "Databricks FDE",
+              "/programs/databricks-forward-deployed-ai-engineer-course"
+            ]
+          ]
+        },
+        {
+          "title": "Workday",
+          "items": [
+            [
+              "Workday HCM",
+              "/programs/workday-hcm-course"
+            ],
+            [
+              "Workday Finance",
+              "/programs/workday-finance-course"
+            ],
+            [
+              "Workday Integrations",
+              "/programs/workday-integrations-course"
+            ],
+            [
+              "Workday Payroll",
+              "/programs/workday-payroll-course"
+            ],
+            [
+              "Workday Recruiting",
+              "/programs/workday-recruiting-course"
+            ]
+          ]
+        },
+        {
+          "title": "AI and data",
+          "items": [
+            [
+              "AI Engineer: GenAI and Agentic",
+              "/programs/ai-agentic-engineer-course"
+            ],
+            [
+              "Data Engineering and AI",
+              "/programs/ai-data-engineering-course"
+            ],
+            [
+              "Data Analyst and AI",
+              "/programs/data-analyst-course"
+            ],
+            [
+              "Power BI and AI Agents",
+              "/programs/power-bi-course"
+            ]
+          ]
+        }
+      ],
+      "ctas": [
+        {
+          "label": "See all courses",
+          "href": "/programs",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "feed",
+      "tone": "gray",
+      "title": "Guides for future FDEs",
+      "category": [
+        "Blog",
+        "Career guidance"
+      ],
+      "limit": 3,
+      "more": {
+        "label": "All posts",
+        "href": "/blog"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Questions people ask before they join",
+      "items": [
+        {
+          "q": "Which FDE program should I choose?",
+          "a": "Choose the platform you already work on: Salesforce, ServiceNow, Workday, Snowflake, Databricks or Microsoft Fabric. If you come from cloud, DevOps or security, or want to work on any stack, choose the general Forward Deployed AI Engineer program."
+        },
+        {
+          "q": "What is the same in every program?",
+          "a": "Ten Business and Product modules and ten AI and Data modules. The platform modules change with the program: 10 for the general, Snowflake, Databricks and Microsoft Fabric programs, 12 for Workday, 65 for Salesforce and 153 for ServiceNow."
+        },
+        {
+          "q": "Can I study in person in Hyderabad?",
+          "a": "Yes. Classes run at our campus in Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. You can sit in on a [free class any Saturday](/free-fde-class-hyderabad) before you decide."
+        },
+        {
+          "q": "Are the online classes live?",
+          "a": "Yes. A trainer teaches every online class live, on IST and PST batches. You can speak up, share your screen and have your work reviewed. See [live online classes](/online-fde-course)."
+        },
+        {
+          "q": "Do I need to know how to code?",
+          "a": "The AI and Data modules use Python, SQL, HTML, CSS and JavaScript. Preparation videos and a readiness test cover them before you start. The Business and Product modules do not need coding."
+        },
+        {
+          "q": "How much does a forward deployed engineer earn in India?",
+          "a": "Glassdoor India showed an average of ₹14.6 LPA in November 2026, from a small sample mostly at 1 to 3 years of experience. The [salary guide](/forward-deployed-engineer-salary) has the sources and global ranges."
+        },
+        {
+          "q": "Does Edify Nuva help with placement?",
+          "a": "Yes: resume and portfolio work, LinkedIn profile help, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "path": "/knowledge-base/what-is-an-ai-agent",
+  "title": "What Is an AI Agent? Agent vs Chatbot | Edify Nuva",
+  "description": "An AI agent uses a language model to choose its own steps and tools until a task is done. See how it differs from a chatbot and a workflow, with an example.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is an AI agent, and how is it different from a chatbot?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What is an AI agent, and how is it different from a chatbot?",
+      "lead": "An AI agent is software in which a language model decides the next step, uses tools to take it, checks the result and carries on until the task is finished. A chatbot answers a message. An agent completes a job.",
+      "aside": {
+        "type": "photo",
+        "src": "engineerScreens",
+        "alt": "Engineers discussing a design across three screens"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Chatbot, workflow or agent"
+        },
+        "The three get mixed up because they often use the same model. The difference is who decides the order of the steps. Anthropic draws the line this way: in a workflow, models and tools follow paths written in code, while in an agent the model directs its own process and tool use ([Anthropic](https://www.anthropic.com/research/building-effective-agents)).",
+        {
+          "table": [
+            [
+              "",
+              "Chatbot",
+              "Workflow",
+              "Agent"
+            ],
+            [
+              "Who picks the next step",
+              "The person typing",
+              "The developer, in code",
+              "The model, at run time"
+            ],
+            [
+              "Uses tools",
+              "Rarely",
+              "Yes, in a fixed order",
+              "Yes, in the order it chooses"
+            ],
+            [
+              "Good for",
+              "Questions and answers",
+              "Known steps that repeat",
+              "Tasks where the steps vary"
+            ],
+            [
+              "Main risk",
+              "A wrong answer",
+              "A case nobody planned for",
+              "A wrong action"
+            ]
+          ]
+        },
+        {
+          "h2": "What happens when an agent runs"
+        },
+        {
+          "flow": [
+            [
+              "Goal",
+              "A refund request arrives"
+            ],
+            [
+              "Plan",
+              "Look up the order first"
+            ],
+            [
+              "Act",
+              "Call the order system"
+            ],
+            [
+              "Check",
+              "Order is 12 days old, inside policy"
+            ],
+            [
+              "Finish",
+              "Draft the refund for approval"
+            ]
+          ]
+        },
+        "If the order lookup had failed, the agent could have searched by email address instead. A fixed workflow would have stopped there. That freedom is the reason to use an agent, and the reason it needs limits: a list of allowed tools, a maximum number of steps and a person who approves anything that costs money.",
+        {
+          "h2": "When not to use one"
+        },
+        "Start with the simplest thing that works. If you can draw the process as a flowchart that rarely changes, build the workflow. It costs less to run and is easier to test. Move to an agent when the path depends on what each step turns up.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Anthropic: Building effective agents",
+              "https://www.anthropic.com/research/building-effective-agents"
+            ],
+            [
+              "Model Context Protocol: Architecture",
+              "https://modelcontextprotocol.io/docs/learn/architecture"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is ChatGPT an AI agent?",
+          "a": "It can act as one. Used for plain questions it behaves like a chatbot. When it browses, runs code or completes a task through several tool calls, it is working as an agent."
+        },
+        {
+          "q": "Do AI agents need MCP?",
+          "a": "No. An agent needs tools, and those can be ordinary functions in your code. MCP helps when the same tools should work with several AI applications."
+        },
+        {
+          "q": "What skills do I need to build an agent?",
+          "a": "Python, API calls, prompt design, and enough testing discipline to prove the agent does the job before it touches a live system."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "Agentic AI vs generative AI: what is the difference?",
+          "text": "Generative AI creates content when you ask.",
+          "href": "/knowledge-base/agentic-ai-vs-generative-ai"
+        },
+        {
+          "title": "What does human in the loop mean in AI?",
+          "text": "Human in the loop means a person reviews or approves what an AI system does at set points.",
+          "href": "/knowledge-base/human-in-the-loop-ai"
+        },
+        {
+          "title": "MCP vs API: what is the difference?",
+          "text": "An API lets one program call another.",
+          "href": "/knowledge-base/mcp-vs-api"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

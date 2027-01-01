@@ -1,0 +1,153 @@
+{
+  "path": "/knowledge-base/what-is-context-engineering",
+  "title": "Context Engineering vs Prompt Engineering | Edify Nuva",
+  "description": "Context engineering is choosing what a language model sees at each step: instructions, documents, tool results and history. See how it differs from prompting.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "Context engineering is choosing what a language model sees at each step: instructions, documents, tool results and history.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is context engineering?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What is context engineering?",
+      "lead": "Context engineering is the work of deciding what information a language model sees at each step, and what to leave out. Prompt engineering is about wording the instructions. Context engineering covers everything else in the window as well.",
+      "aside": {
+        "type": "photo",
+        "src": "stickyPair",
+        "alt": "Two people sorting a backlog on a glass wall"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "What fills the context window"
+        },
+        {
+          "ul": [
+            "Instructions and rules",
+            "The current question",
+            "Documents found by search",
+            "Descriptions of the available tools",
+            "Results from earlier tool calls",
+            "Conversation history and saved notes"
+          ]
+        },
+        "In a long agent run, tool results and history can crowd out the parts that matter. Anthropic calls context a finite resource and describes \"context rot\": as the window fills, the model gets worse at recalling what is in it ([Anthropic](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)).",
+        {
+          "h2": "Prompt engineering vs context engineering"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Prompt engineering",
+              "Context engineering"
+            ],
+            [
+              "Question it asks",
+              "How should I word this?",
+              "What should the model see right now?"
+            ],
+            [
+              "Done",
+              "Once, then refined",
+              "At every step, by code"
+            ],
+            [
+              "Matters most for",
+              "Single requests",
+              "Agents and long conversations"
+            ]
+          ]
+        },
+        {
+          "h2": "Four habits that help"
+        },
+        {
+          "ol": [
+            "**Fetch on demand.** Give the agent a way to look things up, and leave the full manual out of the prompt.",
+            "**Trim tool results.** Return the five fields needed, not the 80 available.",
+            "**Summarize old steps** once they are finished, keeping decisions and open questions.",
+            "**Keep notes outside the window** in a file or database, and read them back when needed."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Anthropic: Effective context engineering for AI agents",
+              "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is prompt engineering still worth learning?",
+          "a": "Yes. Clear instructions are part of the context. Context engineering adds the choices about documents, tools and history around them."
+        },
+        {
+          "q": "Does a bigger context window solve the problem?",
+          "a": "Only partly. More room helps, but irrelevant text still costs money, adds delay and can distract the model."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is RAG, and how does it work?",
+          "text": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers.",
+          "href": "/knowledge-base/what-is-rag"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "RAG vs fine-tuning: which one do you need?",
+          "text": "Use RAG when answers depend on documents that change.",
+          "href": "/knowledge-base/rag-vs-fine-tuning"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

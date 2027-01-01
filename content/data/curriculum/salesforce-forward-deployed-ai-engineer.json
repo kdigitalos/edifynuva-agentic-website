@@ -1,0 +1,286 @@
+[
+ {
+  "title": "Salesforce Platform & the 2026 Stack for FDEs",
+  "meta": "5 modules",
+  "summary": "The four-layer stack as a delivery landscape, and where the forward deployed AI engineer works in it.",
+  "modules": [
+   {
+    "title": "CRM Fundamentals & the Customer 360 Apps",
+    "text": "Leads, accounts, opportunities, cases, the processes agents act on; Customer 360 apps: Sales, Service, Field, Marketing, Commerce, Revenue, Industries; Editions, Flex Credits, AppExchange and AgentExchange; Release cycle and API versioning"
+   },
+   {
+    "title": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
+    "text": "Data 360, integration, federation and harmonization; Customer 360, apps, semantics and workflow intelligence; Agentforce, digital workforce and action layer; AIforce, Claudeforce, Slackforce, Coworker and the Headless Toolkit"
+   },
+   {
+    "title": "Dev Orgs, Sandboxes & Production-Shaped Labs",
+    "text": "Developer Edition with Agentforce and Data 360 enabled; Sandbox strategy for customer engagements; Production-shaped lab data and separation of duties; sf CLI, VS Code and Code Builder"
+   },
+   {
+    "title": "The Forward Deployed AI Engineer Role",
+    "text": "FDE vs developer vs consultant vs architect; Customer-embedded delivery and mission ownership; Working with sponsors, platform owners and partners; Career path and certification map"
+   },
+   {
+    "title": "Salesforce Guardian, Zero Data Retention & the Trust Layer, FDE View",
+    "text": "Guardian and Zero Data Retention with model providers; Trust Layer request path, grounding, masking, toxicity, audit; Koa and model partners, Anthropic, AWS, Google, NVIDIA, OpenAI; What an FDE must evidence before go-live"
+   }
+  ]
+ },
+ {
+  "title": "Platform Configuration Essentials",
+  "meta": "4 modules",
+  "summary": "The configuration every agent inherits, security, data model, Lightning and automation.",
+  "modules": [
+   {
+    "title": "Security Model, Profiles, Permission Sets & Sharing",
+    "text": "Users, profiles and permission-set-led access; OWD, role hierarchy and sharing rules; Agent users and Einstein Agent permission sets; Auditing access before an agent acts"
+   },
+   {
+    "title": "Data Model & Data Quality",
+    "text": "Objects, fields, relationships and record types; Validation rules and formulas; Duplicate management and Data Loader; Data quality as a grounding prerequisite"
+   },
+   {
+    "title": "Lightning Apps, Pages & Coworker",
+    "text": "Lightning App Builder and record pages; Dynamic forms and actions; Agentforce Coworker in Lightning; Service Console and Sales workspaces"
+   },
+   {
+    "title": "Flow Builder for Agent Actions",
+    "text": "Record-triggered, screen and autolaunched flows; Approvals and Flow Orchestration; Flows as agent actions, inputs, outputs, guardrails; Debugging, fault paths and versioning"
+   }
+  ]
+ },
+ {
+  "title": "Apex, LWC & Integration Essentials",
+  "meta": "4 modules",
+  "summary": "Enough code to build the actions agents call and integrate the customer's estate.",
+  "modules": [
+   {
+    "title": "Apex for Agent Actions",
+    "text": "Apex fundamentals, SOQL and DML; Invocable methods for Flow and Agentforce; Bulk safety, sharing and security in actions; Testing and coverage"
+   },
+   {
+    "title": "Lightning Web Components Essentials",
+    "text": "LWC fundamentals and Lightning Data Service; Calling Apex from LWC; Agent-facing and Coworker experiences; Design system basics"
+   },
+   {
+    "title": "REST, Named Credentials & External Services",
+    "text": "Callouts, named and external credentials; Exposing Apex REST services; External Services from OpenAPI specs as agent actions; Error handling and observability"
+   },
+   {
+    "title": "Platform Events, MuleSoft & Integration Patterns",
+    "text": "Platform Events and Change Data Capture; MuleSoft Anypoint and agent actions; Integration patterns, request-reply, events, batch; Security and secrets for integrations"
+   }
+  ]
+ },
+ {
+  "title": "Sales & Service Cloud for Agent Delivery",
+  "meta": "4 modules",
+  "summary": "The two clouds most agent missions land in, know the process before you automate it.",
+  "modules": [
+   {
+    "title": "Sales Cloud Lead-to-Cash",
+    "text": "Leads, accounts, opportunities, products and forecasting; Sales processes and stages; Where Piper and Hunter plug in; Pipeline KPIs for agents"
+   },
+   {
+    "title": "Service Cloud Case-to-Resolution",
+    "text": "Cases, Omni-Channel, knowledge and SLAs; Service Console and Messaging channels; Where Casey, Paige and Fin plug in; Containment and CSAT metrics"
+   },
+   {
+    "title": "Experience Cloud, Field & Industries Touchpoints",
+    "text": "Experience Cloud sites for customer-facing agents; Field Service and Industries agents; Cross-cloud process consistency; Licensing implications"
+   },
+   {
+    "title": "Delivery Methodology & Well-Architected",
+    "text": "Salesforce delivery phases and gates; Well-Architected, trusted, easy, adaptable; OOB-first and declarative-first decisions; Partner delivery models"
+   }
+  ]
+ },
+ {
+  "title": "Agentforce 360 Engineering",
+  "meta": "6 modules",
+  "summary": "Build agents that do work, topics, actions, scripts, prompts and tests.",
+  "modules": [
+   {
+    "title": "Agentforce Architecture Deep Dive",
+    "text": "Atlas Reasoning Engine, planning and action selection; Koa and multi-model choice; Job-ready agents, Piper, Hunter, Casey, Paige, Fin, Carter, Marshall; Employee vs customer-facing runtime and channels"
+   },
+   {
+    "title": "Agent Builder, Topics, Instructions & Scope",
+    "text": "Creating agents and defining scope; Topics, classification descriptions and instructions; Standard vs custom topics; Testing conversations in the Builder"
+   },
+   {
+    "title": "Actions, Flow, Apex, Prompt Template & API",
+    "text": "Action contracts, inputs, outputs, descriptions; Wiring Flow and invocable Apex actions; Prompt template and External Services actions; Confirmation, approval and read-only guardrails"
+   },
+   {
+    "title": "Agent Script & Deterministic Behaviour",
+    "text": "What Agent Script adds over instructions; Defining control flow and allowed actions; Testing and versioning scripts; Script vs Flow vs Apex decisions"
+   },
+   {
+    "title": "Prompt Builder & Grounding",
+    "text": "Prompt templates and merge fields; Grounding with Apex, Flow and Data 360; Prompt template actions; Evaluating and versioning prompts"
+   },
+   {
+    "title": "Multi-Agent Design & Handoffs",
+    "text": "Single vs multi-agent topologies; Agent-to-agent and Agent Fabric interoperability; Escalation, human handoff and Slack notifications; Failure handling and fallbacks"
+   }
+  ]
+ },
+ {
+  "title": "Data 360 Grounding",
+  "meta": "5 modules",
+  "summary": "Unified, governed customer data is what decides whether an agent works.",
+  "modules": [
+   {
+    "title": "Data 360 Concepts & Setup",
+    "text": "Data streams, DLOs, DMOs and the Customer 360 Data Model; Data spaces and permissions; Identity resolution and unified profiles; Consumption credits and Digital Wallet"
+   },
+   {
+    "title": "Zero Copy & Ingestion",
+    "text": "Zero Copy, Snowflake, BigQuery, Databricks, AWS Glue, S3 Iceberg, Aurora, RDS, SageMaker; Ingestion API, connectors and MuleSoft; Informatica and the Metadata Platform; Choosing federation vs ingestion"
+   },
+   {
+    "title": "Retrievers, Search Indexes & Data Library",
+    "text": "Vector search and retrievers over DMOs and knowledge; Agentforce Data Library for files and Knowledge; Chunking, embedding and hybrid search; Measuring retrieval quality"
+   },
+   {
+    "title": "Calculated Insights, Segments & Enrichments",
+    "text": "Calculated Insights with SQL; Segments and activation; Enrichments back to CRM for agents and reps; Data actions triggering agents"
+   },
+   {
+    "title": "Grounding Quality & Data Readiness Assessment",
+    "text": "Assessing customer data readiness; Before/after accuracy evaluation; Consent, privacy and residency in grounding; Remediation plans"
+   }
+  ]
+ },
+ {
+  "title": "AIforce, MCP & Interoperability",
+  "meta": "4 modules",
+  "summary": "Make Salesforce agents work from Claude, Slack and other agents, safely.",
+  "modules": [
+   {
+    "title": "AIforce Architecture & Headless Toolkit",
+    "text": "AIforce as the live interface layer; Headless Toolkit, APIs, 60+ MCP tools and CLI; Permissions inheritance and Zero Data Retention; Beta status and roadmap"
+   },
+   {
+    "title": "Custom MCP Servers & Skills",
+    "text": "MCP protocol basics; Exposing Apex REST, Flows and agent actions as MCP tools; Building skills for Claude and Coworker; Publishing and governing on AgentExchange"
+   },
+   {
+    "title": "Claudeforce & Slackforce Delivery",
+    "text": "Salesforce in Claude, plugin, MCP server and 37 sales skills; Slack CRM, Slackbot and Slackforce Surfaces; Data exposure, channel and approval design; Pilot-to-scale rollout"
+   },
+   {
+    "title": "Cross-Platform Agent Interoperability",
+    "text": "Agent Fabric and third-party agents; Salesforce + ServiceNow and Workday handoffs; Informatica MCP servers with Bedrock AgentCore; Designing shared value metrics"
+   }
+  ]
+ },
+ {
+  "title": "Evaluation, Testing & Observability",
+  "meta": "4 modules",
+  "summary": "Prove it works before the customer finds out it does not.",
+  "modules": [
+   {
+    "title": "Evaluation Strategy for Agents",
+    "text": "Golden datasets and evaluation sets; Accuracy, safety, latency and Flex Credit cost metrics; Offline vs online evaluation; Acceptance criteria for agents and prompts"
+   },
+   {
+    "title": "Agentforce Testing Center & Regression",
+    "text": "Generating test cases from utterances; Batch testing and reading results; Regression across releases; Release gates"
+   },
+   {
+    "title": "Red-Teaming & Safety Testing",
+    "text": "Prompt injection and jailbreak testing; Data leakage and permission bypass tests; Bias and harmful output checks; Documenting findings and fixes"
+   },
+   {
+    "title": "Command Center, Observability & Cost",
+    "text": "Agentforce Command Center, sessions, quality, cost; Event Monitoring and logs; Alerting and incident response for agents; Consumption guardrails"
+   }
+  ]
+ },
+ {
+  "title": "Trust, Governance & Agent Fabric",
+  "meta": "4 modules",
+  "summary": "The layer customers audit against, learn the controls and the evidence.",
+  "modules": [
+   {
+    "title": "Einstein Trust Layer & Salesforce Guardian",
+    "text": "Dynamic grounding and secure retrieval; Masking, demasking and toxicity detection; Audit trail and Zero Data Retention evidence; Model governance and change control"
+   },
+   {
+    "title": "Agent Fabric & Enterprise AI Harness",
+    "text": "Agent inventory, policies and interoperability; Registering internal and third-party agents; Harness roadmap and readiness; Governance reporting"
+   },
+   {
+    "title": "Responsible AI, Risk & Compliance",
+    "text": "EU AI Act, NIST AI RMF and ISO 42001 basics; Privacy, consent and residency; Security Center, Shield and access reviews for agent identities; Audit evidence packs"
+   },
+   {
+    "title": "Governance Operating Model",
+    "text": "AI governance board and decision rights; Working with platform owners, CoE and architects; Policies for building vs buying agents; Reporting to leadership"
+   }
+  ]
+ },
+ {
+  "title": "Forward Deployed Delivery, Vision-Lock to Production",
+  "meta": "4 modules",
+  "summary": "The engagement model, how you embed, deliver and hand over.",
+  "modules": [
+   {
+    "title": "Discovery, Use-Case Scoring & Vision-Lock",
+    "text": "Sponsor and stakeholder discovery; Agent use-case scoring and Flex Credit economics; Data readiness and grounding assessment; Vision-lock document and success metrics"
+   },
+   {
+    "title": "Agile Delivery, Backlog & UAT",
+    "text": "Epics, stories and acceptance criteria for agents; Sprint planning and WSJF prioritisation; UAT design for agents; Demo and feedback loops"
+   },
+   {
+    "title": "DevOps Center, Release & Rollback",
+    "text": "Git-backed DevOps Center pipelines; Deploying agents, prompts, Flows and Data 360 metadata; Feature flags, staged rollouts and rollback; Hypercare"
+   },
+   {
+    "title": "Adoption, Change & 90-Day Value Review",
+    "text": "Adoption metrics and change management; Value dashboards and KPIs; 90-day review and next-wave backlog; Handover to run teams"
+   }
+  ]
+ },
+ {
+  "title": "Squad Residency",
+  "meta": "3 modules",
+  "summary": "Work as a squad on a live customer-style mission with hiring-partner mentors.",
+  "modules": [
+   {
+    "title": "Squad Formation & Mission Brief",
+    "text": "Squad roles and rituals; Receiving an ambiguous customer brief; Vision-lock with a sponsor; Working agreements"
+   },
+   {
+    "title": "Build Sprints with Partner Mentors",
+    "text": "Two-week build sprints; Mentor reviews from hiring partners; Design and code reviews; Demo days"
+   },
+   {
+    "title": "Production Launch & Evidence Pack",
+    "text": "Evaluation, red-team and Trust Layer evidence; Agent Fabric registration and governance sign-off; Go-live and hypercare; Value report"
+   }
+  ]
+ },
+ {
+  "title": "Capstone, Certifications & Career",
+  "meta": "3 modules",
+  "summary": "One customer-embedded agentic mission, shipped with evidence, and a portfolio employers can verify.",
+  "modules": [
+   {
+    "title": "Capstone, Customer-Embedded Agentic Mission",
+    "text": "Vision-lock pack with use-case scoring and guardrails; Multi-agent Agentforce solution grounded in Data 360 via Zero Copy; MCP exposure to Claude and Slack with Agent Fabric interoperability; Evaluation, red-team results, Trust Layer evidence and a value dashboard with a public verification URL"
+   },
+   {
+    "title": "Certification Preparation",
+    "text": "Agentforce Specialist; Platform Developer I and AI Associate; Data Cloud Consultant; Application Architect pathway (stretch)"
+   },
+   {
+    "title": "Portfolio, Resume & Interviews",
+    "text": "Portfolio of agents, evaluations and delivery artefacts; Resume rewrite around shipped AI outcomes; FDE and Applied AI interview practice; Warm introductions to hiring partners"
+   }
+  ]
+ }
+]

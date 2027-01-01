@@ -1,0 +1,157 @@
+{
+  "path": "/knowledge-base/salesforce-admin-vs-developer",
+  "title": "Salesforce Admin vs Developer: Which Path? | Edify Nuva",
+  "description": "Salesforce admins configure the platform with clicks. Developers extend it with Apex and Lightning Web Components. Compare tasks, skills and certifications.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Platform careers",
+    "date": "2026-12-30",
+    "summary": "Salesforce admins configure the platform with clicks.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "Salesforce admin vs developer: which path fits you?"
+        }
+      ],
+      "badge": "Platform careers",
+      "title": "Salesforce admin vs developer: which path fits you?",
+      "lead": "A Salesforce admin sets up and runs the platform with built-in tools. A Salesforce developer writes code for what those tools cannot do. Many people start as admins and move to development, because knowing the platform makes the code easier.",
+      "aside": {
+        "type": "photo",
+        "src": "devsPair",
+        "alt": "Two engineers reading code on a laptop"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Admin",
+              "Developer"
+            ],
+            [
+              "Main tools",
+              "Setup, Flow, reports, permissions",
+              "Apex, Lightning Web Components, APIs"
+            ],
+            [
+              "Typical task",
+              "Automate an approval",
+              "Connect Salesforce to a billing system"
+            ],
+            [
+              "Works most with",
+              "Sales and service teams",
+              "Admins, architects, other developers"
+            ],
+            [
+              "Coding",
+              "Not needed to start",
+              "Daily"
+            ],
+            [
+              "First certification",
+              "Platform Administrator",
+              "Platform Developer"
+            ]
+          ]
+        },
+        "Salesforce describes the Platform Developer credential as covering custom business logic and interfaces built with Apex and the platform's programming tools ([Trailhead](https://trailhead.salesforce.com/en/credentials/platformdeveloperi)).",
+        {
+          "h2": "A quick way to choose"
+        },
+        "Look at one request: \"When a deal closes, create a project and tell finance.\"",
+        {
+          "ul": [
+            "If you want to interview the sales team, design the steps and build it in Flow, start as an **admin**.",
+            "If you want to build the link to the finance system and handle its errors, aim for **developer**."
+          ]
+        },
+        {
+          "h2": "How AI changes both jobs"
+        },
+        "Agentforce gives admins a new task: writing instructions and choosing the actions an agent may take. Developers write custom actions and test how the agent behaves. Both need to understand data quality and permissions, because an agent works with whatever it can reach.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Trailhead: Salesforce Certified Platform Developer",
+              "https://trailhead.salesforce.com/en/credentials/platformdeveloperi"
+            ],
+            [
+              "Trailhead: Administrator certifications",
+              "https://trailhead.salesforce.com/en/credentials/administratoroverview"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Can I become a Salesforce developer without being an admin?",
+          "a": "Yes, especially if you already program. Learn objects, permissions and Flow anyway, since much of the work is deciding when not to write code."
+        },
+        {
+          "q": "Which one has a faster start for a non-IT background?",
+          "a": "Admin, for most people. You can practice in a free Trailhead Playground and show working automations without writing code."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is Salesforce Agentforce?",
+          "text": "Agentforce is the Salesforce platform for building AI agents that work with your CRM data.",
+          "href": "/knowledge-base/what-is-agentforce"
+        },
+        {
+          "title": "What is Salesforce Data 360?",
+          "text": "Data 360 is the new name for Salesforce Data Cloud.",
+          "href": "/knowledge-base/what-is-salesforce-data-360"
+        },
+        {
+          "title": "ServiceNow admin vs developer: which path fits you?",
+          "text": "ServiceNow admins keep the platform running.",
+          "href": "/knowledge-base/servicenow-admin-vs-developer"
+        },
+        {
+          "title": "Salesforce Admin course",
+          "text": "Configure Salesforce, automate with Flow and build agents.",
+          "href": "/courses/salesforce-admin-course"
+        }
+      ]
+    }
+  ]
+}

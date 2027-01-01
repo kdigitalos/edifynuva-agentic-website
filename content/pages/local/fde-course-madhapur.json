@@ -1,0 +1,247 @@
+{
+  "path": "/fde-course-madhapur",
+  "title": "FDE and AI Course Near Madhapur, Hyderabad | Edify Nuva",
+  "description": "Forward deployed engineer and AI courses near Madhapur: three metro stops to Raidurg, then Meenakshi Tech Park. Weekday and weekend batches, in person.",
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Madhapur"
+        }
+      ],
+      "title": "FDE and AI courses near Madhapur",
+      "lead": [
+        "Our campus is three Blue Line stops and a short ride from Madhapur. Study forward deployed engineering in person after a shift or at the weekend."
+      ],
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "By metro",
+          "value": "Madhapur to Raidurg, 3 stops"
+        },
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Batches",
+          "value": "Weekday and weekend"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "avasa",
+        "alt": "The metro line and an office building in Hyderabad"
+      }
+    },
+    {
+      "type": "split",
+      "title": "Why Madhapur teams need FDE skills",
+      "body": [
+        "Madhapur has some of the highest concentration of IT companies in the city, with names such as Accenture, Deloitte and Tech Mahindra ([Wikipedia](https://en.wikipedia.org/wiki/Madhapur)).",
+        "Many of those teams run Salesforce, ServiceNow or a cloud data platform for clients abroad. An engineer who can scope a problem with the client and ship the agent is useful to all of them."
+      ],
+      "list": [
+        "Consultants on a client platform: take the FDE program for that platform",
+        "Developers and DevOps engineers: take the general program",
+        "Hostel or PG residents: weekday daytime batches are often easier"
+      ],
+      "media": {
+        "src": "pairMen",
+        "alt": "Two men smiling at a laptop"
+      }
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven programs you can take from Madhapur",
+      "lead": "All of them run in person at the Gachibowli campus."
+    },
+    {
+      "type": "location",
+      "title": "Madhapur to Meenakshi Tech Park",
+      "body": [
+        "Board the Blue Line toward Raidurg. Madhapur, Durgam Cheruvu and HITEC City come before Raidurg, the last station."
+      ],
+      "routesTitle": "Ways to get here",
+      "routes": [
+        {
+          "from": "By metro",
+          "how": "Madhapur to Raidurg is three stops. Take an auto or cab for the last stretch."
+        },
+        {
+          "from": "By road",
+          "how": "Drive past the Mindspace junction and into Gachibowli. The map link opens the exact building."
+        }
+      ],
+      "photo": {
+        "src": "/assets/images/campus/building.webp",
+        "alt": "Meenakshi Tech Park, Gachibowli"
+      }
+    },
+    {
+      "type": "people",
+      "title": "Alumni of our Hyderabad classes",
+      "items": [
+        {
+          "name": "Krupa Varma",
+          "photo": "/assets/images/alumni/krupa-varma.webp",
+          "role": "Senior Software Analyst",
+          "company": "Accenture",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Sai Krishna U",
+          "photo": "/assets/images/alumni/sai-krishna-u.webp",
+          "role": "DevOps and Cloud Engineer",
+          "company": "Deloitte",
+          "program": "Multi Cloud DevOps and AI"
+        },
+        {
+          "name": "Bhargav Kumar Murala",
+          "photo": "/assets/images/alumni/bhargav-kumar-murala.webp",
+          "role": "Associate Consultant",
+          "company": "HCLTech",
+          "program": "Salesforce BA / Consultant"
+        },
+        {
+          "name": "Sukanya Umbarkar",
+          "photo": "/assets/images/alumni/sukanya-umbarkar.webp",
+          "role": "Associate Business Intelligence",
+          "company": "Tech Mahindra",
+          "program": "Power BI and AI Agents"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+    },
+    {
+      "type": "courses",
+      "title": "Other courses people from Madhapur take",
+      "groups": [
+        {
+          "title": "Salesforce",
+          "items": [
+            [
+              "Salesforce Admin",
+              "/courses/salesforce-admin-course"
+            ],
+            [
+              "Salesforce Developer",
+              "/programs/salesforce-development-course"
+            ],
+            [
+              "Salesforce, all clouds",
+              "/programs/salesforce-all-clouds-masters-course"
+            ]
+          ]
+        },
+        {
+          "title": "ServiceNow",
+          "items": [
+            [
+              "ServiceNow Admin",
+              "/programs/servicenow-admin-course"
+            ],
+            [
+              "ServiceNow Developer",
+              "/programs/servicenow-development-course"
+            ],
+            [
+              "ServiceNow, all applications",
+              "/programs/servicenow-masters-course"
+            ]
+          ]
+        },
+        {
+          "title": "Full stack and cloud",
+          "items": [
+            [
+              "Multi Cloud DevOps and AI",
+              "/programs/multicloud-devops-ai-agents-course"
+            ],
+            [
+              "Full Stack and AI Agents",
+              "/programs/fullstack-ai-agents-course"
+            ],
+            [
+              "Full Stack Java",
+              "/programs/full-stack-java-course"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from Madhapur",
+      "items": [
+        {
+          "q": "Is there an FDE course near Madhapur?",
+          "a": "Yes. Edify Nuva teaches seven forward deployed AI engineer programs at Meenakshi Tech Park, Gachibowli, three metro stops from Madhapur to Raidurg and then a short ride."
+        },
+        {
+          "q": "Do you have weekend classes?",
+          "a": "Yes, on campus and live online. Weekday batches run too."
+        },
+        {
+          "q": "Can I switch to online if my shift changes?",
+          "a": "Ask your advisor. The live online batches follow the same program, so moving between them is possible when a batch lines up."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Saturday class, Madhapur page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

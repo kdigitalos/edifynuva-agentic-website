@@ -1,0 +1,290 @@
+[
+  {
+    "title": "Foundations of Enterprise AI & the FDE Role",
+    "meta": "4 modules",
+    "summary": "What forward deployed engineering is, why enterprises hire for it, and how the 2026 AI stack fits together.",
+    "modules": [
+      {
+        "title": "The Forward Deployed AI Engineer Role",
+        "text": "Origins, Palantir to Anthropic, OpenAI, Salesforce, ServiceNow; FDE vs AI engineer vs consultant vs solutions engineer; Mission ownership and customer embedding; Career paths and compensation signals"
+      },
+      {
+        "title": "The 2026 Enterprise AI Stack",
+        "text": "Frontier and open-weight models; Agent SDKs and vendor agent platforms, Agentforce, AI Agent Studio, Copilot Studio; MCP, A2A and interoperability; Evals, observability and governance layers"
+      },
+      {
+        "title": "How LLMs Work, for Delivery Decisions",
+        "text": "Tokens, context, reasoning modes and cost; Non-determinism and its consequences for acceptance criteria; Model selection for enterprise constraints; Data residency and zero-retention options"
+      },
+      {
+        "title": "Engineering Environment & Coding Agents",
+        "text": "Python, uv, Git and cloud CLI setup; Claude Code and Codex CLI as delivery tools; Secrets, environments and customer sandboxes; Your first agent in a customer-shaped repo"
+      }
+    ]
+  },
+  {
+    "title": "Python, APIs & Cloud Refresher",
+    "meta": "4 modules",
+    "summary": "Enough engineering depth to build and deploy in a customer's environment.",
+    "modules": [
+      {
+        "title": "Modern Python for AI Systems",
+        "text": "Typing, dataclasses and Pydantic; Async and concurrency for LLM calls; Testing with pytest and mocking; Project structure and packaging"
+      },
+      {
+        "title": "FastAPI Services",
+        "text": "Routes, models and dependency injection; Streaming responses and background jobs; Auth, rate limiting and security; OpenAPI and client generation"
+      },
+      {
+        "title": "SQL, Data & Vector Stores",
+        "text": "SQL and PostgreSQL essentials; pgvector, Qdrant and hybrid storage; Data pipelines and PII handling; Text-to-SQL with guardrails"
+      },
+      {
+        "title": "Cloud, Docker & CI/CD",
+        "text": "Docker and compose; AWS, Azure and GCP deployment patterns; GitHub Actions pipelines; Environments, secrets and observability basics"
+      }
+    ]
+  },
+  {
+    "title": "Discovery, Scoping & Vision-Lock",
+    "meta": "4 modules",
+    "summary": "The front end of every engagement, where most AI projects are won or lost.",
+    "modules": [
+      {
+        "title": "Stakeholder Discovery & Problem Framing",
+        "text": "Sponsor, user and IT stakeholder mapping; Interview guides and discovery workshops; Reframing ambiguous asks into problems; Capturing constraints and non-negotiables"
+      },
+      {
+        "title": "Use-Case Scoring & Value Cases",
+        "text": "Feasibility, value and risk scoring; Cost and consumption modelling; Business case and ROI hypotheses; Prioritising the first mission"
+      },
+      {
+        "title": "Data, Systems & Security Readiness",
+        "text": "Data inventory and quality assessment; Systems of record and integration surfaces; Security, identity and compliance constraints; Readiness report"
+      },
+      {
+        "title": "Vision-Lock, Scope, Guardrails & Acceptance",
+        "text": "Vision-lock document and success metrics; Guardrails and escalation paths; Acceptance criteria and eval plan; Sponsor sign-off"
+      }
+    ]
+  },
+  {
+    "title": "LLM Engineering & Context Engineering",
+    "meta": "4 modules",
+    "summary": "Working with models reliably on customer data.",
+    "modules": [
+      {
+        "title": "Model APIs & Provider Strategy",
+        "text": "Anthropic, OpenAI, Google and Bedrock APIs; Open-weight models on-prem with vLLM; Provider selection for enterprise constraints; Routing and fallbacks"
+      },
+      {
+        "title": "Prompting, Structured Outputs & Tool Calling",
+        "text": "Instruction design and reasoning prompts; JSON schema and Pydantic outputs; Tool calling patterns and error handling; Prompt versioning and caching"
+      },
+      {
+        "title": "Context Engineering",
+        "text": "What goes in the context window and why; Long context vs retrieval; Memory patterns and summarisation; Cost and latency trade-offs"
+      },
+      {
+        "title": "Multimodal & Document Intelligence",
+        "text": "Documents, images and audio in enterprise workflows; Extraction pipelines; Multimodal evaluation; Common enterprise use cases"
+      }
+    ]
+  },
+  {
+    "title": "RAG & Enterprise Knowledge",
+    "meta": "4 modules",
+    "summary": "Ground agents in the customer's knowledge, and prove the retrieval works.",
+    "modules": [
+      {
+        "title": "Ingestion & Chunking at Enterprise Scale",
+        "text": "Parsing SharePoint, Confluence, PDFs and databases; Chunking, metadata and permissions; Incremental ingestion; Document intelligence and OCR"
+      },
+      {
+        "title": "Vector Search, Hybrid Retrieval & Reranking",
+        "text": "Embedding models and vector stores; Hybrid search and reranking; Query rewriting and agentic RAG; Permission-aware retrieval"
+      },
+      {
+        "title": "Enterprise Search Integrations",
+        "text": "Connecting to Salesforce Data 360, ServiceNow knowledge and SharePoint; Snowflake, Databricks and warehouse grounding; Citations and grounding verification; Freshness and cache strategy"
+      },
+      {
+        "title": "Evaluating Retrieval",
+        "text": "Retrieval metrics and golden datasets; RAGAS and custom eval frameworks; Iterating on retrieval quality; Reporting to the customer"
+      }
+    ]
+  },
+  {
+    "title": "Agent Engineering",
+    "meta": "6 modules",
+    "summary": "Build agents that finish the job, with the frameworks enterprises use.",
+    "modules": [
+      {
+        "title": "Agent Architectures & Design",
+        "text": "The agent loop and planning patterns; Single vs multi-agent designs; Human-in-the-loop and approval gates; When not to build an agent"
+      },
+      {
+        "title": "Claude Agent SDK",
+        "text": "Agent loop, built-in tools and subagents; Hooks, skills and memory; Building research and operations agents; Deployment patterns"
+      },
+      {
+        "title": "OpenAI Agents SDK & Responses API",
+        "text": "Agents, tools, handoffs and guardrails; Sessions and tracing; Building a support agent; Comparison and selection"
+      },
+      {
+        "title": "LangGraph & Durable Workflows",
+        "text": "Graphs, state and persistence; Interrupts and human approval; Long-running and background agents; LangGraph Platform deployment"
+      },
+      {
+        "title": "Vendor Agent Platforms",
+        "text": "Salesforce Agentforce and Agent Builder; ServiceNow AI Agent Studio; Microsoft Copilot Studio and Google Agentspace; When to build custom vs configure a platform"
+      },
+      {
+        "title": "Multi-Agent Orchestration",
+        "text": "Supervisor and swarm patterns; Handoffs and shared state; Failure handling and fallbacks; Business agent patterns, support, operations, sales"
+      }
+    ]
+  },
+  {
+    "title": "MCP & Enterprise Integration",
+    "meta": "5 modules",
+    "summary": "Connect agents to the customer's systems, the FDE's core technical skill.",
+    "modules": [
+      {
+        "title": "Model Context Protocol Fundamentals",
+        "text": "Hosts, clients, servers, tools, resources and prompts; Transports and auth; The MCP ecosystem and registries; Security model"
+      },
+      {
+        "title": "Building Custom MCP Servers",
+        "text": "Python and TypeScript SDKs; Wrapping legacy APIs, databases and files as tools; Tool contracts agents understand; Testing and publishing"
+      },
+      {
+        "title": "Integrating Salesforce, ServiceNow & Workday",
+        "text": "Salesforce Headless Toolkit and Agentforce actions; ServiceNow MCP server and AI Agent Fabric; Workday APIs through MCP; Identity, permissions and audit"
+      },
+      {
+        "title": "Events, Queues & Enterprise Integration Patterns",
+        "text": "Event-driven and API-led patterns; Kafka, Platform Events and webhooks; Idempotency, retries and reconciliation; Integration testing"
+      },
+      {
+        "title": "Agent-to-Agent & Interoperability",
+        "text": "A2A and agent cards; Cross-vendor agent orchestration; Trust boundaries between agents; Governance across boundaries"
+      }
+    ]
+  },
+  {
+    "title": "Evals, Guardrails & Security",
+    "meta": "5 modules",
+    "summary": "Prove it works, and prove it is safe, before the customer finds out.",
+    "modules": [
+      {
+        "title": "Evaluation Strategy & Golden Datasets",
+        "text": "What to measure per use case; Building golden datasets with the customer; Offline vs online evaluation; Evals in CI"
+      },
+      {
+        "title": "LLM-as-Judge & Agent Trajectory Evals",
+        "text": "Judge design and calibration; Tool-use and task-completion evals; Braintrust, LangSmith, Langfuse and promptfoo; Regression suites"
+      },
+      {
+        "title": "Guardrails & Prompt-Injection Defence",
+        "text": "Input and output guardrails; Injection and jailbreak defence; PII and content filtering; Permission boundaries for tools"
+      },
+      {
+        "title": "Red-Teaming & Adversarial Testing",
+        "text": "Attack taxonomies and automated red-teaming; Data exfiltration and tool abuse tests; Findings, fixes and retest; Reporting to security teams"
+      },
+      {
+        "title": "Observability, Tracing & Cost Control",
+        "text": "OpenTelemetry for LLM apps; Traces, token accounting and dashboards; Alerting and incident response; Cost budgets and consumption guardrails"
+      }
+    ]
+  },
+  {
+    "title": "Governance, Risk & Compliance",
+    "meta": "4 modules",
+    "summary": "Produce the evidence enterprises audit before go-live.",
+    "modules": [
+      {
+        "title": "AI Regulation & Frameworks",
+        "text": "EU AI Act obligations and timelines; NIST AI RMF and ISO 42001; Sector rules, finance, health, public sector; Mapping requirements to controls"
+      },
+      {
+        "title": "Vendor Trust Layers",
+        "text": "Salesforce Einstein Trust Layer and Guardian; ServiceNow AI Control Tower; Microsoft and Google governance tooling; Using them as evidence"
+      },
+      {
+        "title": "Data Privacy, Residency & Consent",
+        "text": "GDPR, DPDP and CCPA in AI systems; Data residency and zero-retention; Consent and purpose limitation; Deletion and retention"
+      },
+      {
+        "title": "Evidence Packs & Governance Operating Model",
+        "text": "Model cards, eval reports and audit trails; Risk registers and approvals; Working with security, legal and audit; Presenting governance to leadership"
+      }
+    ]
+  },
+  {
+    "title": "Delivery, Sprints, UAT, Launch & Adoption",
+    "meta": "4 modules",
+    "summary": "Ship into the customer's production and stay until the value lands.",
+    "modules": [
+      {
+        "title": "Agile Delivery for AI Missions",
+        "text": "Epics, stories and acceptance criteria for agents; Sprint planning and prioritisation; Demo cadence and feedback loops; Managing scope in ambiguous work"
+      },
+      {
+        "title": "UAT & Acceptance for AI Systems",
+        "text": "UAT design for non-deterministic systems; Acceptance against eval thresholds; Defect triage and retest; Sign-off"
+      },
+      {
+        "title": "Deployment, Rollback & Hypercare",
+        "text": "Deploying in the customer's cloud and network; Feature flags and staged rollouts; Rollback plans and incident handling; Hypercare model"
+      },
+      {
+        "title": "Adoption, Change & Value Realisation",
+        "text": "Training and champions; Adoption metrics and dashboards; 90-day value review; Handover to run teams and next-wave backlog"
+      }
+    ]
+  },
+  {
+    "title": "Consulting & Communication Skills",
+    "meta": "3 modules",
+    "summary": "The customer-facing half of the role.",
+    "modules": [
+      {
+        "title": "Working Inside a Customer Organisation",
+        "text": "Embedding etiquette and stakeholder trust; Navigating IT, security and procurement; Managing expectations and scope; Escalation and conflict"
+      },
+      {
+        "title": "Workshops, Demos & Executive Communication",
+        "text": "Running discovery and design workshops; Demos that build confidence; Executive summaries and decision papers; Handling hard questions"
+      },
+      {
+        "title": "Estimation, Proposals & Product Feedback",
+        "text": "Estimating AI work honestly; SOWs, assumptions and risks; Bringing customer feedback back to product; Documentation and knowledge transfer"
+      }
+    ]
+  },
+  {
+    "title": "Live Deployment Practicum & Career",
+    "meta": "4 modules",
+    "summary": "A customer-style mission from discovery to production, in a squad, with partner mentors.",
+    "modules": [
+      {
+        "title": "Practicum, Discovery to Vision-Lock",
+        "text": "Receive an ambiguous enterprise brief; Discovery, scoring and readiness assessment; Vision-lock with a sponsor; Eval plan and guardrails"
+      },
+      {
+        "title": "Practicum, Build & Integrate",
+        "text": "Agent system with Claude Agent SDK or LangGraph; Custom MCP servers into enterprise systems; RAG on customer-shaped data; Sprint reviews with partner mentors"
+      },
+      {
+        "title": "Practicum, Prove & Launch",
+        "text": "Eval harness, red-team results and evidence pack; Deployment, rollback and hypercare; Adoption and value dashboard; Public verification URL"
+      },
+      {
+        "title": "Portfolio, Resume & Interviews",
+        "text": "Engagement case study and GitHub portfolio; Resume rewrite around shipped outcomes; FDE interview practice, system design, customer scenarios, live coding; Warm introductions to hiring partners"
+      }
+    ]
+  }
+]

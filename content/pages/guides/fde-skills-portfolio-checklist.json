@@ -1,0 +1,460 @@
+{
+ "path": "/fde-skills-portfolio-checklist",
+ "title": "FDE Skills Checklist and Portfolio Guide | Edify Nuva",
+ "description": "Score yourself 0 to 3 on the ten skill domains a forward deployed engineer needs, then check the portfolio evidence that makes each skill credible.",
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Forward Deployed AI Engineer Skills and Portfolio Checklist",
+   "mainEntityOfPage": "https://www.edifynuva.com/fde-skills-portfolio-checklist",
+   "author": {
+    "@type": "Person",
+    "name": "Manikanta Kona",
+    "jobTitle": "Founder, Edify Nuva"
+   },
+   "publisher": {
+    "@id": "https://www.edifynuva.com/#org"
+   },
+   "datePublished": "2026-08-05",
+   "dateModified": "2026-11-20"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "FDE Hub",
+     "href": "/fde-hub"
+    },
+    {
+     "label": "Skills and portfolio checklist"
+    }
+   ],
+   "badge": "Self-assessment, 10 capability domains, Updated 20 November 2026",
+   "title": "Forward deployed AI engineer skills and portfolio checklist",
+   "lead": [
+    "A forward deployed AI engineer needs one deep engineering anchor plus working skill in discovery, software, data, applied AI, integration, evaluation, security, cloud operations and adoption, and a portfolio that proves each one. This checklist covers the ten capability domains, the evidence that makes each credible and how to read your score."
+   ],
+   "ctas": [
+    {
+     "label": "Review the FDE curriculum",
+     "href": "/programs/forward-deployed-ai-engineer-course"
+    },
+    {
+     "label": "Discuss your readiness",
+     "href": "#apply",
+     "style": "ghost"
+    }
+   ],
+   "aside": {
+    "type": "included",
+    "title": "The ten domains",
+    "items": [
+     "Discovery and qualification",
+     "Business-to-technical translation",
+     "Production software engineering",
+     "Data and knowledge engineering",
+     "LLM, RAG and agentic AI",
+     "Enterprise integration",
+     "Evaluation and quality",
+     "Security and governance",
+     "Cloud and AI operations",
+     "Adoption, value and communication"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "id": "score",
+   "title": "How do you score yourself?",
+   "lead": "Use a four-point evidence scale. Do not average scores blindly: strong AI theory with no production software, security or stakeholder delivery still leaves critical readiness gaps.",
+   "columns": [
+    "Score",
+    "Meaning",
+    "Evidence standard"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**0**",
+      "Not yet exposed",
+      "Cannot explain or demonstrate it"
+     ]
+    },
+    {
+     "cells": [
+      "**1**",
+      "Understand",
+      "Can explain concepts and identify examples"
+     ]
+    },
+    {
+     "cells": [
+      "**2**",
+      "Apply with support",
+      "Has completed a guided lab or bounded task"
+     ]
+    },
+    {
+     "cells": [
+      "**3**",
+      "Demonstrate independently",
+      "Has produced inspectable evidence and can defend trade-offs"
+     ],
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "theme": "tint",
+   "content": [
+    {
+     "h2": "What does a credible FDE portfolio prove?",
+     "id": "proves"
+    },
+    "More than tool familiarity or an AI demo. It shows you can discover a valuable problem, design and build the system, evaluate probabilistic behavior, deploy with controls, drive adoption and measure impact. You need one strong engineering anchor and enough cross-functional fluency to defend the evidence behind a production decision.",
+    {
+     "h2": "Which ten skill domains does an FDE need?",
+     "id": "domains"
+    },
+    "Score each domain 0 to 3 using the scale above. Each one lists the skills to check and the evidence that makes a score of 3 believable.",
+    {
+     "h3": "1. Discovery and qualification"
+    },
+    {
+     "ul": [
+      "Map stakeholders, users, decisions and exceptions.",
+      "Separate a root problem from a feature request.",
+      "Establish a KPI baseline and measurement source.",
+      "Recommend \"do not use AI\" when appropriate."
+     ]
+    },
+    "**Evidence:** discovery brief, workflow, baseline, opportunity scorecard and go or no-go decision.",
+    {
+     "h3": "2. Business-to-technical translation"
+    },
+    {
+     "ul": [
+      "Write a testable problem and target outcome.",
+      "Define approvals, fallbacks and exception routes.",
+      "Create acceptance criteria and an evaluation plan before the build."
+     ]
+    },
+    "**Evidence:** target workflow, backlog, decision records, evaluation and delivery plan.",
+    {
+     "h3": "3. Production software engineering"
+    },
+    {
+     "ul": [
+      "Build and review Python services and a modern interface or integration.",
+      "Design APIs, SQL data and failure handling.",
+      "Use tests, authentication, authorization and secure defaults."
+     ]
+    },
+    "**Evidence:** repository, tests, API contract, data model, access-control proof and documentation.",
+    {
+     "h3": "4. Data and knowledge engineering"
+    },
+    {
+     "ul": [
+      "Inventory sources, owners, classifications and quality.",
+      "Design governed ingestion, retrieval, lineage and freshness.",
+      "Evaluate retrieval independently from answer quality."
+     ]
+    },
+    "**Evidence:** source inventory, data flow, lineage, governed retrieval and retrieval evaluation.",
+    {
+     "h3": "5. LLM, RAG and agentic AI"
+    },
+    {
+     "ul": [
+      "Select models using quality, latency, cost and privacy.",
+      "Validate structured outputs and evaluate RAG.",
+      "Bound tools, state, permissions, approvals and escalation."
+     ]
+    },
+    "**Evidence:** behavior contract, eval dataset, traces, tool schemas and failure analysis.",
+    {
+     "h3": "6. Enterprise integration"
+    },
+    {
+     "ul": [
+      "Connect APIs, events, SaaS and legacy systems safely.",
+      "Handle identity, delegated authorization, retries and idempotency.",
+      "Design for degraded dependencies and auditability."
+     ]
+    },
+    "**Evidence:** integration map, contracts, identity flow, failure tests and audit trail.",
+    {
+     "h3": "7. Evaluation and quality"
+    },
+    {
+     "ul": [
+      "Create representative, adversarial and regression cases.",
+      "Define metrics, segments, thresholds and release gates.",
+      "Calibrate human and model-assisted evaluation."
+     ]
+    },
+    "**Evidence:** dataset card, scorecard, taxonomy, calibration and release decision.",
+    {
+     "h3": "8. Security and governance"
+    },
+    {
+     "ul": [
+      "Threat-model prompt injection, leakage and excessive agency.",
+      "Apply least privilege, human oversight and audit controls.",
+      "Document residual risk and named accountability."
+     ]
+    },
+    "**Evidence:** threat model, access tests, risk register, approvals and incident controls. Reference: the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).",
+    {
+     "h3": "9. Cloud and AI operations"
+    },
+    {
+     "ul": [
+      "Separate environments and gate release with CI/CD.",
+      "Instrument application, model and tool traces.",
+      "Rehearse rollback, fallback and incident response."
+     ]
+    },
+    "**Evidence:** pipeline, dashboards, alerts, rollback proof, runbook and incident review. Reference: [Google Cloud guidance on deploying and operating generative AI applications](https://docs.cloud.google.com/architecture/deploy-operate-generative-ai-applications).",
+    {
+     "h3": "10. Adoption, value and communication"
+    },
+    {
+     "ul": [
+      "Run UAT around roles and tasks.",
+      "Distinguish availability, adoption and value.",
+      "Present trade-offs to engineers, operators and executives."
+     ]
+    },
+    "**Evidence:** UAT, enablement, adoption dashboard, KPI report and executive readout.",
+    {
+     "h2": "What is the minimum viable FDE portfolio?",
+     "id": "minimum"
+    },
+    "One complete case study is stronger than six disconnected demos. Include the problem and baseline, current and target workflow, architecture, code evidence, governed data, evaluation dataset, threat model, CI/CD, rollback, observability, UAT, adoption, KPI evidence, your individual contribution, failures and a reproducible verification guide.",
+    {
+     "h3": "Does your evidence pass the quality test?"
+    },
+    {
+     "ul": [
+      "**Authentic:** did you materially contribute?",
+      "**Inspectable:** can a reviewer verify more than a screenshot?",
+      "**Contextual:** does it explain the decision?",
+      "**Measured:** is there a baseline or threshold?",
+      "**Safe:** is confidential information protected?",
+      "**Defensible:** can you explain alternatives and failures?"
+     ]
+    },
+    {
+     "h2": "What must you never put in a portfolio?",
+     "id": "redaction"
+    },
+    "Never publish credentials, production data, personal information, proprietary code, customer names without permission, internal URLs or sensitive security architecture. Use synthetic data, redacted artifacts, private review or a reproducible simulation. A portfolio is evidence of judgment; exposing confidential information demonstrates poor judgment."
+   ]
+  },
+  {
+   "type": "table",
+   "id": "result",
+   "title": "How do you interpret your result?",
+   "columns": [
+    "Pattern",
+    "Recommended next step",
+    "Where to start"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Mostly 0 to 1 in engineering foundations",
+      "Build programming, SQL, API, Git and cloud foundations",
+      "[FDE course for students](/fde-course-for-students)"
+     ]
+    },
+    {
+     "cells": [
+      "Strong anchor; weak AI or evaluation",
+      "Add focused applied AI and evaluation work",
+      "[FDE vs applied AI engineer](/fde-vs-applied-ai-engineer)"
+     ]
+    },
+    {
+     "cells": [
+      "Strong AI; weak software or operations",
+      "Deploy a tested service with CI/CD and observability",
+      "[90-day roadmap](/fde-hub#roadmap)"
+     ]
+    },
+    {
+     "cells": [
+      "Strong technology; weak discovery or adoption",
+      "Lead a stakeholder-facing deployment simulation or pilot",
+      "[Interview scenarios](/fde-interview-questions)"
+     ]
+    },
+    {
+     "cells": [
+      "Mostly 2 to 3 with one clear anchor",
+      "Consider advanced FDE preparation",
+      "[Forward Deployed AI Engineer program](/programs/forward-deployed-ai-engineer-course)"
+     ],
+     "highlight": true
+    }
+   ],
+   "note": "This is developmental guidance, not an employment or admissions guarantee."
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about FDE skills and portfolios",
+   "open": true,
+   "items": [
+    {
+     "q": "What skills does an FDE need?",
+     "a": "One deep engineering anchor plus working capability in discovery, software, data, applied AI, integration, evaluation, cloud operations, security, governance, adoption and communication."
+    },
+    {
+     "q": "Is a chatbot project enough for an FDE portfolio?",
+     "a": "No. The portfolio must also prove governed data access, evaluation, security, integration, production operations, user workflow and a measurable outcome."
+    },
+    {
+     "q": "How many projects should an FDE portfolio have?",
+     "a": "There is no universal number. One complete, inspectable end-to-end deployment case is usually more credible than many shallow demos."
+    },
+    {
+     "q": "Which skills do FDE job postings name most often?",
+     "a": "In [an analysis of 113 AI FDE postings](https://aishippingblog.com/p/what-ai-forward-deployed-engineers) from January to July 2026, Python appeared in 89%, prompt engineering in 56% and RAG in 50%; AWS (40%), GCP (36%) and Azure (32%) were spread evenly, so no single cloud dominates."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Learn it with Edify Nuva",
+   "title": "Where to go from this guide",
+   "lead": "Every Edify Nuva FDE program is built around these ten domains and ends in one complete, inspectable case study. Bring your scores to a free class or an advisor call.",
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Forward Deployed AI Engineer",
+     "text": "AWS, Kubernetes and AI security, for any stack",
+     "href": "/programs/forward-deployed-ai-engineer-course"
+    },
+    {
+     "icon": "layers",
+     "title": "Salesforce Forward Deployed AI Engineer",
+     "text": "Agentforce, Data 360, Apex and AIforce",
+     "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+    },
+    {
+     "icon": "plug",
+     "title": "ServiceNow Forward Deployed AI Engineer",
+     "text": "AI agents, IntegrationHub, ITSM and SecOps",
+     "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+    },
+    {
+     "title": "Workday, Snowflake, Databricks and Fabric FDE",
+     "text": "Four more programs with the same business and AI modules",
+     "href": "/forward-deployed-engineer-course"
+    },
+    {
+     "icon": "pin",
+     "title": "Free Saturday class in Gachibowli",
+     "text": "About two hours on campus at Meenakshi Tech Park every Saturday afternoon. Free, in person.",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "icon": "globe",
+     "title": "Live online FDE course",
+     "text": "Evening and weekend batches on IST and PST, the more affordable way to learn from anywhere.",
+     "href": "/online-fde-course"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "cols": true,
+   "theme": "tint",
+   "id": "guides",
+   "title": "More FDE guides",
+   "items": [
+    {
+     "icon": "layers",
+     "title": "FDE Hub",
+     "text": "Every guide, the delivery loop, skills matrix, market and the 90-day roadmap.",
+     "meta": "Hub",
+     "href": "/fde-hub"
+    },
+    {
+     "icon": "search",
+     "title": "What is a forward deployed AI engineer?",
+     "text": "The role, what postings ask for, demand, pay and who gets hired.",
+     "meta": "Role guide",
+     "href": "/what-is-a-forward-deployed-ai-engineer"
+    },
+    {
+     "icon": "route",
+     "title": "How to become an FDE in India",
+     "text": "Anchor skills, routes by background, planning horizons and a portfolio project.",
+     "meta": "Roadmap",
+     "href": "/how-to-become-fde-india"
+    },
+    {
+     "icon": "mic",
+     "title": "FDE interview questions",
+     "text": "18 questions with model answers, two scenarios and a scoring rubric.",
+     "meta": "Interview prep",
+     "href": "/fde-interview-questions"
+    },
+    {
+     "icon": "switch",
+     "title": "FDE vs forward deployed software engineer",
+     "text": "Where software delivery depth overlaps with AI deployment, and where it differs.",
+     "meta": "Comparison",
+     "href": "/fde-vs-forward-deployed-software-engineer"
+    },
+    {
+     "icon": "switch",
+     "title": "FDE vs applied AI engineer",
+     "text": "Model and product depth against the customer deployment mandate.",
+     "meta": "Comparison",
+     "href": "/fde-vs-applied-ai-engineer"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "tight": true,
+   "content": [
+    {
+     "note": "Written by **Manikanta Kona**, founder of Edify Nuva. Reviewed by the Edify Nuva Academic Quality Team. Last reviewed 20 November 2026. [Evidence methodology](/website-facts)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Turn your scores into a bridge plan",
+   "body": "Bring your strongest evidence and biggest gaps to a short advisor conversation, or to the free Saturday class at our Gachibowli campus.",
+   "ctas": [
+    {
+     "label": "Talk to an advisor",
+     "href": "#apply"
+    },
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

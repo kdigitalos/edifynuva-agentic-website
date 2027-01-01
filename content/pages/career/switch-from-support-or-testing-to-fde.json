@@ -1,0 +1,291 @@
+{
+  "path": "/career-guidance/switch-from-support-or-testing-to-fde",
+  "title": "Career Switch to FDE From Support or Testing | Edify Nuva",
+  "description": "Make a career switch to FDE from L1 or L2 support, manual testing or implementation: what transfers, a step by step plan and bridge roles to target.",
+  "card": {
+    "category": "Career guidance",
+    "date": "2026-11-22",
+    "summary": "How support, testing and implementation work maps to FDE work, with a month by month plan that starts from your own ticket queue.",
+    "read": "7 min",
+    "topic": "Switchers"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Career guidance",
+          "href": "/career-guidance"
+        },
+        {
+          "label": "From support or testing to FDE"
+        }
+      ],
+      "badge": "Career guidance, Switchers",
+      "title": "Career switch from support or testing to forward deployed engineer",
+      "lead": "If you work in L1 or L2 support, manual testing or implementation, you already do the customer half of an FDE's job: you hear the problem first, reproduce it and confirm the fix with the user. The six month plan below adds the other half, production code and AI evaluation, and aims first at a bridge role that writes code near customers."
+    },
+    {
+      "type": "stats",
+      "kicker": "Where FDEs come from",
+      "title": "Your customer skills count, and you still need to code",
+      "lead": "Two published analyzes show both sides of the switch: client work is central to the role, and most people in it came from engineering.",
+      "items": [
+        {
+          "value": "90%",
+          "label": "AI FDE postings that ask for direct client engagement, against 21% of other AI engineering roles in the same study of 113 postings.",
+          "source": {
+            "name": "Alexey Grigorev",
+            "date": "Jul 2026",
+            "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+          }
+        },
+        {
+          "value": "45%",
+          "label": "Current FDEs who were software engineers before, in a sample of 100 LinkedIn profiles. 22% were solutions engineers or architects and 10% technical consultants.",
+          "source": {
+            "name": "Bloomberry",
+            "date": "Jan 2026",
+            "url": "https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/"
+          }
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "theme": "tint",
+      "kicker": "What transfers",
+      "title": "Your daily work, translated",
+      "lead": "Each thing you already do has an FDE version. The third column is what to put in your portfolio to prove it.",
+      "columns": [
+        "What you do now",
+        "The FDE version",
+        "Portfolio evidence"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Triage a vague ticket into something actionable",
+            "Discovery: turn a sponsor's complaint into a written problem, user and success measure",
+            "A one page discovery note"
+          ]
+        },
+        {
+          "cells": [
+            "Reproduce a bug with exact steps",
+            "Write a failing test case for an agent before you fix it",
+            "An evaluation set that includes the failures you found"
+          ]
+        },
+        {
+          "cells": [
+            "Write test cases from a requirement",
+            "Write acceptance criteria and a golden set of questions and expected answers for an AI feature",
+            "Golden set with pass thresholds"
+          ]
+        },
+        {
+          "cells": [
+            "Write a root cause analysis after an outage",
+            "Review an incident where an agent gave a wrong answer or took a wrong action",
+            "A short postmortem in your repository"
+          ]
+        },
+        {
+          "cells": [
+            "Run UAT with business users",
+            "Run a pilot and an adoption review",
+            "Pilot result against a baseline"
+          ]
+        },
+        {
+          "cells": [
+            "Configure a product for a new client",
+            "Integrate an agent with the client's systems through APIs and MCP",
+            "Integration code with tests"
+          ]
+        },
+        {
+          "cells": [
+            "Maintain the knowledge base",
+            "Curate and permission the documents an agent retrieves from",
+            "A retrieval set with access rules written down"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "journey",
+      "kicker": "The plan",
+      "title": "Six months, one project built from your own queue",
+      "lead": "Plan on about an hour a day on weekdays and a longer block at the weekend. Use synthetic data modeled on your work, never customer data.",
+      "items": [
+        {
+          "when": "Month 1",
+          "title": "Python, aimed at your own job",
+          "text": "Learn Python by automating something you do by hand, such as summarizing a ticket export or parsing a log. Ask your manager first, and keep it on company systems."
+        },
+        {
+          "when": "Month 2",
+          "title": "APIs, SQL and Git",
+          "text": "Rebuild the month 1 script as a FastAPI service with a PostgreSQL table and a Dockerfile. Commit every day so your history shows the habit."
+        },
+        {
+          "when": "Month 3",
+          "title": "Your first agent, on synthetic tickets",
+          "text": "Write 50 fake tickets that match the categories you see at work. Build an agent that retrieves from public product documentation and drafts a resolution for a human to approve."
+        },
+        {
+          "when": "Month 4",
+          "title": "Evaluation, where testers lead",
+          "text": "Turn your test design habits into a golden set, a regression run on every change and a list of prompt injection attempts. This is the month former testers pull ahead."
+        },
+        {
+          "when": "Month 5",
+          "title": "Integrate and deploy",
+          "text": "Connect the agent to a ticketing sandbox, such as a free ServiceNow Personal Developer Instance, add logging and a rollback switch, and deploy it."
+        },
+        {
+          "when": "Month 6",
+          "title": "Package it and apply",
+          "text": "Write a one page case study, record a five minute demo and rebuild your resume around it. Our [FDE resume guide](/career-guidance/fde-resume-and-linkedin) shows the format."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "navy",
+      "kicker": "Aim one step to the side first",
+      "title": "The bridge roles that get you there",
+      "body": [
+        "Six months makes you a credible candidate for a role that writes code near customers. It rarely makes you a forward deployed engineer on day one, and that is fine. Time in a bridge role turns your project into work experience.",
+        "Look inside your own company first. Asking to own test automation or a scripted fix is often easier than an outside move, and your manager already trusts your customer judgment."
+      ],
+      "list": [
+        "Automation test engineer or SDET, if you come from manual testing",
+        "L3 or application support engineer who ships fixes, not only tickets",
+        "Implementation engineer at a software company",
+        "Salesforce or ServiceNow developer on a delivery team",
+        "Technical support engineer on an AI product, where support writes code"
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "Avoid these",
+      "title": "Why support to FDE switches stall",
+      "items": [
+        {
+          "icon": "close",
+          "title": "Waiting to finish learning before building",
+          "text": "Start the project in month 1, even if it is small."
+        },
+        {
+          "icon": "close",
+          "title": "Collecting certificates instead of commits",
+          "text": "Interviewers open the repository, not the PDF."
+        },
+        {
+          "icon": "close",
+          "title": "Using customer data",
+          "text": "It ends interviews fast. Synthetic data modeled on patterns is the professional choice."
+        },
+        {
+          "icon": "close",
+          "title": "Hiding the support background",
+          "text": "Lead with it. Escalations you handled are the stories FDE behavioral rounds ask for."
+        },
+        {
+          "icon": "close",
+          "title": "Learning alone with no code review",
+          "text": "Get someone who ships code to read yours every week."
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "kicker": "Alumni",
+      "title": "Alumni now in DevOps and platform roles",
+      "lead": "Edify Nuva alumni with the role each holds today and the program each completed. We show current roles, not earlier jobs.",
+      "items": [
+        {
+          "name": "Abhisek Mishra",
+          "photo": "/assets/images/alumni/abhisek-mishra.webp",
+          "role": "DevOps Engineer",
+          "company": "TCS",
+          "program": "Multi Cloud DevOps & AI"
+        },
+        {
+          "name": "Suman Kulkarni",
+          "photo": "/assets/images/alumni/suman-kulkarni.webp",
+          "role": "Lead Administrator",
+          "company": "Wipro",
+          "program": "Multi Cloud DevOps & AI"
+        },
+        {
+          "name": "Rahul Paniyala",
+          "photo": "/assets/images/alumni/rahul-paniyala.webp",
+          "role": "Senior DevOps Engineer",
+          "company": "Wipro",
+          "program": "Multi Cloud DevOps & AI"
+        },
+        {
+          "name": "Dinesh Chilupuri",
+          "photo": "/assets/images/alumni/dinesh-chilupuri.webp",
+          "role": "DevOps Engineer",
+          "program": "Multi Cloud DevOps & AI"
+        }
+      ],
+      "note": "Each outcome reflects the person's own effort and background. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    },
+    {
+      "type": "faq",
+      "title": "Questions from support and testing professionals",
+      "open": true,
+      "items": [
+        {
+          "q": "I have only done manual testing. Can I still switch?",
+          "a": "Yes, if you write code most weeks. Manual testers often design better evaluation sets than developers do, because finding the case nobody planned for is already their job. What you add is the code to build and run those tests."
+        },
+        {
+          "q": "Is L1 support experience counted as relevant?",
+          "a": "On its own, it is counted as customer experience, not engineering. Pair it with a deployed project and a bridge role, and the same years become an advantage in discovery and in behavioral rounds."
+        },
+        {
+          "q": "I work in implementation. Am I closer than I think?",
+          "a": "Often, yes. Implementation already means configuring and integrating a product for each client. Add Python, an agent and an evaluation report, and you can apply to implementation roles on AI products directly."
+        },
+        {
+          "q": "Can I follow this plan while working night shifts?",
+          "a": "Yes, but protect a fixed daily slot and a longer weekend block. Recorded sessions help if you take a course alongside it."
+        },
+        {
+          "q": "How is this page different from the FDE course for career switchers?",
+          "a": "This is a plan you can follow on your own. The [FDE course for career switchers](/fde-course-for-career-switchers) is the taught version, with mentors, batches built around full-time jobs and a customer-style project."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Bring a ticket you solved last week",
+      "body": "In Hyderabad, come to the free Saturday afternoon class at our Gachibowli campus and talk through your switch with an advisor. Outside Hyderabad, join the free online demo every Saturday at 11:00 AM IST.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "Join the online demo",
+          "href": "/online-fde-course#demo",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

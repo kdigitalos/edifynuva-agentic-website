@@ -1,0 +1,241 @@
+{
+ "path": "/blog/fde-week-in-the-life",
+ "title": "What Does a Forward Deployed Engineer Do? A Week in the Life",
+ "description": "What does a forward deployed engineer do? An illustrative stretch at one customer: discovery, a permissions issue, a legacy integration, evals and a pilot.",
+ "card": {
+  "category": "Blog",
+  "date": "2026-11-22",
+  "summary": "Five illustrative days of an FDE at an insurer, hour by hour, with what each day produced and how to rehearse it before you are hired.",
+  "read": "6 min",
+  "topic": "Careers"
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "A week in the life of a forward deployed engineer",
+   "description": "An illustrative week at a customer: discovery, a permissions problem, a legacy integration, an eval failure caught early, and a pilot launch, hour by hour.",
+   "mainEntityOfPage": "https://www.edifynuva.com/blog/fde-week-in-the-life",
+   "publisher": {
+    "@id": "https://www.edifynuva.com/#org"
+   },
+   "datePublished": "2026-11-22",
+   "dateModified": "2026-11-22"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Blog",
+     "href": "/blog"
+    },
+    {
+     "label": "A week in the life"
+    }
+   ],
+   "badge": "Careers, 22 Nov 2026, 6 min read",
+   "title": "What does a forward deployed engineer do in a week?",
+   "lead": [
+    "A forward deployed engineer spends the week moving between discovery, building, integration, evaluation and adoption at one customer, and most days are decided by access, data and people rather than by prompts. Here is an illustrative week, hour by hour, written as a composite rather than one named person."
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "note": "**Illustrative example.** The engineer, the customer and every detail in this post are a composite written by Edify Nuva instructors to show how the work fits together. They do not describe a person, employer or client."
+    },
+    {
+     "h2": "The setup",
+     "id": "setup"
+    },
+    "A forward deployed engineer spends a typical week at a customer moving through five kinds of work: discovery with the people who do the job, building the agent, integrating it with the customer's systems, proving it with evals, and getting users to adopt it. The proportions change every week. This post follows one illustrative week so you can see how those five pieces collide.",
+    "Our composite FDE, call her the engineer, works for a software vendor. She is on week three of a six week engagement with a mid-size insurer's claims service team. The team answers about a thousand policyholder emails a week, and the sponsor, the head of claims operations, wants an agent that drafts replies to status questions and routes everything else. Week one was access requests and interviews. Week two produced a working prototype against test data. Week three is where it has to survive contact with the systems.",
+    {
+     "h2": "Monday: the workflow is not what the slide said",
+     "id": "monday"
+    },
+    "**9:30.** Stand-up with the customer's two assigned engineers and the claims team lead. The engineer asks the team lead to forward twenty emails from Friday, unedited.",
+    "**11:00.** She sits with two claims handlers for ninety minutes and watches them work. The process document from week one says a status question needs one lookup in the claims system. In practice the handlers also open the payments system, because the most common question is genuinely \"when will I be paid\", and payment status lives elsewhere.",
+    "**14:00.** She rewrites the scope note. The agent now needs read access to two systems, not one. She flags it to the sponsor the same afternoon instead of waiting for Friday, because a new system means a new access request, and access requests at an insurer take days.",
+    {
+     "note": "**What Monday produced:** a revised process map, an updated scope note and an access request for the payments system. No code."
+    },
+    {
+     "h2": "Tuesday: the build day that turned into a permissions day",
+     "id": "tuesday"
+    },
+    "**10:00.** She extends the agent with a second tool, get_payment_status, alongside the existing get_claim_status. Both are read-only. The agent can draft a reply but cannot send one.",
+    "**13:00.** First run against the staging claims system. The tool returns claims the test user should not see. The service account the customer provisioned has broader read rights than any human handler. She stops the build.",
+    "**15:00.** Working session with the customer's identity team. They agree the agent will call the claims system with the requesting handler's permissions, not a shared service account, so the agent can never show a handler a claim they could not open themselves. It costs a day. It also removes the issue most likely to block security sign-off on Thursday.",
+    {
+     "note": "**What Tuesday produced:** a second tool, a permissions decision recorded in the architecture note, and a security risk closed before anyone else found it."
+    },
+    {
+     "h2": "Wednesday: integration and the boring parts that matter",
+     "id": "wednesday"
+    },
+    "**9:00.** The payments system has no modern API. It exposes a SOAP service built years ago. The engineer writes a thin wrapper that the agent can call as a tool, with a two second timeout and a clear \"payment status unavailable\" result when the service is slow. A drafted reply that says \"I am checking with the payments team\" is better than one that guesses.",
+    "**12:00.** Pairing with one of the customer's engineers on logging. Every tool call is recorded with the handler, the claim number, the tool used and the result, so the operations team can answer \"why did the agent say that\" months from now.",
+    "**16:00.** She writes the runbook section for the wrapper: what it calls, what happens when it fails, and who to page. The customer's engineers will own this after week six, so it has to make sense without her.",
+    "If you want to see how a connector like this is exposed to an agent using a standard protocol, read [MCP explained for forward deployed engineers](/blog/mcp-explained-for-forward-deployed-engineers).",
+    {
+     "h2": "Thursday: evals, and a failure worth finding",
+     "id": "thursday"
+    },
+    "**9:00.** The engineer runs the evaluation set she started in week two: emails from the past month with personal details removed, each labeled by a senior handler with the right route and the facts a good reply must contain. Since Monday she has added the forwarded Friday emails and a set of tricky cases, including emails that mention two claims and emails written partly in Telugu.",
+    "**11:00.** Results. Routing is right on almost every case. Drafted replies on single-claim emails pass the handlers' rubric. Emails that mention two claims fail badly: the agent answers about the first claim and ignores the second. That is exactly the kind of case that would embarrass the pilot in week one.",
+    "**14:00.** Fix: the agent now detects multiple claim numbers and either answers each or routes the email to a human. Rerun the full set, not only the failing cases, to confirm nothing else broke.",
+    "**16:30.** Review with the customer's security lead: the permissions model from Tuesday, the audit log from Wednesday, and the eval report. Sign-off for a limited pilot, with one condition: drafts only, no auto-send.",
+    "The method behind Thursday is covered step by step in [Evals for enterprise AI agents](/blog/evals-for-enterprise-ai-agents).",
+    {
+     "h2": "Friday: adoption is a separate job",
+     "id": "friday"
+    },
+    "**10:00.** The pilot goes live for eight handlers on one team. The engineer spends the first hour sitting beside them, not watching a dashboard. One handler ignores the drafts entirely because the panel opens on the wrong side of her screen. Small, fixable, and invisible from any log.",
+    "**13:00.** She sets up the usage view the sponsor will see: drafts generated, drafts accepted with no edits, drafts edited, emails routed to humans. The baseline from week one, the average time a status reply takes today, sits next to it.",
+    "**15:30.** Weekly note to the sponsor: what shipped, what changed in scope and why, the open risk on payment system latency, and next week's plan to widen the pilot if acceptance holds. A shorter note goes to her own product team: the permissions issue from Tuesday will hit every insurer, so the product should support per-user credentials out of the box.",
+    {
+     "h2": "How the week actually divided",
+     "id": "split"
+    },
+    {
+     "table": [
+      [
+       "Work type",
+       "Where it showed up",
+       "Artifact left behind"
+      ],
+      [
+       "Discovery",
+       "Monday shadowing, Friday sitting with handlers",
+       "Process map, scope note"
+      ],
+      [
+       "Build",
+       "Tuesday tools, Thursday fix",
+       "Agent code and tool definitions"
+      ],
+      [
+       "Integration",
+       "Tuesday identity, Wednesday SOAP wrapper",
+       "Architecture note, wrapper, audit log"
+      ],
+      [
+       "Evaluation",
+       "Thursday",
+       "Eval set and report, security sign-off"
+      ],
+      [
+       "Adoption",
+       "Friday",
+       "Usage view, sponsor note, product feedback"
+      ]
+     ]
+    },
+    "Notice what the table does not contain: a day spent tuning prompts. Prompt changes happened, but in minutes, inside other work. The days were spent on scope, access, integration, evidence and people.",
+    {
+     "h2": "What this means for how you prepare",
+     "id": "prepare"
+    },
+    "A learner can rehearse almost every part of this week before getting the job.",
+    {
+     "ul": [
+      "**Practice discovery on a process.** Interview someone who handles support tickets, admissions queries or invoices. Write the process map before you write code, then compare it to what they actually do.",
+      "**Build tools with permissions from day one.** Make your portfolio agent call systems as the requesting user, and show the test that proves it cannot see what the user cannot.",
+      "**Wrap something old.** Put a small, slow, badly documented service behind a tool with a timeout and a safe failure message. That is closer to enterprise reality than another clean REST API.",
+      "**Keep an eval set that grows.** Add every surprising input you find, and rerun everything after each change.",
+      "**Write the sponsor note.** One page, plain language: what shipped, what changed, what is at risk, what is next."
+     ]
+    },
+    "The [FDE skills and portfolio checklist](/fde-skills-portfolio-checklist) turns this into a self-assessment, and the [FDE interview questions](/fde-interview-questions) page has scenarios built from weeks like this one."
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about the day to day",
+   "open": true,
+   "items": [
+    {
+     "q": "What does a forward deployed engineer do every day?",
+     "a": "A mix of five things that shifts week to week: discovery with users, building agent code and tools, integrating with the customer's systems and identity, proving quality with evals and security reviews, and driving adoption once people start using it."
+    },
+    {
+     "q": "Do forward deployed engineers travel?",
+     "a": "Often. Travel depends on the employer and the customer. Some postings ask for frequent on-site time, others are mostly remote with visits at key points such as discovery and launch."
+    },
+    {
+     "q": "How much of the FDE job is coding?",
+     "a": "Enough that you must be a capable engineer. In the illustrative week above, code appears on four of five days, but rarely for a whole day. The rest is scoping, access, evidence and people."
+    },
+    {
+     "q": "Is this example based on an Edify Nuva alumnus?",
+     "a": "No. It is a composite written to show how the work fits together. For alumni stories, see the [alumni page](/alumni)."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "cols": true,
+   "id": "related",
+   "title": "Read next",
+   "items": [
+    {
+     "icon": "check",
+     "title": "Evals for enterprise AI agents",
+     "text": "Test sets, rubric grading, regression and human review before launch.",
+     "meta": "Practice",
+     "href": "/blog/evals-for-enterprise-ai-agents"
+    },
+    {
+     "icon": "plug",
+     "title": "MCP explained for forward deployed engineers",
+     "text": "How the Model Context Protocol connects agents to Salesforce, ServiceNow and legacy systems.",
+     "meta": "Practice",
+     "href": "/blog/mcp-explained-for-forward-deployed-engineers"
+    },
+    {
+     "icon": "rise",
+     "title": "Why every AI company is hiring forward deployed engineers",
+     "text": "The 2026 deployment money, in order, and what it means for a learner in India.",
+     "meta": "Market",
+     "href": "/blog/why-every-ai-company-is-hiring-forward-deployed-engineers"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "tight": true,
+   "content": [
+    {
+     "note": "Published 22 November 2026 by Edify Nuva. Every figure links to its source and was checked on 20 to 22 November 2026. [Evidence methodology](/website-facts)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Learn the forward deployed method end to end",
+   "body": "In Hyderabad, see it taught at a free Saturday afternoon class at Meenakshi Tech Park, Gachibowli. Anywhere else, the live online course runs evenings and weekends on IST and PST.",
+   "ctas": [
+    {
+     "label": "Explore the FDE course",
+     "href": "/forward-deployed-engineer-course"
+    },
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

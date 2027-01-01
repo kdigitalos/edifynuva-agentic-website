@@ -1,33 +1,6 @@
-.DS_Store
-.claude/
-.env
-.env.*
-!.env.example
-*.log
-.vercel/
-node_modules/
-outputs/*/
-spreadsheet-work/
-.vercel
-.env*
-
-# Private runtime material and generated diagnostics
-.env*
-!.env.example
-!.env.dev.example
-private/
-runtime/
-connection/
-*.secret
-*.pem
-*.key
-*.stackdump
-*.dump
-*.payload
-__pycache__/
-
-# Generated public deployment assets
 dist/
-
-# Public corpus generated from the exact Dev deployment output
-mcp/generated/
+live/
+node_modules/
+.env*
+.vercel
+.DS_Store

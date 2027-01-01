@@ -1,0 +1,742 @@
+{
+  "path": "/what-is-a-forward-deployed-ai-engineer",
+  "title": "What Is a Forward Deployed Engineer? Meaning and Role",
+  "description": "What is a forward deployed engineer? An engineer who embeds with a customer and ships production AI. What the role owns, what postings ask for, how it differs.",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "What Is a Forward Deployed AI Engineer?",
+      "mainEntityOfPage": "https://www.edifynuva.com/what-is-a-forward-deployed-ai-engineer",
+      "author": {
+        "@type": "Person",
+        "name": "Manikanta Kona",
+        "jobTitle": "Founder, Edify Nuva"
+      },
+      "publisher": {
+        "@id": "https://www.edifynuva.com/#org"
+      },
+      "datePublished": "2026-08-05",
+      "dateModified": "2026-11-20"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE Hub",
+          "href": "/fde-hub"
+        },
+        {
+          "label": "What is a forward deployed AI engineer?"
+        }
+      ],
+      "badge": "Role guide, Evidence checked, Updated 20 November 2026",
+      "title": "What is a forward deployed AI engineer?",
+      "lead": [
+        "A forward deployed AI engineer (FDE) is an engineer who embeds with a customer or business team and takes an important AI opportunity from discovery to a stable production system, user adoption and a measured operational result. The role combines hands-on software, data, AI and integration engineering with problem framing, architecture, security, evaluation and change leadership, and its exact scope varies by employer.",
+        "**In one sentence:** discover the right enterprise problem, engineer the right AI solution, deploy it safely and make sure it creates value in work."
+      ],
+      "ctas": [
+        {
+          "label": "Explore the FDE course",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        },
+        {
+          "label": "Talk to an advisor",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "kicker": "The role in four numbers",
+      "title": "What job postings say an FDE actually does",
+      "items": [
+        {
+          "value": "90%",
+          "label": "of 113 AI FDE postings (January to July 2026) list direct client engagement as a responsibility.",
+          "source": {
+            "name": "Alexey Grigorev",
+            "date": "Jul 2026",
+            "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+          }
+        },
+        {
+          "value": "87%",
+          "label": "of the same postings ask the engineer to build and deploy production systems.",
+          "source": {
+            "name": "Alexey Grigorev",
+            "date": "Jul 2026",
+            "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+          }
+        },
+        {
+          "value": "7,300+",
+          "label": "US job postings for forward deployed engineers in the first nine months of 2026, against about 1,200 in all of 2025.",
+          "source": {
+            "name": "Lightcast data via CNBC",
+            "date": "Oct 2026",
+            "url": "https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html"
+          }
+        },
+        {
+          "value": "60%",
+          "label": "of FDE postings that state an experience level ask for 3 to 5 years. Only 12% are entry level.",
+          "source": {
+            "name": "Bloomberry, 1,000 postings",
+            "date": "Jan 2026",
+            "url": "https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/"
+          }
+        }
+      ],
+      "note": "Job posting analyzes measure what employers write, a good proxy for demand and a weaker one for daily reality. Sources and caveats are listed at the end of this guide."
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Does the FDE title mean the same job everywhere?",
+          "id": "three-jobs"
+        },
+        "No. A [review of 1,000 FDE job postings](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/) found companies use the same title for three materially different roles, which is why two postings with the same title can look unrelated.",
+        {
+          "table": [
+            [
+              "Type",
+              "Share of postings",
+              "What it is",
+              "Shape of the work"
+            ],
+            [
+              "**Builder FDE**",
+              "60%",
+              "A software engineer embedded with customers to build, deploy and maintain production systems. This is the role this guide describes, and the one Edify Nuva trains for.",
+              "70 to 90% coding, 30 to 50% travel, base pay weighted toward equity"
+            ],
+            [
+              "**Sales engineer, rebranded**",
+              "30%",
+              "Supports sales cycles with demos and proofs of concept, then hands implementation to another team. Writes some code, spends most time in meetings.",
+              "30 to 40% coding, under 20% travel, quota and commission"
+            ],
+            [
+              "**Internal tools builder**",
+              "10%",
+              "A GTM or RevOps role automating internal sales and marketing work. The \"customers\" are internal stakeholders.",
+              "Internal facing, CRM integrations, under 5% travel"
+            ]
+          ]
+        },
+        "The fastest way to tell them apart is pay structure and code ownership. Across those 1,000 postings, 70% mentioned equity, 8% mentioned on-target earnings and none was quota-carrying: the pay shape of an engineering role, not a sales one. If a posting carries a quota, or no responsibility mentions owning production code, the title has been borrowed.",
+        {
+          "h2": "Why does the forward deployed role exist?",
+          "id": "why"
+        },
+        "Access to capable models does not produce a useful enterprise system by itself. Production AI has to work with data, permissions, APIs, workflows, cloud environments, security controls, service levels and people. A prototype can look impressive and still lack evaluation, rollback, monitoring, adoption or a defensible business case. The distance between those two states is usually called the deployment gap. It exists because most enterprises lack either the engineering capacity or the product knowledge to close it alone.",
+        "The model is not new. [Palantir created forward deployed engineering in 2006](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer): it had a general platform, and making it useful meant adapting it to each customer's data, workflows and infrastructure, so it placed its own engineers inside customer teams. When the same problem showed up across several deployments, it became a feature of the core product. That pattern transfers directly to enterprise AI.",
+        "Frontier labs and cloud providers describe the role the same way: engineers who build production applications inside customer systems, own the work from discovery and technical scoping through rollout, and feed repeatable patterns back into the product. These descriptions establish a market pattern. They do not mean every employer defines the title identically.",
+        {
+          "h3": "What changed in 2026?"
+        },
+        "The largest AI and cloud companies built dedicated deployment units, which turned the title into a hiring category:",
+        {
+          "ul": [
+            "**OpenAI** launched the [OpenAI Deployment Company](https://www.constellationr.com/insights/news/openai-launches-openai-deployment-company-acquires-tomoro) on 11 May 2026 with $4 billion from 19 backers, and agreed to buy Tomoro, bringing about 150 forward deployed engineers and deployment specialists.",
+            "**Anthropic** committed $100 million to the [Claude Frontier Academy](https://anthropic.com/news/claude-frontier-academy) on 2 October 2026 to train 10,000 Frontier Deployed Engineers by the end of 2027, starting with a 12 week residency.",
+            "**Salesforce** launched the [Salesforce FDE Partner Network](https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/) on 15 April 2026 with more than 30 firms, including Accenture, Deloitte, Capgemini, Cognizant and Tata Consultancy Services.",
+            "**Microsoft** committed $2.5 billion and 6,000 employees to [Microsoft Frontier Co.](https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html), a new implementation subsidiary built on forward deployed engineering.",
+            "**AWS** put [$1 billion into a new Forward Deployed Engineering unit](https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html) on 30 June 2026 that embeds engineers with customers."
+          ]
+        },
+        "Forrester counts [roughly $9 billion](https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/) committed to forward deployed engineering between 4 May and 15 July 2026, its own estimate that includes outside investors' money.",
+        {
+          "h2": "What do FDE job postings actually ask for?",
+          "id": "postings"
+        },
+        "The clearest picture of the role comes from the postings themselves. In [an analysis of 113 AI-specific FDE postings](https://aishippingblog.com/p/what-ai-forward-deployed-engineers) collected between January and July 2026, the responsibilities cluster tightly:",
+        {
+          "table": [
+            [
+              "Responsibility",
+              "Share of 113 AI FDE postings"
+            ],
+            [
+              "Direct client engagement",
+              "90%"
+            ],
+            [
+              "Building and deploying production systems",
+              "87%"
+            ],
+            [
+              "System, API and data integration",
+              "62%"
+            ],
+            [
+              "Project scoping, discovery and requirements",
+              "51%"
+            ],
+            [
+              "Testing, evaluation and monitoring",
+              "41%"
+            ],
+            [
+              "Feeding findings back into the product roadmap",
+              "39%"
+            ],
+            [
+              "Prototypes, demos and proofs of concept",
+              "25%"
+            ],
+            [
+              "Travel or on-site presence",
+              "10% (68% in the broader 1,000 posting dataset)"
+            ]
+          ]
+        },
+        "Note the shape: discovery and integration outrank prototyping by a wide margin, and building production systems appears almost as often as talking to customers. For comparison, only 21% of other AI engineering roles in the same dataset expect client interaction at all. The travel figures disagree because the two studies sampled different postings, so read the requirement in each listing.",
+        {
+          "h2": "Is forward deployed engineering a coding role?",
+          "id": "coding"
+        },
+        "Yes. Every posting in the 113 role sample expected the engineer to deploy production software, and Python appeared in 89% of them. The broader 1,000 posting dataset puts Python at 66% and TypeScript at 35%, which says something on its own: FDEs are not only backend engineers, they build the full-stack interfaces and dashboards customers use.",
+        "The amount of coding changes with seniority and delivery stage, but the role is not no-code consulting. An FDE has to inspect technical evidence, challenge assumptions and contribute hands-on when delivery depends on it.",
+        {
+          "h3": "Which tools do postings name most often?"
+        },
+        {
+          "table": [
+            [
+              "Area",
+              "Named in the 113 AI FDE postings"
+            ],
+            [
+              "Languages and frameworks",
+              "Python 89%, TypeScript 29%, SQL 23%, React 14%"
+            ],
+            [
+              "Applied AI",
+              "Prompt engineering 56%, RAG 50%, LangChain 32%, AI agents 30%, vector databases 23%, agentic workflows 19%"
+            ],
+            [
+              "Cloud and delivery",
+              "AWS 40%, GCP 36%, Docker 35%, Azure 32%, Kubernetes 31%, CI/CD 27%"
+            ]
+          ]
+        },
+        "Two things are missing from that list. Model training is not the job: FDEs build applications with existing models rather than fine-tuning them, and traditional ML frameworks are rare, with PyTorch in 6% and TensorFlow in 4% of the wider dataset. And no single cloud dominates, so multi-cloud fluency is closer to a baseline than a specialty.",
+        {
+          "h2": "How fast is demand for FDEs growing?",
+          "id": "demand"
+        },
+        "Every published growth figure for the role is large, and no two agree, because each measures a different window with a different method. All of these are genuine measurements. None is \"the\" number.",
+        {
+          "table": [
+            [
+              "Reported growth",
+              "Window",
+              "What was counted",
+              "Source"
+            ],
+            [
+              "+1,165%",
+              "Jan to Oct 2025 vs the same months of 2024",
+              "Postings titled \"forward deployed engineer\"",
+              "[Bloomberry](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/)"
+            ],
+            [
+              "More than 1,000%",
+              "Jan to Aug 2026 vs the same months of 2025",
+              "US postings for forward deployed engineers",
+              "[Lightcast via Fortune](https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/)"
+            ],
+            [
+              "729%",
+              "April 2026 vs April 2025",
+              "Indeed FDE postings, as indexed values rather than counts",
+              "[Indeed via Business Insider](https://www.aol.com/articles/job-postings-tech-role-grown-185134000.html)"
+            ],
+            [
+              "1,807%",
+              "June 2026 vs June 2025",
+              "FDE postings in India",
+              "[Indeed via PTI](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770)"
+            ],
+            [
+              "4x, from 28 to 108",
+              "Jan to Jul 2026",
+              "AI-specific FDE postings in one monthly scrape",
+              "[Alexey Grigorev](https://aishippingblog.com/p/what-ai-forward-deployed-engineers)"
+            ]
+          ]
+        },
+        "The last row is the most useful because it has a control: over the same six months the wider AI engineering market in that dataset doubled, so FDE postings grew at about twice the rate of AI engineering as a whole. Lightcast calls FDE [the fastest growing AI job](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job). \"Fastest growing job in tech\" is not a defensible claim.",
+        "Scale matters as much as rate. Lightcast data counts more than 7,300 US postings in the first nine months of 2026 ([CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)). In India the base is far smaller: a Glassdoor India search on 20 November 2026 returned [627 forward deployed engineer listings](https://www.glassdoor.co.in/Job/india-forward-deployed-engineer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm), keyword matches that include near titles. A steep percentage on a small base is still a modest number of jobs, so plan accordingly.",
+        {
+          "h2": "What does a forward deployed AI engineer earn?",
+          "id": "pay"
+        },
+        "US figures are reasonably well evidenced. The 1,000 posting analysis found a median disclosed salary of $173,816, with Builder FDE roles clustering in a $140,000 to $250,000 base range plus equity. Because 70% of postings include equity and none carries a quota, total compensation depends on equity rather than commission. Levels.fyi puts median US total compensation at $225,000, with the middle half between $167,000 and $292,000.",
+        "India figures need caution because the role is new and samples are small:",
+        {
+          "table": [
+            [
+              "Source",
+              "Reported pay",
+              "Basis",
+              "Confidence"
+            ],
+            [
+              "[Glassdoor India](https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm), Nov 2026",
+              "Average ₹14.6 LPA, typical ₹9.9 to 22.3 LPA, top earners ₹34 LPA",
+              "52 self-reported salaries, mostly 1 to 3 years of experience",
+              "Small sample, early career skew"
+            ],
+            [
+              "[Levels.fyi](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer), Nov 2026",
+              "Median $225,000 total compensation",
+              "164 US salaries, base plus stock plus bonus",
+              "US only, not an India guide"
+            ],
+            [
+              "[Bloomberry](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/), Jan 2026",
+              "Median $173,816 disclosed salary",
+              "US postings that published a range",
+              "Advertised pay, not offers"
+            ]
+          ]
+        },
+        "Career guide sites quote much higher India bands. They mostly reflect global remote and premium AI platform roles, and do not publish their methods. None of these is \"the FDE salary in India\": verify against an actual offer. The [FDE salary guide](/forward-deployed-engineer-salary) has the full breakdown. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+        {
+          "h2": "What does an FDE own from start to finish?",
+          "id": "ownership"
+        },
+        "Edify Nuva teaches the role as eight stages, each ending in evidence and a decision gate rather than a status update.",
+        {
+          "table": [
+            [
+              "Stage",
+              "Practical question",
+              "Typical evidence"
+            ],
+            [
+              "Discover",
+              "What problem is important enough to solve?",
+              "Stakeholder map, workflow, KPI baseline"
+            ],
+            [
+              "Qualify",
+              "Is AI valuable, feasible and responsible here?",
+              "Opportunity scorecard, risk register"
+            ],
+            [
+              "Design",
+              "What workflow and architecture govern the solution?",
+              "Target process, architecture, evaluation plan"
+            ],
+            [
+              "Prototype",
+              "Do the highest-risk assumptions hold?",
+              "Working slice, golden dataset, baseline"
+            ],
+            [
+              "Build",
+              "Is the system secure, integrated and maintainable?",
+              "Tested code, pipelines, connectors"
+            ],
+            [
+              "Deploy",
+              "Can release be observed and reversed safely?",
+              "UAT, release checklist, rollback, runbook"
+            ],
+            [
+              "Adopt",
+              "Are people using it in work?",
+              "Usage signals, enablement, feedback"
+            ],
+            [
+              "Optimize",
+              "Are quality, reliability, cost and value improving?",
+              "Traces, scorecards, KPI review"
+            ]
+          ]
+        },
+        "[Explore the complete enterprise AI deployment lifecycle](/resources/blog/production-ai-agent-lifecycle).",
+        {
+          "h2": "Which capabilities make up the role?",
+          "id": "capabilities"
+        },
+        {
+          "ul": [
+            "**Discovery and value:** find root problems, establish baselines and define success.",
+            "**Software engineering:** build secure, tested and maintainable production services.",
+            "**Data and applied AI:** engineer governed retrieval, agents and evaluation.",
+            "**Integration and operations:** connect identity, APIs, cloud, observability and recovery.",
+            "**Security and governance:** apply least privilege, threat modeling and oversight.",
+            "**Adoption and leadership:** run UAT, workflow change, feedback and value review."
+          ]
+        },
+        "Score yourself against all six with the [FDE skills and portfolio checklist](/fde-skills-portfolio-checklist).",
+        {
+          "h2": "How is an FDE's success measured?",
+          "id": "success"
+        },
+        "Shipping code is necessary but not enough. An FDE is measured on production adoption, task quality, workflow impact, reliability, security, cost, user satisfaction and reusable delivery patterns. The metric is defined before anyone claims impact. A demo, an anecdote or a model benchmark alone is not proof of operational value.",
+        {
+          "h2": "How is an FDE different from adjacent roles?",
+          "id": "adjacent"
+        },
+        {
+          "table": [
+            [
+              "Role",
+              "Usual center of gravity",
+              "Common difference from an FDE"
+            ],
+            [
+              "Applied AI engineer",
+              "Model-powered product behavior",
+              "Often product-centered; customer embedding varies"
+            ],
+            [
+              "Solutions architect",
+              "Feasibility and architecture",
+              "May not stay hands-on through adoption"
+            ],
+            [
+              "Forward deployed software engineer",
+              "Custom software delivery",
+              "Often a stronger explicit full-stack emphasis"
+            ],
+            [
+              "Consultant",
+              "Recommendations within a defined engagement",
+              "Usually leaves after handover; an FDE stays through production"
+            ],
+            [
+              "Solutions or sales engineer",
+              "Demos, validation, supporting several deals",
+              "Hands off implementation; an FDE writes the production code"
+            ],
+            [
+              "**Forward deployed AI engineer**",
+              "**End-to-end enterprise outcome**",
+              "**Owns discovery, engineering, rollout, adoption and feedback**"
+            ]
+          ]
+        },
+        {
+          "h3": "Six questions that settle it"
+        },
+        "Published litmus tests for reading a posting, or your own job:",
+        {
+          "ul": [
+            "**Is there a quota or commission?** Then it is a sales engineering role, whatever the title says.",
+            "**Does your code reach customer production?** Then it is forward deployed engineering.",
+            "**Do you hand off when the deal closes?** Solutions engineering. The FDE's work starts there.",
+            "**Are you debugging production at 2 AM?** FDE. Ownership does not end at go-live.",
+            "**Is the job done when the proof of concept succeeds?** Solutions engineering. An FDE is measured on production.",
+            "**Are you still there three months after go-live?** FDE."
+          ]
+        },
+        "Compare in depth: [FDE vs forward deployed software engineer](/fde-vs-forward-deployed-software-engineer) and [FDE vs applied AI engineer](/fde-vs-applied-ai-engineer).",
+        {
+          "h2": "Who gets hired as a forward deployed engineer?",
+          "id": "hired"
+        },
+        "Two patterns in the data are worth planning around. The role is rarely an entry-level destination, and it is usually reached from software engineering rather than from customer-facing work.",
+        {
+          "table": [
+            [
+              "Experience asked for in postings",
+              "Share"
+            ],
+            [
+              "Mid level, 3 to 5 years",
+              "60%"
+            ],
+            [
+              "Senior, 6 to 8 years",
+              "20%"
+            ],
+            [
+              "Entry level, 0 to 2 years",
+              "12%"
+            ],
+            [
+              "Staff and above, 9+ years",
+              "8%"
+            ]
+          ]
+        },
+        {
+          "table": [
+            [
+              "Role held before becoming an FDE",
+              "Share of 100 profiles"
+            ],
+            [
+              "Software engineer, backend or full-stack",
+              "45%"
+            ],
+            [
+              "Solutions engineer or architect",
+              "22%"
+            ],
+            [
+              "Data engineer or data scientist",
+              "15%"
+            ],
+            [
+              "Technical consultant",
+              "10%"
+            ],
+            [
+              "Founder or early startup employee",
+              "8%"
+            ]
+          ]
+        },
+        "Experience levels come from postings that state one in the [1,000 posting dataset](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/); prior roles come from 100 FDE LinkedIn profiles in the same study. It is easier to teach an engineer to work with customers than to teach a salesperson to write production code.",
+        "Where the role sits reinforces the point: 45% of postings describe FDE as its own dedicated team and 38% place it in the engineering organization, against 14% in GTM or sales. And 58% of the roles are at companies with 11 to 200 employees, growth-stage firms whose product is too complex for self-serve and too early for a large services organization.",
+        {
+          "h3": "What transfers from your current background?"
+        },
+        {
+          "table": [
+            [
+              "Starting point",
+              "What transfers",
+              "What you need to add"
+            ],
+            [
+              "AI engineer",
+              "LLM applications, RAG, agents, evaluation, production AI",
+              "Customer discovery, enterprise integration, deployment ownership"
+            ],
+            [
+              "Software or product engineer",
+              "APIs, backend and full-stack, testing, shipping",
+              "Applied AI, evaluation, data pipelines, discovery"
+            ],
+            [
+              "Data engineer",
+              "Pipelines, integrations, cloud, production operations",
+              "Full-stack development, LLM systems, product discovery"
+            ],
+            [
+              "ML engineer",
+              "Model deployment, monitoring, evaluation",
+              "Broader product engineering, customer-specific integration"
+            ],
+            [
+              "Platform, DevOps or SRE",
+              "Infrastructure, CI/CD, security, reliability, observability",
+              "Application development, applied AI, workflow analysis"
+            ],
+            [
+              "Solutions engineer or consultant",
+              "Discovery, solution design, technical communication",
+              "Production software development, long-term ownership, evaluation"
+            ],
+            [
+              "Data scientist",
+              "Experimentation, evaluation, stakeholder communication",
+              "Maintainable application code, integration, infrastructure"
+            ]
+          ]
+        },
+        "[See how the Edify Nuva program bridges these gaps](/programs/forward-deployed-ai-engineer-course).",
+        {
+          "h2": "What does an FDE interview look like?",
+          "id": "interview"
+        },
+        "FDE loops look little like a standard engineering loop. Published accounts describe a consistent shape: a recruiter screen weighted more heavily than usual, a coding round, a production system design round with an LLM focus, a behavioral round about ownership and customer conflict, and the round that decides most outcomes, an ambiguous case study.",
+        "In the decomposition round, a hypothetical customer hands you a vague problem and you break it into a plan in 45 to 60 minutes. [One 2026 analysis](https://getperspective.ai/blog/forward-deployed-engineer-interview-questions-2026-prep-guide) puts its pass rate around 40% and its weight around 30% of the loop, the lowest pass rate and highest weight of any stage. Clarify before solving, decompose out loud, propose a thin slice and name the risks.",
+        "Take-homes are common and heavy. [One published guide to OpenAI's process](https://www.aced.io/guides/openai-forward-deployed-engineer-interview) describes roughly a week to submit working code, a running app and a recorded walkthrough, then a live defense, with the whole process taking 3 to 6 weeks from recruiter screen to decision. Candidates who over-prepare on algorithm puzzles and under-prepare on ambiguity tend to fail the rounds that carry the most weight.",
+        "Practice with the [FDE interview questions and scenarios](/fde-interview-questions).",
+        {
+          "h2": "What should an FDE portfolio prove?",
+          "id": "portfolio"
+        },
+        "A credible portfolio makes the whole deployment visible: problem and baseline, architecture, code, data, integrations, evaluations, threat model, release controls, observability, adoption, impact and your individual contribution. It explains failed assumptions and trade-offs. Confidential information is redacted or replaced with a reproducible simulation.",
+        "This is where the market's confusion becomes an advantage. If most postings are vague about whether the role builds or only advises, evidence that you shipped and operated something settles the question faster than any title on a resume.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        "Every figure on this page is attributed with its date and method. Where sources disagree, both are shown rather than averaged.",
+        {
+          "ol": [
+            "[What I learned analyzing 1K forward deployed engineer jobs](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/), Henley Wing Chiu, Bloomberry. 1,000 postings via Revealera, updated 25 January 2026.",
+            "[What AI Forward-Deployed Engineers Do: an analysis of 113 AI FDE job postings](https://aishippingblog.com/p/what-ai-forward-deployed-engineers), Alexey Grigorev, 25 July 2026.",
+            "[Forward deployed engineer interview questions: a 2026 prep guide](https://getperspective.ai/blog/forward-deployed-engineer-interview-questions-2026-prep-guide), Perspective AI, 17 June 2026.",
+            "[OpenAI forward deployed engineer interview guide](https://www.aced.io/guides/openai-forward-deployed-engineer-interview), Aced (formerly Exponent), read 20 November 2026.",
+            "[Q: What is a Forward Deployed Engineer? A: The fastest growing AI job](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job), Lightcast, 15 September 2026.",
+            "[CNBC report on AWS and Anthropic deploying specialized AI engineers](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html), Barbara Booth, 15 October 2026 (Lightcast data).",
+            "[Fortune report on forward deployed engineers](https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/), Preston Fore, 3 September 2026 (Lightcast data).",
+            "[Job postings for this tech role have grown more than 700% in the last year](https://www.aol.com/articles/job-postings-tech-role-grown-185134000.html), Business Insider via AOL, 18 May 2026 (Indeed indexed data).",
+            "[Demand for forward deployed engineers jumps 19-fold in India](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770), People Matters (PTI), 15 October 2026 (Indeed data).",
+            "[Forward Deployed Engineer salaries in India](https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm), Glassdoor India, 52 salaries, read 20 November 2026.",
+            "[Forward Deployed Engineer salary](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer), Levels.fyi, 164 US salaries, read 20 November 2026.",
+            "[Forward-Deployed Engineers Are The Training Wheels For AI Reinvention](https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/), Forrester, 30 July 2026.",
+            "[Forward Deployed Engineer](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer), Wikipedia, for the Palantir origin."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Quick answers about the FDE role",
+      "open": true,
+      "items": [
+        {
+          "q": "What does FDE stand for?",
+          "a": "FDE stands for forward deployed engineer. In enterprise AI it usually means an engineer who works closely with a customer or operating team to turn a business problem into a production AI system and a measured outcome. Anthropic's training program uses the same initials for \"Frontier Deployed Engineer\"."
+        },
+        {
+          "q": "Is an FDE a software engineer?",
+          "a": "Normally yes, but the role is broader than product software development. It combines production coding with customer discovery, enterprise integration, evaluation, delivery ownership, adoption and value measurement."
+        },
+        {
+          "q": "How is an FDE measured?",
+          "a": "On production adoption, workflow impact, system quality, reliability, risk control, cost and reusable delivery patterns, not on prototype quality alone."
+        },
+        {
+          "q": "Can a fresher become a forward deployed engineer?",
+          "a": "It is harder but possible. Only 12% of postings that state an experience level ask for 0 to 2 years, per [Bloomberry](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/). Freshers usually start from software, data, cloud or a platform like Salesforce or ServiceNow and build deployment evidence on top. See [how to become an FDE in India](/how-to-become-fde-india)."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "Learn it with Edify Nuva",
+      "title": "Where to go from this guide",
+      "lead": "This guide explains the role. The programs teach you to do it, with a customer-style engagement you can show an employer. Hyderabad learners can try a free class on campus first.",
+      "items": [
+        {
+          "icon": "rocket",
+          "title": "Forward Deployed AI Engineer",
+          "text": "AWS, Kubernetes and AI security, for any stack",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "layers",
+          "title": "Salesforce Forward Deployed AI Engineer",
+          "text": "Agentforce, Data 360, Apex and AIforce",
+          "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "plug",
+          "title": "ServiceNow Forward Deployed AI Engineer",
+          "text": "AI agents, IntegrationHub, ITSM and SecOps",
+          "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+        },
+        {
+          "title": "Workday, Snowflake, Databricks and Fabric FDE",
+          "text": "Four more programs with the same business and AI modules",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "icon": "pin",
+          "title": "Free Saturday class in Gachibowli",
+          "text": "About two hours on campus at Meenakshi Tech Park every Saturday afternoon. Free, in person.",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "icon": "globe",
+          "title": "Live online FDE course",
+          "text": "Evening and weekend batches on IST and PST, the more affordable way to learn from anywhere.",
+          "href": "/online-fde-course"
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "theme": "tint",
+      "id": "guides",
+      "title": "More FDE guides",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "FDE Hub",
+          "text": "Every guide, the delivery loop, skills matrix, market and the 90-day roadmap.",
+          "meta": "Hub",
+          "href": "/fde-hub"
+        },
+        {
+          "icon": "route",
+          "title": "How to become an FDE in India",
+          "text": "Anchor skills, routes by background, planning horizons and a portfolio project.",
+          "meta": "Roadmap",
+          "href": "/how-to-become-fde-india"
+        },
+        {
+          "icon": "check",
+          "title": "FDE skills and portfolio checklist",
+          "text": "Score yourself across ten capability domains and the evidence each needs.",
+          "meta": "Checklist",
+          "href": "/fde-skills-portfolio-checklist"
+        },
+        {
+          "icon": "mic",
+          "title": "FDE interview questions",
+          "text": "18 questions with model answers, two scenarios and a scoring rubric.",
+          "meta": "Interview prep",
+          "href": "/fde-interview-questions"
+        },
+        {
+          "icon": "switch",
+          "title": "FDE vs forward deployed software engineer",
+          "text": "Where software delivery depth overlaps with AI deployment, and where it differs.",
+          "meta": "Comparison",
+          "href": "/fde-vs-forward-deployed-software-engineer"
+        },
+        {
+          "icon": "switch",
+          "title": "FDE vs applied AI engineer",
+          "text": "Model and product depth against the customer deployment mandate.",
+          "meta": "Comparison",
+          "href": "/fde-vs-applied-ai-engineer"
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "tight": true,
+      "content": [
+        {
+          "note": "Written by **Manikanta Kona**, founder of Edify Nuva. Reviewed by the Edify Nuva Academic Quality Team. Last reviewed 20 November 2026. [Evidence methodology](/website-facts)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build evidence across the whole deployment chain",
+      "body": "Review the Forward Deployed AI Engineer curriculum, 30 modules in three layers, then talk to an advisor about your strongest anchor and the gaps to close. In Hyderabad, sit in a free class at our Gachibowli campus any Saturday afternoon.",
+      "ctas": [
+        {
+          "label": "Review the FDE curriculum",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

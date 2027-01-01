@@ -1,0 +1,160 @@
+{
+  "path": "/knowledge-base/poc-vs-pilot",
+  "title": "PoC vs Pilot vs Production: The Difference | Edify Nuva",
+  "description": "A proof of concept shows an idea can work. A pilot shows it works for a small group of users. Compare goals, data, length and the decision each one leads to.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "The FDE role",
+    "date": "2026-12-30",
+    "summary": "A proof of concept shows an idea can work.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "PoC vs pilot: what is the difference?"
+        }
+      ],
+      "badge": "The FDE role",
+      "title": "PoC vs pilot: what is the difference?",
+      "lead": "A proof of concept (PoC) tests whether an idea can work at all. A pilot puts a working version in front of a small group of users to see whether it helps them. Confusing the two is a common reason AI projects stall.",
+      "aside": {
+        "type": "photo",
+        "src": "labTeam",
+        "alt": "Three engineers comparing work on their laptops"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "PoC",
+              "Pilot",
+              "Production"
+            ],
+            [
+              "Question",
+              "Can it work?",
+              "Does it help people?",
+              "Can we rely on it?"
+            ],
+            [
+              "Users",
+              "The project team",
+              "A small group at work",
+              "Everyone who needs it"
+            ],
+            [
+              "Data",
+              "A sample",
+              "Live, with limits",
+              "Live"
+            ],
+            [
+              "If it breaks",
+              "Learn and move on",
+              "Fix it the same week",
+              "An on-call person responds"
+            ],
+            [
+              "Ends with",
+              "Go or stop",
+              "Roll out, change or stop",
+              "Regular review"
+            ]
+          ]
+        },
+        "Nesta, the UK innovation foundation, describes the first as a small exercise to show feasibility, and a pilot as a live activity with a small group of users ([Nesta](https://www.nesta.org.uk/blog/proof-of-concept-prototype-pilot-mvp-whats-in-a-name/)).",
+        {
+          "h2": "Write these down before a pilot starts"
+        },
+        {
+          "ol": [
+            "The one number it should change, and its value today.",
+            "The result that means roll out, and the result that means stop.",
+            "Who will use it, and for how many weeks.",
+            "Who owns it after the pilot, and who pays."
+          ]
+        },
+        {
+          "h2": "An example"
+        },
+        "A logistics firm wants AI to read delivery notes. The PoC runs 200 old notes and finds that 180 are read correctly. The pilot gives the tool to six clerks for four weeks and compares minutes per note with the month before. The first result earns the pilot. Only the second can justify a rollout.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Nesta: Proof of concept, prototype, pilot, MVP",
+              "https://www.nesta.org.uk/blog/proof-of-concept-prototype-pilot-mvp-whats-in-a-name/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Where does an MVP fit?",
+          "a": "A minimum viable product is the smallest version you could offer to users. In company projects, the pilot often plays that part."
+        },
+        {
+          "q": "How long should an AI pilot run?",
+          "a": "Long enough to see normal weeks and a busy one. Four to eight weeks suits many office tasks. Fix the end date before you start."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "FDE vs solutions engineer vs consultant: who does what?",
+          "text": "A solutions engineer helps win the deal, a consultant delivers an agreed scope and an FDE builds until the product works for the customer.",
+          "href": "/knowledge-base/fde-vs-solutions-engineer-vs-consultant"
+        },
+        {
+          "title": "What does human in the loop mean in AI?",
+          "text": "Human in the loop means a person reviews or approves what an AI system does at set points.",
+          "href": "/knowledge-base/human-in-the-loop-ai"
+        },
+        {
+          "title": "Agentic AI vs generative AI: what is the difference?",
+          "text": "Generative AI creates content when you ask.",
+          "href": "/knowledge-base/agentic-ai-vs-generative-ai"
+        },
+        {
+          "title": "FDE business and product track",
+          "text": "Discovery, use case choice, pilots and value, across ten modules.",
+          "href": "/fde-business-product-track"
+        }
+      ]
+    }
+  ]
+}

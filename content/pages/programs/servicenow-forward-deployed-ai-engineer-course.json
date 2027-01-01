@@ -1,0 +1,582 @@
+{
+  "path": "/programs/servicenow-forward-deployed-ai-engineer-course",
+  "title": "ServiceNow AI Agents Course for FDEs, Hyderabad and Online",
+  "description": "ServiceNow FDE training: AI agents, IntegrationHub, ITSM, ITOM, HRSD, SecOps and more. 153 ServiceNow modules, in person in Hyderabad or live online.",
+  "program": "ServiceNow Forward Deployed AI Engineer",
+  "course": {
+    "name": "ServiceNow Forward Deployed AI Engineer course",
+    "description": "ServiceNow FDE training: AI agents, IntegrationHub, ITSM, ITOM, HRSD, SecOps and more. 153 ServiceNow modules, in person in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "ServiceNow FDE"
+        }
+      ],
+      "logo": "/assets/images/logos/servicenow.webp",
+      "title": "ServiceNow Forward Deployed AI Engineer course",
+      "lead": [
+        "Learn to find the workflow worth fixing, build the AI agent and release it on a governed ServiceNow instance.",
+        "For ServiceNow administrators, developers and implementers. No ServiceNow experience is needed for the first program."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "173: 153 platform, 10 AI, 10 business"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "You build",
+          "value": "One governed GlobalTech instance"
+        },
+        {
+          "label": "Suits",
+          "value": "ServiceNow administrators, developers and implementers"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "itDesk",
+        "alt": "An IT operations team at their desks"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What does a ServiceNow forward deployed engineer do?",
+      "body": [
+        "A ServiceNow FDE works where requests, incidents, assets and approvals already live. They redesign one workflow with the team that runs it, add an AI agent where it helps and keep a person in control of the risky steps.",
+        "You build out one instance for GlobalTech, a fictional company, and every program leaves something the next one uses."
+      ],
+      "points": [
+        {
+          "title": "Build the platform",
+          "text": "Administration, development, testing, and AI and data: 54 modules."
+        },
+        {
+          "title": "Implement the products",
+          "text": "ITSM, ITOM, ITAM, CSM, HRSD, IRM, SecOps and SPM: 99 modules."
+        },
+        {
+          "title": "Prepare for exams",
+          "text": "The programs line up with the CSA, CAD and CIS certification exams."
+        }
+      ]
+    },
+    {
+      "type": "layers",
+      "tone": "gray",
+      "id": "curriculum",
+      "program": "servicenow",
+      "title": "173 modules, and 20 of them are shared by every FDE program",
+      "lead": "The Business and Product and AI and Data modules are the same for every learner. The ServiceNow modules are yours."
+    },
+    {
+      "type": "curriculum",
+      "title": "Every ServiceNow module, program by program",
+      "lead": "Taught against the ServiceNow Brazil release.",
+      "sections": [
+        {
+          "title": "Administration",
+          "meta": "14 modules",
+          "summary": "Model records, protect access, administer the CMDB and coordinate releases.",
+          "modules": [
+            "Platform, instances and releases",
+            "User interface and navigation",
+            "Data model: tables, fields, relationships",
+            "Forms, lists and no-code behavior",
+            "Users, groups and roles",
+            "Access controls and data protection",
+            "Importing and maintaining data",
+            "CMDB fundamentals",
+            "CSDM: modeling services",
+            "Notifications, events, scheduled work",
+            "Automation without code",
+            "Reporting for administrators",
+            "Coordinating releases",
+            "Platform health, security, AI readiness"
+          ]
+        },
+        {
+          "title": "Development",
+          "meta": "14 modules",
+          "summary": "Develop enrollment services and secure integrations.",
+          "modules": [
+            "The developer’s environment",
+            "JavaScript for ServiceNow",
+            "Designing the enrollment data model",
+            "Client-side scripting",
+            "Server-side APIs",
+            "Business rules",
+            "Script includes and client-server calls",
+            "The request experience",
+            "Flows, subflows and custom actions",
+            "Integration and inbound APIs",
+            "Outbound integrations and IntegrationHub",
+            "Secure development",
+            "AI-assisted development",
+            "Packaging, deployment and handover"
+          ]
+        },
+        {
+          "title": "Testing",
+          "meta": "12 modules",
+          "summary": "Connect business rules to repeatable checks with the Automated Test Framework.",
+          "modules": [
+            "Testing on ServiceNow: what and why",
+            "From business rule to test case",
+            "Test data, users and environments",
+            "Automated Test Framework fundamentals",
+            "Server-side and form tests",
+            "Catalog, flow, notification, API tests",
+            "Data-driven and parameterized tests",
+            "Testing user interfaces",
+            "AI-assisted testing",
+            "Access and security testing",
+            "Integration and non-functional testing",
+            "Regression, upgrades, release gates"
+          ]
+        },
+        {
+          "title": "AI and Data",
+          "meta": "14 modules",
+          "summary": "Connect governed data, build assistants and agents, and govern AI.",
+          "modules": [
+            "AI on the platform: a map",
+            "Data readiness",
+            "Governed data across systems",
+            "Predictive Intelligence",
+            "Search and knowledge grounding",
+            "Conversational assistants",
+            "Generative skills and prompts",
+            "Understanding documents",
+            "Building AI agents",
+            "Agentic workflows and human oversight",
+            "The open agent ecosystem",
+            "Finding work worth automating",
+            "Governing AI",
+            "Evaluating and operating AI"
+          ]
+        },
+        {
+          "title": "IT Service Management (ITSM)",
+          "meta": "14 modules",
+          "summary": "Restore services and fulfill requests through accountable, measurable processes.",
+          "modules": [
+            "ITSM and the implementation approach",
+            "Agent and manager experience",
+            "Incident Management",
+            "Major incidents",
+            "Problem Management",
+            "Change Management",
+            "Requests and the Service Catalog",
+            "Knowledge Management",
+            "Service levels",
+            "Self-service and the employee front door",
+            "Automation for ITSM",
+            "AI for ITSM",
+            "Measuring and improving",
+            "Go-live"
+          ]
+        },
+        {
+          "title": "IT Operations Management (ITOM)",
+          "meta": "12 modules",
+          "summary": "Set up operational visibility and controlled event-to-action handling.",
+          "modules": [
+            "ITOM foundations",
+            "The CMDB as an operational foundation",
+            "MID Server",
+            "Discovery",
+            "Cloud, containers and connectors",
+            "Agents on the endpoint",
+            "Service Mapping",
+            "Event Management",
+            "AIOps: metrics and logs",
+            "From event to action, under control",
+            "Reliability and synthetic checks",
+            "Operating ITOM, and AI"
+          ]
+        },
+        {
+          "title": "IT Asset Management (ITAM)",
+          "meta": "14 modules",
+          "summary": "Track asset custody and reconcile software rights with reliable inventory.",
+          "modules": [
+            "ITAM foundations",
+            "Models, assets and consumables",
+            "Organization data",
+            "Request, procure, receive",
+            "Custody and inventory control",
+            "Maintenance, refresh and disposal",
+            "Asset finance",
+            "Reliable inventory",
+            "Software Asset Management foundations",
+            "Reconciliation and compliance",
+            "Optimization and SaaS",
+            "Contracts and renewals",
+            "Cloud cost at awareness level",
+            "Reporting, AI and operating ITAM"
+          ]
+        },
+        {
+          "title": "Customer Service Management (CSM)",
+          "meta": "14 modules",
+          "summary": "Resolve customer cases with correct account relationships and entitlements.",
+          "modules": [
+            "CSM foundations",
+            "Accounts, contacts and relationships",
+            "Products, install base, sold products",
+            "Entitlements, contracts, service levels",
+            "Case management",
+            "Routing and assignment",
+            "Channels",
+            "Customer portal and self-service",
+            "Information boundaries",
+            "Working with engineering and IT",
+            "Integration with the CRM",
+            "AI for customer service",
+            "Measuring service",
+            "Go-live"
+          ]
+        },
+        {
+          "title": "HR Service Delivery (HRSD)",
+          "meta": "12 modules",
+          "summary": "Deliver employee services while HR cases stay confidential.",
+          "modules": [
+            "HRSD foundations",
+            "Data model, administration and scope",
+            "Centers of Excellence and HR services",
+            "HR case management",
+            "Assignment and fulfillment",
+            "Service activities and automation",
+            "Employee Center and taxonomy",
+            "Lifecycle events",
+            "Documents and HR knowledge",
+            "Confidentiality and boundaries",
+            "AI in HR",
+            "Measuring HR service and go-live"
+          ]
+        },
+        {
+          "title": "Integrated Risk Management (IRM)",
+          "meta": "11 modules",
+          "summary": "Connect risks, controls, evidence and remediation to business decisions.",
+          "modules": [
+            "Foundations of GRC and IRM",
+            "Platform basics, entities and roles",
+            "Policy and Compliance Management",
+            "Risk Management",
+            "Issue Management",
+            "Audit Management",
+            "Smart Assessment Engine",
+            "Third-party Risk Management",
+            "Automation for GRC",
+            "Reporting and dashboards",
+            "Security and roles"
+          ]
+        },
+        {
+          "title": "Security Operations (SecOps)",
+          "meta": "14 modules",
+          "summary": "Coordinate investigation and exposure remediation through verified closure.",
+          "modules": [
+            "Security operations foundations",
+            "Platform setup for security",
+            "Security incident intake",
+            "Investigation",
+            "Response playbooks and containment",
+            "Threat intelligence",
+            "Post-incident review and reporting",
+            "Vulnerability Response foundations",
+            "Prioritization and assignment",
+            "Remediation with IT",
+            "Verified closure",
+            "Exposure management",
+            "AI and governance in SecOps",
+            "Measuring and operating SecOps"
+          ]
+        },
+        {
+          "title": "Strategic Portfolio Management (SPM)",
+          "meta": "8 modules",
+          "summary": "Turn strategy into funded, deliverable work and measure the outcome.",
+          "modules": [
+            "Introduction to SPM",
+            "Innovation and Demand Management",
+            "Project and Program Management",
+            "Resource and Time Management",
+            "Financial Planning and Management",
+            "Portfolio Management and Planning",
+            "Strategic Planning and Scenarios",
+            "SPM Execution and Performance"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pick a path through the ServiceNow programs",
+      "lead": "Everyone starts with Administration. After that, take the programs that match the work you want.",
+      "columns": [
+        "Path",
+        "Programs, in order",
+        "Good for"
+      ],
+      "rows": [
+        [
+          "Builders",
+          "Administration, Development, Testing, AI and Data",
+          "Administrators and developers"
+        ],
+        [
+          "IT service and operations",
+          "Administration, ITSM, ITOM, ITAM",
+          "Service desk, infrastructure and asset teams"
+        ],
+        [
+          "Customer and employee service",
+          "Administration, ITSM, then CSM or HRSD",
+          "Customer service and HR operations"
+        ],
+        [
+          "Risk and security",
+          "Administration, IRM, SecOps",
+          "Risk, audit and security staff"
+        ],
+        [
+          "Portfolio",
+          "Administration, SPM",
+          "Project and portfolio managers"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The business modules, applied to ServiceNow",
+      "lead": "From the fourth module on, every Business and Product lesson has a task on your own platform.",
+      "columns": [
+        "Business module",
+        "Your task on ServiceNow"
+      ],
+      "rows": [
+        [
+          "Process redesign, data and baselines",
+          "Map the steps to catalog items, tasks and approvals, and check what the platform’s own process reports already show"
+        ],
+        [
+          "Priorities, business case and AI cost",
+          "Count how many tasks would run through the platform’s AI features and what the client’s license already covers"
+        ],
+        [
+          "Requirements that can be tested",
+          "Map requirements to catalog items, business rules, flows and assignment rules"
+        ],
+        [
+          "Designing AI solutions and prototypes",
+          "Build the suggestion inside the agent workspace with a read-only flow and a confirm step"
+        ],
+        [
+          "Evals, responsible AI and data protection",
+          "Check roles and access control for the helper, and test identity checks for access requests"
+        ],
+        [
+          "Proposal, go-live, adoption and enablement",
+          "Release through the client’s update sets or app process, and train the platform team on flows and roles"
+        ],
+        [
+          "Measure, operate and expand",
+          "Report handoffs and incidents through the client’s incident and reporting tools"
+        ]
+      ]
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "How you learn to run a client project",
+      "lead": "Four stages, each closed by evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "split",
+      "title": "What you build, and how it is checked",
+      "body": [
+        "**The build.** One governed instance for a fictional company, GlobalTech, built out across twelve programs.",
+        "**The finish.** A capstone for each of the twelve programs, aligned to the CSA, CAD and CIS certification exams.",
+        "**The AI layer.** You also build one admissions agent for CampusBridge, a fictional education company, in ten stages, and then harden, deploy and defend it.",
+        "**The business layer.** It closes with a mock FDE interview: a client case, a pilot cut to its minimum and a five-minute pitch to an executive."
+      ],
+      "media": {
+        "src": "engineerScreens",
+        "alt": "Engineers discussing a design across three screens"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "The AI modules add FastAPI, LangGraph, the Claude Agent SDK, MCP, Neo4j, Langfuse and promptfoo.",
+      "items": [
+        "Flow Designer",
+        "IntegrationHub",
+        "Automated Test Framework",
+        "CMDB and CSDM",
+        "MID Server",
+        "AI agents",
+        "Service Catalog",
+        "Performance Analytics"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "Administration comes first for everyone, so you can start without ServiceNow experience.",
+        "The AI modules use Python, SQL, HTML, CSS and JavaScript. Preparation videos and a readiness test get you ready before the first live class."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same program taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the ServiceNow FDE course",
+      "items": [
+        {
+          "q": "What is a ServiceNow forward deployed engineer?",
+          "a": "An engineer who works with one client to improve a workflow on their ServiceNow instance, usually with AI agents, flows and integrations, and stays until the team uses it."
+        },
+        {
+          "q": "Do I have to study all 153 modules?",
+          "a": "Administration comes first for everyone. An advisor helps you pick the path that matches your role: builders, IT operations, customer and employee service, risk and security, or portfolio."
+        },
+        {
+          "q": "Does the course help with CSA, CAD and CIS exams?",
+          "a": "The programs are aligned to those exams, and each one ends in a tested capstone. The exams themselves are run by ServiceNow."
+        },
+        {
+          "q": "Can I join without ServiceNow experience?",
+          "a": "Yes. The Administration program is written for new administrators and implementers."
+        },
+        {
+          "q": "Is this different from a ServiceNow Admin course?",
+          "a": "Yes. The [ServiceNow Admin course](/programs/servicenow-admin-course) teaches one role. This program adds development, AI agents, eight product implementations and the business modules an FDE needs."
+        },
+        {
+          "q": "Can I study in person in Hyderabad?",
+          "a": "Yes, at our campus in Meenakshi Tech Park, Gachibowli. Learners outside Hyderabad join live online classes with a trainer, on IST and PST batches."
+        },
+        {
+          "q": "Do I get placement support?",
+          "a": "Yes: resume and portfolio work, LinkedIn profile help, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "An advisor shares the current fee in writing before you pay anything. [Request a callback](#apply) and we send it with the next batch dates."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free class, ServiceNow FDE page",
+        "button": "Reserve my seat"
+      }
+    },
+    {
+      "type": "programs",
+      "title": "Compare the other FDE programs",
+      "except": "servicenow",
+      "ctas": [
+        {
+          "label": "See all seven side by side",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

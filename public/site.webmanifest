@@ -1,0 +1,24 @@
+{
+ "name": "Edify Nuva",
+ "short_name": "Edify Nuva",
+ "description": "Forward deployed engineer training in Hyderabad and live online.",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "lang": "en-IN",
+ "icons": [
+  {
+   "src": "/assets/images/brand/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/assets/images/brand/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

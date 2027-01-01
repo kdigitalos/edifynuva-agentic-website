@@ -1,0 +1,164 @@
+{
+  "path": "/knowledge-base/what-is-unity-catalog",
+  "title": "What Is Unity Catalog in Databricks? | Edify Nuva",
+  "description": "Unity Catalog controls who can use which data and AI assets in Databricks, and records how they connect. Learn its three-part naming and permission steps.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "Unity Catalog controls who can use which data and AI assets in Databricks, and records how they connect.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is Unity Catalog in Databricks?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What is Unity Catalog in Databricks?",
+      "lead": "Unity Catalog is the governance layer in Databricks. It keeps one list of your tables, files, models and functions, controls who can use each one, and records where the data came from.",
+      "aside": {
+        "type": "photo",
+        "src": "adminMan",
+        "alt": "A systems administrator at his desk"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "How things are named"
+        },
+        {
+          "flow": [
+            [
+              "Catalog",
+              "sales_prod"
+            ],
+            [
+              "Schema",
+              "orders"
+            ],
+            [
+              "Table",
+              "daily_totals"
+            ]
+          ]
+        },
+        "Every table has a three-part name, written `sales_prod.orders.daily_totals`. Many teams keep one catalog for development, one for testing and one for production, so a test job cannot overwrite live data by accident.",
+        {
+          "h2": "What it gives you"
+        },
+        {
+          "ul": [
+            "**Access control,** down to rows and columns",
+            "**Lineage,** which shows the reports that would break if a column changes",
+            "**Audit records** of who used what",
+            "**Search,** so people can find a table and its owner"
+          ]
+        },
+        "Workspaces created after 8 November 2023 have it switched on automatically ([Databricks](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)).",
+        {
+          "h2": "Managed or external tables"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Managed",
+              "External"
+            ],
+            [
+              "Who controls the files",
+              "Databricks",
+              "You, in your own storage path"
+            ],
+            [
+              "If you drop the table",
+              "The files are removed too, after a delay",
+              "The files stay"
+            ],
+            [
+              "Choose it when",
+              "Starting something new",
+              "Other tools write to the same files"
+            ]
+          ]
+        },
+        {
+          "h2": "A mistake to avoid"
+        },
+        "To read a table, a person needs permission on the catalog and the schema as well as the table. Granting only the last one is a common reason for \"permission denied\". Grant to groups instead of individuals, and access stays manageable when people change teams.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Databricks: What is Unity Catalog?",
+              "https://docs.databricks.com/aws/en/data-governance/unity-catalog/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is Unity Catalog open source?",
+          "a": "Yes. There is an open source version, and Databricks runs a managed version inside its platform."
+        },
+        {
+          "q": "Does Unity Catalog cover AI models?",
+          "a": "Yes. Models and functions are registered beside tables, so the same permissions and lineage apply."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "Snowflake vs Databricks: which should you learn?",
+          "text": "Snowflake began as a SQL data warehouse and Databricks began with Apache Spark.",
+          "href": "/knowledge-base/snowflake-vs-databricks"
+        },
+        {
+          "title": "What are Microsoft Fabric and OneLake?",
+          "text": "Microsoft Fabric joins data engineering, warehousing and Power BI in one service.",
+          "href": "/knowledge-base/microsoft-fabric-and-onelake"
+        },
+        {
+          "title": "What is Snowflake Cortex?",
+          "text": "Snowflake Cortex is the set of AI features that run inside Snowflake, next to your data.",
+          "href": "/knowledge-base/what-is-snowflake-cortex"
+        },
+        {
+          "title": "Databricks Data Engineering course",
+          "text": "Spark, Delta Lake, Lakeflow and Unity Catalog.",
+          "href": "/programs/databricks-data-engineering-course"
+        }
+      ]
+    }
+  ]
+}

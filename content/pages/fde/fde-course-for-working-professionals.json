@@ -1,0 +1,370 @@
+{
+  "path": "/fde-course-for-working-professionals",
+  "title": "AI Upskilling Course for Working Professionals | Edify Nuva",
+  "description": "An AI course for working professionals: add agents, MCP, evals and delivery to your stack on evening or weekend batches. Hyderabad campus or live online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE course",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "For working professionals"
+        }
+      ],
+      "badge": "For developers, data and cloud engineers, Salesforce and ServiceNow professionals",
+      "title": "AI course for working professionals",
+      "lead": [
+        "Working developers, data and cloud engineers, and Salesforce or ServiceNow professionals can upskill into forward deployed engineering without leaving their jobs. You keep your stack or platform and add what AI delivery roles now test: agents, MCP integration, evals, governance and customer discovery.",
+        "Weekend and evening batches run on IST and PST, live online or on campus in Hyderabad."
+      ],
+      "ctas": [
+        {
+          "label": "Plan my upskilling with an advisor",
+          "href": "#apply"
+        },
+        {
+          "label": "See the Agentforce and Now Assist tracks",
+          "href": "#platforms",
+          "style": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "pairMen",
+        "alt": "Two men smiling at a laptop"
+      }
+    },
+    {
+      "type": "table",
+      "kicker": "Your starting point",
+      "title": "What your current role brings, and the gap to close",
+      "lead": "Experienced people do not need to relearn what they already do well. The work is in the specific gap between your role and FDE.",
+      "columns": [
+        "Your role today",
+        "What already transfers",
+        "Priority gap",
+        "Track"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Full-stack or backend developer",
+            "Applications, APIs, testing and shipping",
+            "AI evaluation, governance and customer adoption",
+            "[Forward Deployed AI Engineer](/programs/forward-deployed-ai-engineer-course)"
+          ]
+        },
+        {
+          "cells": [
+            "Data engineer",
+            "Pipelines, data quality, lineage and integrations",
+            "Full-stack workflow, LLM systems and discovery",
+            "Forward Deployed AI Engineer"
+          ]
+        },
+        {
+          "cells": [
+            "AI or ML engineer",
+            "Models, experiments, metrics and evaluation",
+            "Enterprise integration, operations and owning the customer outcome",
+            "Forward Deployed AI Engineer"
+          ]
+        },
+        {
+          "cells": [
+            "Cloud, DevOps or SRE",
+            "Security, reliability, CI/CD and observability",
+            "Application and agent behavior, and framing value for a sponsor",
+            "Forward Deployed AI Engineer"
+          ]
+        },
+        {
+          "cells": [
+            "Salesforce developer, admin or consultant",
+            "Enterprise workflow, Flow, Apex and platform integration",
+            "Agentforce engineering, Data 360 grounding and platform-independent evals",
+            "[Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course)"
+          ]
+        },
+        {
+          "cells": [
+            "ServiceNow developer, admin or ITSM consultant",
+            "ITSM processes, scripting and Flow Designer",
+            "AI Agent Studio, MCP interoperability and AI governance",
+            "[ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "platforms",
+      "id": "platforms",
+      "theme": "tint",
+      "kicker": "For platform developers",
+      "title": "Agentforce and Now Assist upskilling, the FDE way",
+      "lead": "Platform professionals do not need to leave their ecosystem to move into AI. On 20 November 2026, a Glassdoor India search for \"agentforce\" returned [453 jobs](https://www.glassdoor.co.in/Job/india-agentforce-jobs-SRCH_IL.0,5_IN115_KO6,16.htm), a keyword count that changes daily. These tracks teach agent delivery on the platform you already know.",
+      "items": [
+        {
+          "kicker": "For Salesforce developers",
+          "logo": "/assets/images/logos/salesforce.webp",
+          "title": "Salesforce Forward Deployed AI Engineer",
+          "text": "Go past configuring agents in Agent Builder. Learn to wire actions, script deterministic behavior, ground on Data 360 and release agents safely to production.",
+          "items": [
+            {
+              "title": "Actions in Flow, Apex and prompts",
+              "text": "Action contracts, invocable Apex, Prompt Builder and approval guardrails"
+            },
+            {
+              "title": "Agent Script and multi-agent design",
+              "text": "Deterministic control flow, handoffs and Agent Fabric interoperability"
+            },
+            {
+              "title": "Release and rollback",
+              "text": "DevOps Center pipelines, staged rollouts and a 90-day value review"
+            }
+          ],
+          "ctas": [
+            {
+              "label": "Salesforce FDE curriculum",
+              "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+            }
+          ]
+        },
+        {
+          "kicker": "For ServiceNow developers",
+          "logo": "/assets/images/logos/servicenow.webp",
+          "title": "ServiceNow Forward Deployed AI Engineer",
+          "text": "Move from Now Assist skills to agent teams that triage, remediate and close work, registered and governed like any other production system.",
+          "items": [
+            {
+              "title": "AI Agent Studio and orchestration",
+              "text": "Agents, tools, triggers, agent teams and ITSM agent patterns"
+            },
+            {
+              "title": "Agent Fabric and MCP",
+              "text": "Exposing ServiceNow to external agents and connecting third-party ones"
+            },
+            {
+              "title": "AI Control Tower",
+              "text": "Asset inventory, risk, audit evidence and a governance operating model"
+            }
+          ],
+          "ctas": [
+            {
+              "label": "ServiceNow FDE curriculum",
+              "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "What employers test",
+      "title": "How FDE interviews differ from the ones you have passed before",
+      "lead": "Published accounts of FDE hiring at AI companies describe a loop that weighs judgment as heavily as code. The program's mock interviews follow the same shape.",
+      "items": [
+        {
+          "icon": "search",
+          "title": "The ambiguous case study",
+          "text": "A vague customer problem you have to break down out loud into a plan, risks and a thin first slice."
+        },
+        {
+          "icon": "layers",
+          "title": "Production system design with LLMs",
+          "text": "Retrieval, tools, evals, cost and failure handling, not a generic scaling question."
+        },
+        {
+          "icon": "code",
+          "title": "Hands-on coding",
+          "text": "Often a substantial take-home build that you then defend live."
+        },
+        {
+          "icon": "handshake",
+          "title": "Ownership and customer conflict",
+          "text": "Stories about a stakeholder who disagreed, a launch that slipped and what you did next."
+        }
+      ]
+    },
+    {
+      "type": "journey",
+      "theme": "navy",
+      "kicker": "Around a full-time job",
+      "title": "How professionals fit it into a working week",
+      "lead": "The program combines live classes, guided labs, project work and optional support sessions. You choose the batch that suits your calendar.",
+      "items": [
+        {
+          "when": "Weekday evenings",
+          "title": "Live online classes",
+          "text": "On IST or PST, after work. If a release runs late, bring your questions to the Saturday catch-up."
+        },
+        {
+          "when": "Weekends",
+          "title": "Longer build sessions",
+          "text": "Weekend batches online or at the Gachibowli campus, for the parts that need a long stretch of focus."
+        },
+        {
+          "when": "In between",
+          "title": "Your engagement project",
+          "text": "A customer-style mission that moves forward with each section, from discovery to an eval suite."
+        },
+        {
+          "when": "With your mentor",
+          "title": "1:1 reviews",
+          "text": "Code, architecture and interview prep, pitched at your level rather than a beginner's."
+        },
+        {
+          "when": "At the end",
+          "title": "Practicum and portfolio",
+          "text": "A launched system with an evidence pack, and a resume rewritten around outcomes you shipped."
+        }
+      ]
+    },
+    {
+      "type": "salary",
+      "theme": "tint",
+      "kicker": "Pay comparison",
+      "title": "Platform developer pay today, FDE pay tomorrow",
+      "lead": "The clearest published comparison in India is between platform developer pay on AmbitionBox and forward deployed engineer pay on Glassdoor.",
+      "groups": [
+        {
+          "title": "Platform developers in India, 3 to 6 years",
+          "items": [
+            {
+              "level": "Salesforce developer",
+              "note": "Average band, 43.6k salaries",
+              "value": "₹8.3 to 9.2 LPA",
+              "source": {
+                "name": "AmbitionBox",
+                "date": "Nov 2026",
+                "url": "https://www.ambitionbox.com/profile/salesforce-developer-salary"
+              }
+            },
+            {
+              "level": "ServiceNow developer",
+              "note": "Average band, 18.3k salaries",
+              "value": "₹7.5 to 8.3 LPA",
+              "source": {
+                "name": "AmbitionBox",
+                "date": "Nov 2026",
+                "url": "https://www.ambitionbox.com/profile/servicenow-developer-salary"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Forward deployed engineers in India",
+          "items": [
+            {
+              "level": "Upper end of the typical range",
+              "note": "75th percentile, 52 salaries",
+              "value": "₹22.3 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            },
+            {
+              "level": "Top earners",
+              "note": "90th percentile",
+              "value": "₹34 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            }
+          ]
+        }
+      ],
+      "note": "Different sites, different samples. The Glassdoor FDE sample is small and leans toward 1 to 3 years of experience, so treat this as direction, not a promise. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline. More in the [FDE salary guide](/forward-deployed-engineer-salary)."
+    },
+    {
+      "type": "people",
+      "kicker": "Alumni",
+      "title": "Experienced alumni in senior engineering roles",
+      "lead": "Edify Nuva alumni, the role they hold today and the program each one completed.",
+      "items": [
+        {
+          "name": "Satish Korlapati",
+          "photo": "/assets/images/alumni/satish-korlapati.webp",
+          "role": "Technology Lead",
+          "company": "Infosys",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Srikanth Anantharam",
+          "photo": "/assets/images/alumni/srikanth-anantharam.webp",
+          "role": "Senior Software Engineer",
+          "company": "Wipro",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Deekshitha Gowravaram",
+          "photo": "/assets/images/alumni/deekshitha-gowravaram.webp",
+          "role": "Senior Software Engineer",
+          "company": "VoltusWave",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Manjala Anilkumar",
+          "photo": "/assets/images/alumni/manjala-anilkumar.webp",
+          "role": "Senior DevOps Engineer",
+          "company": "Searce",
+          "program": "Multi Cloud DevOps and AI"
+        }
+      ],
+      "note": "More on the [alumni page](/alumni)."
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Questions working professionals ask us",
+      "open": true,
+      "items": [
+        {
+          "q": "How can a Salesforce developer upskill in Agentforce?",
+          "a": "Take the [Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course) track. It covers Agentforce 360 engineering, Data 360 grounding, MCP, evaluation and release, and prepares you for the Agentforce Specialist, Platform Developer I, AI Associate and Data Cloud Consultant exams."
+        },
+        {
+          "q": "I am a ServiceNow developer. What does this add to Now Assist work?",
+          "a": "Multi-agent orchestration in AI Agent Studio, Agent Fabric and MCP interoperability, and AI Control Tower governance, plus the discovery and adoption work around them. Exam prep covers CSA, CAD and the Now Assist and AI Agents micro-certifications."
+        },
+        {
+          "q": "Can I do this without leaving my job?",
+          "a": "Yes. Evening and weekend batches are built for full-time professionals, online on IST and PST or on campus in Gachibowli on weekends. If a project at work peaks, you can freeze your seat for up to 90 days."
+        },
+        {
+          "q": "Do platform developers need Python?",
+          "a": "To be credible as an FDE, yes. Interviews test platform-independent engineering and evaluation. The platform tracks build on Flow and Apex or ServiceNow scripting, and the general track teaches Python-based agent engineering in depth."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "See the level of the class first",
+      "body": "In Hyderabad, join the free Saturday afternoon class at our Gachibowli campus. Elsewhere, take the live online course in an evening or weekend batch.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "See the online course",
+          "href": "/online-fde-course",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

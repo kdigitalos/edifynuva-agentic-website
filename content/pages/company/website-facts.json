@@ -1,0 +1,98 @@
+{
+ "path": "/website-facts",
+ "title": "Edify Nuva Facts, Editorial and AI Content Standards",
+ "description": "The organization facts Edify Nuva publishes, how to read outcome and testimonial language, our editorial and AI content standards, and how to report errors.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Website facts"
+    }
+   ],
+   "badge": "Trust, Evidence, Corrections, Last reviewed 3 September 2026",
+   "title": "Edify Nuva facts and content standards",
+   "lead": "This page explains which organization facts Edify Nuva publishes, how outcome and testimonial language should be read, and how to request a correction."
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "Organization facts",
+     "id": "organization-facts"
+    },
+    "The following figures are confirmed by Edify Nuva leadership and internal operational records. They are organization-published claims and should not be read as independently audited figures unless a separate source is linked.",
+    {
+     "ul": [
+      "Edify Nuva was established in 2016.",
+      "The website lists 37 courses and programs.",
+      "The network includes 12 partner centers and seven Edify Nuva centers.",
+      "Edify Nuva reports a 100,000+ alumni community and a network of 1,000+ hiring partners.",
+      "Edify Nuva reports 100+ projects deployed.",
+      "The published average class rating is 4.8 out of 5.",
+      "The Hyderabad campus and advisor support are available Monday through Sunday, 7 AM to 9 PM."
+     ]
+    },
+    {
+     "h2": "Career support boundaries",
+     "id": "career-support-boundaries"
+    },
+    "Career support may include portfolio and profile preparation, interview practice, role matching and introductions where appropriate. **Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.** Hiring decisions remain with employers and depend on role fit, experience, location, interview performance and market conditions.",
+    {
+     "h2": "Employer feedback and testimonials",
+     "id": "employer-feedback"
+    },
+    "Employer feedback sections reproduce feedback published by Edify Nuva with the displayed person, role and organization attribution. Publication does not mean that the named organization endorses every Edify Nuva program. Edify Nuva reviews correction or removal requests and will update an attribution when credible information shows it is inaccurate.",
+    {
+     "h2": "Editorial and AI content standards",
+     "id": "editorial-standards"
+    },
+    "Learning resources are prepared or reviewed by the Edify Nuva curriculum team. Pages should identify their last review date, separate representative interview questions from employer-sourced questions, and distinguish a teaching example from a verified customer result. Structured data is used to describe visible page content; it is not used to create claims that are absent from the page.",
+    "Platform features, certification requirements and hiring market information change over time. Readers should verify time-sensitive details with the relevant platform owner or an Edify Nuva advisor before making an enrollment decision.",
+    {
+     "h2": "Official contact details",
+     "id": "official-contact-details"
+    },
+    "**Edify Nuva Technologies Pvt. Ltd.**",
+    {
+     "ul": [
+      "Hyderabad, Telangana, India: see the [current campus address and directions](/contact)",
+      "Phone: [+91 99635 71616](tel:+919963571616)",
+      "Email: [support@edifynuva.com](mailto:support@edifynuva.com)",
+      "Hours: Monday to Sunday, 7 AM to 9 PM"
+     ]
+    },
+    {
+     "h2": "Request a correction",
+     "id": "request-a-correction"
+    },
+    "Email [support@edifynuva.com](mailto:support@edifynuva.com?subject=Website%20correction%20request) with the page URL, the statement to review and any supporting material. Edify Nuva can correct its own website, but third-party directories and review platforms control their own listings.",
+    {
+     "note": "Last reviewed 3 September 2026. This page is maintained by Edify Nuva and reflects its published content policy."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Spotted something we should correct?",
+   "body": "Send the page URL and the statement to review. Edify Nuva reviews every correction request.",
+   "ctas": [
+    {
+     "label": "Request a correction",
+     "href": "mailto:support@edifynuva.com?subject=Website%20correction%20request"
+    },
+    {
+     "label": "Contact us",
+     "href": "/contact",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+  "path": "/knowledge-base/what-is-graphrag",
+  "title": "What Is GraphRAG? GraphRAG vs RAG Explained | Edify Nuva",
+  "description": "GraphRAG builds a map of people, places and topics from your documents, then uses it to answer questions that span many files. Learn when it beats plain RAG.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "GraphRAG builds a map of people, places and topics from your documents, then uses it to answer questions that span many files.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is GraphRAG, and when is it worth it?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What is GraphRAG, and when is it worth it?",
+      "lead": "GraphRAG is a form of RAG that first builds a knowledge graph from your documents: the people, products and events in them, and how they connect. It suits questions whose answer is spread across many files.",
+      "aside": {
+        "type": "photo",
+        "src": "wallGroup",
+        "alt": "A team mapping a design along a wall"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "What plain RAG misses"
+        },
+        "Plain RAG finds passages that resemble the question. Microsoft Research, which released GraphRAG, points to two weak spots: connecting facts that sit in different places, and summing up a large collection as a whole ([Microsoft](https://microsoft.github.io/graphrag/)).",
+        {
+          "h2": "How GraphRAG prepares your documents"
+        },
+        {
+          "flow": [
+            [
+              "Extract",
+              "Pull out people, places, products and their links"
+            ],
+            [
+              "Connect",
+              "Join them into one graph"
+            ],
+            [
+              "Group",
+              "Find clusters of related items"
+            ],
+            [
+              "Summarize",
+              "Write a summary for each cluster"
+            ],
+            [
+              "Answer",
+              "Use the graph and summaries at question time"
+            ]
+          ]
+        },
+        {
+          "h2": "Which questions suit which method"
+        },
+        {
+          "table": [
+            [
+              "Question",
+              "Better fit"
+            ],
+            [
+              "What is the notice period in this contract?",
+              "Plain RAG"
+            ],
+            [
+              "Which suppliers are linked to more than one delayed project?",
+              "GraphRAG"
+            ],
+            [
+              "What are the main complaints across last year's surveys?",
+              "GraphRAG"
+            ],
+            [
+              "What does error 4012 mean?",
+              "Plain RAG, or keyword search"
+            ]
+          ]
+        },
+        {
+          "h2": "The cost"
+        },
+        "Building the graph means running a language model over every document, and doing it again as documents change. Try it on a few hundred files first. If plain RAG with better document splitting answers your test questions, stay with that.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Microsoft: GraphRAG documentation",
+              "https://microsoft.github.io/graphrag/"
+            ],
+            [
+              "Edge et al.: From Local to Global, a GraphRAG approach",
+              "https://arxiv.org/abs/2404.16130"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Do I need a graph database?",
+          "a": "Not to begin with. The open source GraphRAG project can write its output to files. A graph database helps when other applications need to query the same graph."
+        },
+        {
+          "q": "Is GraphRAG more accurate than RAG?",
+          "a": "For questions about a whole collection, the Microsoft paper reports more complete and varied answers than a plain RAG baseline. For a single fact, plain RAG is usually enough."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is RAG, and how does it work?",
+          "text": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers.",
+          "href": "/knowledge-base/what-is-rag"
+        },
+        {
+          "title": "What is a vector database?",
+          "text": "A vector database stores text and images as numbers so you can search by meaning.",
+          "href": "/knowledge-base/what-is-a-vector-database"
+        },
+        {
+          "title": "RAG vs fine-tuning: which one do you need?",
+          "text": "Use RAG when answers depend on documents that change.",
+          "href": "/knowledge-base/rag-vs-fine-tuning"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

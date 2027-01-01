@@ -1,0 +1,164 @@
+{
+  "path": "/knowledge-base/human-in-the-loop-ai",
+  "title": "Human in the Loop AI: Meaning and Examples | Edify Nuva",
+  "description": "Human in the loop means a person reviews or approves what an AI system does at set points. See three patterns, where to add approval and how to avoid overload.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "Human in the loop means a person reviews or approves what an AI system does at set points.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What does human in the loop mean in AI?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What does human in the loop mean in AI?",
+      "lead": "Human in the loop means a person reviews, corrects or approves an AI system's work at chosen points before it takes effect. The skill is choosing those points, because approving everything wastes time and approving nothing invites costly mistakes.",
+      "aside": {
+        "type": "photo",
+        "src": "mentorTeam",
+        "alt": "A lead showing a team something on a laptop"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Three patterns"
+        },
+        {
+          "table": [
+            [
+              "Pattern",
+              "The person",
+              "Use it for"
+            ],
+            [
+              "In the loop",
+              "Approves before the action happens",
+              "Payments, contracts, medical or legal text"
+            ],
+            [
+              "On the loop",
+              "Watches and can step in",
+              "Ticket routing, content tagging"
+            ],
+            [
+              "After the fact",
+              "Reviews a sample later",
+              "Low-risk, high-volume work"
+            ]
+          ]
+        },
+        {
+          "h2": "Where to place the approval"
+        },
+        "Ask two questions about each action. How bad is it if this is wrong? Can we undo it? A wrong internal tag is cheap and reversible, so let the agent proceed. A wrong bank transfer is neither, so stop and ask.",
+        {
+          "flow": [
+            [
+              "Agent",
+              "Prepares a supplier payment"
+            ],
+            [
+              "Pause",
+              "Shows the amount, the invoice and its reason"
+            ],
+            [
+              "Person",
+              "Approves, edits or rejects"
+            ],
+            [
+              "Record",
+              "Decision saved with a name and time"
+            ]
+          ]
+        },
+        {
+          "h2": "Avoiding rubber stamps"
+        },
+        "People who approve 200 items a day stop reading them. Show the evidence beside the decision, send only the cases that need judgment, and slip in a known bad example now and then to see whether it is caught.",
+        {
+          "h2": "The legal side"
+        },
+        "For high-risk AI systems, Article 14 of the EU AI Act requires that people can oversee the system, understand its limits, override its output and stop it ([EU AI Act, Article 14](https://artificialintelligenceact.eu/article/14/)). Check with a lawyer whether your system falls in that group.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "EU AI Act: Article 14, Human oversight",
+              "https://artificialintelligenceact.eu/article/14/"
+            ],
+            [
+              "Anthropic: Building effective agents",
+              "https://www.anthropic.com/research/building-effective-agents"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Does human in the loop mean the AI is not good enough?",
+          "a": "No. It reflects the cost of a mistake. Banks also ask for a second person to approve large payments made by staff."
+        },
+        {
+          "q": "When can you remove the approval step?",
+          "a": "When records show that people almost never change the result, mistakes are reversible, and the business owner agrees in writing."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What are AI guardrails?",
+          "text": "AI guardrails are checks that limit what an AI system can read, say and do.",
+          "href": "/knowledge-base/what-are-ai-guardrails"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "PoC vs pilot: what is the difference?",
+          "text": "A proof of concept shows an idea can work.",
+          "href": "/knowledge-base/poc-vs-pilot"
+        },
+        {
+          "title": "Forward Deployed AI Engineer program",
+          "text": "Cloud, AI and customer work, taught around one client project.",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        }
+      ]
+    }
+  ]
+}

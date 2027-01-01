@@ -1,0 +1,210 @@
+{
+  "path": "/knowledge-base/glossary",
+  "title": "AI and Enterprise Platform Glossary: Key Terms | Edify Nuva",
+  "description": "Plain definitions of AI, cloud, data and platform terms, from embedding and golden set to SLO, medallion architecture, Apex, EIB and CMDB.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Glossary",
+    "date": "2026-12-30",
+    "summary": "Plain definitions of AI, cloud, data and platform terms.",
+    "read": "5 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "Glossary"
+        }
+      ],
+      "title": "AI and enterprise platform glossary",
+      "lead": "One or two sentences on each term, in plain words. Terms that need more room have their own article in the [knowledge base](/knowledge-base)."
+    },
+    {
+      "type": "glossary",
+      "groups": [
+        {
+          "title": "AI and retrieval",
+          "items": [
+            {
+              "term": "Baseline",
+              "text": "The result you have today, measured before a change, so you can tell whether the change helped."
+            },
+            {
+              "term": "Chunking",
+              "text": "Splitting a document into short passages before indexing it. Passages that are too long blur the topic, and too short ones lose meaning."
+            },
+            {
+              "term": "Control group",
+              "text": "A set of users or cases that carries on without the new system, used for a fair comparison."
+            },
+            {
+              "term": "Embedding",
+              "text": "A list of numbers that represents the meaning of a piece of text or an image."
+            },
+            {
+              "term": "Golden set",
+              "text": "A fixed list of test questions with agreed answers, run after every change to an AI system."
+            },
+            {
+              "term": "Grounding",
+              "text": "Giving a model trusted information and asking it to base the answer on that."
+            },
+            {
+              "term": "Hallucination",
+              "text": "A confident answer from a model that is not supported by facts or by its sources."
+            },
+            {
+              "term": "Inference",
+              "text": "Running a trained model to get a result, as opposed to training it."
+            },
+            {
+              "term": "Orchestration",
+              "text": "The code that decides which model, tool or agent runs next and passes results between them."
+            },
+            {
+              "term": "Reranking",
+              "text": "A second pass that puts search results in a better order before the model reads them."
+            },
+            {
+              "term": "Token",
+              "text": "A piece of text, often part of a word, that a model reads or writes. Usage is usually billed by the token."
+            },
+            {
+              "term": "Tool calling",
+              "text": "A model asking your code to run a named function with specific values."
+            },
+            {
+              "term": "Trace",
+              "text": "A step-by-step record of one run: prompts, tool calls, results and time taken."
+            }
+          ]
+        },
+        {
+          "title": "Cloud and delivery",
+          "items": [
+            {
+              "term": "Blue-green deployment",
+              "text": "Running the new version beside the old one and switching traffic when it is ready."
+            },
+            {
+              "term": "CI/CD",
+              "text": "Automated steps that test each code change and release it."
+            },
+            {
+              "term": "Container",
+              "text": "A package holding an application and everything it needs to run the same way anywhere."
+            },
+            {
+              "term": "GitOps",
+              "text": "Keeping the desired state of a system in Git, with software that makes the live system match it."
+            },
+            {
+              "term": "Infrastructure as code",
+              "text": "Describing servers, networks and permissions in files, using a tool such as Terraform."
+            },
+            {
+              "term": "Landing zone",
+              "text": "A prepared cloud account structure with network, security and billing rules already in place."
+            },
+            {
+              "term": "Least privilege",
+              "text": "Giving a person or program only the access its job needs."
+            },
+            {
+              "term": "Runbook",
+              "text": "Written steps for handling a known task or failure."
+            },
+            {
+              "term": "SLO",
+              "text": "Service level objective: a target for reliability, such as 99.9% of requests succeeding in a month."
+            }
+          ]
+        },
+        {
+          "title": "Data platforms",
+          "items": [
+            {
+              "term": "Apache Iceberg",
+              "text": "An open table format that lets different engines read and write the same tables."
+            },
+            {
+              "term": "DAX",
+              "text": "The formula language used for measures in Power BI and Fabric semantic models."
+            },
+            {
+              "term": "Delta Lake",
+              "text": "An open table format that adds transactions and history to files in cloud storage."
+            },
+            {
+              "term": "KQL",
+              "text": "Kusto Query Language, used to query logs and event data in Microsoft tools."
+            },
+            {
+              "term": "Lineage",
+              "text": "A map of where data came from and what depends on it."
+            },
+            {
+              "term": "Medallion architecture",
+              "text": "Organizing data in three stages: bronze for raw, silver for cleaned and gold for ready to use."
+            },
+            {
+              "term": "Row-level security",
+              "text": "Rules that show each user only the rows they are allowed to see."
+            },
+            {
+              "term": "Semantic model",
+              "text": "A description of tables, relationships and measures in business terms, used by reports and AI."
+            }
+          ]
+        },
+        {
+          "title": "Business platforms",
+          "items": [
+            {
+              "term": "Apex",
+              "text": "The programming language for custom logic on the Salesforce platform."
+            },
+            {
+              "term": "Business process (Workday)",
+              "text": "A defined series of steps and approvals for an event such as hiring or a pay change."
+            },
+            {
+              "term": "CMDB",
+              "text": "Configuration management database: a record of IT assets and how they relate, central to ServiceNow."
+            },
+            {
+              "term": "EIB",
+              "text": "Enterprise Interface Builder, Workday's tool for simple data loads and extracts."
+            },
+            {
+              "term": "Flow",
+              "text": "Salesforce's visual tool for automating steps without code."
+            },
+            {
+              "term": "Flow Designer",
+              "text": "ServiceNow's visual tool for building automated processes."
+            },
+            {
+              "term": "LWC",
+              "text": "Lightning Web Components, the way to build custom screens in Salesforce."
+            },
+            {
+              "term": "Update set",
+              "text": "A container that carries configuration changes from one ServiceNow instance to another."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+ "path": "/career-guidance",
+ "title": "Forward Deployed Engineer Career Path: Guides | Edify Nuva",
+ "description": "Free guides to the forward deployed engineer career path: roadmaps for final year students, support and testing staff, and Salesforce or ServiceNow developers.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Career guidance"
+    }
+   ],
+   "badge": "Career guidance",
+   "title": "Plan your forward deployed engineer career path",
+   "lead": "Honest roadmaps written for where you are today: a final year student, an engineer in support or testing, or a Salesforce or ServiceNow developer. Each one ends with what to build and what to ask employers."
+  },
+  {
+   "type": "feed",
+   "category": "Career guidance",
+   "limit": 20
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "cols": true,
+   "title": "Pick the path for your background",
+   "items": [
+    {
+     "icon": "graduate",
+     "title": "FDE course for students",
+     "text": "Final year and fresh graduates.",
+     "href": "/fde-course-for-students"
+    },
+    {
+     "icon": "switch",
+     "title": "FDE course for career switchers",
+     "text": "From support, testing or non IT roles.",
+     "href": "/fde-course-for-career-switchers"
+    },
+    {
+     "icon": "rise",
+     "title": "FDE course for working professionals",
+     "text": "Developers and platform consultants.",
+     "href": "/fde-course-for-working-professionals"
+    },
+    {
+     "icon": "compass",
+     "title": "How to become an FDE in India",
+     "text": "Skills, roadmap and portfolio.",
+     "href": "/how-to-become-fde-india"
+    },
+    {
+     "icon": "wallet",
+     "title": "FDE salary and jobs",
+     "text": "India and US pay from public data.",
+     "href": "/forward-deployed-engineer-salary"
+    },
+    {
+     "icon": "mic",
+     "title": "FDE interview questions",
+     "text": "What the loops ask.",
+     "href": "/fde-interview-questions"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Not sure where to start?",
+   "body": "Talk to an advisor about your background, or sit in a free class first: on campus in Gachibowli every Saturday afternoon, or online every Saturday at 11:00 AM IST.",
+   "ctas": [
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Talk to an advisor",
+     "href": "#apply",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+[
+ {
+  "source": "/payment.html",
+  "destination": "/contact",
+  "permanent": false
+ },
+ {
+  "source": "/payment",
+  "destination": "/contact",
+  "permanent": false
+ },
+ {
+  "source": "/resources/fde",
+  "destination": "/fde-hub",
+  "permanent": true
+ },
+ {
+  "source": "/franchise",
+  "destination": "/for-organizations",
+  "permanent": false
+ },
+ {
+  "source": "/franchise.html",
+  "destination": "/for-organizations",
+  "permanent": false
+ },
+ {
+  "source": "/franchise-apply",
+  "destination": "/for-organizations",
+  "permanent": false
+ },
+ {
+  "source": "/franchise-apply.html",
+  "destination": "/for-organizations",
+  "permanent": false
+ },
+ {
+  "source": "/fde-knowledge-hub",
+  "destination": "/fde-hub",
+  "permanent": true
+ },
+ {
+  "source": "/fde-knowledge-hub.html",
+  "destination": "/fde-hub",
+  "permanent": true
+ },
+ {
+  "source": "/demos/servicenow-demo",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/servicenow-demo.html",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-ai-agents-course",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-ai-agents-course.html",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/testing-ai-agents-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/testing-ai-agents-course.html",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/full-stack-mern-course",
+  "destination": "/programs/fullstack-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/full-stack-mern-course.html",
+  "destination": "/programs/fullstack-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/python-course",
+  "destination": "/programs/python-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/ai-product-manager-owner-course",
+  "destination": "/programs/ai-product-manager-course",
+  "statusCode": 302
+ },
+ {
+  "source": "/programs/ai-product-manager-owner-course.html",
+  "destination": "/programs/ai-product-manager-course",
+  "statusCode": 302
+ },
+ {
+  "source": "/programs/python-course.html",
+  "destination": "/programs/python-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-admin-course",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-admin-course.html",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-development-course",
+  "destination": "/programs/servicenow-development-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-development-course.html",
+  "destination": "/programs/servicenow-development-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-masters-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-masters-course.html",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-csm-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-csm-course.html",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-itsm-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-itsm-course.html",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-hrsd-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-hrsd-course.html",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-grc-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/servicenow-grc-course.html",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-development-course",
+  "destination": "/programs/salesforce-development-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-development-course.html",
+  "destination": "/programs/salesforce-development-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-masters-course",
+  "destination": "/programs/salesforce-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-masters-course.html",
+  "destination": "/programs/salesforce-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-data-cloud-course",
+  "destination": "/programs/salesforce-data-cloud-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-data-cloud-course.html",
+  "destination": "/programs/salesforce-data-cloud-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-marketing-cloud-course",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-marketing-cloud-course.html",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-revenue-cloud-course",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/salesforce-revenue-cloud-course.html",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/forward-deployed-ai-engineer-course",
+  "destination": "/programs/forward-deployed-ai-engineer-course",
+  "permanent": true
+ },
+ {
+  "source": "/forward-deployed-ai-engineer-course.html",
+  "destination": "/programs/forward-deployed-ai-engineer-course",
+  "permanent": true
+ },
+ {
+  "source": "/salesforce-forward-deployed-ai-engineer-course",
+  "destination": "/programs/salesforce-forward-deployed-ai-engineer-course",
+  "permanent": true
+ },
+ {
+  "source": "/salesforce-forward-deployed-ai-engineer-course.html",
+  "destination": "/programs/salesforce-forward-deployed-ai-engineer-course",
+  "permanent": true
+ },
+ {
+  "source": "/quality-engineering-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/quality-engineering-course.html",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/workday-hcm-techno-functional-course",
+  "destination": "/programs/workday-hcm-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/workday-hcm-techno-functional-course.html",
+  "destination": "/programs/workday-hcm-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/workday-hcm-course",
+  "destination": "/programs/workday-hcm-course",
+  "permanent": true
+ },
+ {
+  "source": "/courses/workday-hcm-course.html",
+  "destination": "/programs/workday-hcm-course",
+  "permanent": true
+ },
+ {
+  "source": "/sub-programs/:slug",
+  "destination": "/courses/:slug",
+  "permanent": true
+ },
+ {
+  "source": "/sub-programs/:slug.html",
+  "destination": "/courses/:slug",
+  "permanent": true
+ },
+ {
+  "source": "/index.html",
+  "destination": "/",
+  "permanent": true
+ },
+ {
+  "source": "/:path(.+)\\.html",
+  "destination": "/:path",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-abap-cloud-btp-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-analytics-cloud-datasphere-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-ariba-ibp-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-business-ai-joule-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-ecc-s4hana-migration-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-ewm-transportation-management-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-s4hana-finance-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-s4hana-sales-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-s4hana-sourcing-procurement-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/sap-successfactors-employee-central-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/interview-guides",
+  "destination": "/fde-interview-questions",
+  "permanent": true
+ },
+ {
+  "source": "/resources/interview-guides",
+  "destination": "/fde-interview-questions",
+  "permanent": true
+ },
+ {
+  "source": "/resources/interview-guides/ai-engineer",
+  "destination": "/fde-interview-questions",
+  "permanent": true
+ },
+ {
+  "source": "/resources/interview-guides/data-analyst-ai",
+  "destination": "/programs/data-analyst-course",
+  "permanent": true
+ },
+ {
+  "source": "/resources/interview-guides/servicenow-ai-agent-specialist",
+  "destination": "/resources/blog/servicenow-ai-agent-studio",
+  "permanent": true
+ },
+ {
+  "source": "/job-roles",
+  "destination": "/career-guidance",
+  "permanent": true
+ },
+ {
+  "source": "/resources/job-roles",
+  "destination": "/career-guidance",
+  "permanent": true
+ },
+ {
+  "source": "/resources/job-roles/ai-engineer",
+  "destination": "/programs/ai-agentic-engineer-course",
+  "permanent": true
+ },
+ {
+  "source": "/resources/job-roles/data-analyst-ai",
+  "destination": "/programs/data-analyst-course",
+  "permanent": true
+ },
+ {
+  "source": "/resources/job-roles/servicenow-administrator",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/resources/job-roles/servicenow-ai-agent-specialist",
+  "destination": "/resources/blog/servicenow-ai-agent-studio",
+  "permanent": true
+ },
+ {
+  "source": "/demos",
+  "destination": "/free-fde-class-hyderabad",
+  "permanent": true
+ },
+ {
+  "source": "/events",
+  "destination": "/free-fde-class-hyderabad",
+  "permanent": true
+ },
+ {
+  "source": "/resources/events/free-demo-class",
+  "destination": "/online-fde-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/ai-engineer-demo",
+  "destination": "/programs/ai-agentic-engineer-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/aws-demo",
+  "destination": "/programs/multicloud-devops-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/data-analyst-demo",
+  "destination": "/programs/data-analyst-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/devops-demo",
+  "destination": "/programs/multicloud-devops-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/fullstack-demo",
+  "destination": "/programs/fullstack-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/java-demo",
+  "destination": "/programs/full-stack-java-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/reactjs-demo",
+  "destination": "/programs/fullstack-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/salesforce-demo",
+  "destination": "/courses/salesforce-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/demos/servicenow-ai-agents-free-class",
+  "destination": "/programs/servicenow-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/resources/demos/servicenow-incident-triage-agent",
+  "destination": "/resources/blog/servicenow-ai-agent-studio",
+  "permanent": true
+ },
+ {
+  "source": "/ebooks",
+  "destination": "/knowledge-base",
+  "permanent": true
+ },
+ {
+  "source": "/resources/ebooks/agentic-engineers-handbook",
+  "destination": "/knowledge-base",
+  "permanent": true
+ },
+ {
+  "source": "/fde-news",
+  "destination": "/blog",
+  "permanent": true
+ },
+ {
+  "source": "/resources",
+  "destination": "/knowledge-base",
+  "permanent": true
+ },
+ {
+  "source": "/resources/demos",
+  "destination": "/free-fde-class-hyderabad",
+  "permanent": true
+ },
+ {
+  "source": "/resources/events",
+  "destination": "/free-fde-class-hyderabad",
+  "permanent": true
+ },
+ {
+  "source": "/resources/ebooks",
+  "destination": "/knowledge-base",
+  "permanent": true
+ },
+ {
+  "source": "/programs/ai-cybersecurity-course",
+  "destination": "/programs/multicloud-devops-ai-agents-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/quality-engineering-course",
+  "destination": "/programs",
+  "permanent": true
+ },
+ {
+  "source": "/programs/ai-product-owner-course",
+  "destination": "/programs/ai-product-manager-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-platform-owner-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-csm-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-grc-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-hrsd-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-itsm-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-solution-architect-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/servicenow-spm-course",
+  "destination": "/programs/servicenow-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/salesforce-agentforce-course",
+  "destination": "/courses/salesforce-admin-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/salesforce-solution-architect-course",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/salesforce-marketing-cloud-course",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/salesforce-platform-owner-course",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/salesforce-revenue-cloud-course",
+  "destination": "/programs/salesforce-all-clouds-masters-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/datascience-ai-course",
+  "destination": "/programs/data-analyst-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/workday-adaptive-planning-course",
+  "destination": "/programs/workday-finance-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/workday-ai-agents-course",
+  "destination": "/programs/workday-forward-deployed-ai-engineer-course",
+  "permanent": true
+ },
+ {
+  "source": "/programs/workday-ai-masters-course",
+  "destination": "/programs/workday-hcm-course",
+  "permanent": true
+ }
+]

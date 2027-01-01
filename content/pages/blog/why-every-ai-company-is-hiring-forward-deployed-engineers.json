@@ -1,0 +1,266 @@
+{
+ "path": "/blog/why-every-ai-company-is-hiring-forward-deployed-engineers",
+ "title": "Why Companies Hire Forward Deployed Engineers in 2026",
+ "description": "Why OpenAI, Anthropic, AWS, Microsoft and Salesforce built forward deployed engineering teams in 2026, which claims are false, and what it means for India.",
+ "card": {
+  "category": "Blog",
+  "date": "2026-11-22",
+  "summary": "The 2026 FDE money in date order, the claims that do not hold up, and the practical moves it suggests for a learner in India.",
+  "read": "6 min",
+  "topic": "Market"
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Why every AI company is hiring forward deployed engineers",
+   "description": "OpenAI, Anthropic, AWS, Microsoft and Salesforce all built FDE operations in 2026. What each did, which claims are false, and what it means for learners in India.",
+   "mainEntityOfPage": "https://www.edifynuva.com/blog/why-every-ai-company-is-hiring-forward-deployed-engineers",
+   "publisher": {
+    "@id": "https://www.edifynuva.com/#org"
+   },
+   "datePublished": "2026-11-22",
+   "dateModified": "2026-11-22"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Blog",
+     "href": "/blog"
+    },
+    {
+     "label": "Why AI companies hire FDEs"
+    }
+   ],
+   "badge": "Market, 22 Nov 2026, 6 min read",
+   "title": "Why companies hire forward deployed engineers",
+   "lead": [
+    "AI companies are hiring forward deployed engineers because their models only earn money once someone wires them into a customer's systems and gets people using them. In 2026 OpenAI, Anthropic, AWS, Microsoft and Salesforce each built a dedicated organization or partner network to do exactly that."
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "The short answer",
+     "id": "short-answer"
+    },
+    "AI companies are hiring forward deployed engineers because a model that is not wired into a customer's data, permissions and daily workflow earns nothing. In 2026 the largest AI vendors stopped treating that wiring as the customer's problem and started building whole organizations to do it.",
+    "Anthropic put the bottleneck plainly when it launched its training academy: \"the people with the skills to make it work inside a business have become the hardest talent to find\" ([Anthropic, 2 October 2026](https://anthropic.com/news/claude-frontier-academy)). This post lists what each company actually did, in date order, separates the verified moves from the rumors, and ends with what it changes for someone learning in India.",
+    {
+     "h2": "What changed in 2026, in order",
+     "id": "timeline"
+    },
+    "Forward deployed engineering is older than 2026. What is new is the scale of money and the fact that it now sits in separate business units rather than inside a sales team.",
+    {
+     "table": [
+      [
+       "Date",
+       "Company",
+       "What it did"
+      ],
+      [
+       "15 Apr 2026",
+       "Salesforce",
+       "Launched the [FDE Partner Network](https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/) with more than 30 firms, including Accenture, Deloitte, Capgemini, Cognizant, IBM Consulting, KPMG, PwC, Slalom and Tata Consultancy Services."
+      ],
+      [
+       "11 May 2026",
+       "OpenAI",
+       "Launched the [OpenAI Deployment Company](https://www.constellationr.com/insights/news/openai-launches-openai-deployment-company-acquires-tomoro) with $4 billion from 19 backers led by TPG, and agreed to acquire Tomoro, bringing about 150 forward deployed engineers and deployment specialists."
+      ],
+      [
+       "30 Jun 2026",
+       "AWS",
+       "Put [$1 billion into a new Forward Deployed Engineering unit](https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html) working in pods of five or six."
+      ],
+      [
+       "2 Jul 2026",
+       "Microsoft",
+       "Committed [$2.5 billion and 6,000 employees](https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html) to a new subsidiary, Microsoft Frontier Co."
+      ],
+      [
+       "8 Jul 2026",
+       "OpenAI",
+       "The Deployment Company agreed to acquire [Northslope](https://thenextweb.com/news/openai-northslope-acquisition-enterprise-ai-deployment), an applied AI firm founded by former Palantir engineers."
+      ],
+      [
+       "15 Jul 2026",
+       "Anthropic",
+       "Launched [Ode with Anthropic](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/), a $1.5 billion AI implementation company, with Blackstone, Hellman and Friedman and Goldman Sachs."
+      ],
+      [
+       "2 Oct 2026",
+       "Anthropic",
+       "Committed [$100 million to the Claude Frontier Academy](https://anthropic.com/news/claude-frontier-academy) to train 10,000 Frontier Deployed Engineers by the end of 2027, starting with a 12 week residency."
+      ]
+     ]
+    },
+    "Forrester added up the commitments made between 4 May and 15 July 2026 and arrived at \"roughly $9 billion\" for forward deployed engineering ([Forrester, 30 July 2026](https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/)). That figure mixes different kinds of money. AWS's $1 billion is internal Amazon resources, while OpenAI's $4 billion and Ode's $1.5 billion include outside investors. Read it as a signal of direction, not a hiring budget.",
+    {
+     "h2": "Why the vendors want deployers, not more sellers",
+     "id": "why"
+    },
+    "A sales engineer proves that a product can work. A forward deployed engineer stays until it does work, inside one customer, and writes the production code to get there. Three pressures pushed vendors toward the second model in 2026.",
+    {
+     "ul": [
+      "**Usage is the revenue.** Many AI products are priced on usage. An agent that never leaves the pilot produces no usage, so vendors now fund the people who get it into production.",
+      "**Every enterprise is a custom integration.** The model is the same for every customer. The identity provider, the CRM configuration, the ticket categories and the approval rules are not. Someone has to map them, and that person has to code.",
+      "**The field teaches the product team.** FDEs see which connectors break and which guardrails customers ask for. Salesforce describes its FDE pods as two FDEs and one Deployment Strategist and calls the group \"a hypergrowth area of Salesforce\" ([Salesforce Blog, 15 November 2025](https://www.salesforce.com/blog/fdes-back-to-build-agentforce/))."
+     ]
+    },
+    "Venture investors saw this before the vendors acted. An a16z partner called the FDE \"the hottest job in startups\" in June 2025 ([a16z](https://a16z.com/services-led-growth/)). That is a phrase about startups, not a measured ranking, but job postings since then have moved in the same direction.",
+    {
+     "h2": "How fast postings moved",
+     "id": "postings"
+    },
+    "Lightcast data reported by CNBC shows US FDE job postings went from fewer than 200 in 2023 to approximately 1,200 in 2025, then to more than 7,300 in the first nine months of 2026 ([CNBC, 15 October 2026](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)). The same report puts the median advertised FDE salary in the US at $195,456 for that period.",
+    "India is earlier in the curve. Indeed data reported by PTI shows FDE postings in India rose 1,807% year on year in June 2026, with listings in Bengaluru, Hyderabad, Chennai, New Delhi, Mumbai and remote ([People Matters, 15 October 2026](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770)). A rise that steep comes from a small base. It tells you the title is arriving, not that thousands of FDE seats are open in India today.",
+    {
+     "h2": "What is true, and what is repeated without proof",
+     "id": "myths"
+    },
+    "The FDE story attracts inflated claims. These are the ones we see most in course ads and social posts, checked against primary sources.",
+    {
+     "table": [
+      [
+       "Claim you will hear",
+       "What the sources say"
+      ],
+      [
+       "\"Salesforce is buying FDE companies.\"",
+       "Its 2025 and 2026 acquisitions are software products such as Informatica, Fin and m3ter, not services firms ([Arcsen tracker, 3 November 2026](https://arcsen.com/salesforce-ai-acquisitions-2026/)). Salesforce builds FDE capacity in house and through its partner network."
+      ],
+      [
+       "\"Salesforce is hiring 1,000 FDEs.\"",
+       "No Salesforce release or statement with that number exists. The verified figure is narrower: Salesforce plans to double its UK FDE capacity to about 95 ([ITPro, 16 September 2026](https://itpro.com/security/salesforce-doubles-down-on-forward-deployed-engineers-in-uk-agentforce-push))."
+      ],
+      [
+       "\"AWS is deploying thousands of FDEs.\"",
+       "CNBC later reported that AWS is starting with hundreds of engineers ([CNBC, 15 October 2026](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html))."
+      ],
+      [
+       "\"Anthropic launched a $1.5 billion FDE company.\"",
+       "TechCrunch calls Ode an AI implementation company staffed by generalist engineers, not an army of FDEs ([TechCrunch](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/))."
+      ],
+      [
+       "\"Anthropic is training 10,000 Forward Deployed Engineers.\"",
+       "Anthropic's own wording is Frontier Deployed Engineers. Same initials, different name."
+      ]
+     ]
+    },
+    "None of this weakens the trend. It just means you should be able to defend every number you repeat in an interview, which is itself an FDE habit.",
+    {
+     "h2": "What it means if you are learning in India",
+     "id": "india"
+    },
+    "Most Indian learners will not join an AI lab's deployment company directly. The more likely door is one of the firms that sits between the vendors and the customers. Look at the overlap: Accenture, Capgemini, Cognizant, Deloitte, IBM Consulting and Tata Consultancy Services are in Salesforce's FDE Partner Network, and Accenture, Capgemini and Deloitte are in the first cohort of Anthropic's Frontier Academy. Those firms run large delivery operations in India.",
+    "That changes what you should prepare.",
+    {
+     "ol": [
+      "**Pick a platform anchor.** Partner firms staff deployments by platform. An engineer who can ship an agent on Agentforce or on the ServiceNow AI Platform is easier to place than a generalist. Compare the two in [Agentforce vs Now Assist for FDEs](/blog/agentforce-vs-now-assist-for-fde).",
+      "**Learn the connective layer.** Vendors now expect agents to reach other systems through standard protocols. Start with [MCP explained for forward deployed engineers](/blog/mcp-explained-for-forward-deployed-engineers).",
+      "**Prove reliability, not demos.** Every engagement above ends with a customer asking whether the agent is safe to launch. Learn to answer with evidence in [Evals for enterprise AI agents](/blog/evals-for-enterprise-ai-agents).",
+      "**Search the role family.** In India the work often carries titles such as AI Deployment Engineer, Applied AI Engineer or GenAI Implementation Engineer. Our guide on [how to become an FDE in India](/how-to-become-fde-india) lists them."
+     ]
+    },
+    {
+     "note": "Pay data for the FDE title in India is thin. Glassdoor India reports an average of ₹14.6 LPA from only 52 salaries, mostly from people with 1 to 3 years of experience. The [FDE salary guide](/forward-deployed-engineer-salary) explains what the numbers can and cannot tell you."
+    },
+    {
+     "h2": "Where the market could disappoint",
+     "id": "risks"
+    },
+    "A responsible reading includes the ways this could go wrong. Most of the 2026 figures are commitments, not money already spent, and the Northslope deal needed regulatory clearance. Titles drift: some postings labeled FDE are presales roles with a new name. And services work follows enterprise budgets, which tighten in a downturn.",
+    "The skills underneath the title hold up better than the title itself. Discovery, integration, evaluation and adoption are what every one of these companies is paying for. If FDE stops being the fashionable label, those skills still describe the person who gets an AI system into production."
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about the FDE hiring wave",
+   "open": true,
+   "items": [
+    {
+     "q": "Why are AI companies hiring forward deployed engineers?",
+     "a": "Because their revenue depends on customers using AI in production, and every enterprise needs custom integration, evaluation and change management to get there. In 2026 OpenAI, Anthropic, AWS, Microsoft and Salesforce each set up dedicated deployment organizations or partner networks for that work."
+    },
+    {
+     "q": "Did Salesforce acquire forward deployed engineering companies?",
+     "a": "No. Salesforce's recent acquisitions are software products. It runs its own FDE organization for Agentforce and launched an FDE Partner Network of more than 30 firms in April 2026."
+    },
+    {
+     "q": "Are there FDE jobs in India?",
+     "a": "Yes, and growing fast from a small base. Indeed data reported by PTI shows a 1,807% year on year rise in June 2026, with listings in Bengaluru, Hyderabad, Chennai, New Delhi and Mumbai. Many roles carry related titles, so search the whole role family."
+    },
+    {
+     "q": "Will an FDE course get me a job at OpenAI or Anthropic?",
+     "a": "No course can promise that. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline. A course can help you build the evidence employers screen for."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "cols": true,
+   "id": "related",
+   "title": "Read next",
+   "items": [
+    {
+     "icon": "pin",
+     "title": "Hyderabad's GCC boom and FDE jobs",
+     "text": "Where forward deployed and applied AI roles sit inside Hyderabad's capability centers.",
+     "meta": "Hyderabad",
+     "href": "/blog/hyderabad-gcc-boom-and-fde-jobs"
+    },
+    {
+     "icon": "layers",
+     "title": "Agentforce vs Now Assist for FDEs",
+     "text": "The two enterprise agent platforms compared from the deployer's seat.",
+     "meta": "Platforms",
+     "href": "/blog/agentforce-vs-now-assist-for-fde"
+    },
+    {
+     "icon": "users",
+     "title": "A week in the life of a forward deployed engineer",
+     "text": "An illustrative five days at a customer, from discovery to a pilot launch.",
+     "meta": "Careers",
+     "href": "/blog/fde-week-in-the-life"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "tight": true,
+   "content": [
+    {
+     "note": "Published 22 November 2026 by Edify Nuva. Every figure links to its source and was checked on 20 to 22 November 2026. [Evidence methodology](/website-facts)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Learn the forward deployed method end to end",
+   "body": "In Hyderabad, see it taught at a free Saturday afternoon class at Meenakshi Tech Park, Gachibowli. Anywhere else, the live online course runs evenings and weekends on IST and PST.",
+   "ctas": [
+    {
+     "label": "Explore the FDE course",
+     "href": "/forward-deployed-engineer-course"
+    },
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

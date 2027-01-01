@@ -1,0 +1,259 @@
+{
+ "path": "/career-guidance/servicenow-developer-to-servicenow-fde",
+ "title": "ServiceNow Forward Deployed Engineer: How Developers Switch",
+ "description": "How a ServiceNow developer or admin moves into FDE work with Now Assist and AI Agent Studio: what carries over, what to add, and one PDI project that proves it.",
+ "card": {
+  "category": "Career guidance",
+  "date": "2026-11-22",
+  "summary": "What changes when a ServiceNow developer owns Now Assist and AI Agent Studio delivery end to end, and one project that proves it.",
+  "read": "6 min",
+  "topic": "ServiceNow"
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Career guidance",
+     "href": "/career-guidance"
+    },
+    {
+     "label": "ServiceNow developer to ServiceNow FDE"
+    }
+   ],
+   "badge": "Career guidance, ServiceNow",
+   "title": "From ServiceNow developer to ServiceNow FDE",
+   "lead": "A ServiceNow forward deployed engineer takes an AI use case from the customer's process map to Now Assist skills and AI Agent Studio agents running in production, registered and governed in AI Control Tower. Your scripting, Flow Designer and ITSM knowledge carry over; what you add is use case selection, evaluation, connection to other agents through MCP and AI Agent Fabric, and ownership of adoption after go-live."
+  },
+  {
+   "type": "stats",
+   "kicker": "The India picture",
+   "title": "Platform roles are being redefined, not removed",
+   "lead": "ServiceNow's own skills research with Pearson lists implementation consultants and system admins among the roles agentic AI will augment most.",
+   "items": [
+    {
+     "value": "10.35 million",
+     "label": "Roles in India that agentic AI is expected to redefine by 2030.",
+     "source": {
+      "name": "ServiceNow and Pearson",
+      "date": "Jul 2025",
+      "url": "https://newsroom.servicenow.com/press-releases/details/2025/Indias-leap-to-AI-Maturity-begins-with-skills-as-Agentic-AI-expected-to-redefine-10-35-million-jobs-by-2030-New-ServiceNow-Report-2025/default.aspx"
+     }
+    },
+    {
+     "value": "₹7.1 to 7.8 LPA",
+     "label": "ServiceNow developer pay in Hyderabad, from 7.3k reported salaries, the largest city sample in India.",
+     "source": {
+      "name": "AmbitionBox",
+      "date": "Nov 2026",
+      "url": "https://www.ambitionbox.com/profile/servicenow-developer-salary"
+     }
+    },
+    {
+     "value": "13%",
+     "label": "Growth in average ServiceNow developer salary in India over the last two years.",
+     "source": {
+      "name": "AmbitionBox",
+      "date": "Nov 2026",
+      "url": "https://www.ambitionbox.com/profile/servicenow-developer-salary"
+     }
+    }
+   ],
+   "note": "The FDE title exists on this platform: ServiceNow has advertised [Principal AI Forward Deployed Engineer](https://builtin.com/job/principal-ai-forward-deployed-engineer/11191870) roles and Deloitte lists [ServiceNow Forward Deployed Engineer](https://apply.deloitte.com/en_US/careers/JobDetail/ServiceNow-Forward-Deployed-Engineer/362517) roles."
+  },
+  {
+   "type": "table",
+   "theme": "tint",
+   "kicker": "Re-scoped",
+   "title": "Your current work, as an FDE would do it",
+   "lead": "Nothing on the left becomes useless. Each item grows a second half that the customer now expects someone to own.",
+   "columns": [
+    "Today as a developer",
+    "As a ServiceNow FDE"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Take an incident or story from the backlog",
+      "Run discovery with the process owner and record a baseline, such as reassignment count or time to resolve"
+     ]
+    },
+    {
+     "cells": [
+      "Build catalog items and record producers",
+      "Score candidate AI use cases on volume, risk and Assist-unit cost before anyone builds"
+     ]
+    },
+    {
+     "cells": [
+      "Write business rules and script includes",
+      "Write tools an agent calls, with inputs, outputs and limits documented"
+     ]
+    },
+    {
+     "cells": [
+      "Maintain knowledge articles",
+      "Treat them as grounding: check freshness, ownership and who may see each one"
+     ]
+    },
+    {
+     "cells": [
+      "Write ATF tests",
+      "Build evaluation sets for agent answers and actions, rerun on every change"
+     ]
+    },
+    {
+     "cells": [
+      "Use IntegrationHub spokes",
+      "Connect third-party agents and tools through MCP and AI Agent Fabric"
+     ]
+    },
+    {
+     "cells": [
+      "Move update sets between instances",
+      "Register the agent in AI Control Tower, set its policies and keep a rollback plan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "navy",
+   "kicker": "What is new in your week",
+   "title": "Three conversations you will lead",
+   "body": [
+    "As a developer, someone else usually has these conversations and hands you the outcome. As a ServiceNow FDE, you run them, and they decide whether your agent ever reaches production."
+   ],
+   "points": [
+    {
+     "icon": "wallet",
+     "title": "The use case meeting",
+     "text": "Which of ten candidate use cases to build first, judged on volume, risk and Assist-unit cost against the time it saves."
+    },
+    {
+     "icon": "shield",
+     "title": "The go-live review with security",
+     "text": "What the agent may read and do, how it is registered in AI Control Tower, and how it is switched off."
+    },
+    {
+     "icon": "rise",
+     "title": "The value review",
+     "text": "The baseline, the result after launch and whether the process owner wants to widen it. This is the meeting that gets the next use case funded."
+    }
+   ]
+  },
+  {
+   "type": "journey",
+   "kicker": "One project that proves it",
+   "title": "An incident triage agent on your own PDI",
+   "lead": "Build it on a free Personal Developer Instance with demo data. It touches every skill on this page, and almost every ServiceNow customer recognizes the problem.",
+   "items": [
+    {
+     "when": "Step 1",
+     "title": "Write the discovery note",
+     "text": "Pick one assignment group. Write who suffers today, what a good triage looks like and which number should move."
+    },
+    {
+     "when": "Step 2",
+     "title": "Take the baseline",
+     "text": "From the demo incidents, count reassignments and time to first assignment before the agent exists."
+    },
+    {
+     "when": "Step 3",
+     "title": "Add a Now Assist skill",
+     "text": "Summarize the incident and its history for the agent who picks it up."
+    },
+    {
+     "when": "Step 4",
+     "title": "Build the agent in AI Agent Studio",
+     "text": "Give it tools to classify, look up similar incidents and propose an assignment group, with a human approving the change."
+    },
+    {
+     "when": "Step 5",
+     "title": "Evaluate it",
+     "text": "Fifty labeled incidents, the expected group for each, and a pass threshold you set before you run it."
+    },
+    {
+     "when": "Step 6",
+     "title": "Write the governance page",
+     "text": "What the agent may do, who approved it, how it is monitored and how you would switch it off."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "side": true,
+   "kicker": "Where to go deeper",
+   "title": "Free ServiceNow AI resources on this site",
+   "items": [
+    {
+     "icon": "layers",
+     "title": "What is AI Control Tower?",
+     "text": "How ServiceNow governs AI agents.",
+     "href": "/knowledge-base/servicenow-ai-control-tower"
+    },
+    {
+     "icon": "doc",
+     "title": "AI Agent Studio workflow guide",
+     "text": "How agents, tools and triggers fit together.",
+     "href": "/resources/blog/servicenow-ai-agent-studio"
+    },
+    {
+     "icon": "question",
+     "title": "What is ServiceNow Otto?",
+     "text": "The term explained in plain words.",
+     "href": "/knowledge-base/what-is-servicenow-otto"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Questions ServiceNow professionals ask",
+   "open": true,
+   "items": [
+    {
+     "q": "I am a ServiceNow admin, not a developer. Is FDE realistic?",
+     "a": "Yes, with a developer step in between. FDE work needs scripting, REST APIs and some Python. Admins who already script business rules are closer than they think."
+    },
+    {
+     "q": "Is Now Assist enough, or do I need AI Agent Studio too?",
+     "a": "Now Assist skills summarize and draft. AI Agent Studio agents plan and take actions. FDE roles on this platform cover both, plus the governance work in AI Control Tower that sits around them."
+    },
+    {
+     "q": "Which certifications help?",
+     "a": "CSA and CAD prove the platform basics and get you shortlisted. The Now Assist and AI agent micro-certifications show you have touched the AI layer. Interviews then test discovery and evaluation, which no exam covers."
+    },
+    {
+     "q": "Do I need Python as a ServiceNow developer?",
+     "a": "To work as an FDE, enough to read and debug integrations outside the instance. External agents increasingly call ServiceNow through MCP, and you need to follow the request end to end."
+    },
+    {
+     "q": "Where can I learn this with a mentor?",
+     "a": "The [ServiceNow Forward Deployed AI Engineer course](/programs/servicenow-forward-deployed-ai-engineer-course) teaches it on your own Personal Developer Instance, on campus in Gachibowli or live online on IST and PST."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Watch a Now Assist and AI Agent Studio build live",
+   "body": "In Hyderabad, come to the free Saturday afternoon class at our Gachibowli campus with a use case from your instance. Outside Hyderabad, join the free online demo every Saturday at 11:00 AM IST.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Join the online demo",
+     "href": "/online-fde-course#demo",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

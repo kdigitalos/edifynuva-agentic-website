@@ -1,0 +1,239 @@
+{
+  "path": "/projects",
+  "title": "AI Agent Project Ideas for Students: LMS, HRMS, CRM",
+  "description": "AI agent project ideas from Edify Nuva classes: an LMS with an AI tutor, an HRMS onboarding agent and a CRM escalation agent, each reviewed by a mentor.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Projects"
+        }
+      ],
+      "badge": "Real-time projects, Hands-on",
+      "title": "AI agent project ideas you build in class",
+      "lead": "Edify Nuva learners complete production-style projects such as an LMS, an HRMS or a CRM workflow, then add the AI agents taught in their program. Mentors review each project as portfolio evidence in a controlled environment.",
+      "ctas": [
+        {
+          "label": "See the project scopes",
+          "href": "#scopes"
+        },
+        {
+          "label": "Talk to an advisor",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Build",
+          "value": "Production-style projects"
+        },
+        {
+          "label": "Review",
+          "value": "Mentor feedback and a rubric"
+        },
+        {
+          "label": "Prove",
+          "value": "Portfolio and demonstration evidence"
+        },
+        {
+          "label": "Present",
+          "value": "Project defense and interview practice"
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "id": "scopes",
+      "kicker": "Three example project scopes",
+      "title": "What you could build, and how it gets reviewed",
+      "lead": "These cards describe example scope for LMS, HRMS and CRM learning projects. Public repositories, READMEs and demo videos are not published here. Confirm the project scope for your program with an advisor.",
+      "cols": 2,
+      "items": [
+        {
+          "icon": "graduate",
+          "title": "LMS project, Flagship, 6 weeks",
+          "text": [
+            "A full learning management platform: course authoring, content versioning, learner tracking, assessments and an AI tutor agent that adapts to each student's pace.",
+            "**Includes:** auth, roles and RBAC; course builder and versioning; assessments and auto-grading; an AI tutor agent in LangGraph; an analytics dashboard.",
+            "**Stack:** React, Node, Postgres, OpenAI, Agentforce."
+          ],
+          "href": "#project-review",
+          "more": "How LMS work is reviewed"
+        },
+        {
+          "icon": "users",
+          "title": "HRMS project, Enterprise, 4 weeks",
+          "text": [
+            "Employee data, payroll, recruitment and performance, with an onboarding agent that provisions access and schedules first-week introductions.",
+            "**Includes:** enterprise HR integrations; payroll and compliance flow; an onboarding agent in Slack.",
+            "**Stack:** ServiceNow, Salesforce, Slack."
+          ],
+          "href": "#project-review",
+          "more": "How HRMS work is reviewed"
+        },
+        {
+          "icon": "handshake",
+          "title": "CRM project, Customer, 4 weeks",
+          "text": [
+            "Sales, support and productivity, plus an escalation agent that reads tickets, drafts replies and issues refunds when policy permits.",
+            "**Includes:** lead scoring and routing; an escalation agent with guardrails; Service Cloud and Now Assist.",
+            "**Stack:** Salesforce, ServiceNow, LangGraph."
+          ],
+          "href": "#project-review",
+          "more": "How CRM work is reviewed"
+        },
+        {
+          "icon": "rocket",
+          "title": "Capstone, Final 2 weeks: your own agent",
+          "text": [
+            "Pick a realistic business problem and build an AI agent for it in a controlled Salesforce or ServiceNow project tenant. You leave with a reviewed, portfolio-ready, production-style project.",
+            "**Production-style capstone, Career support included, Controlled project tenant**"
+          ],
+          "href": "#project-examples",
+          "more": "Explore project ideas"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "project-review",
+      "theme": "tint",
+      "kicker": "Build cadence",
+      "title": "From scope to review: a sample six-week build",
+      "items": [
+        {
+          "title": "Week 1, Spec and scope",
+          "text": "A one-page PRD, acceptance criteria and an architecture sketch."
+        },
+        {
+          "title": "Week 2, Skeleton",
+          "text": "Repository, CI and auth: the infrastructure you only set up once."
+        },
+        {
+          "title": "Weeks 3 and 4, Core build",
+          "text": "The actual product, pair-programmed with AI and reviewed by mentors."
+        },
+        {
+          "title": "Week 5, Agent layer",
+          "text": "Wire in the AI agent with guardrails, an eval suite and monitoring."
+        },
+        {
+          "title": "Week 6, Demo and review",
+          "text": "Present to a mentor, explain your trade-offs and respond to feedback."
+        },
+        {
+          "title": "Week 6 onward, Ship",
+          "text": "Prepare a README, screenshots and a demo where permitted. Share only work you have permission to publish."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Confirm the scope for your program",
+          "href": "#apply"
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "id": "project-examples",
+      "kicker": "Illustrative project ideas",
+      "title": "Nine AI agent ideas to scope your capstone",
+      "lead": "These scenarios illustrate possible learning projects. They are not verified learner submissions or live client deployments, and they have no linked code, README or demo video. Timing, tools and deliverables depend on your program and agreed scope.",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Refund triage agent for an e-commerce GCC",
+          "text": "**Salesforce, Agentforce.** Reads inbound tickets, classifies refund or replacement, runs Service Cloud flows when within policy and escalates the rest."
+        },
+        {
+          "title": "IT incident summarizer for a service team",
+          "text": "**ServiceNow, Now Assist.** Summarizes incidents, drafts post-mortems and prepares Slack updates for review in a controlled environment."
+        },
+        {
+          "title": "Pipeline-watch agent for an analytics SaaS",
+          "text": "**Data, LangGraph.** Listens to Airflow and dbt failures, classifies them by severity and opens pull requests against common failure modes. It runs as part of the on-call rotation."
+        },
+        {
+          "title": "Build-failure triage agent for a fintech",
+          "text": "**Engineering, DevOps.** Reads CircleCI logs, separates flaky from failures, retries the flaky ones and files a Jira ticket for the rest. Compare its accuracy and time against a manual baseline."
+        },
+        {
+          "title": "Quote-revision agent for a manufacturing partner",
+          "text": "**Salesforce, Agentforce.** Watches CPQ quotes, applies regional pricing, flags margin breaches and drafts the customer email, never sending without sign-off."
+        },
+        {
+          "title": "Demand-forecast agent for a CPG analytics team",
+          "text": "**Data, ML.** Replaces a weekly spreadsheet ritual: pulls from Snowflake, runs Prophet, builds the deck and posts the weekly Slack summary."
+        },
+        {
+          "title": "HR onboarding agent for a sample SaaS team",
+          "text": "**ServiceNow, Virtual Agent.** Provisions Okta, Slack and Jira, schedules first-week 1:1s and sends the welcome packet, with one human approval per hire."
+        },
+        {
+          "title": "Design-review agent for an in-house product team",
+          "text": "**Full stack, UI and UX.** Reads Figma, runs heuristic checks and posts a structured critique to the design Slack before the human reviewer opens the file."
+        },
+        {
+          "title": "Insight-explainer agent for a retail analytics SaaS",
+          "text": "**Data, BI.** Reads Power BI dashboards, narrates the week's anomalies, suggests follow-up cuts and drafts the weekly executive memo."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Explore programs and project topics",
+          "href": "/programs"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "theme": "tint",
+      "kicker": "The stack",
+      "title": "The tools you actually ship with",
+      "body": [
+        "Projects use the platforms and frameworks enterprise teams run in production. Which ones you use depends on your program."
+      ],
+      "items": [
+        "Salesforce",
+        "Agentforce",
+        "ServiceNow",
+        "Now Assist",
+        "AWS",
+        "Azure",
+        "Snowflake",
+        "dbt",
+        "Airflow",
+        "LangGraph",
+        "OpenAI",
+        "Claude",
+        "React",
+        "Node",
+        "Postgres",
+        "Docker and Kubernetes"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ask what you would build before you enroll",
+      "body": "Book a 20‑minute advisor call. We map your current role to the right program, talk honestly about timelines, and confirm project scope and the examples available for your track.",
+      "ctas": [
+        {
+          "label": "Book an advisor call",
+          "href": "#apply"
+        },
+        {
+          "label": "Download the brochure",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

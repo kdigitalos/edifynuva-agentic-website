@@ -1,0 +1,411 @@
+{
+ "path": "/fde-vs-forward-deployed-software-engineer",
+ "title": "FDE vs FDSE: Forward Deployed AI vs Software Engineer",
+ "description": "FDE vs FDSE: how a forward deployed AI engineer and a forward deployed software engineer differ in coding depth, AI scope, ownership and portfolio.",
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Forward Deployed AI Engineer vs Forward Deployed Software Engineer",
+   "mainEntityOfPage": "https://www.edifynuva.com/fde-vs-forward-deployed-software-engineer",
+   "author": {
+    "@type": "Person",
+    "name": "Manikanta Kona",
+    "jobTitle": "Founder, Edify Nuva"
+   },
+   "publisher": {
+    "@id": "https://www.edifynuva.com/#org"
+   },
+   "datePublished": "2026-08-05",
+   "dateModified": "2026-11-20"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "FDE Hub",
+     "href": "/fde-hub"
+    },
+    {
+     "label": "FDE vs FDSE"
+    }
+   ],
+   "badge": "Role comparison, Updated 20 November 2026",
+   "title": "FDE vs FDSE: AI engineer or software engineer?",
+   "lead": [
+    "A forward deployed AI engineer (FDE) and a forward deployed software engineer (FDSE) both embed with customers, build production systems and solve ambiguous operational problems; the difference is emphasis. An FDSE title centers full-stack architecture and implementation, while an FDE usually carries broader accountability for AI behavior, delivery sequencing, adoption, workflow impact and field feedback.",
+    "This is not a universal hierarchy. Compare the actual responsibilities in each listing."
+   ],
+   "ctas": [
+    {
+     "label": "Compare your evidence",
+     "href": "/fde-skills-portfolio-checklist"
+    },
+    {
+     "label": "All FDE guides",
+     "href": "/fde-hub",
+     "style": "ghost"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "FDE vs FDSE: the short comparison",
+   "columns": [
+    "Dimension",
+    "Forward deployed AI engineer",
+    "Forward deployed software engineer"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Primary emphasis",
+      "End-to-end AI deployment outcome",
+      "Customer-specific software solution delivery"
+     ]
+    },
+    {
+     "cells": [
+      "Typical starting point",
+      "Business problem or AI use case",
+      "Technical problem or custom system"
+     ]
+    },
+    {
+     "cells": [
+      "Coding",
+      "Hands-on and production-grade",
+      "Usually explicitly deep full-stack implementation"
+     ]
+    },
+    {
+     "cells": [
+      "AI depth",
+      "RAG, agents, evaluation and AI risk are often central",
+      "May be central, adjacent or provided by the platform"
+     ]
+    },
+    {
+     "cells": [
+      "Delivery ownership",
+      "Discovery through rollout, adoption and impact",
+      "Design through integration, deployment and technical success"
+     ]
+    },
+    {
+     "cells": [
+      "Customer work",
+      "High",
+      "High"
+     ]
+    },
+    {
+     "cells": [
+      "Typical evidence",
+      "Problem, code, evaluations, controls, adoption and impact",
+      "Architecture, code, tests, integrations and operations"
+     ]
+    }
+   ],
+   "note": "A useful pattern, not a definition imposed on every employer."
+  },
+  {
+   "type": "split",
+   "theme": "tint",
+   "kicker": "Evidence from postings",
+   "title": "What do current FDE and FDSE role descriptions show?",
+   "body": [
+    "Current FDE descriptions emphasize end-to-end technical delivery, customer embedding, production code, adoption and reusable field learning. FDSE descriptions typically make detailed technical requirements, full-stack architecture and customer-specific implementation especially explicit. The evidence does not support the simple idea that FDEs only talk while FDSEs code. See [OpenAI FDE roles](https://openai.com/careers/search/?q=FDE) and [Palantir careers](https://www.palantir.com/careers/open-positions/).",
+    "The two lineages are now merging. The FDSE title comes from Palantir, which built forward deployed engineering around its own platform. In 2026 the OpenAI Deployment Company agreed to buy [Tomoro](https://www.constellationr.com/insights/news/openai-launches-openai-deployment-company-acquires-tomoro), bringing about 150 forward deployed engineers and deployment specialists, and then [Northslope](https://thenextweb.com/news/openai-northslope-acquisition-enterprise-ai-deployment), an applied AI firm founded by former Palantir engineers. Palantir-style software delivery is being folded into AI deployment teams."
+   ],
+   "points": [
+    {
+     "icon": "building",
+     "title": "Palantir lineage",
+     "text": "General software delivery in the field, built around one platform."
+    },
+    {
+     "icon": "spark",
+     "title": "The 2026 FDE wave",
+     "text": "Agents, retrieval, evaluation and AI governance inside enterprises."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Shared ground",
+   "title": "Where do the two roles overlap?",
+   "items": [
+    {
+     "icon": "search",
+     "title": "Ambiguous customer environments and technical scoping"
+    },
+    {
+     "icon": "code",
+     "title": "Architecture, integrations and production code"
+    },
+    {
+     "icon": "rocket",
+     "title": "Iteration from prototype to stable deployment"
+    },
+    {
+     "icon": "plug",
+     "title": "Data, API, identity and infrastructure debugging"
+    },
+    {
+     "icon": "users",
+     "title": "Communication with engineers, domain experts and executives"
+    },
+    {
+     "icon": "switch",
+     "title": "Trade-offs among speed, scope, quality and risk"
+    },
+    {
+     "icon": "doc",
+     "title": "Maintainable systems, documentation and reusable patterns"
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "tint",
+   "cols": 2,
+   "kicker": "Different questions",
+   "title": "Where does the emphasis differ?",
+   "items": [
+    {
+     "icon": "target",
+     "title": "FDE emphasis",
+     "text": "Are we solving the right problem? Is the AI behavior good enough? Can the organization adopt it? Did the workflow improve? Evidence expands into qualification, evaluation, governance, adoption and value."
+    },
+    {
+     "icon": "code",
+     "title": "FDSE emphasis",
+     "text": "Can we architect and ship the custom software, data and integration layer? Evidence is often weighted toward code quality, systems design, performance and technical execution."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Which path fits you, FDE or FDSE?",
+   "lead": "Read down the left column and count which way you lean.",
+   "columns": [
+    "If you enjoy",
+    "Look at"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Moving between discovery and engineering",
+      "FDE-oriented roles"
+     ]
+    },
+    {
+     "cells": [
+      "Owning AI quality, release and adoption",
+      "FDE-oriented roles"
+     ]
+    },
+    {
+     "cells": [
+      "Defining evidence for risk-based decisions",
+      "FDE-oriented roles"
+     ]
+    },
+    {
+     "cells": [
+      "Coordinating specialists while staying hands-on",
+      "FDE-oriented roles"
+     ]
+    },
+    {
+     "cells": [
+      "Deep customer-specific software building",
+      "FDSE-oriented roles"
+     ]
+    },
+    {
+     "cells": [
+      "Full-stack architecture and integration",
+      "FDSE-oriented roles"
+     ]
+    },
+    {
+     "cells": [
+      "Rapid iteration in unfamiliar environments",
+      "FDSE-oriented roles"
+     ]
+    },
+    {
+     "cells": [
+      "Showing depth through code and systems design",
+      "FDSE-oriented roles"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "tint",
+   "kicker": "Portfolio",
+   "title": "Can one portfolio work for both FDE and FDSE roles?",
+   "body": [
+    "Yes. Use one shared case study with the customer problem, architecture, substantial code, integrations, tests, deployment, operations and outcome.",
+    "For FDE roles, make discovery, evaluation, governance, adoption and impact explicit. For FDSE roles, go deeper on code, system design, performance, debugging and operational detail."
+   ],
+   "list": [
+    "Same project, two cover stories",
+    "FDE version: lead with the problem and the measured outcome",
+    "FDSE version: lead with the architecture and the hardest bug"
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "FDE vs FDSE questions",
+   "open": true,
+   "items": [
+    {
+     "q": "Is FDE the same as FDSE?",
+     "a": "The roles overlap but are not always identical. FDSE usually signals a stronger explicit full-stack implementation emphasis, while FDE may span broader AI deployment, adoption and workflow impact. Employers define both titles differently."
+    },
+    {
+     "q": "Which role requires more coding?",
+     "a": "Both can require production-grade coding. FDSE listings often make deep full-stack implementation more explicit, while FDE coding depth varies with the organization and seniority. A [review of 1,000 FDE postings](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/) found Builder FDE roles, the majority, spend 70 to 90% of their time coding."
+    },
+    {
+     "q": "Can I apply to both FDE and FDSE roles?",
+     "a": "Yes, if your evidence supports the listed requirements. Tailor your portfolio to each role's actual software, AI, customer and delivery expectations."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Learn it with Edify Nuva",
+   "title": "Where to go from this guide",
+   "lead": "Whichever title you target, the programs train the full loop and leave you with one case study you can tell both ways. Hyderabad learners can sit in on a Saturday class first.",
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Forward Deployed AI Engineer",
+     "text": "AWS, Kubernetes and AI security, for any stack",
+     "href": "/programs/forward-deployed-ai-engineer-course"
+    },
+    {
+     "icon": "layers",
+     "title": "Salesforce Forward Deployed AI Engineer",
+     "text": "Agentforce, Data 360, Apex and AIforce",
+     "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+    },
+    {
+     "icon": "plug",
+     "title": "ServiceNow Forward Deployed AI Engineer",
+     "text": "AI agents, IntegrationHub, ITSM and SecOps",
+     "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+    },
+    {
+     "title": "Workday, Snowflake, Databricks and Fabric FDE",
+     "text": "Four more programs with the same business and AI modules",
+     "href": "/forward-deployed-engineer-course"
+    },
+    {
+     "icon": "pin",
+     "title": "Free Saturday class in Gachibowli",
+     "text": "About two hours on campus at Meenakshi Tech Park every Saturday afternoon. Free, in person.",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "icon": "globe",
+     "title": "Live online FDE course",
+     "text": "Evening and weekend batches on IST and PST, the more affordable way to learn from anywhere.",
+     "href": "/online-fde-course"
+    }
+   ],
+   "theme": "tint"
+  },
+  {
+   "type": "rows",
+   "cols": true,
+   "theme": null,
+   "id": "guides",
+   "title": "More FDE guides",
+   "items": [
+    {
+     "icon": "layers",
+     "title": "FDE Hub",
+     "text": "Every guide, the delivery loop, skills matrix, market and the 90-day roadmap.",
+     "meta": "Hub",
+     "href": "/fde-hub"
+    },
+    {
+     "icon": "search",
+     "title": "What is a forward deployed AI engineer?",
+     "text": "The role, what postings ask for, demand, pay and who gets hired.",
+     "meta": "Role guide",
+     "href": "/what-is-a-forward-deployed-ai-engineer"
+    },
+    {
+     "icon": "route",
+     "title": "How to become an FDE in India",
+     "text": "Anchor skills, routes by background, planning horizons and a portfolio project.",
+     "meta": "Roadmap",
+     "href": "/how-to-become-fde-india"
+    },
+    {
+     "icon": "check",
+     "title": "FDE skills and portfolio checklist",
+     "text": "Score yourself across ten capability domains and the evidence each needs.",
+     "meta": "Checklist",
+     "href": "/fde-skills-portfolio-checklist"
+    },
+    {
+     "icon": "mic",
+     "title": "FDE interview questions",
+     "text": "18 questions with model answers, two scenarios and a scoring rubric.",
+     "meta": "Interview prep",
+     "href": "/fde-interview-questions"
+    },
+    {
+     "icon": "switch",
+     "title": "FDE vs applied AI engineer",
+     "text": "Model and product depth against the customer deployment mandate.",
+     "meta": "Comparison",
+     "href": "/fde-vs-applied-ai-engineer"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "tight": true,
+   "content": [
+    {
+     "note": "Written by **Manikanta Kona**, founder of Edify Nuva. Reviewed by the Edify Nuva Academic Quality Team. Last reviewed 20 November 2026. [Evidence methodology](/website-facts)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Apply role by role, not title by title",
+   "body": "Many strong candidates can pursue both. Read the listed responsibilities, coding bar, customer exposure and success measures before tailoring your story, then rehearse it.",
+   "ctas": [
+    {
+     "label": "Prepare for FDE interviews",
+     "href": "/fde-interview-questions"
+    },
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

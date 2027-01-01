@@ -1,0 +1,182 @@
+[
+ {
+  "date": "2026-11-19",
+  "tag": "Companies",
+  "headline": "EY US creates an Assurance Forward Deployed Engineer role inside audit teams",
+  "summary": "EY US introduced Assurance Forward Deployed Engineers, a new role that combines assurance fundamentals with AI and engineering skills, embedded as part of audit engagement teams. EY ties the move to its $1 billion investment in talent and technology. The FDE model is now spreading from software vendors into professional services such as audit.",
+  "source": "EY",
+  "url": "https://www.ey.com/en_us/newsroom/2026/11/ey-us-introduces-assurance-forward-deployed-engineers",
+  "india": false
+ },
+ {
+  "date": "2026-10-15",
+  "tag": "Hiring",
+  "headline": "US FDE job postings pass 7,300 in the first nine months of 2026",
+  "summary": "Lightcast data reported by CNBC shows US forward deployed engineer postings grew from fewer than 200 in 2023 to approximately 1,200 in 2025 and more than 7,300 in the first nine months of 2026. Median advertised salaries reached $195,456 in that period. The figures count advertised positions, not completed hires.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html",
+  "india": false
+ },
+ {
+  "date": "2026-10-15",
+  "tag": "India",
+  "headline": "Indeed: FDE job postings in India grew nearly 19-fold in 2026",
+  "summary": "Indeed data reported by PTI shows FDE postings in India rose 1,807% year on year in June 2026, and stayed nearly 16 times higher in July and over six times higher in August. Roles were listed in Bengaluru, Hyderabad, Chennai, New Delhi, Mumbai and remote locations. The growth starts from a small base, but Hyderabad is already one of the hiring cities.",
+  "source": "People Matters (PTI)",
+  "url": "https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770",
+  "india": true
+ },
+ {
+  "date": "2026-10-02",
+  "tag": "Platforms",
+  "headline": "Anthropic commits $100 million to train 10,000 Frontier Deployed Engineers",
+  "summary": "Anthropic launched the Claude Frontier Academy, backed by a $100 million commitment, with the aim of training 10,000 Frontier Deployed Engineers by the end of 2027. After an initial in-person program, engineers move into a 12-week residency where they lead a Claude use case at their own organization. The first cohort includes engineers from Accenture, Bain, Capgemini, Deloitte, McKinsey and Morgan Stanley.",
+  "source": "Anthropic",
+  "url": "https://anthropic.com/news/claude-frontier-academy",
+  "india": false
+ },
+ {
+  "date": "2026-10-01",
+  "tag": "Research",
+  "headline": "Gartner warns many vendor-led AI engineering efforts could be abandoned by 2028",
+  "summary": "Gartner expects roughly 70% of vendor-led AI engineering efforts to be abandoned by 2028, CIO Dive reports. Gartner senior director analyst Mukul Saha said a well run FDE model brings good outcomes, and advised companies to train their partners to get better at AI deployment. For learners, it is a reminder that FDE work is judged on what keeps running after the engagement ends.",
+  "source": "CIO Dive",
+  "url": "https://www.ciodive.com/news/can-forward-deployed-engineers-fdes-fix-ai-gartner/831833/",
+  "india": false
+ },
+ {
+  "date": "2026-09-16",
+  "tag": "Companies",
+  "headline": "Salesforce plans to double its UK forward deployed engineer team to about 95",
+  "summary": "Salesforce told ITPro it will double its forward deployed engineering capacity in the UK, taking the total number of FDEs across the country to about 95. The expansion is part of its push to get Agentforce AI agents into production with UK customers.",
+  "source": "ITPro",
+  "url": "https://itpro.com/security/salesforce-doubles-down-on-forward-deployed-engineers-in-uk-agentforce-push",
+  "india": false
+ },
+ {
+  "date": "2026-09-08",
+  "tag": "Companies",
+  "headline": "Google Cloud and Accenture form a joint unit, with up to 1,000 FDEs to be trained",
+  "summary": "Google Cloud and Accenture created the Accenture Gemini Enterprise Business Group, a joint unit focused on enterprise AI deployment. Google will train up to 1,000 of Accenture's FDEs to work with enterprises, TechCrunch reports. Consulting firms are now building FDE teams around specific AI platforms.",
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/09/08/google-cloud-races-to-catch-up-in-the-ai-deployment-wars-with-accenture-deal/",
+  "india": false
+ },
+ {
+  "date": "2026-09-03",
+  "tag": "Salaries",
+  "headline": "Median advertised FDE salary tops $188,000, Fortune reports",
+  "summary": "Fortune reports that the median advertised salary for forward deployed engineers was more than $188,000, compared with roughly $145,000 for traditional software engineers. Postings for the role rose more than 1000% between January and August 2026 compared with the same period in 2025. Fortune adds that pay for some forward deployed roles at Anthropic can reach $400,000.",
+  "source": "Fortune",
+  "url": "https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/",
+  "india": false
+ },
+ {
+  "date": "2026-07-30",
+  "tag": "Research",
+  "headline": "Forrester counts roughly $9 billion committed to forward deployed engineering",
+  "summary": "Forrester analyst Ashutosh Sharma writes that between May 4 and July 15, 2026, four technology providers committed roughly $9 billion to putting their own engineers inside their customers' buildings. Forrester calls FDEs the training wheels for AI reinvention and names Salesforce among the platform providers using FDE teams to speed adoption.",
+  "source": "Forrester",
+  "url": "https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/",
+  "india": false
+ },
+ {
+  "date": "2026-07-24",
+  "tag": "India",
+  "headline": "Infosys, LTM and Cognizant set targets for FDE-style engineering teams",
+  "summary": "Analytics India Magazine reports that Infosys plans to have 6,000 frontier engineers over the next few years, LTM's AI1000 initiative targets 1,000 forward deployed AI engineers, and Cognizant plans 5,000 Frontier Certified Engineers. Most of the targets were shared around June quarter results. For engineers in India, these targets point to FDE roles inside large IT services firms, not only at AI labs.",
+  "source": "Analytics India Magazine",
+  "url": "https://analyticsindiamag.com/it-services/inside-indian-its-scramble-to-build-an-army-of-forward-deployed-engineers",
+  "india": true
+ },
+ {
+  "date": "2026-07-13",
+  "tag": "India",
+  "headline": "TCS aims to make 1% to 1.5% of its associates forward deployed engineers",
+  "summary": "TCS chief executive K Krithivasan said the company aims to convert between 1% and 1.5% of its associate base into forward deployed engineers. Against a headcount of 593,798 at the end of June, that works out at roughly 5,900 to 8,900 people, The Next Web reports. He did not say whether the engineers will be hired externally or retrained from within.",
+  "source": "The Next Web",
+  "url": "https://thenextweb.com/news/tcs-forward-deployed-ai-engineers-acquisitions",
+  "india": true
+ },
+ {
+  "date": "2026-07-02",
+  "tag": "Funding",
+  "headline": "Microsoft commits $2.5 billion and 6,000 employees to Microsoft Frontier Co.",
+  "summary": "Microsoft is investing $2.5 billion in a new group, Microsoft Frontier Co., focused on helping clients with AI implementations, CNBC reports. Under the plan, 6,000 employees will be embedded with clients, in a practice that has become known as forward deployed engineering.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html",
+  "india": false
+ },
+ {
+  "date": "2026-06-30",
+  "tag": "Funding",
+  "headline": "AWS puts $1 billion into a new Forward Deployed Engineering unit",
+  "summary": "AWS is investing $1 billion in a new Forward Deployed Engineering unit, CNBC reports. An initial pod of roughly five or six engineers will be embedded within an AWS customer at a time. The pod model shows how FDE work is organized: a small team working inside one customer.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html",
+  "india": false
+ },
+ {
+  "date": "2026-05-18",
+  "tag": "Hiring",
+  "headline": "Indeed data: FDE postings up roughly 729% year over year by April 2026",
+  "summary": "Business Insider, using Indeed data, reports that forward deployed engineer postings in April 2026 were roughly 729% higher year over year. The figures are indexed values against a January 2025 baseline, not counts of job posts. Anthropic, OpenAI, Palantir, Stripe and Google Cloud are named among the companies hiring.",
+  "source": "Business Insider (via AOL)",
+  "url": "https://www.aol.com/articles/job-postings-tech-role-grown-185134000.html",
+  "india": false
+ },
+ {
+  "date": "2026-05-14",
+  "tag": "Hiring",
+  "headline": "Google Cloud lists 59 forward deployed engineering roles in the US and abroad",
+  "summary": "CIO Dive reports Google Cloud is listing 59 distinct FDE roles in the US and locations abroad, including London, Paris and Hong Kong. CEO Thomas Kurian wrote that Google is investing in hiring additional forward deployed engineers to help scale customer AI transformation.",
+  "source": "CIO Dive",
+  "url": "https://www.ciodive.com/news/google-cloud-forward-deployed-engineering-jobs/820233/",
+  "india": false
+ },
+ {
+  "date": "2026-05-11",
+  "tag": "Funding",
+  "headline": "OpenAI launches the OpenAI Deployment Company with a $4 billion investment",
+  "summary": "OpenAI launched the OpenAI Deployment Company with a $4 billion investment, backed by 19 investment firms, consultants and systems integrators and led by TPG, Constellation Research reports. With its acquisition of Tomoro, an AI consulting and engineering firm, the company starts with a base of 150 forward deployed engineers.",
+  "source": "Constellation Research",
+  "url": "https://www.constellationr.com/insights/news/openai-launches-openai-deployment-company-acquires-tomoro",
+  "india": false
+ },
+ {
+  "date": "2026-05-06",
+  "tag": "Platforms",
+  "headline": "ServiceNow and Accenture launch a joint forward deployed engineering program",
+  "summary": "ServiceNow and Accenture announced an FDE program in which ServiceNow's AI-native FDE team works with Accenture FDEs inside shared customers' environments. Clients get access to more than 300 pre-built AI agent skills and agentic workflows on the ServiceNow AI Platform. The goal is to move agentic AI from pilot to production.",
+  "source": "ServiceNow Newsroom",
+  "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-and-Accenture-launch-forward-deployed-engineering-program-to-scale-agentic-AI-across-the-enterprise/default.aspx",
+  "india": false
+ },
+ {
+  "date": "2026-04-22",
+  "tag": "Platforms",
+  "headline": "Google Cloud commits $750 million to partners and embeds FDEs with integrators",
+  "summary": "At Cloud Next, Google Cloud announced a $750 million fund to deliver new resources and incentives to partners. Google will embed FDEs alongside consulting firms and systems integrators including Accenture, Capgemini, Cognizant, Deloitte, HCLTech, PwC and TCS to support customer deployments and solve deep technical challenges.",
+  "source": "Google Cloud Press Corner",
+  "url": "https://www.googlecloudpresscorner.com/2026-04-22-Google-Cloud-Commits-750-Million-to-Accelerate-Partners-Agentic-AI-Development",
+  "india": false
+ },
+ {
+  "date": "2026-04-15",
+  "tag": "Platforms",
+  "headline": "Salesforce launches an FDE Partner Network with over 30 firms",
+  "summary": "Salesforce launched its Forward Deployed Engineer Partner Network, with launch partners Accenture and Deloitte joined by over 30 firms including PwC, Slalom and IBM Consulting. Salesforce says firms in the network have driven one-third of all successful Agentforce implementations. Salesforce builds FDE capacity in house and through this partner network.",
+  "source": "Salesforce Newsroom",
+  "url": "https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/",
+  "india": false
+ },
+ {
+  "date": "2026-03-18",
+  "tag": "Companies",
+  "headline": "Accenture and Microsoft launch a forward deployed engineering practice",
+  "summary": "Accenture launched a forward deployed engineering practice with Microsoft that will bring together thousands of AI-skilled engineers to work directly with clients. Microsoft provides the platform and technology, while Accenture leads change management, process redesign, industry workflows and global deployment.",
+  "source": "Business Wire",
+  "url": "https://markets.financialcontent.com/wedbush/article/bizwire-2026-3-18-accenture-launches-microsoft-forward-deployed-engineering-practice-to-help-organizations-scale-ai-across-the-enterprise",
+  "india": false
+ }
+]

@@ -1,0 +1,374 @@
+{
+  "path": "/fde-course-for-students",
+  "title": "FDE Course for Students and Freshers, Hyderabad | Edify Nuva",
+  "description": "An FDE course for students and freshers: Python first, then AI agents, MCP and a customer-style project aimed at a first job. Gachibowli campus or live online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE course",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "For students"
+        }
+      ],
+      "badge": "For B.Tech, BCA, MCA and B.Sc students and fresh graduates",
+      "title": "Forward deployed engineer course for students and freshers",
+      "lead": [
+        "Students and fresh graduates can start learning forward deployed engineering now, but most FDE job postings ask for some work experience. So this course aims you at a first role in AI, implementation or platform engineering, with a portfolio that already shows the full FDE skill set.",
+        "In Hyderabad, learn at our Gachibowli campus. Anywhere else, learn live online."
+      ],
+      "ctas": [
+        {
+          "label": "Visit the free Saturday class",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "Learn online instead",
+          "href": "/online-fde-course",
+          "style": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "studentsLaptop",
+        "alt": "Two students looking at a laptop"
+      }
+    },
+    {
+      "type": "split",
+      "kicker": "Why FDE as a student",
+      "title": "Why FDE skills help a fresher stand out",
+      "body": [
+        "Campus placements reward the same things: a CGPA, a few DSA problems, a college project nobody else has run. FDE work rewards something colleges rarely teach, the ability to sit with a business, understand its problem and ship a system that solves it.",
+        "That skill does not require years of experience to demonstrate. It requires one complete engagement, documented properly. That is what you build here."
+      ],
+      "points": [
+        {
+          "icon": "search",
+          "title": "You learn to ask before you code",
+          "text": "Discovery interviews, process maps and a written success metric. Few freshers can show any of these."
+        },
+        {
+          "icon": "code",
+          "title": "You ship working systems",
+          "text": "Agents, APIs and integrations that run, with tests and an eval suite behind them."
+        },
+        {
+          "icon": "mic",
+          "title": "You practise talking to clients",
+          "text": "Workshops, demos and short executive summaries, rehearsed with mentors until they are natural."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "theme": "tint",
+      "kicker": "Start here",
+      "title": "What to learn before agents",
+      "lead": "Agents are built on ordinary engineering. The program's opening sections rebuild these foundations, and you will move faster if you start practising them while still in college.",
+      "items": [
+        {
+          "title": "Modern Python",
+          "text": "Typing, Pydantic, async calls and tests with pytest. Most agent code you will write is Python."
+        },
+        {
+          "title": "APIs with FastAPI",
+          "text": "Routes, models, authentication and streaming responses. Every agent talks to the world through an API."
+        },
+        {
+          "title": "SQL and data",
+          "text": "PostgreSQL essentials, then vector stores and handling personal data safely."
+        },
+        {
+          "title": "Git, Docker and the cloud",
+          "text": "Version control, containers and a GitHub Actions pipeline, so your work runs somewhere other than your laptop."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "kicker": "Track and batch",
+      "title": "Which track and batch fits a student",
+      "lead": "Choose the batch around your college timetable, and the track around the kind of company you want to join first.",
+      "columns": [
+        "If you are",
+        "Track",
+        "Batch"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "A final-year engineering student in Hyderabad",
+            "[Forward Deployed AI Engineer](/programs/forward-deployed-ai-engineer-course)",
+            "Weekend batch on campus, alongside your final semester"
+          ]
+        },
+        {
+          "cells": [
+            "A fresh graduate in Hyderabad looking for a first job",
+            "Forward Deployed AI Engineer",
+            "Weekday batch on campus at Meenakshi Tech Park"
+          ]
+        },
+        {
+          "cells": [
+            "Aiming for an IT services or consulting firm that runs Salesforce projects",
+            "[Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course)",
+            "Weekday or weekend, campus or online"
+          ]
+        },
+        {
+          "cells": [
+            "Aiming for IT operations or service management work",
+            "[ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course)",
+            "Weekday or weekend, campus or online"
+          ]
+        },
+        {
+          "cells": [
+            "A student anywhere outside Hyderabad",
+            "Any of the three",
+            "[Live online](/online-fde-course), evening or weekend, on IST or PST"
+          ]
+        }
+      ],
+      "note": "The two platform tracks start with platform basics, so they suit students who want a defined first role such as Salesforce or ServiceNow developer. An advisor checks your readiness before you enroll."
+    },
+    {
+      "type": "journey",
+      "theme": "navy",
+      "kicker": "A realistic path",
+      "title": "From classroom to a first role, step by step",
+      "lead": "No two people move at the same speed. What matters is finishing each step with something you can show.",
+      "items": [
+        {
+          "when": "Step 1",
+          "title": "Foundations",
+          "text": "Python, APIs, SQL and Git until you can build and deploy a small service without a tutorial open."
+        },
+        {
+          "when": "Step 2",
+          "title": "Discovery practice",
+          "text": "Learn to interview a stakeholder, map a process and write a vision-lock document a sponsor signs."
+        },
+        {
+          "when": "Step 3",
+          "title": "Agents and integration",
+          "text": "Build agents with retrieval and tools, then connect them to enterprise systems through MCP servers."
+        },
+        {
+          "when": "Step 4",
+          "title": "Prove it works",
+          "text": "Write the eval suite, red-team your own agent and fix what breaks. This is what interviewers probe."
+        },
+        {
+          "when": "Step 5",
+          "title": "The practicum",
+          "text": "Run a customer-style engagement in a squad, from an ambiguous brief to a launched system, reviewed by a sponsor."
+        },
+        {
+          "when": "Step 6",
+          "title": "The first job",
+          "text": "Apply to AI engineer, implementation engineer, platform developer and FDE roles with your case study, GitHub and mock interview practice behind you."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "What employers check",
+      "title": "What hiring managers look for in a fresher",
+      "lead": "Without work history, your evidence has to do the talking. A [review of 1,000 FDE job postings](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/) found production coding comes first, so lead with code that runs.",
+      "items": [
+        {
+          "icon": "code",
+          "title": "A repository that runs",
+          "text": "Clean code, a README, tests and a deployed version an interviewer can open."
+        },
+        {
+          "icon": "target",
+          "title": "A business problem",
+          "text": "A business problem with a baseline and a measured result, not a chatbot copied from a video."
+        },
+        {
+          "icon": "shield",
+          "title": "Evidence it was tested",
+          "text": "An eval report with failures you found and fixed."
+        },
+        {
+          "icon": "chat",
+          "title": "Clear communication",
+          "text": "Can you explain the trade-offs in plain language to someone who does not code?"
+        },
+        {
+          "icon": "users",
+          "title": "Teamwork under review",
+          "text": "Squad work with sprint reviews shows you can take feedback and still deliver."
+        }
+      ]
+    },
+    {
+      "type": "salary",
+      "theme": "tint",
+      "kicker": "Early career pay",
+      "title": "What early career roles pay in India",
+      "lead": "There is no reliable public figure for FDE pay at zero experience. These are the closest published numbers, so read them as a range of outcomes, not a starting offer.",
+      "groups": [
+        {
+          "title": "Forward deployed engineer",
+          "items": [
+            {
+              "level": "Average FDE salary",
+              "note": "52 salaries, mostly from people with 1 to 3 years of experience",
+              "value": "₹14.6 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            },
+            {
+              "level": "Lower end of the typical range",
+              "note": "25th percentile",
+              "value": "₹9.9 LPA",
+              "source": {
+                "name": "Glassdoor India",
+                "date": "Nov 2026",
+                "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Common first platform roles",
+          "items": [
+            {
+              "level": "Salesforce developer",
+              "note": "1 to 3 years of experience, average band",
+              "value": "₹5.1 to 5.7 LPA",
+              "source": {
+                "name": "AmbitionBox",
+                "date": "Nov 2026",
+                "url": "https://www.ambitionbox.com/profile/salesforce-developer-salary"
+              }
+            },
+            {
+              "level": "ServiceNow developer",
+              "note": "1 to 3 years of experience, average band",
+              "value": "₹5.1 to 5.6 LPA",
+              "source": {
+                "name": "AmbitionBox",
+                "date": "Nov 2026",
+                "url": "https://www.ambitionbox.com/profile/servicenow-developer-salary"
+              }
+            }
+          ]
+        }
+      ],
+      "note": "The Glassdoor FDE sample is small and is not a fresher figure. Pay depends on your skills, employer, city and role. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline. See the [full salary guide](/forward-deployed-engineer-salary)."
+    },
+    {
+      "type": "people",
+      "kicker": "Alumni",
+      "title": "Edify Nuva alumni in engineering roles",
+      "lead": "Alumni with the role they hold now and the program they completed.",
+      "items": [
+        {
+          "name": "Bala Venkata Bharadwaj Morla",
+          "photo": "/assets/images/alumni/bala-venkata-bharadwaj-morla.webp",
+          "role": "Software Engineer",
+          "company": "TCPWave",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Vinod Kumar Nakka",
+          "photo": "/assets/images/alumni/vinod-kumar-nakka.webp",
+          "role": "Software Developer",
+          "company": "Intelmor",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Abhisek Mishra",
+          "photo": "/assets/images/alumni/abhisek-mishra.webp",
+          "role": "DevOps Engineer",
+          "company": "TCS",
+          "program": "Multi Cloud DevOps and AI"
+        },
+        {
+          "name": "Gopi Neelam",
+          "photo": "/assets/images/alumni/gopi-neelam.webp",
+          "role": "Android Developer",
+          "company": "Virtusa",
+          "program": "FullStack and AI Agents"
+        }
+      ],
+      "note": "Each outcome reflects the person's own effort and background. See more on the [alumni page](/alumni)."
+    },
+    {
+      "type": "location",
+      "theme": "tint",
+      "kicker": "For students in Hyderabad",
+      "title": "Come and see the campus on a Saturday afternoon",
+      "body": [
+        "Our campus is on the 11th floor of Meenakshi Tech Park in Gachibowli. Every Saturday afternoon we run a free, two-hour class there: an orientation, a live build of a small AI agent, a project walkthrough and time with an advisor. The start time is confirmed when you [reserve a seat](/free-fde-class-hyderabad).",
+        "Hyderabad is a good city to start an AI career in. It has around 515 Global Capability Centres employing more than 3 lakh people, according to a [FICCI and Anarock report](https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report) covered by Telangana Today in September 2026."
+      ],
+      "photo": {
+        "src": "/assets/images/campus/building.webp",
+        "alt": "Meenakshi Tech Park in Gachibowli, Hyderabad",
+        "pos": "center 40%"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Questions students ask us",
+      "open": true,
+      "items": [
+        {
+          "q": "Can a fresher become a forward deployed engineer?",
+          "a": "Some do, but it is not the usual first job. Most FDE postings ask for experience, and the [Glassdoor India](https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm) salary data comes mostly from people with 1 to 3 years. The realistic plan is to learn the FDE skill set now, start as an AI, implementation or platform engineer, and move into FDE work as you gain client experience."
+        },
+        {
+          "q": "Is this a good AI course for students in Hyderabad?",
+          "a": "If you want to build and ship AI systems rather than only study models, yes. You learn on campus in Gachibowli, build agents in code, connect them to enterprise systems and run a customer-style project. Visit a free Saturday class before you decide."
+        },
+        {
+          "q": "Do I need a computer science degree?",
+          "a": "No, but you need to be willing to code every week. Some programming experience is recommended. The opening sections rebuild Python and APIs, and a short readiness check confirms the program fits where you are."
+        },
+        {
+          "q": "I am still in college. Should I start now or after graduation?",
+          "a": "Start the foundations now, Python, SQL, APIs and Git, on your own or in a weekend batch. The program asks for regular practice, so pick a batch that does not clash with exams. An advisor can help you time it."
+        },
+        {
+          "q": "Which track should a student choose?",
+          "a": "The general [Forward Deployed AI Engineer](/programs/forward-deployed-ai-engineer-course) program if you want to work on any stack. [Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course) or [ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course) if you want a clearly defined first role on an enterprise platform. Workday, Snowflake, Databricks and Microsoft Fabric have programs too."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Start with one free class",
+      "body": "In Hyderabad, visit the Gachibowli campus any Saturday afternoon. Outside Hyderabad, take the live online course and join the free online demo on Saturdays.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "See the online course",
+          "href": "/online-fde-course",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "path": "/alumni",
+  "title": "Edify Nuva Alumni: Graduates, Roles and Employers by Name",
+  "description": "Meet Edify Nuva alumni by name, with each graduate's role, employer and program, at companies such as Accenture, Deloitte, Infosys, Optum and Wipro.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Alumni"
+        }
+      ],
+      "badge": "Since 2016, Hyderabad campus and live online",
+      "title": "Edify Nuva alumni and where they work",
+      "lead": "Edify Nuva alumni build software, cloud, data and AI systems at companies like Accenture, Deloitte, Infosys, Optum, UnitedHealth Group and Wipro. This page lists graduates by name, with the role, employer and program each one trained in, so you can look them up yourself.",
+      "ctas": [
+        {
+          "label": "Talk to an advisor",
+          "href": "#apply"
+        },
+        {
+          "label": "Refer a candidate",
+          "href": "/contact",
+          "style": "ghost"
+        }
+      ],
+      "proof": {
+        "photos": [
+          "/assets/images/alumni/deekshitha-gowravaram.webp",
+          "/assets/images/alumni/ravikiran-garimella.webp",
+          "/assets/images/alumni/suman-kulkarni.webp",
+          "/assets/images/alumni/gopi-neelam.webp",
+          "/assets/images/alumni/sukanya-umbarkar.webp"
+        ],
+        "text": "Graduates of the FullStack, DevOps, data, product and Salesforce programs. Alumni refer the next class into their own teams."
+      },
+      "aside": {
+        "type": "photo",
+        "src": "hydTowers",
+        "alt": "Office towers in Hyderabad"
+      }
+    },
+    {
+      "type": "numbers",
+      "title": "Companies our alumni work at"
+    },
+    {
+      "type": "directory",
+      "title": "Graduates, their roles and their employers",
+      "lead": "Twenty-two graduates with the company they work at and the program they trained in. Every profile links to LinkedIn.",
+      "note": "Roles and employers are as last shared with Edify Nuva and change over time. Ask an advisor if you want to speak to a graduate from a specific track."
+    },
+    {
+      "type": "quotes",
+      "tone": "gray",
+      "title": "What they say about the training",
+      "items": [
+        {
+          "quote": "The project code was already running in a partner tenant. The interview was just defending what I'd shipped.",
+          "name": "Spandana Bala",
+          "role": "Senior Front-End Engineer",
+          "company": "Microsoft"
+        },
+        {
+          "quote": "Mocks were brutal, that was the point. The agent-design round felt like a take-home I'd already done.",
+          "name": "Sai Manasa Leburi",
+          "role": "Data Scientist",
+          "company": "PepsiCo"
+        },
+        {
+          "quote": "Quote-revision agent went into a manufacturing client's CPQ org six weeks after I graduated.",
+          "name": "Mujahed Mohammed",
+          "role": "Salesforce Platform Engineer",
+          "company": "Deloitte"
+        },
+        {
+          "quote": "The pipeline-watch agent I built is on call rotation. Shifts, pages, PRs.",
+          "name": "Tejashwini Akeri",
+          "role": "Data Engineer, Agents",
+          "company": "GlobalAppz"
+        },
+        {
+          "quote": "They built a portfolio that made companies write to me first. Different physics from a job board.",
+          "name": "Rahul Dhamma",
+          "role": "UX and UI Designer",
+          "company": "ServiceNow"
+        },
+        {
+          "quote": "My insight-explainer agent now writes the weekly executive memo. I still get credit for the memo.",
+          "name": "Priya Rajashekhar",
+          "role": "BI Analyst to Engineer",
+          "company": "Atlassian"
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "theme": "navy",
+      "kicker": "After you graduate",
+      "title": "What the alumni network does the day after you finish",
+      "lead": "Ask an advisor which of these are running for your track and city right now.",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Edify alumni Slack",
+          "text": "Always on. A job board for warm introductions, an agent cookbook for sharing prompts and rooms for each region."
+        },
+        {
+          "icon": "mic",
+          "title": "Agent-Builders Meetup",
+          "text": "Monthly. In person in Hyderabad, with Bangalore and Pune satellites and an online stream. One alum demos, one partner sponsors, one recent graduate pitches."
+        },
+        {
+          "icon": "handshake",
+          "title": "Alumni Mentor Circle",
+          "text": "Invite only. Senior alumni, five or more years out, mentor current classes. Many employers count this as give-back time."
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "kicker": "Where the network lives",
+      "title": "Hyderabad trained, working worldwide",
+      "body": [
+        "Most alumni work in India's big technology cities. Live online classes on IST and PST also bring in learners who work abroad, from the US to the Gulf."
+      ],
+      "items": [
+        "Hyderabad",
+        "Bangalore",
+        "Pune",
+        "Chennai",
+        "United States",
+        "United Kingdom and Europe",
+        "Singapore",
+        "UAE and the GCC"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Become the next name on this page",
+      "body": "Book a 20-minute call. An advisor maps your background to a program, and on request connects you with graduates from the track you are considering. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+      "ctas": [
+        {
+          "label": "Request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "See placement support",
+          "href": "/placement",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

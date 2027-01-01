@@ -1,0 +1,474 @@
+{
+  "path": "/how-to-become-fde-india",
+  "title": "How to Become a Forward Deployed Engineer in India: Roadmap",
+  "description": "How to become a forward deployed engineer in India: pick an anchor skill, add production AI and delivery, build portfolio evidence, then target the role.",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How to Become a Forward Deployed AI Engineer in India",
+      "mainEntityOfPage": "https://www.edifynuva.com/how-to-become-fde-india",
+      "author": {
+        "@type": "Person",
+        "name": "Manikanta Kona",
+        "jobTitle": "Founder, Edify Nuva"
+      },
+      "publisher": {
+        "@id": "https://www.edifynuva.com/#org"
+      },
+      "datePublished": "2026-08-05",
+      "dateModified": "2026-11-20"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE Hub",
+          "href": "/fde-hub"
+        },
+        {
+          "label": "How to become an FDE in India"
+        }
+      ],
+      "badge": "Career roadmap, India, Updated 20 November 2026",
+      "title": "How to become a forward deployed AI engineer in India",
+      "lead": [
+        "To become a forward deployed AI engineer in India, first build one credible anchor discipline, such as full-stack software, data, applied AI, cloud, ServiceNow or Salesforce, then add the skills to deliver enterprise AI from discovery through production adoption. Prove it with a portfolio that shows the problem, architecture, code, integrations, evaluations, release controls and outcome, and apply across the wider role family because titles vary by employer."
+      ],
+      "ctas": [
+        {
+          "label": "Assess your evidence",
+          "href": "/fde-skills-portfolio-checklist"
+        },
+        {
+          "label": "Explore the FDE course",
+          "href": "/programs/forward-deployed-ai-engineer-course",
+          "style": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "kicker": "The India picture",
+      "title": "Is there an FDE opportunity in India?",
+      "lead": "There is a credible enterprise deployment signal, growing fast from a small base. Do not treat one emerging title as a guaranteed mass-market vacancy category.",
+      "items": [
+        {
+          "value": "1,807%",
+          "label": "Year on year rise in FDE postings in India in June 2026, with listings in Bengaluru, Hyderabad, Chennai, New Delhi, Mumbai and remote.",
+          "source": {
+            "name": "Indeed data via PTI",
+            "date": "Oct 2026",
+            "url": "https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770"
+          }
+        },
+        {
+          "value": "627",
+          "label": "Forward deployed engineer listings on Glassdoor India on 20 November 2026, [86 of them in Hyderabad](https://www.glassdoor.co.in/Job/hyderabad-india-forward-deployed-engineer-jobs-SRCH_IL.0,15_IC2865319_KO16,41.htm). Keyword matches, so near titles are included.",
+          "source": {
+            "name": "Glassdoor India",
+            "date": "Nov 2026",
+            "url": "https://www.glassdoor.co.in/Job/india-forward-deployed-engineer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm"
+          }
+        },
+        {
+          "value": "₹14.6 LPA",
+          "label": "Average FDE salary in India from 52 self-reported salaries, mostly 1 to 3 years of experience.",
+          "source": {
+            "name": "Glassdoor India",
+            "date": "Nov 2026",
+            "url": "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm"
+          }
+        },
+        {
+          "value": "Around 515",
+          "label": "Global capability centers in Hyderabad as of March 2026, about 20% of India's GCCs.",
+          "source": {
+            "name": "FICCI and Anarock via Telangana Today",
+            "date": "Sep 2026",
+            "url": "https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report"
+          }
+        }
+      ],
+      "note": "Counts change daily and postings are not hires. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    },
+    {
+      "type": "prose",
+      "theme": "tint",
+      "content": [
+        {
+          "h2": "Which job titles should you search for in India?",
+          "id": "titles"
+        },
+        "Search for the capability cluster, not only \"FDE\". Relevant titles include AI Deployment Engineer, Forward Deployed Software Engineer, Applied AI Engineer, AI Solutions Engineer, Customer AI Engineer, GenAI Implementation Engineer and Technical Deployment Lead. Treat each listing as an employer-specific definition and check its experience, coding, travel and customer-facing requirements.",
+        "Current signals include India-facing deployment roles at global AI companies ([OpenAI deployment careers](https://openai.com/careers/search/?q=deployment)) and enterprise programs that explicitly include forward deployed engineers. The [Salesforce FDE Partner Network](https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/) counts Accenture, Deloitte, Capgemini, Cognizant and Tata Consultancy Services among its more than 30 firms, and Accenture, Capgemini and Deloitte are in the first cohort of Anthropic's [Claude Frontier Academy](https://anthropic.com/news/claude-frontier-academy). AWS has its own [Forward Deployed Engineering unit](https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html). Many of these firms hire heavily in India, so look for the title inside services firms and GCCs as well as at AI labs."
+      ]
+    },
+    {
+      "type": "steps",
+      "kicker": "The roadmap",
+      "title": "What are the six stages of the FDE career roadmap?",
+      "items": [
+        {
+          "title": "Establish your anchor",
+          "text": "Keep the discipline in which you can already produce independent evidence. Your depth makes breadth believable."
+        },
+        {
+          "title": "Close the engineering baseline",
+          "text": "Practice Python, TypeScript, SQL, APIs, Git, testing, identity, containers, cloud and observable deployment."
+        },
+        {
+          "title": "Learn production AI",
+          "text": "Build RAG, bounded agents, golden datasets, regression evaluation, tracing, fallback and cost controls."
+        },
+        {
+          "title": "Add enterprise delivery",
+          "text": "Learn discovery, baselines, architecture decisions, risk, UAT, rollback, adoption and executive reporting."
+        },
+        {
+          "title": "Build inspectable evidence",
+          "text": "Show workflow, code, data, evaluation, controls, release, observability, adoption and your individual contribution."
+        },
+        {
+          "title": "Target the role family",
+          "text": "Match your story to each role's actual customer exposure, coding bar, domain, platform and success measures."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "theme": "tint",
+      "title": "Which route fits your starting profile?",
+      "lead": "Your starting point decides the gap you close first.",
+      "columns": [
+        "Starting profile",
+        "Transferable advantage",
+        "Priority gap"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Full-stack engineer",
+            "Applications, APIs and delivery",
+            "AI evaluation, governance and adoption"
+          ]
+        },
+        {
+          "cells": [
+            "Data engineer",
+            "Pipelines, quality and lineage",
+            "Full-stack workflow and discovery"
+          ]
+        },
+        {
+          "cells": [
+            "AI or ML engineer",
+            "Models, experiments and metrics",
+            "Enterprise integration and operations"
+          ]
+        },
+        {
+          "cells": [
+            "Cloud or DevOps engineer",
+            "Security, reliability and observability",
+            "Application and AI behavior, value framing"
+          ]
+        },
+        {
+          "cells": [
+            "ServiceNow or Salesforce developer",
+            "Enterprise workflow and platform integration",
+            "Platform-independent engineering and evaluation"
+          ]
+        }
+      ],
+      "note": "Salesforce and ServiceNow developers can stay on their platform: the [Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course) and [ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course) tracks add agent delivery on top of the platform you know."
+    },
+    {
+      "type": "split",
+      "kicker": "Portfolio",
+      "title": "What portfolio evidence do Indian employers want to inspect?",
+      "body": "A list of courses does not get you shortlisted. Nine pieces of evidence, ideally from one complete case, do.",
+      "list": [
+        "Business problem, users and baseline.",
+        "Current and target workflow.",
+        "Architecture, data flow and identity boundaries.",
+        "Tested code and repository documentation.",
+        "Representative evaluation set and release thresholds.",
+        "Threat model and access-control evidence.",
+        "CI/CD, deployment, rollback and observability.",
+        "UAT, adoption and KPI evidence.",
+        "Failures, trade-offs and individual contribution."
+      ],
+      "ctas": [
+        {
+          "label": "Use the full portfolio checklist",
+          "href": "/fde-skills-portfolio-checklist",
+          "style": "ghost"
+        }
+      ],
+      "media": {
+        "src": "manLaptop",
+        "alt": "A man in a cafe holding a laptop"
+      }
+    },
+    {
+      "type": "table",
+      "theme": "tint",
+      "title": "How long does it take to become an FDE? Planning horizons, not promises",
+      "columns": [
+        "Starting point",
+        "First objective",
+        "Planning horizon"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Complete beginner",
+            "Junior application, data or cloud readiness",
+            "9 to 18 months"
+          ]
+        },
+        {
+          "cells": [
+            "Developer with 1 to 3 years",
+            "Add production AI and delivery evidence",
+            "6 to 12 months"
+          ]
+        },
+        {
+          "cells": [
+            "Senior engineer or architect",
+            "Close evaluation, discovery and adoption gaps",
+            "3 to 6 months"
+          ]
+        },
+        {
+          "cells": [
+            "AI prototype builder",
+            "Add production controls and outcome evidence",
+            "3 to 9 months"
+          ]
+        }
+      ],
+      "note": "These are Edify Nuva planning estimates, not guarantees. Prior experience and sustained effort matter more than calendar duration."
+    },
+    {
+      "type": "split",
+      "reverse": true,
+      "kicker": "One project that proves the role",
+      "title": "What is a good FDE portfolio project? An enterprise service-resolution agent",
+      "body": [
+        "Help a service team retrieve approved knowledge, summarize context, recommend next actions and execute only permitted tools after human approval.",
+        "Prove authorization-aware retrieval, task evaluation, prompt-injection controls, audit, fallback, deployment, monitoring, UAT and a measured pilot result. Use synthetic or authorized data only.",
+        "It works for every anchor: a full-stack engineer builds it on frontier model APIs, a ServiceNow developer builds it on AI Agent Studio, a Salesforce developer on Agentforce."
+      ],
+      "points": [
+        {
+          "icon": "search",
+          "title": "Retrieve",
+          "text": "Approved knowledge only, filtered by the user's permissions."
+        },
+        {
+          "icon": "shield",
+          "title": "Act with approval",
+          "text": "Permitted tools, human sign-off, full audit trail."
+        },
+        {
+          "icon": "rise",
+          "title": "Measure",
+          "text": "A pilot result against the baseline you captured first."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "Avoid these",
+      "title": "What mistakes do FDE candidates make most often?",
+      "items": [
+        {
+          "icon": "close",
+          "title": "Treating prompt engineering as the complete role",
+          "text": "It is one skill inside the build stage."
+        },
+        {
+          "icon": "close",
+          "title": "Building only a chatbot",
+          "text": "No workflow action, no evaluation, no access controls."
+        },
+        {
+          "icon": "close",
+          "title": "Claiming impact without a baseline",
+          "text": "Without a before, there is no after."
+        },
+        {
+          "icon": "close",
+          "title": "Publishing employer or customer data",
+          "text": "It shows poor judgment, the opposite of what you want to prove."
+        },
+        {
+          "icon": "close",
+          "title": "Learning every platform shallowly",
+          "text": "Build one anchor plus delivery breadth instead."
+        },
+        {
+          "icon": "close",
+          "title": "Applying only to roles with the exact acronym \"FDE\"",
+          "text": "Search the whole role family listed above."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Questions from Indian candidates",
+      "open": true,
+      "items": [
+        {
+          "q": "Can I become an FDE in India?",
+          "a": "Yes, but target the broader enterprise AI deployment role family rather than one title. Build a strong engineering anchor, production AI capability, customer-facing delivery evidence and a complete deployment portfolio."
+        },
+        {
+          "q": "Is FDE suitable for freshers in India?",
+          "a": "Advanced FDE roles commonly require experience. Freshers can start through software, data, cloud or enterprise platform foundations and then gain production and stakeholder exposure. The [FDE course for students](/fde-course-for-students) is built for that route."
+        },
+        {
+          "q": "What does an FDE earn in India?",
+          "a": "Glassdoor India shows an average of ₹14.6 LPA and a typical range of ₹9.9 to 22.3 LPA, from 52 salaries skewed to 1 to 3 years of experience. The sample is small; see the [FDE salary guide](/forward-deployed-engineer-salary) for the full picture."
+        },
+        {
+          "q": "Can I learn the FDE practice in Hyderabad?",
+          "a": "Yes. Edify Nuva teaches all seven FDE programs on campus at Meenakshi Tech Park in Gachibowli, and runs a free class there every Saturday afternoon. Outside Hyderabad, the [live online course](/online-fde-course) runs on IST and PST."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "Learn it with Edify Nuva",
+      "title": "Where to go from this guide",
+      "lead": "Edify Nuva's FDE programs are built for candidates with an existing anchor, or with a bridge plan agreed with an advisor. Pick the program that matches your anchor.",
+      "items": [
+        {
+          "icon": "rocket",
+          "title": "Forward Deployed AI Engineer",
+          "text": "AWS, Kubernetes and AI security, for any stack",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "layers",
+          "title": "Salesforce Forward Deployed AI Engineer",
+          "text": "Agentforce, Data 360, Apex and AIforce",
+          "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "plug",
+          "title": "ServiceNow Forward Deployed AI Engineer",
+          "text": "AI agents, IntegrationHub, ITSM and SecOps",
+          "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+        },
+        {
+          "title": "Workday, Snowflake, Databricks and Fabric FDE",
+          "text": "Four more programs with the same business and AI modules",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "icon": "pin",
+          "title": "Free Saturday class in Gachibowli",
+          "text": "About two hours on campus at Meenakshi Tech Park every Saturday afternoon. Free, in person.",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "icon": "globe",
+          "title": "Live online FDE course",
+          "text": "Evening and weekend batches on IST and PST, the more affordable way to learn from anywhere.",
+          "href": "/online-fde-course"
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "theme": "tint",
+      "id": "guides",
+      "title": "More FDE guides",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "FDE Hub",
+          "text": "Every guide, the delivery loop, skills matrix, market and the 90-day roadmap.",
+          "meta": "Hub",
+          "href": "/fde-hub"
+        },
+        {
+          "icon": "search",
+          "title": "What is a forward deployed AI engineer?",
+          "text": "The role, what postings ask for, demand, pay and who gets hired.",
+          "meta": "Role guide",
+          "href": "/what-is-a-forward-deployed-ai-engineer"
+        },
+        {
+          "icon": "check",
+          "title": "FDE skills and portfolio checklist",
+          "text": "Score yourself across ten capability domains and the evidence each needs.",
+          "meta": "Checklist",
+          "href": "/fde-skills-portfolio-checklist"
+        },
+        {
+          "icon": "mic",
+          "title": "FDE interview questions",
+          "text": "18 questions with model answers, two scenarios and a scoring rubric.",
+          "meta": "Interview prep",
+          "href": "/fde-interview-questions"
+        },
+        {
+          "icon": "switch",
+          "title": "FDE vs forward deployed software engineer",
+          "text": "Where software delivery depth overlaps with AI deployment, and where it differs.",
+          "meta": "Comparison",
+          "href": "/fde-vs-forward-deployed-software-engineer"
+        },
+        {
+          "icon": "switch",
+          "title": "FDE vs applied AI engineer",
+          "text": "Model and product depth against the customer deployment mandate.",
+          "meta": "Comparison",
+          "href": "/fde-vs-applied-ai-engineer"
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "tight": true,
+      "content": [
+        {
+          "note": "Written by **Manikanta Kona**, founder of Edify Nuva. Reviewed by the Edify Nuva Academic Quality Team. Last reviewed 20 November 2026. [Evidence methodology](/website-facts)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Map your anchor and the next evidence gap",
+      "body": "In Hyderabad, bring your resume to a free Saturday class at the Gachibowli campus. Anywhere else, book a 20-minute call and an advisor maps your background to a track.",
+      "ctas": [
+        {
+          "label": "Talk to an advisor",
+          "href": "#apply"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

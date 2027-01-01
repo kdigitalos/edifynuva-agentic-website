@@ -1,0 +1,153 @@
+{
+  "path": "/knowledge-base/servicenow-ai-control-tower",
+  "title": "ServiceNow AI Control Tower Explained | Edify Nuva",
+  "description": "AI Control Tower, now called Super Intelligence Control Tower, lists and governs every AI agent and model a company runs. Learn its five jobs and who uses it.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "AI Control Tower, now called Super Intelligence Control Tower, lists and governs every AI agent and model a company runs.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is ServiceNow AI Control Tower?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What is ServiceNow AI Control Tower?",
+      "lead": "AI Control Tower is ServiceNow's central place to find, secure, govern and measure the AI a company uses, including AI from other vendors. ServiceNow now calls it Super Intelligence Control Tower.",
+      "aside": {
+        "type": "photo",
+        "src": "itDesk",
+        "alt": "An IT operations team at their desks"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Its five jobs"
+        },
+        {
+          "table": [
+            [
+              "Job",
+              "The question it answers"
+            ],
+            [
+              "Discover",
+              "Which agents, models and MCP servers do we have?"
+            ],
+            [
+              "Secure",
+              "What can each one access, and can we stop it?"
+            ],
+            [
+              "Govern",
+              "Who approved it, and does it meet our rules?"
+            ],
+            [
+              "Observe",
+              "Is it working as expected today?"
+            ],
+            [
+              "Measure",
+              "Is it worth what it costs?"
+            ]
+          ]
+        },
+        "These are the five areas ServiceNow lists on its [product page](https://www.servicenow.com/products/super-intelligence-control-tower.html). The company widened the product in May 2026 with connectors for AWS, Google Cloud, Azure, SAP, Oracle and Workday, and showed a kill switch for a misbehaving agent ([The Register](https://www.theregister.com/2026/05/05/servicenow_clears_agents_for_landing/)).",
+        {
+          "h2": "Why companies want one list"
+        },
+        "Picture a bank with 40 AI agents: some from Salesforce, some from Microsoft, a dozen built by its own teams. When a model provider reports a fault, someone has to say which agents use that model, who owns them and what they can touch. Without a register, that takes days of email.",
+        {
+          "h2": "Where to start on a project"
+        },
+        {
+          "ol": [
+            "Name an owner for every agent.",
+            "Record its purpose, data, model and risk level.",
+            "Agree on who can pause it, and test the pause.",
+            "Pick two measures of value before launch."
+          ]
+        },
+        "The same four steps work in a spreadsheet, so you can practice AI governance before you have access to the product.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "ServiceNow: Super Intelligence Control Tower",
+              "https://www.servicenow.com/products/super-intelligence-control-tower.html"
+            ],
+            [
+              "The Register: ServiceNow AI Control Tower, May 2026",
+              "https://www.theregister.com/2026/05/05/servicenow_clears_agents_for_landing/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Does it only cover ServiceNow AI?",
+          "a": "No. ServiceNow describes it as vendor-agnostic, covering first-party and third-party agents, models and MCP servers."
+        },
+        {
+          "q": "Who uses it day to day?",
+          "a": "AI leaders, IT operations, and risk and security teams. Platform administrators usually set it up and keep the records accurate."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is ServiceNow Otto, and what happened to Now Assist?",
+          "text": "ServiceNow Otto is the AI assistant that replaces Now Assist and Moveworks.",
+          "href": "/knowledge-base/what-is-servicenow-otto"
+        },
+        {
+          "title": "What are AI guardrails?",
+          "text": "AI guardrails are checks that limit what an AI system can read, say and do.",
+          "href": "/knowledge-base/what-are-ai-guardrails"
+        },
+        {
+          "title": "What does human in the loop mean in AI?",
+          "text": "Human in the loop means a person reviews or approves what an AI system does at set points.",
+          "href": "/knowledge-base/human-in-the-loop-ai"
+        },
+        {
+          "title": "ServiceNow training, all applications",
+          "text": "Every major ServiceNow workflow, including risk and compliance.",
+          "href": "/programs/servicenow-masters-course"
+        }
+      ]
+    }
+  ]
+}

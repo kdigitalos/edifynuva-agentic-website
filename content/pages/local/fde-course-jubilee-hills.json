@@ -1,0 +1,207 @@
+{
+  "path": "/fde-course-jubilee-hills",
+  "title": "AI Course Near Jubilee Hills, Hyderabad: FDE | Edify Nuva",
+  "description": "An AI and FDE course near Jubilee Hills, Hyderabad: take the Blue Line from Jubilee Hills Check Post to Raidurg for weekend batches. Try a free class.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Jubilee Hills"
+        }
+      ],
+      "badge": "Straight run on the Blue Line, Free class every Saturday",
+      "title": "AI training for Jubilee Hills",
+      "lead": "From Jubilee Hills, the Edify Nuva campus at Meenakshi Tech Park in Gachibowli is a straight run on the Hyderabad Metro Blue Line: board at Jubilee Hills Check Post, Peddamma Gudi or Road No 5 Jubilee Hills and ride to Raidurg. The weekend campus batch is built for people with full-time jobs.",
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "By metro",
+          "value": "Check Post to Raidurg, 5 stops"
+        },
+        {
+          "label": "By road",
+          "value": "Road No 36, or the cable bridge"
+        },
+        {
+          "label": "Batch for you",
+          "value": "Weekend on campus"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hydBridgeLake",
+        "alt": "The Durgam Cheruvu cable bridge at night"
+      }
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "The area",
+      "title": "A residential neighborhood next to the IT corridor",
+      "body": [
+        "Jubilee Hills sits between Banjara Hills and Madhapur in west Hyderabad. It is an affluent, largely residential neighborhood, with Road No 36 and Road No 37 as its main commercial strips ([Wikipedia](https://en.wikipedia.org/wiki/Jubilee_Hills)).",
+        "If you live here and work in the IT corridor to the west, or run a business closer to home, your weekdays are spoken for. The weekend campus batch keeps them free, and the Saturday class lets you see the room before you commit your weekends."
+      ],
+      "list": [
+        "Working professionals: the weekend campus batch",
+        "Weeks you cannot travel: a live online evening batch",
+        "Students living in Jubilee Hills: the weekday campus batch"
+      ],
+      "media": {
+        "src": "trioStanding",
+        "alt": "Three colleagues looking at a laptop together"
+      }
+    },
+    {
+      "type": "location",
+      "kicker": "From Jubilee Hills",
+      "title": "Jubilee Hills to Meenakshi Tech Park",
+      "body": [
+        "Three Blue Line stations serve Jubilee Hills, and the same line ends at Raidurg, the closest station to the campus. No change of line is needed.",
+        "By road, travel time depends on traffic on Road No 36 and around the Mindspace junction."
+      ],
+      "routesTitle": "Routes from Jubilee Hills",
+      "routes": [
+        {
+          "icon": "route",
+          "from": "Blue Line from Jubilee Hills Check Post",
+          "how": "Five stops to Raidurg: Peddamma Gudi, Madhapur, Durgam Cheruvu, HITEC City, Raidurg. From Peddamma Gudi, on Road No 36, it is four."
+        },
+        {
+          "icon": "route",
+          "from": "Blue Line from Road No 5 Jubilee Hills",
+          "how": "Six stops to Raidurg on the same line. Take an auto or cab from Raidurg for the last stretch."
+        },
+        {
+          "icon": "route",
+          "from": "By road on Road No 36",
+          "how": "Follow Road No 36 toward Madhapur, then the Mindspace junction and on into Gachibowli."
+        },
+        {
+          "icon": "route",
+          "from": "By road over the cable bridge",
+          "how": "The Road No 45 elevated corridor and the Durgam Cheruvu cable bridge, open since September 2020, link Jubilee Hills with Madhapur and HITEC City."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "theme": "navy",
+      "id": "saturday",
+      "kicker": "Free every Saturday",
+      "title": "Spend one Saturday afternoon before you commit your weekends",
+      "body": [
+        "The weekend batch asks for your weekends, so see it first. The free Saturday class runs about two hours: orientation, a live AI agent build, a project walkthrough and questions with an advisor. [Full details](/free-fde-class-hyderabad)."
+      ],
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "When",
+          "value": "Every Saturday afternoon. The start time is confirmed when you reserve."
+        },
+        {
+          "icon": "clock",
+          "label": "Length",
+          "value": "About 2 hours"
+        },
+        {
+          "icon": "pin",
+          "label": "Where",
+          "value": "11th Floor, Meenakshi Tech Park, B-Block, Gachibowli"
+        },
+        {
+          "icon": "wallet",
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a Saturday seat",
+        "sub": "An advisor confirms the start time with you.",
+        "source": "Saturday campus class, Jubilee Hills page",
+        "programLabel": "Track you are curious about",
+        "button": "Reserve my seat",
+        "modes": false
+      }
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "kicker": "Alumni",
+      "title": "Professionals who learned with Edify Nuva",
+      "items": [
+        {
+          "name": "Sahithi Mathe",
+          "photo": "/assets/images/alumni/sahithi-mathe.webp",
+          "role": "Senior Analyst",
+          "company": "UnitedHealth Group",
+          "program": "Modern Business Analyst with GenAI"
+        },
+        {
+          "name": "Ravikiran Garimella",
+          "photo": "/assets/images/alumni/ravikiran-garimella.webp",
+          "role": "Manager",
+          "company": "Sandoz",
+          "program": "AI Product Manager"
+        },
+        {
+          "name": "Meghna Basak",
+          "photo": "/assets/images/alumni/meghna-basak.webp",
+          "role": "UI/UX Design Lead",
+          "company": "IGT",
+          "program": "FullStack & AI Agents"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven FDE programs close to Jubilee Hills",
+      "lead": "All of them run in person at the Gachibowli campus and share the same business and AI modules."
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Jubilee Hills questions",
+      "items": [
+        {
+          "q": "Where is the nearest AI training center to Jubilee Hills?",
+          "a": "Edify Nuva's campus is at Meenakshi Tech Park, B-Block, Gachibowli. From Jubilee Hills Check Post it is five Blue Line stops to Raidurg, then an auto or cab for the last stretch."
+        },
+        {
+          "q": "Do I have to change metro lines from Jubilee Hills?",
+          "a": "No. Jubilee Hills Check Post, Peddamma Gudi and Road No 5 Jubilee Hills are all on the Blue Line, which ends at Raidurg."
+        },
+        {
+          "q": "Which batch suits someone with a full-time job?",
+          "a": "The weekend campus batch. For weeks you cannot travel, the live online evening batch on IST keeps you on track."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "path": "/programs/workday-forward-deployed-ai-engineer-course",
+  "title": "Workday Forward Deployed Engineer Course | Edify Nuva",
+  "description": "Workday FDE training: HCM, Extend, Orchestrate, testing, payroll and AI with Sana. 12 Workday modules plus business and AI, in Hyderabad or live online.",
+  "program": "Workday Forward Deployed AI Engineer",
+  "course": {
+    "name": "Workday Forward Deployed AI Engineer course",
+    "description": "Workday FDE training: HCM, Extend, Orchestrate, testing, payroll and AI with Sana. 12 Workday modules plus business and AI, in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Workday FDE"
+        }
+      ],
+      "logo": "/assets/images/logos/workday.svg",
+      "title": "Workday Forward Deployed AI Engineer course",
+      "lead": [
+        "Learn to improve an HR process with AI and deliver it on a Workday tenant that is secured, integrated and tested.",
+        "For Workday administrators, integrators and HR implementers."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "32: 12 platform, 10 AI, 10 business"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "You build",
+          "value": "A complete HR tenant, module by module"
+        },
+        {
+          "label": "Suits",
+          "value": "Workday administrators, integrators and HR implementers"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "trioStanding",
+        "alt": "Three colleagues looking at a laptop together"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What does a Workday forward deployed engineer do?",
+      "body": [
+        "A Workday FDE works with HR and HR technology teams on one process at a time: hiring, onboarding, job changes, leave or payroll handoffs. They map it, fix what is broken and add an assistant that reads only the fields it is allowed to.",
+        "HR data is sensitive and dated, so half the skill is knowing who can see a change and on which day it takes effect."
+      ],
+      "points": [
+        {
+          "title": "Know the tenant",
+          "text": "Organizations, staffing, security groups, business processes and reports."
+        },
+        {
+          "title": "Extend and connect",
+          "text": "Workday Extend, Orchestrate and integrations where a replay changes nothing."
+        },
+        {
+          "title": "Cover the HR suite",
+          "text": "Recruiting, talent, learning, workforce management, payroll, benefits, service delivery and analytics."
+        }
+      ]
+    },
+    {
+      "type": "layers",
+      "tone": "gray",
+      "id": "curriculum",
+      "program": "workday",
+      "title": "32 modules, and 20 of them are shared by every FDE program",
+      "lead": "The Business and Product and AI and Data modules are the same for every learner. The Workday modules are yours."
+    },
+    {
+      "type": "table",
+      "title": "The business modules, applied to Workday",
+      "lead": "From the fourth module on, every Business and Product lesson has a task on your own platform.",
+      "columns": [
+        "Business module",
+        "Your task on Workday"
+      ],
+      "rows": [
+        [
+          "Process redesign, data and baselines",
+          "Map the hire business process steps, approvals and owners, and list the fields the joining helper would read"
+        ],
+        [
+          "Priorities, business case and AI cost",
+          "List what the client’s Workday subscription already includes before proposing new spend"
+        ],
+        [
+          "Requirements that can be tested",
+          "Write the data requirements for any Workday fields read, with the security groups needed"
+        ],
+        [
+          "Designing AI solutions and prototypes",
+          "Design the read of worker data and the screen an HR user sees, using only the fields in the data map"
+        ],
+        [
+          "Evals, responsible AI and data protection",
+          "Check that the helper’s security groups can see only the fields in the data map"
+        ],
+        [
+          "Proposal, go-live, adoption and enablement",
+          "Agree the change process for any Workday integration or security group with HR technology"
+        ],
+        [
+          "Measure, operate and expand",
+          "Report joiner and 90-day outcomes from Workday data for the scorecard"
+        ]
+      ]
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "How you learn to run a client project",
+      "lead": "Four stages, each closed by evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "split",
+      "title": "What you build, and how it is checked",
+      "body": [
+        "**The build.** Northstar People Operations, a fictional company built module by module, with access and replay tested throughout.",
+        "**The finish.** Two capstones, and a score out of 10 for each module with 7 suggested to pass.",
+        "**The AI layer.** You also build one admissions agent for CampusBridge, a fictional education company, in ten stages, and then harden, deploy and defend it.",
+        "**The business layer.** It closes with a mock FDE interview: a client case, a pilot cut to its minimum and a five-minute pitch to an executive."
+      ],
+      "media": {
+        "src": "hrTalk",
+        "alt": "A people partner taking notes with a colleague"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "The AI modules add FastAPI, LangGraph, the Claude Agent SDK, MCP, Neo4j, Langfuse and promptfoo.",
+      "items": [
+        "Business processes",
+        "Report data sources",
+        "EIB",
+        "Orchestrate",
+        "Workday Extend",
+        "Sana",
+        "Prism and Data Cloud"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "The first module covers the Workday tenant and HCM foundations. HR or HRIS experience helps.",
+        "The AI modules use Python, SQL, HTML, CSS and JavaScript. Preparation videos and a readiness test get you ready before the first live class.",
+        "The program covers HR and the platform. Workday Financial Management, accounting, spend management and financial planning are not part of it."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same program taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the Workday FDE course",
+      "items": [
+        {
+          "q": "What is a Workday forward deployed engineer?",
+          "a": "An engineer who works with a client’s HR and technology teams to improve one HR process on their Workday tenant, with AI where it helps, and stays until people use it."
+        },
+        {
+          "q": "Does the course cover Workday Financials?",
+          "a": "No. The program covers HR and the platform. For finance, see the [Workday Finance course](/programs/workday-finance-course)."
+        },
+        {
+          "q": "How is the Workday track assessed?",
+          "a": "Each module is scored out of 10, with 7 suggested to pass. Two capstones follow: a job change with its security and integration, and a full recruit, hire and develop process."
+        },
+        {
+          "q": "Can I study in person in Hyderabad?",
+          "a": "Yes, at our campus in Meenakshi Tech Park, Gachibowli. Learners outside Hyderabad join live online classes with a trainer, on IST and PST batches."
+        },
+        {
+          "q": "Do I get placement support?",
+          "a": "Yes: resume and portfolio work, LinkedIn profile help, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "An advisor shares the current fee in writing before you pay anything. [Request a callback](#apply) and we send it with the next batch dates."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free class, Workday FDE page",
+        "button": "Reserve my seat"
+      }
+    },
+    {
+      "type": "programs",
+      "title": "Compare the other FDE programs",
+      "except": "workday",
+      "ctas": [
+        {
+          "label": "See all seven side by side",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

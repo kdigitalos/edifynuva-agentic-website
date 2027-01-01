@@ -1,0 +1,202 @@
+{
+  "path": "/fde-course-hitec-city",
+  "title": "AI Course Near HITEC City, Hyderabad: FDE | Edify Nuva",
+  "description": "An FDE and agentic AI course near HITEC City, Hyderabad: one Blue Line stop to Raidurg, then Meenakshi Tech Park. Weekend batches suit people who work nearby.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "HITEC City"
+        }
+      ],
+      "badge": "One metro stop from HITEC City, Free class every Saturday",
+      "title": "An AI course near HITEC City",
+      "lead": "Edify Nuva's FDE campus is one Blue Line stop from HITEC City: ride from HITEC City station to Raidurg, then take an auto or cab to Meenakshi Tech Park in Gachibowli. If you work in HITEC City, the weekend campus batch lets you learn forward deployed engineering without leaving your job.",
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "By metro",
+          "value": "HITEC City to Raidurg, 1 stop"
+        },
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Batch for you",
+          "value": "Weekend, or live online evenings"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hydBridgeNight",
+        "alt": "Light trails on the cable bridge near HITEC City"
+      }
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "The area",
+      "title": "HITEC City runs the systems FDEs are hired to change",
+      "body": [
+        "HITEC City, short for Hyderabad Information Technology and Engineering Consultancy City, opened in November 1998 around Cyber Towers, its first building. It now spreads across parts of Madhapur, Gachibowli and Kondapur, with IT parks, corporate campuses and global capability centers ([Wikipedia](https://en.wikipedia.org/wiki/HITEC_City)).",
+        "Teams in those offices run Salesforce, ServiceNow and in-house platforms, and many are now asked to put AI agents into production on them. That is forward deployed work, and people already inside those teams know the systems it touches."
+      ],
+      "list": [
+        "Working in HITEC City: the weekend campus batch",
+        "Weekdays only free after work: a live online evening batch",
+        "Already on Salesforce, ServiceNow, Workday or a data platform: the matching FDE program"
+      ],
+      "media": {
+        "src": "itDesk",
+        "alt": "An IT operations team at their desks"
+      }
+    },
+    {
+      "type": "location",
+      "kicker": "From HITEC City",
+      "title": "HITEC City to Meenakshi Tech Park",
+      "body": [
+        "HITEC City station is on Hitech City Road near Cyber Towers. The next stop, Raidurg, is the end of the Blue Line and the closest station to the campus.",
+        "By road, travel time depends on traffic around the Mindspace junction."
+      ],
+      "routesTitle": "Routes from HITEC City and Madhapur",
+      "routes": [
+        {
+          "icon": "route",
+          "from": "By metro from HITEC City",
+          "how": "Board at HITEC City station and ride one stop to Raidurg. Then an auto or cab for the last stretch."
+        },
+        {
+          "icon": "route",
+          "from": "By metro from Madhapur",
+          "how": "Madhapur and Durgam Cheruvu stations are on the same line, three and two stops before Raidurg."
+        },
+        {
+          "icon": "route",
+          "from": "By road",
+          "how": "Head for the Mindspace junction, where Raidurg station stands, and continue into Gachibowli. The map link opens the exact building."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "theme": "navy",
+      "id": "saturday",
+      "kicker": "Free every Saturday",
+      "title": "Try a class on a Saturday",
+      "body": [
+        "The free campus class runs on Saturday afternoons, so it does not cost you a day of leave. About two hours: orientation, a live AI agent build, a project walkthrough and questions with an advisor. [Full details](/free-fde-class-hyderabad)."
+      ],
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "When",
+          "value": "Every Saturday afternoon. The start time is confirmed when you reserve."
+        },
+        {
+          "icon": "clock",
+          "label": "Length",
+          "value": "About 2 hours"
+        },
+        {
+          "icon": "pin",
+          "label": "Where",
+          "value": "11th Floor, Meenakshi Tech Park, B-Block, Gachibowli"
+        },
+        {
+          "icon": "wallet",
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a Saturday seat",
+        "sub": "An advisor confirms the start time with you.",
+        "source": "Saturday campus class, HITEC City page",
+        "programLabel": "Track you are curious about",
+        "button": "Reserve my seat",
+        "modes": false
+      }
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "kicker": "Alumni",
+      "title": "Engineers who learned with Edify Nuva",
+      "items": [
+        {
+          "name": "Deekshitha Gowravaram",
+          "photo": "/assets/images/alumni/deekshitha-gowravaram.webp",
+          "role": "Senior Software Engineer",
+          "company": "VoltusWave",
+          "program": "FullStack & AI Agents"
+        },
+        {
+          "name": "Jagadeesh Samatham",
+          "photo": "/assets/images/alumni/jagadeesh-samatham.webp",
+          "role": "Senior Software Engineer",
+          "company": "FocalCXM",
+          "program": "FullStack & AI Agents"
+        },
+        {
+          "name": "Abhisek Mishra",
+          "photo": "/assets/images/alumni/abhisek-mishra.webp",
+          "role": "DevOps Engineer",
+          "company": "TCS",
+          "program": "Multi Cloud DevOps & AI"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven FDE programs close to HITEC City",
+      "lead": "All of them run in person at the Gachibowli campus and share the same business and AI modules."
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "HITEC City questions",
+      "items": [
+        {
+          "q": "Is there an AI course near HITEC City?",
+          "a": "Yes. Edify Nuva's FDE and agentic AI programs are taught at Meenakshi Tech Park in Gachibowli, one Blue Line stop from HITEC City station to Raidurg."
+        },
+        {
+          "q": "Can I study without taking leave from my HITEC City job?",
+          "a": "Yes. Take the weekend campus batch, or a live online evening batch on IST if weekends are hard."
+        },
+        {
+          "q": "I already work on Salesforce or ServiceNow. Which track fits?",
+          "a": "The [Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course) or [ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course) track builds on the platform you know and adds agents, MCP, evals and governance."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+ "path": "/resources/blog/semantic-models-for-ai-analytics",
+ "title": "Semantic Models for Power BI Copilot and AI Analytics",
+ "description": "Why semantic models matter for AI analytics: how measures, metadata and access rules make Power BI Copilot and Fabric data agent answers trustworthy.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Journal",
+     "href": "/blog"
+    },
+    {
+     "label": "Data & Power BI"
+    }
+   ],
+   "badge": "Power BI, Fabric, Data agents",
+   "title": "Power BI semantic models and why AI analytics needs them",
+   "lead": "AI can generate a fluent answer from a poor data model. A trusted semantic layer gives it the business definitions, relationships, measures and access rules it needs to answer consistently.",
+   "ctas": [
+    {
+     "label": "Build the checklist",
+     "href": "#model"
+    },
+    {
+     "label": "Explore the Data Analyst course",
+     "href": "/programs/data-analyst-course",
+     "style": "ghost"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Read",
+     "value": "10 minutes"
+    },
+    {
+     "label": "Topic",
+     "value": "Data modeling"
+    },
+    {
+     "label": "Reviewed",
+     "value": "August 2026"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "What you will learn",
+     "id": "learn"
+    },
+    {
+     "ul": [
+      "Why a semantic model is more than a report data source.",
+      "How measures, descriptions and relationships affect AI answers.",
+      "How row-level and column-level security remain relevant.",
+      "How to validate AI-generated insights before sharing them."
+     ]
+    },
+    {
+     "h2": "The semantic model is the business contract",
+     "id": "model"
+    },
+    "A warehouse may contain accurate data while remaining difficult to interpret. The semantic model names entities in business language, connects them through explicit relationships and defines measures such as revenue, margin or active customer once. Reports, analysts and AI experiences can then reason from the same definitions.",
+    {
+     "ol": [
+      "Source data",
+      "Quality and model",
+      "Semantic layer",
+      "AI query",
+      "Verified insight"
+     ]
+    },
+    {
+     "h2": "Four foundations for AI-ready analytics",
+     "id": "foundations"
+    },
+    {
+     "ul": [
+      "**Clear entities.** Use understandable table and column names with useful descriptions.",
+      "**Trusted measures.** Centralize business calculations instead of recreating them per prompt.",
+      "**Explicit relationships.** Model grain, cardinality and filter direction intentionally.",
+      "**Security.** Test row-level and column-level access for the requesting identity."
+     ]
+    },
+    {
+     "h2": "Metadata is part of the user experience",
+     "id": "metadata"
+    },
+    "Descriptions, synonyms, formats and business examples reduce ambiguity. “Sales” may mean booked, billed or collected value. If the model does not distinguish those meanings, an AI answer can be confident and still be wrong.",
+    {
+     "h2": "Validation workflow",
+     "id": "validation"
+    },
+    {
+     "ol": [
+      "Restate the business question and its date and filter context.",
+      "Identify the measure and dimensions used.",
+      "Compare the result with a trusted query or report.",
+      "Check missing data, unusual filters and aggregation grain.",
+      "Confirm the user’s security context.",
+      "Explain uncertainty before recommending an action."
+     ]
+    },
+    {
+     "h2": "Portfolio project",
+     "id": "portfolio"
+    },
+    "Build a small star schema and semantic model for a sales or service scenario. Add documented measures, synonyms, row-level security, an AI question set and a validation report showing correct answers, ambiguous questions and failures. Include the decision memo the analysis would support.",
+    {
+     "h2": "Primary sources",
+     "id": "sources"
+    },
+    {
+     "ul": [
+      "[Microsoft Fabric data agents and Power BI](https://learn.microsoft.com/en-us/fabric/data-science/data-agent-copilot-powerbi)",
+      "[Semantic model best practices for AI](https://learn.microsoft.com/en-us/fabric/data-science/semantic-model-best-practices)",
+      "[Power BI agentic development](https://learn.microsoft.com/en-us/power-bi/developer/agentic/)"
+     ]
+    },
+    {
+     "note": "Microsoft feature availability varies by tenant, region, capacity and release state. Validate current product documentation before implementation."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "kicker": "Keep going",
+   "title": "Continue the data path",
+   "items": [
+    {
+     "icon": "graduate",
+     "title": "Data Analyst & AI curriculum",
+     "text": "SQL, Power BI and an AI analyst agent.",
+     "meta": "Program",
+     "href": "/programs/data-analyst-course"
+    },
+    {
+     "icon": "graduate",
+     "title": "Power BI & AI Agents curriculum",
+     "text": "Semantic models, DAX, row-level security and Copilot.",
+     "meta": "Program",
+     "href": "/programs/power-bi-course"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Model it once, answer it right",
+   "body": "Learn star schemas, DAX measures, row-level security and AI validation with a mentor reviewing your model.",
+   "ctas": [
+    {
+     "label": "Talk to an advisor",
+     "href": "#apply"
+    },
+    {
+     "label": "Join the free online demo",
+     "href": "/online-fde-course#demo",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

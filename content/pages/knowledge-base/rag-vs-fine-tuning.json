@@ -1,0 +1,157 @@
+{
+  "path": "/knowledge-base/rag-vs-fine-tuning",
+  "title": "RAG vs Fine-Tuning: Which One Do You Need? | Edify Nuva",
+  "description": "Use RAG when answers depend on documents that change. Use fine-tuning to change how a model writes or behaves. Compare cost, speed, sources and skills needed.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "Use RAG when answers depend on documents that change.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "RAG vs fine-tuning: which one do you need?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "RAG vs fine-tuning: which one do you need?",
+      "lead": "Choose RAG when the answer depends on facts in your documents, especially facts that change. Choose fine-tuning when the model knows enough but needs a consistent style, format or specialist behavior. Most business projects should try RAG first.",
+      "aside": {
+        "type": "photo",
+        "src": "boardTwo",
+        "alt": "Two engineers planning a system on a whiteboard"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "RAG",
+              "Fine-tuning"
+            ],
+            [
+              "What changes",
+              "The information sent with each question",
+              "The model itself"
+            ],
+            [
+              "Adding new information",
+              "Minutes, by indexing the document",
+              "Hours to days, by training again"
+            ],
+            [
+              "Can link to a source",
+              "Yes",
+              "No"
+            ],
+            [
+              "Best at",
+              "Facts, policies, product details",
+              "Tone, format, specialist wording"
+            ],
+            [
+              "Skills needed",
+              "Search, data preparation, prompting",
+              "Training data, model tuning, evaluation"
+            ]
+          ]
+        },
+        "The timing and source rows follow the AWS comparison, which also advises starting with RAG when you need to answer questions from custom documents ([AWS](https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html)).",
+        {
+          "h2": "Three questions that settle it"
+        },
+        {
+          "ol": [
+            "**Will the facts change this year?** If yes, use RAG. A trained model keeps repeating the old price or policy.",
+            "**Does someone need to see where the answer came from?** If yes, use RAG.",
+            "**Is the problem how the model writes, even when the facts are right?** Then better instructions and examples may fix it. Fine-tune if they do not."
+          ]
+        },
+        {
+          "h2": "Using both"
+        },
+        "An insurer might fine-tune a model to write claim summaries in its house format, then use RAG to supply the policy wording for each claim. Build and measure the RAG version first, because it shows whether the second step is worth paying for.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "AWS: Comparing RAG and fine-tuning",
+              "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is fine-tuning cheaper than RAG?",
+          "a": "It depends on volume. Fine-tuning has an upfront training cost and repeats when data changes. RAG adds search and longer prompts to every request."
+        },
+        {
+          "q": "Can fine-tuning teach a model company facts?",
+          "a": "It can influence what the model says, but it is an unreliable way to store facts. The model cannot point to a source and may blend old and new information."
+        },
+        {
+          "q": "What should I try before either one?",
+          "a": "A clear prompt with two or three good examples. It takes an afternoon and often solves formatting problems."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is RAG, and how does it work?",
+          "text": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers.",
+          "href": "/knowledge-base/what-is-rag"
+        },
+        {
+          "title": "What is context engineering?",
+          "text": "Context engineering is choosing what a language model sees at each step: instructions, documents, tool results and history.",
+          "href": "/knowledge-base/what-is-context-engineering"
+        },
+        {
+          "title": "What is GraphRAG, and when is it worth it?",
+          "text": "GraphRAG builds a map of people, places and topics from your documents, then uses it to answer questions that span many files.",
+          "href": "/knowledge-base/what-is-graphrag"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

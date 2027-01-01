@@ -1,0 +1,157 @@
+{
+  "path": "/knowledge-base/langgraph-vs-langchain",
+  "title": "LangGraph vs LangChain: Which Should You Use? | Edify Nuva",
+  "description": "LangChain gets an AI agent running quickly. LangGraph gives you control over every step, state and pause. Compare the two and see which fits your project.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "LangChain gets an AI agent running quickly.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "LangGraph vs LangChain: which should you use?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "LangGraph vs LangChain: which should you use?",
+      "lead": "Use LangChain to get a standard agent running quickly. Use LangGraph when you need to control the exact steps, save progress or pause for a person. LangChain's agents are built on top of LangGraph, so moving from one to the other is a normal path.",
+      "aside": {
+        "type": "photo",
+        "src": "codeLap",
+        "alt": "Hands typing code on a laptop"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "LangChain",
+              "LangGraph"
+            ],
+            [
+              "Level",
+              "Higher: ready-made agent and connectors",
+              "Lower: you define steps and state"
+            ],
+            [
+              "Start with",
+              "A model, a prompt and some tools",
+              "A graph of steps and the links between them"
+            ],
+            [
+              "Long-running work",
+              "Through LangGraph underneath",
+              "Built in, with saved progress"
+            ],
+            [
+              "Pausing for approval",
+              "Through ready-made add-ons",
+              "Built in at any step"
+            ],
+            [
+              "Good first project",
+              "A support assistant with three tools",
+              "A claims process with checks and approvals"
+            ]
+          ]
+        },
+        "LangChain describes LangGraph as a low-level orchestration framework and runtime for long-running, stateful agents. It suggests LangGraph when you need a mix of fixed and agent-driven steps ([LangChain](https://docs.langchain.com/oss/python/langchain/overview)).",
+        {
+          "h2": "A sensible order"
+        },
+        {
+          "ol": [
+            "Build the agent with LangChain and test it on 20 to 30 typical requests.",
+            "Write down where it fails. Look for steps that must always happen, such as an identity check.",
+            "Move those steps into LangGraph, where the order is fixed, and leave the open-ended parts to the model."
+          ]
+        },
+        {
+          "h2": "You may need neither"
+        },
+        "For one model call and one tool, plain Python with the model provider's own library is easier to read and debug. A framework earns its place when you have several steps, several people working on them, or runs that must survive a restart.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "LangChain overview",
+              "https://docs.langchain.com/oss/python/langchain/overview"
+            ],
+            [
+              "LangGraph overview",
+              "https://docs.langchain.com/oss/python/langgraph/overview"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Do I have to learn LangChain before LangGraph?",
+          "a": "No. LangGraph can be used by itself. Knowing how models and tool calls work matters more than the order of the frameworks."
+        },
+        {
+          "q": "Is LangGraph free?",
+          "a": "The LangGraph library is open source. The company behind it also sells hosted products for deploying and monitoring agents."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "What does human in the loop mean in AI?",
+          "text": "Human in the loop means a person reviews or approves what an AI system does at set points.",
+          "href": "/knowledge-base/human-in-the-loop-ai"
+        },
+        {
+          "title": "MCP vs A2A: tools or other agents?",
+          "text": "MCP connects an AI agent to tools and data.",
+          "href": "/knowledge-base/mcp-vs-a2a"
+        },
+        {
+          "title": "Python and AI Agents course",
+          "text": "Typed Python, FastAPI, retrieval, tools and tested agents.",
+          "href": "/programs/python-ai-agents-course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "path": "/fde-course-banjara-hills",
+  "title": "AI Course Near Banjara Hills, Hyderabad: FDE | Edify Nuva",
+  "description": "An FDE and AI course near Banjara Hills, Hyderabad: reach the Gachibowli campus by road via Jubilee Hills or by metro via Ameerpet. Try a free Saturday class.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Banjara Hills"
+        }
+      ],
+      "badge": "Weekend campus batch, Free class every Saturday",
+      "title": "An AI course for Banjara Hills",
+      "lead": "Banjara Hills has no metro station of its own, so the routes to Edify Nuva's FDE campus in Gachibowli run west through Jubilee Hills by road, or through Ameerpet on the metro. The campus is on the 11th floor of Meenakshi Tech Park, B-Block, and its weekend batch is built for people with full-time jobs.",
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "By metro",
+          "value": "Red Line to Ameerpet, Blue Line to Raidurg"
+        },
+        {
+          "label": "By road",
+          "value": "West through Jubilee Hills"
+        },
+        {
+          "label": "Batch for you",
+          "value": "Weekend on campus"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hussainSagar",
+        "alt": "The Buddha statue on Hussain Sagar lake in Hyderabad"
+      }
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "The area",
+      "title": "Banjara Hills: offices, homes and a long weekday",
+      "body": [
+        "Banjara Hills is a commercial center and one of Hyderabad's most affluent neighborhoods, next to Jubilee Hills, Panjagutta and Somajiguda. Its roads are numbered 1 to 14, and Road No 1 is also called Mehdi Nawaz Jung Road ([Wikipedia](https://en.wikipedia.org/wiki/Banjara_Hills)).",
+        "If you live or work here, a weekday class in Gachibowli means crossing west Hyderabad at peak hours. The weekend campus batch avoids that. For weeks you cannot travel, the live online evening batch covers the same curriculum."
+      ],
+      "list": [
+        "Working professionals and business owners: the weekend campus batch",
+        "Weekday evenings only: a live online batch on IST",
+        "Students: ask an advisor whether weekday travel works for you"
+      ],
+      "media": {
+        "src": "boardroomIndia",
+        "alt": "A team listening to a colleague in a meeting room"
+      }
+    },
+    {
+      "type": "location",
+      "kicker": "From Banjara Hills",
+      "title": "Banjara Hills to Meenakshi Tech Park",
+      "body": [
+        "Which route is best depends on which road you start from. Road No 1, Road No 2 and central Banjara Hills are nearer the Red Line stations at Irrum Manzil and Punjagutta. Roads along the Jubilee Hills border are nearer the Blue Line.",
+        "By road, travel time depends on traffic through Jubilee Hills and around the Mindspace junction."
+      ],
+      "routesTitle": "Routes from Banjara Hills",
+      "routes": [
+        {
+          "icon": "route",
+          "from": "Red Line, then Blue Line",
+          "how": "From Punjagutta or Irrum Manzil, ride the Red Line to Ameerpet, change to the Blue Line and ride nine stops to Raidurg."
+        },
+        {
+          "icon": "route",
+          "from": "Blue Line from the Jubilee Hills side",
+          "how": "From roads near the Jubilee Hills border, Road No 5 Jubilee Hills or Jubilee Hills Check Post station puts you straight on the Blue Line to Raidurg."
+        },
+        {
+          "icon": "route",
+          "from": "By road",
+          "how": "Head west into Jubilee Hills, then take Road No 36 toward Madhapur, or the Road No 45 corridor and the Durgam Cheruvu cable bridge toward HITEC City. From the Mindspace junction, continue into Gachibowli."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "theme": "navy",
+      "id": "saturday",
+      "kicker": "Free every Saturday",
+      "title": "Make the trip once, on a Saturday",
+      "body": [
+        "Before you sign up for a weekend batch across town, do the trip once and sit in a free class. About two hours: orientation, a live AI agent build, a project walkthrough and questions with an advisor. [Full details](/free-fde-class-hyderabad)."
+      ],
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "When",
+          "value": "Every Saturday afternoon. The start time is confirmed when you reserve."
+        },
+        {
+          "icon": "clock",
+          "label": "Length",
+          "value": "About 2 hours"
+        },
+        {
+          "icon": "pin",
+          "label": "Where",
+          "value": "11th Floor, Meenakshi Tech Park, B-Block, Gachibowli"
+        },
+        {
+          "icon": "wallet",
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a Saturday seat",
+        "sub": "An advisor confirms the start time with you.",
+        "source": "Saturday campus class, Banjara Hills page",
+        "programLabel": "Track you are curious about",
+        "button": "Reserve my seat",
+        "modes": false
+      }
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "kicker": "Alumni",
+      "title": "Alumni who learned around a full-time job",
+      "lead": "Named alumni with the program each one completed.",
+      "items": [
+        {
+          "name": "Sukanya Umbarkar",
+          "photo": "/assets/images/alumni/sukanya-umbarkar.webp",
+          "role": "Associate Business Intelligence",
+          "company": "Tech Mahindra",
+          "program": "Power BI & AI Agents"
+        },
+        {
+          "name": "Gopi Neelam",
+          "photo": "/assets/images/alumni/gopi-neelam.webp",
+          "role": "Android Developer",
+          "company": "Virtusa",
+          "program": "FullStack & AI Agents"
+        },
+        {
+          "name": "Vineet Upadhyay",
+          "photo": "/assets/images/alumni/vineet-upadhyay.webp",
+          "role": "Software Development Engineer",
+          "company": "The Citco Group Limited",
+          "program": "FullStack & AI Agents"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven FDE programs close to Banjara Hills",
+      "lead": "All of them run in person at the Gachibowli campus and share the same business and AI modules."
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Banjara Hills questions",
+      "items": [
+        {
+          "q": "Is there an AI course near Banjara Hills?",
+          "a": "Edify Nuva's FDE and agentic AI programs are taught at Meenakshi Tech Park, B-Block, Gachibowli. From Banjara Hills, go west through Jubilee Hills by road, or take the metro via Ameerpet to Raidurg."
+        },
+        {
+          "q": "Which metro station should I use from Banjara Hills?",
+          "a": "From Road No 1, Road No 2 and central Banjara Hills, Punjagutta or Irrum Manzil on the Red Line, changing at Ameerpet to the Blue Line. From roads near the Jubilee Hills border, Road No 5 Jubilee Hills or Jubilee Hills Check Post on the Blue Line."
+        },
+        {
+          "q": "Can I learn online instead of traveling to Gachibowli?",
+          "a": "Yes. The [live online FDE course](/online-fde-course) runs weekend and evening batches on IST and is the more affordable option."
+        }
+      ]
+    }
+  ]
+}

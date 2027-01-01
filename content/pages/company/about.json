@@ -1,0 +1,324 @@
+{
+  "path": "/about",
+  "title": "About Edify Nuva: AI Training Institute in Hyderabad",
+  "description": "About Edify Nuva, an AI training institute founded in Hyderabad in 2016, with a campus at Meenakshi Tech Park, Gachibowli. Meet the people who teach here.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "About"
+        }
+      ],
+      "badge": "Established 2016, Hyderabad, India",
+      "title": "About Edify Nuva, an AI training institute in Hyderabad",
+      "lead": "Edify Nuva is an AI training institute founded in Hyderabad in 2016, with its campus at Meenakshi Tech Park in Gachibowli and live online classes for learners elsewhere. We teach forward deployed engineering on seven platforms, along with Salesforce, ServiceNow, Workday, AI and data, and full stack courses.",
+      "ctas": [
+        {
+          "label": "Talk to us",
+          "href": "#apply"
+        },
+        {
+          "label": "See placement support",
+          "href": "/placement",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "2016, Hyderabad"
+        },
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Learn",
+          "value": "On campus or live online"
+        },
+        {
+          "label": "Teach",
+          "value": "FDE, AI, data, Salesforce, ServiceNow, software"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hydBridge",
+        "alt": "The cable bridge in Hyderabad against a blue sky"
+      }
+    },
+    {
+      "type": "numbers",
+      "title": "Companies our alumni work at"
+    },
+    {
+      "type": "split",
+      "kicker": "Mission",
+      "title": "Our mission: help India's engineers lead the move to AI agents",
+      "body": [
+        "The move to agents is the biggest reskilling event since the cloud. We exist so that engineers and enterprises in India lead it.",
+        "That conviction shapes how we teach. A certificate on its own proves little. A working agent you built, deployed and can defend in an interview proves a lot."
+      ],
+      "list": [
+        "Learners deploy on the stack their employer runs: ServiceNow, Salesforce, AWS or a custom one",
+        "Teaching starts from the role and the workflow, then the tools",
+        "Projects are defended in front of mentors, the way an interview panel would probe them"
+      ],
+      "media": {
+        "src": "trainerGroup",
+        "alt": "A trainer with a small group at a table"
+      }
+    },
+    {
+      "type": "features",
+      "theme": "tint",
+      "kicker": "What makes us different",
+      "title": "How we teach",
+      "lead": "Many AI courses are a video playlist with a chat channel. Ours are taught by engineers who build agents for production.",
+      "cols": 2,
+      "items": [
+        {
+          "icon": "spark",
+          "title": "AI agents in every program",
+          "text": [
+            "Every course is written around AI agents, from the first projects to the last."
+          ]
+        },
+        {
+          "icon": "code",
+          "title": "Trainers who still build",
+          "text": [
+            "Instructors bring current platform and engineering practice into live evening and weekend classes."
+          ]
+        },
+        {
+          "icon": "target",
+          "title": "Placement support with people behind it",
+          "text": [
+            "Portfolio rebuild, resume rebuild and LinkedIn rebuild, then warm introductions where role fit is confirmed, instead of hundreds of cold applications. We do not sell certificates: the goal is an engineer who can deploy on day one.",
+            "**No income share fee.** Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+          ],
+          "href": "/placement",
+          "more": "How placement support works"
+        },
+        {
+          "icon": "users",
+          "title": "Alumni you can look up",
+          "text": [
+            "We show graduates by name, with the role, employer and program each one trained in, so you can look them up yourself."
+          ],
+          "href": "/alumni",
+          "more": "Meet the alumni"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "See the learning experience",
+          "href": "/learning-experience",
+          "style": "line"
+        },
+        {
+          "label": "Projects our learners build",
+          "href": "/projects",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "journey",
+      "kicker": "Our story",
+      "title": "Our story since 2016",
+      "lead": "Traditional IT training would not survive the platform shift. Everything since has followed from that bet.",
+      "items": [
+        {
+          "when": "2016",
+          "title": "Founded in Hyderabad",
+          "text": "Started with a single classroom and a thesis: traditional IT training would not survive the platform shift. Salesforce and ServiceNow came first."
+        },
+        {
+          "when": "2017 to 2018",
+          "title": "First press coverage",
+          "text": "Startup Success Stories interviewed our CEO about secure jobs in a fast-changing technology field, and TV5 News covered Edify offering jobs to unemployed graduates in Hyderabad."
+        },
+        {
+          "when": "2020",
+          "title": "Online first",
+          "text": "Moved to live online classes during the pandemic and kept them. Same instructors and the same depth, without geography."
+        },
+        {
+          "when": "October 2024",
+          "title": "The agentic rebuild",
+          "text": "Every program torn down and rebuilt around agents, MCP, Now Assist and Agentforce. The first AI-native classes shipped."
+        },
+        {
+          "when": "2 October 2026",
+          "title": "AI Education Summit in Gachibowli",
+          "text": "Industry leaders, educators and learners on stage at Arenesha AI Hub, with humanoid and quadruped robots on the floor."
+        }
+      ]
+    },
+    {
+      "type": "trainers",
+      "photo": null,
+      "tone": "gray",
+      "title": "The people behind the programs",
+      "lead": "An enterprise AI architect, a chief technologist and a Salesforce solution architect.",
+      "ctas": [],
+      "items": [
+        {
+          "name": "Manikanta Kona",
+          "role": "Founder, Edify Nuva",
+          "text": "Enterprise AI architect and Purdue University alumnus. Leads enterprise modernization.",
+          "photo": "/assets/images/people/manikanta-kona.png",
+          "linkedin": "https://www.linkedin.com/in/manikanta-kona-4163925/"
+        },
+        {
+          "name": "Ravi Krishna",
+          "role": "Chief Technologist, Edify Nuva",
+          "text": "AI implementation strategist who works across AWS, Terraform, Docker and Kubernetes.",
+          "photo": "/assets/images/people/ravi-krishna.png",
+          "linkedin": "https://www.linkedin.com/in/ravi2krishna/"
+        },
+        {
+          "name": "Vijay Nalam",
+          "role": "Salesforce Solution Architect",
+          "text": "Osmania University graduate who designs Salesforce solutions.",
+          "photo": "/assets/images/people/vijay-nalam.webp",
+          "linkedin": "https://www.linkedin.com/in/vijay-nalam-1756a6124/"
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "kicker": "Delivery team",
+      "title": "Four teams behind every class",
+      "lead": "The people behind every class, every curriculum rewrite and every placement introduction.",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "layers",
+          "title": "Curriculum leadership",
+          "text": "Program design and quality. Sets the learning standard, the program roadmap and the quality bar across every track."
+        },
+        {
+          "icon": "graduate",
+          "title": "Instruction and delivery",
+          "text": "Trainers, mentors and reviewers. Runs live classes, labs and project reviews, and calibrates trainers against the approved curriculum."
+        },
+        {
+          "icon": "handshake",
+          "title": "Career services",
+          "text": "Placement preparation and access. Supports portfolio positioning, interview practice, role matching and introductions across the hiring network."
+        },
+        {
+          "icon": "laptop",
+          "title": "Learner operations",
+          "text": "Platform, labs and support. Maintains the learner platform, project environments, intake workflows and day-to-day support."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Featured, October 2026",
+      "title": "The AI Education Summit 2026, on the news",
+      "body": [
+        "Telugu and English outlets, on TV and in print, covered Arenesha AI Hub's AI Education Summit in Gachibowli on Friday, 2 October 2026, along with the hands-on AI training run through RoboEdify. Edify is part of the education division of Arenesha AI Hub.",
+        "TV5 News showed the Unitree G1 humanoid, student robot projects and a hackathon. The summit's line was simple: send a team, build for impact."
+      ],
+      "media": {
+        "src": "/assets/images/campus/tv5-summit-frame.png",
+        "alt": "A TV5 News broadcast frame from the AI Education Summit in Gachibowli",
+        "caption": "TV5 News, 2 October 2026, Gachibowli"
+      }
+    },
+    {
+      "type": "news",
+      "theme": "tint",
+      "kicker": "In the press",
+      "title": "Covered by the press since 2017",
+      "items": [
+        {
+          "source": "Prime9 News (Telugu)",
+          "date": "2 Oct 2026",
+          "title": "AI summit in Gachibowli puts a humanoid robot on stage",
+          "url": "https://prime9news.com/latest-news/ai-summit-humanoid-robot-gachibowli"
+        },
+        {
+          "source": "123telugu (Telugu)",
+          "date": "5 Oct 2026",
+          "title": "Arenesha AI Hub hosts AI Education Summit 2026 in Hyderabad",
+          "url": "https://www.123telugu.com/telugu/news/arenesha-ai-hub-hosts-ai-education-summit-2026-in-hyderabad-ng.html"
+        },
+        {
+          "source": "BigTV Live (Telugu)",
+          "date": "5 Oct 2026",
+          "title": "Humanoid robot draws attention at AI Education Summit 2026 in Gachibowli",
+          "url": "https://www.bigtvlive.com/science-technology/humanoid-robot-grab-the-attention-in-ai-education-summit-2026-in-gachibowli-know-details.html"
+        },
+        {
+          "source": "Asianet News (Telugu)",
+          "date": "6 Oct 2026",
+          "title": "Unitree G1 humanoid robot steals the show at the Hyderabad AI Education Summit",
+          "url": "https://telugu.asianetnews.com/gallery/jobs/career-guidance/hyderabad-ai-education-summit-2026-unitree-g1-humanoid-robot-steals-the-show-t060214"
+        },
+        {
+          "source": "TeluguVox",
+          "date": "6 Oct 2026",
+          "title": "Arenesha AI Hub hosts AI Education Summit 2026 in Hyderabad",
+          "url": "https://www.teluguvox.com/lifestyle/12839-arenesha-ai-hub-hosts-ai-education-summit-2026-hyderabad-humanoid-robot.html"
+        },
+        {
+          "source": "ETV Bharat",
+          "title": "Video report on the AI Education Summit (Dailymotion)",
+          "url": "https://www.dailymotion.com/video/xbgpehu"
+        },
+        {
+          "source": "YourStory",
+          "date": "31 Jul 2018",
+          "title": "Passion vs pay: important lessons for organisation building",
+          "url": "https://yourstory.com/2018/07/passion-vs-pay-organisation-building-lessons"
+        },
+        {
+          "source": "TV5 News",
+          "date": "17 May 2018",
+          "title": "Edify offers jobs to unemployed graduates in Hyderabad",
+          "url": "https://www.youtube.com/watch?v=U_TeK_D0tgc"
+        },
+        {
+          "source": "Business Standard (ANI)",
+          "date": "17 Jan 2018",
+          "title": "Andhra IT minister inaugurates 16 companies in Amravati",
+          "url": "https://www.business-standard.com/article/news-ani/andhra-it-minister-inaugurates-16-companies-in-amravati-118011700474_1.html"
+        },
+        {
+          "source": "Startup Success Stories",
+          "date": "4 Oct 2017",
+          "title": "This Hyderabad based start-up addresses the concept of a secure job in technology",
+          "url": "https://startupsuccessstories.in/this-hyderabad-based-start-up-addresses-the-concept-of-a-secure-job-in-the-fast-flipping-field-of-technology/"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Book a 20‑minute advisor call",
+      "body": "We map your current role to the right program, talk honestly about timelines and walk you through a class project.",
+      "ctas": [
+        {
+          "label": "Book an advisor call",
+          "href": "#apply"
+        },
+        {
+          "label": "Download the brochure",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

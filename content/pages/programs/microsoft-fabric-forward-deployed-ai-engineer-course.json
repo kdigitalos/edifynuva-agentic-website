@@ -1,0 +1,293 @@
+{
+  "path": "/programs/microsoft-fabric-forward-deployed-ai-engineer-course",
+  "title": "Microsoft Fabric FDE Course: Hyderabad and Live Online",
+  "description": "Microsoft Fabric FDE training: OneLake, Data Factory, Warehouse, KQL, Power BI and data agents. In person in Hyderabad or live online.",
+  "program": "Microsoft Fabric Forward Deployed AI Engineer",
+  "course": {
+    "name": "Microsoft Fabric Forward Deployed AI Engineer course",
+    "description": "Microsoft Fabric FDE training: OneLake, Data Factory, Warehouse, KQL, Power BI and data agents. In person in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Microsoft Fabric FDE"
+        }
+      ],
+      "logo": "/assets/images/logos/fabric.svg",
+      "title": "Microsoft Fabric Forward Deployed AI Engineer course",
+      "lead": [
+        "Learn to take a client from source data in OneLake to Power BI reports and a data agent people can trust.",
+        "For data engineers who know SQL and Python. Spark, KQL and DAX are taught in the program."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "30: 10 platform, 10 AI, 10 business"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "You build",
+          "value": "An order exception workbench"
+        },
+        {
+          "label": "Suits",
+          "value": "Data engineers who know SQL and Python"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "dataPresent",
+        "alt": "A woman explaining a dashboard to her team"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What does a Microsoft Fabric forward deployed engineer do?",
+      "body": [
+        "A Fabric FDE works with teams that already live in Microsoft tools. They bring the data into OneLake, model it once and publish reports, live event views and a data agent on the same definitions.",
+        "Capacity is shared, so you learn to measure what each job uses and to test every access path before launch."
+      ],
+      "points": [
+        {
+          "title": "Model it once",
+          "text": "Lakehouse and Warehouse layers feeding one semantic model."
+        },
+        {
+          "title": "See events live",
+          "text": "Eventstreams, Eventhouse and KQL for data that keeps moving."
+        },
+        {
+          "title": "Answer with limits",
+          "text": "Data agents and Copilot that answer permitted questions and say when they cannot."
+        }
+      ]
+    },
+    {
+      "type": "layers",
+      "tone": "gray",
+      "id": "curriculum",
+      "program": "fabric",
+      "title": "30 modules, and 20 of them are shared by every FDE program",
+      "lead": "The Business and Product and AI and Data modules are the same for every learner. The Microsoft Fabric modules are yours."
+    },
+    {
+      "type": "table",
+      "title": "The business modules, applied to Microsoft Fabric",
+      "lead": "From the fourth module on, every Business and Product lesson has a task on your own platform.",
+      "columns": [
+        "Business module",
+        "Your task on Microsoft Fabric"
+      ],
+      "rows": [
+        [
+          "Process redesign, data and baselines",
+          "Build the baseline report so the same report can be reused when you measure the result"
+        ],
+        [
+          "Priorities, business case and AI cost",
+          "Estimate capacity units for the reports and data pipelines"
+        ],
+        [
+          "Requirements that can be tested",
+          "Write the reporting requirements: which measure, which filter, which audience"
+        ],
+        [
+          "Designing AI solutions and prototypes",
+          "Build the knowledge store and a usage report for the prototype test"
+        ],
+        [
+          "Evals, responsible AI and data protection",
+          "Build the eval and fairness report with row-level security"
+        ],
+        [
+          "Proposal, go-live, adoption and enablement",
+          "Hand over the reports and workspace with named owners"
+        ],
+        [
+          "Measure, operate and expand",
+          "Publish the weekly agent operations report to the client owner"
+        ]
+      ]
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "How you learn to run a client project",
+      "lead": "Four stages, each closed by evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "split",
+      "title": "What you build, and how it is checked",
+      "body": [
+        "**The build.** One Order Fulfillment Exception Workbench, from source to Power BI, a live event view and a data agent.",
+        "**The finish.** A final demonstration, with 75 of 100 points suggested to complete.",
+        "**The AI layer.** You also build one admissions agent for CampusBridge, a fictional education company, in ten stages, and then harden, deploy and defend it.",
+        "**The business layer.** It closes with a mock FDE interview: a client case, a pilot cut to its minimum and a five-minute pitch to an executive."
+      ],
+      "media": {
+        "src": "tabletCharts",
+        "alt": "A report of charts reviewed on a tablet"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "The AI modules add FastAPI, LangGraph, the Claude Agent SDK, MCP, Neo4j, Langfuse and promptfoo.",
+      "items": [
+        "Fabric notebooks",
+        "Copy jobs",
+        "Data Factory pipelines",
+        "Warehouse",
+        "Eventhouse",
+        "Power BI and DAX",
+        "Data agents",
+        "Git integration"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "SQL joins, window functions and basic modeling, Python with tests, and basic Git. Spark, KQL and DAX are taught in the program.",
+        "The AI modules use Python, SQL, HTML, CSS and JavaScript. Preparation videos and a readiness test get you ready before the first live class."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same program taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the Microsoft Fabric FDE course",
+      "items": [
+        {
+          "q": "What is a Microsoft Fabric forward deployed engineer?",
+          "a": "A data engineer who works with one client to solve a business problem on Microsoft Fabric, from OneLake to Power BI and data agents, and stays until people use it."
+        },
+        {
+          "q": "Do I need Power BI experience?",
+          "a": "No. DAX, semantic models and Direct Lake are taught. You need SQL, basic modeling, Python with tests and basic Git."
+        },
+        {
+          "q": "Is this different from a Power BI course?",
+          "a": "Yes. The [Power BI course](/programs/power-bi-course) teaches reporting. This program covers ingestion, engineering, governance, data agents and client delivery as well."
+        },
+        {
+          "q": "Can I study in person in Hyderabad?",
+          "a": "Yes, at our campus in Meenakshi Tech Park, Gachibowli. Learners outside Hyderabad join live online classes with a trainer, on IST and PST batches."
+        },
+        {
+          "q": "Do I get placement support?",
+          "a": "Yes: resume and portfolio work, LinkedIn profile help, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "An advisor shares the current fee in writing before you pay anything. [Request a callback](#apply) and we send it with the next batch dates."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free class, Microsoft Fabric FDE page",
+        "button": "Reserve my seat"
+      }
+    },
+    {
+      "type": "programs",
+      "title": "Compare the other FDE programs",
+      "except": "fabric",
+      "ctas": [
+        {
+          "label": "See all seven side by side",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

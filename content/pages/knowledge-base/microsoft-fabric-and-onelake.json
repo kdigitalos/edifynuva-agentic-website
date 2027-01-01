@@ -1,0 +1,176 @@
+{
+  "path": "/knowledge-base/microsoft-fabric-and-onelake",
+  "title": "What Are Microsoft Fabric and OneLake? | Edify Nuva",
+  "description": "Microsoft Fabric joins data engineering, warehousing and Power BI in one service. OneLake is the storage underneath. See the parts and where to start.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "Microsoft Fabric joins data engineering, warehousing and Power BI in one service.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What are Microsoft Fabric and OneLake?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What are Microsoft Fabric and OneLake?",
+      "lead": "Microsoft Fabric is a single service for moving, storing, analyzing and reporting on data. OneLake is its shared storage, so every tool in Fabric reads the same copy. Power BI is one part of Fabric.",
+      "aside": {
+        "type": "photo",
+        "src": "tabletCharts",
+        "alt": "A report of charts reviewed on a tablet"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Which part does what"
+        },
+        {
+          "table": [
+            [
+              "Part",
+              "Use it to"
+            ],
+            [
+              "Data Factory",
+              "Bring data in and schedule it"
+            ],
+            [
+              "Lakehouse",
+              "Store files and tables, work in Spark or SQL"
+            ],
+            [
+              "Warehouse",
+              "Model data with SQL"
+            ],
+            [
+              "Real-Time Intelligence",
+              "Handle events as they arrive"
+            ],
+            [
+              "Power BI",
+              "Build reports and semantic models"
+            ]
+          ]
+        },
+        {
+          "h2": "What OneLake changes"
+        },
+        "Each organization gets one OneLake, created with its Fabric tenant. Tables are stored in open formats, so one tool can write a table and another can read it without an export. A shortcut points to data kept elsewhere, such as another workspace or Amazon S3, without copying it ([Microsoft](https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview)).",
+        {
+          "flow": [
+            [
+              "Source",
+              "Sales orders in SQL Server"
+            ],
+            [
+              "Data Factory",
+              "Loads them each hour"
+            ],
+            [
+              "Lakehouse",
+              "Cleans and joins them in OneLake"
+            ],
+            [
+              "Power BI",
+              "Reads the same tables"
+            ]
+          ]
+        },
+        {
+          "h2": "If you already know Power BI"
+        },
+        "You have a head start, because semantic models and DAX carry over. Add these next:",
+        {
+          "ol": [
+            "SQL beyond simple selects.",
+            "Lakehouse tables and the bronze, silver and gold pattern.",
+            "Data pipelines and schedules.",
+            "Capacity: what your team shares, and what slows it down."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Microsoft: What is Microsoft Fabric?",
+              "https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview"
+            ],
+            [
+              "Microsoft: OneLake overview",
+              "https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview"
+            ],
+            [
+              "Microsoft: What is Power BI?",
+              "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is Microsoft Fabric replacing Power BI?",
+          "a": "No. Microsoft describes Power BI as a core component of Fabric. You can still build and share reports in Power BI."
+        },
+        {
+          "q": "Is Fabric the same as Azure Synapse?",
+          "a": "No. Fabric is a newer, fully managed service that covers much of the same ground. Synapse skills in SQL, Spark and pipelines transfer well."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "Snowflake vs Databricks: which should you learn?",
+          "text": "Snowflake began as a SQL data warehouse and Databricks began with Apache Spark.",
+          "href": "/knowledge-base/snowflake-vs-databricks"
+        },
+        {
+          "title": "What is Unity Catalog in Databricks?",
+          "text": "Unity Catalog controls who can use which data and AI assets in Databricks, and records how they connect.",
+          "href": "/knowledge-base/what-is-unity-catalog"
+        },
+        {
+          "title": "What is Snowflake Cortex?",
+          "text": "Snowflake Cortex is the set of AI features that run inside Snowflake, next to your data.",
+          "href": "/knowledge-base/what-is-snowflake-cortex"
+        },
+        {
+          "title": "Microsoft Fabric Data Engineering course",
+          "text": "OneLake, Data Factory, Warehouse, KQL and Power BI.",
+          "href": "/programs/microsoft-fabric-data-engineering-course"
+        }
+      ]
+    }
+  ]
+}

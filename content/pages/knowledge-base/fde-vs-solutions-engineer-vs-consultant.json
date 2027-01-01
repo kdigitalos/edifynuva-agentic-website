@@ -1,0 +1,163 @@
+{
+  "path": "/knowledge-base/fde-vs-solutions-engineer-vs-consultant",
+  "title": "FDE vs Solutions Engineer vs Consultant | Edify Nuva",
+  "description": "A solutions engineer helps win the deal, a consultant delivers an agreed scope and an FDE builds until the product works for the customer. Compare the roles.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "The FDE role",
+    "date": "2026-12-30",
+    "summary": "A solutions engineer helps win the deal, a consultant delivers an agreed scope and an FDE builds until the product works for the customer.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "FDE vs solutions engineer vs consultant: who does what?"
+        }
+      ],
+      "badge": "The FDE role",
+      "title": "FDE vs solutions engineer vs consultant: who does what?",
+      "lead": "A solutions engineer shows a customer how a product could solve their problem, usually before the sale. An implementation consultant delivers an agreed scope. A forward deployed engineer writes production code with the customer until the system works in daily use.",
+      "aside": {
+        "type": "photo",
+        "src": "clientTalk",
+        "alt": "A consultant and a client talking over a laptop"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Solutions engineer",
+              "Consultant",
+              "FDE"
+            ],
+            [
+              "Joins",
+              "Before the sale",
+              "After the contract",
+              "After the sale, sometimes during a pilot"
+            ],
+            [
+              "Main output",
+              "Demos and designs",
+              "A delivered project",
+              "Working software in use"
+            ],
+            [
+              "Writes production code",
+              "Rarely",
+              "Sometimes",
+              "Yes, most weeks"
+            ],
+            [
+              "Judged on",
+              "Deals won",
+              "Scope, time and budget",
+              "Adoption and results"
+            ],
+            [
+              "Feeds the product team",
+              "Requests from buyers",
+              "Seldom",
+              "Yes, often with code"
+            ]
+          ]
+        },
+        "Titles vary, so read the duties in the job ad. At some companies a solutions engineer does everything in the last column.",
+        {
+          "h2": "How people in the roles describe it"
+        },
+        "OpenAI's head of FDE told The Pragmatic Engineer that, in his earlier solutions architect role, the team rarely wrote code on the customer's own infrastructure. The same article notes that the gap between the two titles narrowed in many 2026 job ads ([The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers)). SD Times points to speed and team size as the main contrasts with traditional consulting: small teams that stay with the client from start to finish ([SD Times](https://sdtimes.com/software-engineering/forward-deployed-engineers-vs-implementation-consultants-the-crucial-distinctions/)).",
+        {
+          "h2": "Which one suits you?"
+        },
+        {
+          "ul": [
+            "You enjoy presenting and variety: **solutions engineer**.",
+            "You like clear scope and planning: **consultant**.",
+            "You like building, and can explain your choices to a customer: **FDE**."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "The Pragmatic Engineer: Forward deployed engineers",
+              "https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers"
+            ],
+            [
+              "SD Times: FDEs vs. implementation consultants",
+              "https://sdtimes.com/software-engineering/forward-deployed-engineers-vs-implementation-consultants-the-crucial-distinctions/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Can a solutions engineer become an FDE?",
+          "a": "Yes. The customer skills are already there. The usual gap is recent production code, so build and deploy one complete project."
+        },
+        {
+          "q": "Does an FDE have to travel?",
+          "a": "It depends on the employer. Some roles are on the customer's site for weeks, and others are mostly remote. Ask during the interview."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "Can you become an FDE without coding?",
+          "text": "Forward deployed engineers write production code, so you will need to learn it.",
+          "href": "/knowledge-base/can-you-become-an-fde-without-coding"
+        },
+        {
+          "title": "PoC vs pilot: what is the difference?",
+          "text": "A proof of concept shows an idea can work.",
+          "href": "/knowledge-base/poc-vs-pilot"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "Forward Deployed AI Engineer program",
+          "text": "Cloud, AI and customer work, taught around one client project.",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        }
+      ]
+    }
+  ]
+}

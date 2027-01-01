@@ -1,0 +1,161 @@
+{
+  "path": "/knowledge-base/what-is-a-vector-database",
+  "title": "What Is a Vector Database? Uses and Examples | Edify Nuva",
+  "description": "A vector database stores text and images as numbers so you can search by meaning. Learn how it works, when keyword search wins and when PostgreSQL is enough.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "A vector database stores text and images as numbers so you can search by meaning.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is a vector database?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What is a vector database?",
+      "lead": "A vector database stores content as lists of numbers, called embeddings, that capture meaning. You can then find items that mean something similar, even when they share no words. It is a common search layer for RAG and recommendations.",
+      "aside": {
+        "type": "photo",
+        "src": "datacentre",
+        "alt": "An engineer with a laptop in a data center"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "How the search works"
+        },
+        {
+          "flow": [
+            [
+              "Text",
+              "\"My card was charged twice\""
+            ],
+            [
+              "Embedding",
+              "A model turns it into numbers"
+            ],
+            [
+              "Compare",
+              "Find the nearest stored vectors"
+            ],
+            [
+              "Result",
+              "An article titled \"Duplicate payments\""
+            ]
+          ]
+        },
+        "Comparing a question with millions of vectors one by one is slow, so these systems use an approximate index. It gives up a little accuracy for a lot of speed. The open source pgvector extension, for instance, does exact search by default and adds two approximate index types, HNSW and IVFFlat ([pgvector](https://github.com/pgvector/pgvector)).",
+        {
+          "h2": "Meaning or exact words"
+        },
+        {
+          "table": [
+            [
+              "Search for",
+              "Better method"
+            ],
+            [
+              "\"laptop will not turn on\"",
+              "Vector: finds \"device fails to boot\""
+            ],
+            [
+              "Part number AX-2291",
+              "Keyword: needs the exact match"
+            ],
+            [
+              "A policy by name and topic",
+              "Both together, called hybrid search"
+            ]
+          ]
+        },
+        {
+          "h2": "Do you need a separate database?"
+        },
+        "Often you do not. If your data already sits in PostgreSQL, pgvector keeps everything in one place. Search services such as Azure AI Search also support vector and hybrid queries ([Microsoft](https://learn.microsoft.com/en-us/azure/search/vector-search-overview)). Consider a dedicated product when you have many millions of vectors, heavy traffic or strict response times.",
+        "Whichever you choose, store the source, date and access rights beside each vector. You will need all three to filter results.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Google Cloud: What is a vector database?",
+              "https://cloud.google.com/discover/what-is-a-vector-database"
+            ],
+            [
+              "pgvector on GitHub",
+              "https://github.com/pgvector/pgvector"
+            ],
+            [
+              "Microsoft: Vector search in Azure AI Search",
+              "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "What is an embedding?",
+          "a": "A list of numbers that represents a piece of content. Items with similar meanings end up with numbers that are close together."
+        },
+        {
+          "q": "Can I change the embedding model later?",
+          "a": "Yes, but you have to create every embedding again, because numbers from two different models cannot be compared."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is RAG, and how does it work?",
+          "text": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers.",
+          "href": "/knowledge-base/what-is-rag"
+        },
+        {
+          "title": "What is GraphRAG, and when is it worth it?",
+          "text": "GraphRAG builds a map of people, places and topics from your documents, then uses it to answer questions that span many files.",
+          "href": "/knowledge-base/what-is-graphrag"
+        },
+        {
+          "title": "What is Snowflake Cortex?",
+          "text": "Snowflake Cortex is the set of AI features that run inside Snowflake, next to your data.",
+          "href": "/knowledge-base/what-is-snowflake-cortex"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "path": "/fde-course-gachibowli",
+  "title": "AI and FDE Course in Gachibowli, Hyderabad | Edify Nuva",
+  "description": "AI and FDE courses in Gachibowli, Hyderabad, on the 11th floor of Meenakshi Tech Park near Raidurg metro. Weekday, weekend and free Saturday classes.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Gachibowli"
+        }
+      ],
+      "badge": "The campus is in Gachibowli, Free class every Saturday",
+      "title": "AI and FDE courses in Gachibowli, Hyderabad",
+      "lead": "Edify Nuva's forward deployed engineering campus is in Gachibowli itself: 11th Floor, Meenakshi Tech Park, B-Block, Hyderabad 500032. If you live, study or work in Gachibowli, you can join a weekday or weekend batch without crossing the city, and try a free class any Saturday afternoon.",
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, B-Block"
+        },
+        {
+          "label": "Nearest metro",
+          "value": "Raidurg, Blue Line"
+        },
+        {
+          "label": "Batches",
+          "value": "Weekday and weekend"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "classSmile",
+        "alt": "Learners smiling in a lecture hall"
+      }
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "The neighborhood",
+      "title": "Offices, universities and the campus in between",
+      "body": [
+        "Gachibowli is one of Hyderabad's IT and financial districts. Alongside tech offices and housing it has sports stadiums and two universities, the University of Hyderabad and Maulana Azad National Urdu University ([Wikipedia](https://en.wikipedia.org/wiki/Gachibowli)).",
+        "That mix decides which batch fits you. If you study at a Gachibowli university, the weekday campus batch is in your own neighborhood. If you work in a Gachibowli office, the weekend batch lets you keep your job and learn in the same neighborhood you work in."
+      ],
+      "list": [
+        "Students in Gachibowli: the weekday campus batch",
+        "Working in Gachibowli or Kondapur: the weekend campus batch",
+        "Not sure yet: start with the free Saturday class"
+      ],
+      "media": {
+        "src": "/assets/images/campus/gachibowli-class.webp",
+        "alt": "A trainer at a whiteboard with learners working on laptops"
+      }
+    },
+    {
+      "type": "location",
+      "kicker": "Within Gachibowli",
+      "title": "Finding Meenakshi Tech Park from around Gachibowli",
+      "body": [
+        "The campus is on the Raidurg side of Gachibowli. Raidurg station, at the Mindspace junction, is the western end of the Blue Line and the closest metro stop.",
+        "Travel time depends on traffic at the Gachibowli and Biodiversity junctions. The map link opens the exact building."
+      ],
+      "routesTitle": "Ways in",
+      "routes": [
+        {
+          "icon": "route",
+          "from": "From the Outer Ring Road",
+          "how": "Leave the ORR at Gachibowli junction, where multi-level flyovers take traffic into the area, then follow the map link to Meenakshi Tech Park."
+        },
+        {
+          "icon": "route",
+          "from": "From Biodiversity junction",
+          "how": "The flyovers at Biodiversity junction link the Mindspace side with the Old Mumbai Highway side of Gachibowli. Head toward Raidurg."
+        },
+        {
+          "icon": "route",
+          "from": "By metro",
+          "how": "Blue Line to Raidurg, the last stop, then an auto or cab for the last stretch."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "theme": "navy",
+      "id": "saturday",
+      "kicker": "Free every Saturday",
+      "title": "A free class in your own neighborhood",
+      "body": [
+        "Every Saturday afternoon the campus runs a free, two-hour FDE class: orientation, a live AI agent build, a project walkthrough and questions with an advisor. [Full details](/free-fde-class-hyderabad)."
+      ],
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "When",
+          "value": "Every Saturday afternoon. The start time is confirmed when you reserve."
+        },
+        {
+          "icon": "clock",
+          "label": "Length",
+          "value": "About 2 hours"
+        },
+        {
+          "icon": "pin",
+          "label": "Where",
+          "value": "11th Floor, Meenakshi Tech Park, B-Block, Gachibowli"
+        },
+        {
+          "icon": "wallet",
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a Saturday seat",
+        "sub": "An advisor confirms the start time with you.",
+        "source": "Saturday campus class, Gachibowli page",
+        "programLabel": "Track you are curious about",
+        "button": "Reserve my seat",
+        "modes": false
+      }
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "kicker": "Alumni",
+      "title": "Named alumni, with the program each completed",
+      "items": [
+        {
+          "name": "Satish Korlapati",
+          "photo": "/assets/images/alumni/satish-korlapati.webp",
+          "role": "Technology Lead",
+          "company": "Infosys",
+          "program": "FullStack & AI Agents"
+        },
+        {
+          "name": "Phani Priya",
+          "photo": "/assets/images/alumni/phani-priya.webp",
+          "role": "DevOps Engineer",
+          "company": "Capgemini",
+          "program": "Multi Cloud DevOps & AI"
+        },
+        {
+          "name": "Sai Krishna U",
+          "photo": "/assets/images/alumni/sai-krishna-u.webp",
+          "role": "DevOps and Cloud Engineer",
+          "company": "Deloitte",
+          "program": "Multi Cloud DevOps & AI"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven FDE programs close to Gachibowli",
+      "lead": "All of them run in person at the Gachibowli campus and share the same business and AI modules."
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Gachibowli questions",
+      "items": [
+        {
+          "q": "Is the Edify Nuva campus in Gachibowli?",
+          "a": "Yes. It is at 11th Floor, Meenakshi Tech Park, B-Block, Gachibowli, Hyderabad 500032."
+        },
+        {
+          "q": "Which metro station is closest to the campus?",
+          "a": "Raidurg, the western end of the Blue Line, at the Mindspace junction. Take an auto or cab from there for the last stretch."
+        },
+        {
+          "q": "I study at a university in Gachibowli. Which batch should I take?",
+          "a": "The weekday campus batch usually fits a student timetable best. An advisor checks it against your semester and exam dates."
+        },
+        {
+          "q": "I work in Gachibowli. Can I learn without leaving my job?",
+          "a": "Yes. The weekend campus batch is built for people with full-time jobs, and live online evening batches cover weeks when you cannot come in."
+        }
+      ]
+    }
+  ]
+}

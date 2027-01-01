@@ -1,0 +1,175 @@
+{
+  "path": "/fde-platform-engineering-track",
+  "title": "Platform Engineering Course: AWS, Kubernetes, AI Security",
+  "description": "A platform engineering course in ten modules: AWS, Terraform, Kubernetes, GitOps, observability, recovery and AI security. Hyderabad or live online.",
+  "course": {
+    "name": "Platform engineering track",
+    "description": "Ten platform modules for the general FDE program: AWS, Terraform, Kubernetes, GitOps, observability, recovery and AI security. Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Platform engineering track"
+        }
+      ],
+      "title": "Platform engineering course: run the agent safely",
+      "lead": [
+        "Ten modules in the general Forward Deployed AI Engineer program. You build the cloud platform an AI agent runs on, secure the models and practice recovering from an attack."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "See the seven programs",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "10, in the general FDE program"
+        },
+        {
+          "label": "Cloud",
+          "value": "AWS, with Amazon EKS"
+        },
+        {
+          "label": "You need",
+          "value": "Python, Git, a Linux shell and YAML"
+        },
+        {
+          "label": "Ends with",
+          "value": "Build from zero, then recover"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "officeDevs",
+        "alt": "A software team at work by the window"
+      }
+    },
+    {
+      "type": "features",
+      "title": "The ten modules",
+      "items": [
+        {
+          "title": "Platform engineering and systems foundations",
+          "text": "The platform as a product, Linux and a client environment assessment."
+        },
+        {
+          "title": "Cloud, networking and identity",
+          "text": "A private landing zone on AWS with no long-lived keys."
+        },
+        {
+          "title": "Infrastructure as code with Terraform",
+          "text": "Repeatable, reviewed, policy-checked infrastructure."
+        },
+        {
+          "title": "Containers and the software supply chain",
+          "text": "Hardened, scanned and signed images with SBOMs."
+        },
+        {
+          "title": "Kubernetes",
+          "text": "Workloads, network policy, GPU nodes and Helm on Amazon EKS."
+        },
+        {
+          "title": "CI/CD, GitOps and the developer platform",
+          "text": "Golden paths from a template to a policy-checked deployment."
+        },
+        {
+          "title": "Observability and SLOs",
+          "text": "Metrics, logs, traces and burn-rate alerts."
+        },
+        {
+          "title": "Resilience, disaster recovery, cost and governance",
+          "text": "Timed restores, chaos tests and cost control."
+        },
+        {
+          "title": "AI Security I: securing the AI platform",
+          "text": "Locked model serving, signed models, a gateway and sandboxed agents."
+        },
+        {
+          "title": "AI Security II: detection, response and recovery",
+          "text": "Detections, guarded AIOps and a timed AI recovery."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "Who goes deepest here",
+      "body": [
+        "Cloud, DevOps and security engineers make this their main track.",
+        "On another platform? Your program swaps these ten for Salesforce, ServiceNow, Workday, Snowflake, Databricks or Microsoft Fabric modules."
+      ],
+      "media": {
+        "src": "pairScreens",
+        "alt": "Two engineers pairing at a shared desk"
+      }
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "The four stages every module fits into",
+      "lead": "Each stage ends with evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "programs",
+      "title": "Choose the program it belongs to"
+    },
+    {
+      "type": "faq",
+      "title": "Questions about this track",
+      "items": [
+        {
+          "q": "Is this a DevOps course?",
+          "a": "It covers DevOps practice, then adds the parts AI systems need: model serving, signed models, a gateway, sandboxed agents and AI incident response. For DevOps alone, see [Multi Cloud DevOps and AI](/programs/multicloud-devops-ai-agents-course)."
+        },
+        {
+          "q": "Which cloud do you use?",
+          "a": "AWS, with Terraform for infrastructure and Amazon EKS for Kubernetes."
+        },
+        {
+          "q": "What does AI security cover?",
+          "a": "Locked model serving with vLLM, model scanning, gateways and sandboxes, then detection with Falco and Wazuh and a timed recovery."
+        },
+        {
+          "q": "Do Salesforce or Snowflake learners take this track?",
+          "a": "No. Their platform modules replace it."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ask which program fits you",
+      "body": "Tell an advisor what you do today. We will suggest a program and a batch.",
+      "ctas": [
+        {
+          "label": "Request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

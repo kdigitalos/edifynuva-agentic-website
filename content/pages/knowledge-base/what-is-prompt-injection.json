@@ -1,0 +1,126 @@
+{
+  "path": "/knowledge-base/what-is-prompt-injection",
+  "title": "What Is Prompt Injection? Risks and Defenses | Edify Nuva",
+  "description": "Prompt injection is text that tricks an AI system into following an attacker's instructions. Learn the two types and the design steps that limit the damage.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "Prompt injection is text that tricks an AI system into following an attacker's instructions.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is prompt injection, and how do you limit it?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What is prompt injection, and how do you limit it?",
+      "lead": "Prompt injection is when text given to an AI system changes its behavior in ways its owner did not intend. The text may come from the user, or sit hidden in an email, web page or document that the system reads.",
+      "aside": {
+        "type": "photo",
+        "src": "opsMan",
+        "alt": "An operations engineer with a headset at his desk"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Direct and indirect"
+        },
+        {
+          "ul": [
+            "**Direct:** the person using the system types instructions meant to override its rules.",
+            "**Indirect:** the instructions arrive inside content. An assistant asked to summarize an email reads a line in it that says to forward the inbox elsewhere."
+          ]
+        },
+        "Indirect injection matters most for agents, because an agent can act on what it reads. OWASP lists prompt injection first in its 2025 risks for applications built on language models ([OWASP](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)).",
+        {
+          "h2": "Why it cannot be patched like a normal bug"
+        },
+        "A database can keep commands and data apart. A language model receives both as one stream of text. The UK's National Cyber Security Centre warns that prompt injection may never be fully prevented, and advises designing systems to reduce the likelihood and the impact ([NCSC](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection)).",
+        {
+          "h2": "Design steps that limit the damage"
+        },
+        {
+          "ol": [
+            "**Give each tool the least access it needs.** An assistant that reads mail does not need permission to send it.",
+            "**Ask a person before high-risk actions,** such as payments, deletions or messages outside the company.",
+            "**Mark outside content as untrusted** and keep it separate from instructions.",
+            "**Avoid combining** private data, untrusted content and a way to send data out in the same agent.",
+            "**Attack your own system** before launch, and log every tool call."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "OWASP: LLM01:2025 Prompt Injection",
+              "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+            ],
+            [
+              "NCSC: Prompt injection is not SQL injection",
+              "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is prompt injection the same as jailbreaking?",
+          "a": "They overlap. Jailbreaking tries to make a model ignore its safety rules. Prompt injection is broader and includes hijacking an application through the content it reads."
+        },
+        {
+          "q": "Can a filter stop prompt injection?",
+          "a": "A filter catches some known patterns and misses new ones. Treat it as one layer, and rely on permissions and approvals to limit what a successful attack could do."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What are AI guardrails?",
+          "text": "AI guardrails are checks that limit what an AI system can read, say and do.",
+          "href": "/knowledge-base/what-are-ai-guardrails"
+        },
+        {
+          "title": "What does human in the loop mean in AI?",
+          "text": "Human in the loop means a person reviews or approves what an AI system does at set points.",
+          "href": "/knowledge-base/human-in-the-loop-ai"
+        },
+        {
+          "title": "MCP vs API: what is the difference?",
+          "text": "An API lets one program call another.",
+          "href": "/knowledge-base/mcp-vs-api"
+        }
+      ]
+    }
+  ]
+}

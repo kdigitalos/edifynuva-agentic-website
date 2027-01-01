@@ -1,0 +1,305 @@
+{
+  "path": "/programs/workday-payroll-course",
+  "title": "Workday Payroll Course in Hyderabad and Online | Edify Nuva",
+  "description": "Workday Payroll training in Hyderabad and live online: pay groups, calculations, taxes, settlement, audits, reporting and the Payroll Agent.",
+  "program": "Another Edify Nuva program",
+  "course": {
+    "name": "Workday Payroll course",
+    "description": "Learn Workday Payroll across pay groups, calculations, taxes, settlement, audits, reporting and responsible Payroll Agent workflows.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "All courses",
+          "href": "/programs"
+        },
+        {
+          "label": "Workday Payroll"
+        }
+      ],
+      "logo": "/assets/images/logos/workday.svg",
+      "title": "Workday Payroll training in Hyderabad and online",
+      "lead": [
+        "Learn Workday Payroll across pay groups, calculations, taxes, settlement, audits, reporting and responsible Payroll Agent workflows."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "See the modules",
+          "href": "#curriculum",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Curriculum",
+          "value": "7 sections, 14 modules"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "Batches",
+          "value": "Weekday and weekend, IST and PST"
+        },
+        {
+          "label": "Fee",
+          "value": "Shared in writing by an advisor"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "calculator",
+        "alt": "A calculator and a notebook on a desk"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What does a Workday Payroll consultant do?",
+      "body": [
+        "They make pay correct, on time, every time: pay group and component configuration, calculation rules, tax and banking setup, the pay cycle itself, and the audits that catch errors before employees do, now accelerated by the Illuminate Payroll Agent."
+      ],
+      "list": [
+        "HR and HRIS professionals moving to Workday",
+        "PeopleSoft / Oracle HCM consultants",
+        "Existing Workday end-users and analysts",
+        "Integration and reporting engineers",
+        "Functional consultants (any HCM)",
+        "Teams adopting Workday Illuminate"
+      ],
+      "points": [
+        {
+          "title": "In person in Hyderabad",
+          "text": "Classes at Meenakshi Tech Park, Gachibowli, on weekday and weekend batches."
+        },
+        {
+          "title": "Live online",
+          "text": "The same course taught live by a trainer, on IST and PST batches."
+        },
+        {
+          "title": "Labs in every section",
+          "text": "You practice on training data and keep your work as evidence of what you can do."
+        }
+      ]
+    },
+    {
+      "type": "curriculum",
+      "id": "curriculum",
+      "tone": "gray",
+      "title": "Workday Payroll modules",
+      "sections": [
+        {
+          "title": "Payroll Foundation",
+          "meta": "2 modules",
+          "summary": "Where payroll sits in Workday and the objects it computes from.",
+          "modules": [
+            {
+              "title": "Payroll in the Workday Model",
+              "text": "Workday Payroll vs payroll interfaces (PICOF/PECI); Pay groups, pay group assignments and periods; Payroll object model, pay components, inputs, results; Payroll security and segregation of duties."
+            },
+            {
+              "title": "Compensation to Payroll",
+              "text": "How compensation plans feed payroll, One-time payments and allowances, Proration and mid-period changes, Effective dating in pay calculation."
+            }
+          ]
+        },
+        {
+          "title": "Earnings, Deductions and Calculation Rules",
+          "meta": "2 modules",
+          "summary": "The component library that defines every payslip line.",
+          "modules": [
+            {
+              "title": "Pay Components",
+              "text": "Earnings, salary, hourly, overtime, bonuses; Deductions, pre-tax, post-tax, garnishments; Calculation details and computation logic; Eligibility and pay component groups."
+            },
+            {
+              "title": "Advanced Calculation",
+              "text": "Arrears and recapture; Limits, priorities and sequencing; Related calculations and accumulators; Testing calculations with payroll results."
+            }
+          ]
+        },
+        {
+          "title": "Running the Pay Cycle",
+          "meta": "2 modules",
+          "summary": "The operational heart, run, audit, correct, complete.",
+          "modules": [
+            {
+              "title": "Payroll Processing",
+              "text": "Pay calculation runs and pay run groups, Payroll inputs and adjustments, On-demand and off-cycle payments, Retro pay processing."
+            },
+            {
+              "title": "Audits and Corrections",
+              "text": "Pre-complete audits and variance checks, Error correction and recalculation, Payroll accounting adjustments, Completing payroll and locking results."
+            }
+          ]
+        },
+        {
+          "title": "Taxes, Banking and Settlement",
+          "meta": "2 modules",
+          "summary": "From gross-to-net to money in accounts and postings in the ledger.",
+          "modules": [
+            {
+              "title": "Tax Configuration",
+              "text": "Company and worker tax setup (US focus, global awareness); Tax authorities, elections and withholding; Year-end concepts, W-2, tax filing integrations; Compliance updates each release."
+            },
+            {
+              "title": "Settlement and Accounting",
+              "text": "Banking setup and payment elections, Settlement runs and payslips, GL posting and payroll accounting, Reconciliation with Finance."
+            }
+          ]
+        },
+        {
+          "title": "Time, Absence and Benefits Inputs",
+          "meta": "2 modules",
+          "summary": "The upstream data that drives pay, and breaks it when wrong.",
+          "modules": [
+            {
+              "title": "Time and Absence to Payroll",
+              "text": "Time blocks and calculated time in payroll; Absence plans, accruals and payout on termination; Benefits deductions flow; Troubleshooting missing or doubled inputs."
+            },
+            {
+              "title": "Payroll Reporting",
+              "text": "Payroll register and audit reports, Calculated fields on payroll data sources, Dashboards for payroll health, Evidence packs for auditors."
+            }
+          ]
+        },
+        {
+          "title": "The Illuminate Payroll Agent",
+          "meta": "2 modules",
+          "summary": "AI that flags anomalies and accelerates audits, with human sign-off.",
+          "modules": [
+            {
+              "title": "Payroll Agent",
+              "text": "AI, Illuminate Payroll Agent capabilities, Anomaly detection across pay results, AI-assisted audit and variance explanation, Agent System of Record governance for payroll."
+            },
+            {
+              "title": "Governed AI Payroll",
+              "text": "AI; Human-reserved decisions, pay changes, corrections, sign-off; Data privacy boundaries for pay data; Audit trails for AI-assisted checks; Lab: agent-flagged anomalies resolved with evidence."
+            }
+          ]
+        },
+        {
+          "title": "Capstone: Complete Pay Run",
+          "meta": "2 modules",
+          "summary": "A payroll portfolio piece you can defend to a payroll manager.",
+          "modules": [
+            {
+              "title": "Capstone Build",
+              "text": "AI; Pay group and component configuration; A full cycle, run, audit, correct, complete, settle; Retro scenario processed correctly; Payroll Agent anomaly scenario with evidence."
+            },
+            {
+              "title": "Interview Readiness",
+              "text": "Workday Payroll certification alignment; Interview drills, gross-to-net, retro, audits; Portfolio and resume rewrite; Mock payroll-manager walkthrough; Tools you'll master."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the Workday Payroll course",
+      "items": [
+        {
+          "q": "How many modules are in the Workday Payroll course?",
+          "a": "14 modules in 7 sections. Every module is listed on this page."
+        },
+        {
+          "q": "Is there a Workday Payroll course in Hyderabad?",
+          "a": "Yes. Edify Nuva teaches Workday Payroll in person at Meenakshi Tech Park, Gachibowli, and live online for everyone else."
+        },
+        {
+          "q": "Do I need experience to join?",
+          "a": "Basic JavaScript helps but is not required. The program builds web and scripting foundations before advanced platform development."
+        },
+        {
+          "q": "Does this course include the official certification?",
+          "a": "No. Workday runs its own certification exams. The course prepares you with labs and a project, and Edify Nuva is an independent training institute."
+        },
+        {
+          "q": "How is this different from an FDE program?",
+          "a": "This course goes deep on one Workday skill. A forward deployed engineer program adds client discovery, AI agents and measured results. See the [Workday FDE program](/programs/workday-forward-deployed-ai-engineer-course)."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "tone": "blue",
+      "title": "Ask for the next batch date",
+      "body": [
+        "Interested in Workday Payroll? Leave your number and an advisor calls you back with batch dates and the current fee."
+      ],
+      "form": {
+        "title": "Request a callback",
+        "source": "Workday Payroll course page",
+        "button": "Request a callback",
+        "programs": [
+          "Workday Payroll",
+          "Not sure yet, help me choose"
+        ]
+      }
+    },
+    {
+      "type": "courses",
+      "title": "More Workday courses",
+      "groups": [
+        {
+          "title": "Start here",
+          "items": [
+            [
+              "Workday HCM",
+              "/programs/workday-hcm-course"
+            ],
+            [
+              "Workday Finance",
+              "/programs/workday-finance-course"
+            ],
+            [
+              "Workday Integrations",
+              "/programs/workday-integrations-course"
+            ]
+          ]
+        },
+        {
+          "title": "Go further",
+          "items": [
+            [
+              "Workday Analytics",
+              "/programs/workday-analytics-course"
+            ],
+            [
+              "Workday FDE",
+              "/programs/workday-forward-deployed-ai-engineer-course"
+            ]
+          ]
+        },
+        {
+          "title": "Specialize",
+          "items": [
+            [
+              "Workday Recruiting",
+              "/programs/workday-recruiting-course"
+            ],
+            [
+              "Workday Time Tracking and Absence",
+              "/programs/workday-time-absence-course"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

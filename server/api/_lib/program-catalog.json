@@ -1,0 +1,294 @@
+{
+  "programs": [
+    {
+      "name": "ServiceNow AI Platform Admin (ITSM)",
+      "status": "active",
+      "route": "/programs/servicenow-admin-course"
+    },
+    {
+      "name": "ServiceNow AI Platform Developer (ITSM)",
+      "status": "active",
+      "route": "/programs/servicenow-development-course"
+    },
+    {
+      "name": "ServiceNow Platform Owner & Business Analyst",
+      "status": "active",
+      "route": "/programs/servicenow-platform-owner-course"
+    },
+    {
+      "name": "ServiceNow CRM Masters (Sales CRM / Service CRM / CSM)",
+      "status": "active",
+      "route": "/programs/servicenow-csm-course"
+    },
+    {
+      "name": "ServiceNow IT Masters (ITSM, ITOM, ITAM)",
+      "status": "active",
+      "route": "/programs/servicenow-itsm-course"
+    },
+    {
+      "name": "ServiceNow Masters (All Applications)",
+      "status": "active",
+      "route": "/programs/servicenow-masters-course"
+    },
+    {
+      "name": "ServiceNow HRSD",
+      "status": "active",
+      "route": "/programs/servicenow-hrsd-course"
+    },
+    {
+      "name": "ServiceNow GRC",
+      "status": "active",
+      "route": "/programs/servicenow-grc-course"
+    },
+    {
+      "name": "ServiceNow Strategic Portfolio Management (SPM)",
+      "status": "active",
+      "route": "/programs/servicenow-spm-course"
+    },
+    {
+      "name": "ServiceNow Solution Architect",
+      "status": "active",
+      "route": "/programs/servicenow-solution-architect-course"
+    },
+    {
+      "name": "ServiceNow Forward Deployed AI Engineer",
+      "status": "active",
+      "route": "/programs/servicenow-forward-deployed-ai-engineer-course"
+    },
+    {
+      "name": "Salesforce Masters",
+      "status": "active",
+      "route": "/programs/salesforce-all-clouds-masters-course"
+    },
+    {
+      "name": "Salesforce Admin & Agentforce",
+      "status": "active",
+      "route": "/programs/salesforce-agentforce-course"
+    },
+    {
+      "name": "Salesforce Dev (Apex & LWC)",
+      "status": "active",
+      "route": "/programs/salesforce-development-course"
+    },
+    {
+      "name": "Salesforce BA / Consultant",
+      "status": "active",
+      "route": "/programs/salesforce-masters-course"
+    },
+    {
+      "name": "Salesforce Data 360",
+      "status": "active",
+      "route": "/programs/salesforce-data-cloud-course"
+    },
+    {
+      "name": "Salesforce Platform Owner",
+      "status": "active",
+      "route": "/programs/salesforce-platform-owner-course"
+    },
+    {
+      "name": "Salesforce Solution / Technical Architect",
+      "status": "active",
+      "route": "/programs/salesforce-solution-architect-course"
+    },
+    {
+      "name": "Salesforce Marketing Cloud",
+      "status": "active",
+      "route": "/programs/salesforce-marketing-cloud-course"
+    },
+    {
+      "name": "Salesforce Revenue Cloud",
+      "status": "active",
+      "route": "/programs/salesforce-revenue-cloud-course"
+    },
+    {
+      "name": "Salesforce Forward Deployed AI Engineer",
+      "status": "active",
+      "route": "/programs/salesforce-forward-deployed-ai-engineer-course"
+    },
+    {
+      "name": "Workday Techno-Functional HCM",
+      "status": "active",
+      "route": "/programs/workday-hcm-course"
+    },
+    {
+      "name": "Workday Finance",
+      "status": "active",
+      "route": "/programs/workday-finance-course"
+    },
+    {
+      "name": "Workday Integrations",
+      "status": "active",
+      "route": "/programs/workday-integrations-course"
+    },
+    {
+      "name": "Workday Analytics",
+      "status": "active",
+      "route": "/programs/workday-analytics-course"
+    },
+    {
+      "name": "Workday Adaptive Planning",
+      "status": "active",
+      "route": "/programs/workday-adaptive-planning-course"
+    },
+    {
+      "name": "Workday AI",
+      "status": "active",
+      "route": "/programs/workday-ai-agents-course"
+    },
+    {
+      "name": "Workday Recruiting",
+      "status": "active",
+      "route": "/programs/workday-recruiting-course"
+    },
+    {
+      "name": "Workday Payroll",
+      "status": "active",
+      "route": "/programs/workday-payroll-course"
+    },
+    {
+      "name": "Workday Time Tracking & Absence",
+      "status": "active",
+      "route": "/programs/workday-time-absence-course"
+    },
+    {
+      "name": "Workday AI Masters",
+      "status": "active",
+      "route": "/programs/workday-ai-masters-course"
+    },
+    {
+      "name": "AI Engineer · GenAI & Agentic",
+      "status": "active",
+      "route": "/programs/ai-agentic-engineer-course"
+    },
+    {
+      "name": "Forward Deployed AI Engineer",
+      "status": "active",
+      "route": "/programs/forward-deployed-ai-engineer-course"
+    },
+    {
+      "name": "AI & Data Science",
+      "status": "active",
+      "route": "/programs/datascience-ai-course"
+    },
+    {
+      "name": "Data Analyst & AI",
+      "status": "active",
+      "route": "/programs/data-analyst-course"
+    },
+    {
+      "name": "Data Engineering & AI",
+      "status": "active",
+      "route": "/programs/ai-data-engineering-course"
+    },
+    {
+      "name": "Power BI & AI Agents",
+      "status": "active",
+      "route": "/programs/power-bi-course"
+    },
+    {
+      "name": "Modern Business Analyst with GenAI",
+      "status": "active",
+      "route": "/programs/business-analyst-course"
+    },
+    {
+      "name": "AI Product Manager",
+      "status": "active",
+      "route": "/programs/ai-product-manager-course"
+    },
+    {
+      "name": "AI Product Owner",
+      "status": "active",
+      "route": "/programs/ai-product-owner-course"
+    },
+    {
+      "name": "AI Product Manager & Product Owner",
+      "status": "retired",
+      "route": "/programs/ai-product-manager-owner-course"
+    },
+    {
+      "name": "AI Platform Owner",
+      "status": "retired",
+      "route": "/programs/ai-platform-owner-course"
+    },
+    {
+      "name": "Python & AI Agents",
+      "status": "active",
+      "route": "/programs/python-ai-agents-course"
+    },
+    {
+      "name": "FullStack & AI Agents",
+      "status": "active",
+      "route": "/programs/fullstack-ai-agents-course"
+    },
+    {
+      "name": "Full Stack Java",
+      "status": "active",
+      "route": "/programs/full-stack-java-course"
+    },
+    {
+      "name": "Multi Cloud DevOps & AI",
+      "status": "active",
+      "route": "/programs/multicloud-devops-ai-agents-course"
+    },
+    {
+      "name": "Cyber Security & AI Agents",
+      "status": "active",
+      "route": "/programs/ai-cybersecurity-course"
+    },
+    {
+      "name": "Quality Engineering & AI Evaluation",
+      "status": "active",
+      "route": "/programs/quality-engineering-course"
+    },
+    {
+      "name": "SAP S/4HANA Finance (FICO)",
+      "status": "active",
+      "route": "/programs/sap-s4hana-finance-course"
+    },
+    {
+      "name": "SAP S/4HANA Sourcing & Procurement (MM)",
+      "status": "active",
+      "route": "/programs/sap-s4hana-sourcing-procurement-course"
+    },
+    {
+      "name": "SAP S/4HANA Sales (SD)",
+      "status": "active",
+      "route": "/programs/sap-s4hana-sales-course"
+    },
+    {
+      "name": "SAP ABAP Cloud & BTP Development",
+      "status": "active",
+      "route": "/programs/sap-abap-cloud-btp-course"
+    },
+    {
+      "name": "SAP SuccessFactors Employee Central",
+      "status": "active",
+      "route": "/programs/sap-successfactors-employee-central-course"
+    },
+    {
+      "name": "SAP EWM & Transportation Management",
+      "status": "active",
+      "route": "/programs/sap-ewm-transportation-management-course"
+    },
+    {
+      "name": "SAP Analytics Cloud & Datasphere",
+      "status": "active",
+      "route": "/programs/sap-analytics-cloud-datasphere-course"
+    },
+    {
+      "name": "SAP Ariba & Integrated Business Planning",
+      "status": "active",
+      "route": "/programs/sap-ariba-ibp-course"
+    },
+    {
+      "name": "SAP Business AI — Joule, AI Core & Agents",
+      "status": "active",
+      "route": "/programs/sap-business-ai-joule-course"
+    },
+    {
+      "name": "SAP ECC to S/4HANA Migration Essentials",
+      "status": "active",
+      "route": "/programs/sap-ecc-s4hana-migration-course"
+    }
+  ]
+}

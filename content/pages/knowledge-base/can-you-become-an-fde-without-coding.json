@@ -1,0 +1,161 @@
+{
+  "path": "/knowledge-base/can-you-become-an-fde-without-coding",
+  "title": "Can You Become an FDE Without Coding? | Edify Nuva",
+  "description": "Forward deployed engineers write production code, so you will need to learn it. See how much is enough, what to learn first and which related roles need less.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "The FDE role",
+    "date": "2026-12-30",
+    "summary": "Forward deployed engineers write production code, so you will need to learn it.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "Can you become an FDE without coding?"
+        }
+      ],
+      "badge": "The FDE role",
+      "title": "Can you become an FDE without coding?",
+      "lead": "You can start without coding, but you cannot do the job without it. Forward deployed engineers build and ship software for customers. Career switchers can learn enough Python and SQL to begin, and their industry knowledge helps.",
+      "aside": {
+        "type": "photo",
+        "src": "devHoodie",
+        "alt": "A developer at his desk with a laptop"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "What job ads ask for"
+        },
+        "In one analysis of 113 AI FDE job postings, 89% named Python ([AI Shipping](https://aishippingblog.com/p/what-ai-forward-deployed-engineers)). Platform roles differ: a Salesforce FDE may spend more time in Flow and Apex, and a ServiceNow FDE in JavaScript.",
+        {
+          "h2": "How much is enough to start"
+        },
+        {
+          "table": [
+            [
+              "Skill",
+              "You are ready when you can"
+            ],
+            [
+              "Python",
+              "Read a file, call an API, handle errors and write a test"
+            ],
+            [
+              "SQL",
+              "Join three tables and explain the result"
+            ],
+            [
+              "Git",
+              "Work on a branch and fix a merge conflict"
+            ],
+            [
+              "Cloud",
+              "Put a small app online and read its logs"
+            ],
+            [
+              "AI",
+              "Build a small RAG app and measure its answers"
+            ]
+          ]
+        },
+        {
+          "h2": "An order that works"
+        },
+        {
+          "ol": [
+            "Python and SQL basics, with a small daily exercise.",
+            "One tool that solves a problem from your current job.",
+            "The same tool with a login, tests and a place online.",
+            "An AI feature, with a list of test questions."
+          ]
+        },
+        {
+          "h2": "Related roles with less code"
+        },
+        {
+          "ul": [
+            "**Deployment strategist:** sets the plan with the customer and works beside FDEs. Salesforce pairs the two roles in its teams ([Salesforce](https://www.salesforce.com/blog/forward-deployed-engineer/)).",
+            "**Business analyst for AI projects:** turns a process into requirements and test cases.",
+            "**Platform administrator:** configures Salesforce, ServiceNow or Workday, with code as a later step."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "AI Shipping: What AI forward deployed engineers do",
+              "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+            ],
+            [
+              "Salesforce: What is a forward deployed engineer?",
+              "https://www.salesforce.com/blog/forward-deployed-engineer/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Can AI tools write the code for me?",
+          "a": "They help you move faster. You still have to read the code, spot what is wrong and explain it to a customer, which takes practice without them."
+        },
+        {
+          "q": "Is a computer science degree required?",
+          "a": "Many ads ask for a degree or equivalent experience. A project that people can open and try is strong evidence either way."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "FDE vs solutions engineer vs consultant: who does what?",
+          "text": "A solutions engineer helps win the deal, a consultant delivers an agreed scope and an FDE builds until the product works for the customer.",
+          "href": "/knowledge-base/fde-vs-solutions-engineer-vs-consultant"
+        },
+        {
+          "title": "Salesforce admin vs developer: which path fits you?",
+          "text": "Salesforce admins configure the platform with clicks.",
+          "href": "/knowledge-base/salesforce-admin-vs-developer"
+        },
+        {
+          "title": "ServiceNow admin vs developer: which path fits you?",
+          "text": "ServiceNow admins keep the platform running.",
+          "href": "/knowledge-base/servicenow-admin-vs-developer"
+        },
+        {
+          "title": "FDE course for career switchers",
+          "text": "A path for people coming from support, testing or other fields.",
+          "href": "/fde-course-for-career-switchers"
+        }
+      ]
+    }
+  ]
+}

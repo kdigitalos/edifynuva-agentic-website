@@ -1,0 +1,151 @@
+{
+  "path": "/for-organizations",
+  "title": "Corporate AI Training and Talent for Teams | Edify Nuva",
+  "description": "Corporate AI training for enterprise teams: role-based programs, access to trained talent, an Agentic COE operating model and education partnerships.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "For organizations"
+        }
+      ],
+      "badge": "For organizations, Capability, talent and partnerships",
+      "title": "Corporate AI training and hiring",
+      "lead": "Edify Nuva works with organizations in four ways: role-based corporate training, access to trained talent, an Agentic COE operating model and education partnerships. Choose the path that matches the outcome you need.",
+      "ctas": [
+        {
+          "label": "Explore organization paths",
+          "href": "#paths"
+        },
+        {
+          "label": "Contact the organization desk",
+          "href": "mailto:corporate@edifynuva.com",
+          "style": "ghost",
+          "icon": "mail"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Established",
+          "value": "2016, Hyderabad"
+        },
+        {
+          "label": "Platforms",
+          "value": "ServiceNow, Salesforce, AI and data, software"
+        },
+        {
+          "label": "Delivery",
+          "value": "On-site, hybrid or at our Gachibowli campus"
+        },
+        {
+          "label": "Desk",
+          "value": "[corporate@edifynuva.com](mailto:corporate@edifynuva.com)"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Start with the outcome",
+      "title": "Define the capability gap before you pick a course or a platform",
+      "body": [
+        "We begin with roles, work, systems, constraints and evidence. Scope, availability and commercial terms are confirmed directly for each engagement.",
+        "The organization facts we publish, and how to read them, are on the [website facts and content standards](/website-facts) page."
+      ],
+      "ctas": [
+        {
+          "label": "Explore the Agentic COE",
+          "href": "/agentic-coe"
+        }
+      ],
+      "media": {
+        "src": "/assets/images/campus/classroom-session.webp",
+        "alt": "A trainer presenting to learners around a table"
+      }
+    },
+    {
+      "type": "features",
+      "id": "paths",
+      "theme": "tint",
+      "kicker": "Choose your path",
+      "title": "Four ways to work with Edify Nuva",
+      "lead": "Each path has a different buyer, a different evidence requirement and a different next step.",
+      "cols": 2,
+      "items": [
+        {
+          "icon": "graduate",
+          "title": "Corporate capability building",
+          "text": "Private, role-based learning aligned to the systems, workflows and evidence your teams need.",
+          "href": "/contact",
+          "more": "Discuss corporate training"
+        },
+        {
+          "icon": "users",
+          "title": "Hire trained talent",
+          "text": "Discuss relevant learner profiles and hiring access, without treating training as a guaranteed employment outcome. Recruiters can also write to [placements@edifynuva.com](mailto:placements@edifynuva.com).",
+          "href": "/placement",
+          "more": "Explore talent and placement support"
+        },
+        {
+          "icon": "layers",
+          "title": "Build an Agentic COE",
+          "text": "A governed operating model for AI demand, evaluation, release, adoption and value.",
+          "href": "/agentic-coe",
+          "more": "Review the Agentic COE"
+        },
+        {
+          "icon": "handshake",
+          "title": "Education partnership",
+          "text": "For colleges, schools and training organizations. An application, territory discussion or preliminary review does not create a partnership; any license, territory or brand permission applies only after a signed written agreement.",
+          "href": "/contact",
+          "more": "Talk to partnerships"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "kicker": "Engagement process",
+      "title": "Move from request to a bounded plan",
+      "lead": "The process reduces ambiguity before any delivery commitment is made.",
+      "items": [
+        {
+          "title": "Frame the outcome",
+          "text": "Identify target roles, work, business outcome, systems, constraints and accountable owners."
+        },
+        {
+          "title": "Assess the current state",
+          "text": "Review existing capability, access, data, workflow and evidence gaps."
+        },
+        {
+          "title": "Choose a bounded path",
+          "text": "Define the relevant learning, talent, operating model or partnership scope."
+        },
+        {
+          "title": "Confirm terms",
+          "text": "Agree current availability, responsibilities, success evidence, commercials and next decisions."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Start with the organizational outcome",
+      "body": "Share the roles, systems and evidence you need. The organization desk routes the request to the right path. Nothing here promises a specific organizational result, hire, placement or implementation outcome.",
+      "ctas": [
+        {
+          "label": "Contact the organization desk",
+          "href": "/contact"
+        },
+        {
+          "label": "Email corporate@edifynuva.com",
+          "href": "mailto:corporate@edifynuva.com",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

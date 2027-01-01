@@ -1,0 +1,248 @@
+{
+  "path": "/fde-course-ameerpet",
+  "title": "FDE Course Near Ameerpet, Hyderabad | Edify Nuva",
+  "description": "Looking for a forward deployed engineer course in Ameerpet? Take the Blue Line direct to Raidurg for in-person classes in Gachibowli, or join live online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Ameerpet"
+        }
+      ],
+      "title": "Searching for an FDE course in Ameerpet?",
+      "lead": [
+        "Our classes are in Gachibowli, on the same Blue Line. Board at Ameerpet, get down at the last station and study close to the companies that run these platforms."
+      ],
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "By metro",
+          "value": "Blue Line direct to Raidurg"
+        },
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Batches",
+          "value": "Weekday, weekend and live online"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hydMetro",
+        "alt": "An elevated metro line in Hyderabad"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What to compare before you pay any institute",
+      "body": [
+        "Ameerpet is where many people in Hyderabad begin their search for software training, and there is no shortage of courses. The useful question is what you can show at the end of one.",
+        "Ask to sit in a class. Ask which project you will finish, who reviews it and whether the online version is taught live. Then compare."
+      ],
+      "list": [
+        "A named syllabus, module by module",
+        "A project that a trainer checks",
+        "A fee in writing before you pay",
+        "A free class before you decide"
+      ],
+      "media": {
+        "src": "indiaLaptops",
+        "alt": "Two colleagues working on laptops at a table"
+      }
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Our seven FDE programs",
+      "lead": "Every program lists its modules in full, so you can compare them line by line."
+    },
+    {
+      "type": "location",
+      "title": "Ameerpet to Meenakshi Tech Park",
+      "body": [
+        "Ameerpet is the interchange between the Red and Blue lines ([Wikipedia](https://en.wikipedia.org/wiki/Ameerpet_metro_station)). Take the Blue Line toward Raidurg and stay on to the last station."
+      ],
+      "routesTitle": "Ways to get here",
+      "routes": [
+        {
+          "from": "By metro",
+          "how": "Ameerpet to Raidurg with no change, then an auto or cab."
+        },
+        {
+          "from": "By road",
+          "how": "Come through Jubilee Hills or HITEC City toward Gachibowli. The map link opens the exact building."
+        }
+      ],
+      "photo": {
+        "src": "/assets/images/campus/building.webp",
+        "alt": "Meenakshi Tech Park, Gachibowli"
+      }
+    },
+    {
+      "type": "people",
+      "title": "Alumni of our Hyderabad classes",
+      "items": [
+        {
+          "name": "Jagadeesh Samatham",
+          "photo": "/assets/images/alumni/jagadeesh-samatham.webp",
+          "role": "Senior Software Engineer",
+          "company": "FocalCXM",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Phani Priya",
+          "photo": "/assets/images/alumni/phani-priya.webp",
+          "role": "DevOps Engineer",
+          "company": "Capgemini",
+          "program": "Multi Cloud DevOps and AI"
+        },
+        {
+          "name": "Satish Korlapati",
+          "photo": "/assets/images/alumni/satish-korlapati.webp",
+          "role": "Technology Lead",
+          "company": "Infosys",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Suman Kulkarni",
+          "photo": "/assets/images/alumni/suman-kulkarni.webp",
+          "role": "Lead Administrator",
+          "company": "Wipro",
+          "program": "Multi Cloud DevOps and AI"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+    },
+    {
+      "type": "courses",
+      "title": "Other courses people from Ameerpet take",
+      "groups": [
+        {
+          "title": "Full stack",
+          "items": [
+            [
+              "Full Stack and AI Agents",
+              "/programs/fullstack-ai-agents-course"
+            ],
+            [
+              "Full Stack Java",
+              "/programs/full-stack-java-course"
+            ],
+            [
+              "Python and AI Agents",
+              "/programs/python-ai-agents-course"
+            ]
+          ]
+        },
+        {
+          "title": "ServiceNow",
+          "items": [
+            [
+              "ServiceNow Admin",
+              "/programs/servicenow-admin-course"
+            ],
+            [
+              "ServiceNow Developer",
+              "/programs/servicenow-development-course"
+            ],
+            [
+              "ServiceNow, all applications",
+              "/programs/servicenow-masters-course"
+            ]
+          ]
+        },
+        {
+          "title": "Workday",
+          "items": [
+            [
+              "Workday HCM",
+              "/programs/workday-hcm-course"
+            ],
+            [
+              "Workday Finance",
+              "/programs/workday-finance-course"
+            ],
+            [
+              "Workday Integrations",
+              "/programs/workday-integrations-course"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from Ameerpet",
+      "items": [
+        {
+          "q": "Is Edify Nuva in Ameerpet?",
+          "a": "No. The campus is in Meenakshi Tech Park, Gachibowli. Ameerpet learners take the Blue Line to Raidurg, or join live online."
+        },
+        {
+          "q": "Do you teach full stack, ServiceNow and Workday?",
+          "a": "Yes. Those courses run in person and live online. See [all courses](/programs)."
+        },
+        {
+          "q": "Can I attend a class before paying?",
+          "a": "Yes. There is a [free class every Saturday](/free-fde-class-hyderabad) on campus, and a free live online class at 11:00 AM IST."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Saturday class, Ameerpet page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

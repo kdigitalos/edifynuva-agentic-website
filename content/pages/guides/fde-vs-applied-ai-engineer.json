@@ -1,0 +1,451 @@
+{
+  "path": "/fde-vs-applied-ai-engineer",
+  "title": "FDE vs Applied AI Engineer: Differences and Career Fit",
+  "description": "Forward deployed engineer vs applied AI engineer: how customer work, coding depth, evaluation and deployment ownership differ, and how to move between them.",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Forward Deployed AI Engineer vs Applied AI Engineer",
+      "mainEntityOfPage": "https://www.edifynuva.com/fde-vs-applied-ai-engineer",
+      "author": {
+        "@type": "Person",
+        "name": "Manikanta Kona",
+        "jobTitle": "Founder, Edify Nuva"
+      },
+      "publisher": {
+        "@id": "https://www.edifynuva.com/#org"
+      },
+      "datePublished": "2026-08-05",
+      "dateModified": "2026-11-20"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE Hub",
+          "href": "/fde-hub"
+        },
+        {
+          "label": "FDE vs applied AI engineer"
+        }
+      ],
+      "badge": "Role comparison, Updated 20 November 2026",
+      "title": "Forward deployed AI engineer vs applied AI engineer",
+      "lead": [
+        "Both roles build production AI systems, but an applied AI engineer usually goes deepest on model-powered product behavior (RAG, agents, evaluation and application integration), while a forward deployed AI engineer (FDE) carries wider responsibility for customer discovery, enterprise systems, deployment sequencing, governance, adoption and workflow impact. The boundary varies by employer and project."
+      ],
+      "ctas": [
+        {
+          "label": "Explore applied AI engineering",
+          "href": "/programs/ai-agentic-engineer-course"
+        },
+        {
+          "label": "Explore the FDE course",
+          "href": "/programs/forward-deployed-ai-engineer-course",
+          "style": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "FDE vs applied AI engineer: the short comparison",
+      "columns": [
+        "Dimension",
+        "Forward deployed AI engineer",
+        "Applied AI engineer"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Primary outcome",
+            "Successful customer or business deployment",
+            "Useful and reliable AI-powered product behavior"
+          ]
+        },
+        {
+          "cells": [
+            "Starting point",
+            "Operational problem, workflow and stakeholder need",
+            "Product capability or model-powered experience"
+          ]
+        },
+        {
+          "cells": [
+            "Customer embedding",
+            "Usually central",
+            "Varies; often product-team centered"
+          ]
+        },
+        {
+          "cells": [
+            "AI depth",
+            "Strong enough to own deployment decisions",
+            "Often deepest in RAG, agents and evaluation"
+          ]
+        },
+        {
+          "cells": [
+            "Enterprise breadth",
+            "Identity, data, integration, rollout, adoption and value",
+            "Application, model behavior, tools and evaluation"
+          ]
+        },
+        {
+          "cells": [
+            "Success measures",
+            "Adoption, workflow impact, risk, reliability and value",
+            "Task quality, product behavior, latency, cost and reliability"
+          ]
+        },
+        {
+          "cells": [
+            "Typical evidence",
+            "Discovery through adoption and measured outcome",
+            "Implementation, eval harness, failure analysis and product improvement"
+          ]
+        }
+      ],
+      "note": "Common patterns, not universal employer definitions."
+    },
+    {
+      "type": "stats",
+      "theme": "tint",
+      "kicker": "The sharpest difference",
+      "title": "Client work is what separates the two",
+      "lead": "One study compared FDE postings with every other AI engineering posting in the same monthly scrape.",
+      "items": [
+        {
+          "value": "90%",
+          "label": "of 113 AI FDE postings list direct client engagement as a responsibility.",
+          "source": {
+            "name": "Alexey Grigorev",
+            "date": "Jul 2026",
+            "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+          }
+        },
+        {
+          "value": "21%",
+          "label": "of other AI engineering postings in the same dataset expect any client interaction at all.",
+          "source": {
+            "name": "Alexey Grigorev",
+            "date": "Jul 2026",
+            "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+          }
+        },
+        {
+          "value": "2x",
+          "label": "FDE postings grew about twice as fast as AI engineering overall from January to July 2026: fourfold against a doubling.",
+          "source": {
+            "name": "Alexey Grigorev",
+            "date": "Jul 2026",
+            "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+          }
+        }
+      ],
+      "note": "Job postings show what employers ask for, not daily reality, and the sample is one analyst's scrape."
+    },
+    {
+      "type": "split",
+      "kicker": "Shared ground",
+      "title": "Where do the two roles overlap?",
+      "body": "Enough that the move between them is genuineistic in either direction. Both roles need:",
+      "list": [
+        "Production-grade Python or TypeScript and APIs.",
+        "RAG, agent tools, structured outputs and model gateways.",
+        "Task-specific evaluation, regression and trace review.",
+        "Security, privacy, latency, reliability and cost trade-offs.",
+        "Working with product, data, platform and quality teams.",
+        "Translating model behavior into a usable product experience."
+      ]
+    },
+    {
+      "type": "features",
+      "theme": "tint",
+      "cols": 2,
+      "kicker": "Breadth and depth",
+      "title": "Where does each role go further?",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "Where the FDE goes broader",
+          "text": "An FDE is typically accountable for whether the organization picked the right problem, whether the system fits enterprise identity and workflow, whether release evidence is sufficient, whether users adopt it and whether the deployment produces a measurable outcome. The role often coordinates several specialist disciplines while keeping hands-on technical depth."
+        },
+        {
+          "icon": "spark",
+          "title": "Where applied AI goes deeper",
+          "text": "An applied AI engineer often spends more time on model selection, retrieval, tool use, orchestration, prompt and context design, evaluation method, error analysis, latency and cost tuning, and product behavior. The role may own a capability used by many customers rather than one customer's complete deployment."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which path fits you, FDE or applied AI?",
+      "columns": [
+        "If you enjoy",
+        "Look at"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Customer and stakeholder discovery",
+            "FDE"
+          ]
+        },
+        {
+          "cells": [
+            "End-to-end deployment ownership",
+            "FDE"
+          ]
+        },
+        {
+          "cells": [
+            "Enterprise integration and governance",
+            "FDE"
+          ]
+        },
+        {
+          "cells": [
+            "Release, adoption and value decisions",
+            "FDE"
+          ]
+        },
+        {
+          "cells": [
+            "Deep model and agent behavior",
+            "Applied AI"
+          ]
+        },
+        {
+          "cells": [
+            "Evaluation design and error analysis",
+            "Applied AI"
+          ]
+        },
+        {
+          "cells": [
+            "Building reusable AI product capabilities",
+            "Applied AI"
+          ]
+        },
+        {
+          "cells": [
+            "Quality, latency and cost optimization",
+            "Applied AI"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "theme": "tint",
+      "title": "How should the portfolio differ?",
+      "columns": [
+        "Portfolio layer",
+        "FDE emphasis",
+        "Applied AI emphasis"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Problem",
+            "Workflow, stakeholders, baseline and value",
+            "Product task and user experience"
+          ]
+        },
+        {
+          "cells": [
+            "System",
+            "Identity, integration, operations and governance",
+            "Model, retrieval, tools and orchestration"
+          ]
+        },
+        {
+          "cells": [
+            "Evidence",
+            "Release, adoption, impact and residual risk",
+            "Evaluation, error analysis and behavior improvement"
+          ]
+        },
+        {
+          "cells": [
+            "Defense",
+            "Why this deployment should proceed",
+            "Why this AI behavior is reliable enough"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Moving across",
+      "title": "Can an applied AI engineer become an FDE?",
+      "body": [
+        "Yes. Keep your applied AI anchor and deliberately add stakeholder discovery, business baselines, enterprise architecture, identity, integrations, operational release, incident ownership, adoption and value measurement. Then prove those additions in one complete deployment case rather than listing them as concepts.",
+        "Going the other way, an FDE who wants applied AI depth adds evaluation method, error analysis and latency and cost tuning on a reusable capability."
+      ],
+      "ctas": [
+        {
+          "label": "Find your gaps with the checklist",
+          "href": "/fde-skills-portfolio-checklist",
+          "style": "ghost"
+        }
+      ],
+      "media": {
+        "src": "boardHands",
+        "alt": "A system diagram being drawn on a whiteboard"
+      }
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "FDE vs applied AI questions",
+      "open": true,
+      "items": [
+        {
+          "q": "Is an FDE the same as an applied AI engineer?",
+          "a": "No, but the roles overlap. An FDE commonly owns a customer deployment from discovery through adoption and impact, while an applied AI engineer commonly focuses on useful and reliable model-powered product behavior. Employer definitions vary."
+        },
+        {
+          "q": "Which role involves more customer interaction?",
+          "a": "FDE roles usually require more direct customer or business-team embedding. Applied AI roles are often closer to product and research teams, although some also work with customers."
+        },
+        {
+          "q": "Can an applied AI engineer become an FDE?",
+          "a": "Yes. Add stakeholder discovery, enterprise architecture, production integration, release ownership, adoption and value measurement, then prove the full lifecycle in a portfolio."
+        },
+        {
+          "q": "Which Edify Nuva program fits each role?",
+          "a": "For applied AI depth, the [AI Engineer program](/programs/ai-agentic-engineer-course). For the full deployment mandate, the [Forward Deployed AI Engineer program](/programs/forward-deployed-ai-engineer-course), or its [Salesforce](/programs/salesforce-forward-deployed-ai-engineer-course) and [ServiceNow](/programs/servicenow-forward-deployed-ai-engineer-course) versions."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "Learn it with Edify Nuva",
+      "title": "Where to go from this guide",
+      "lead": "Already strong on models and agents? The FDE programs add the discovery, integration and adoption half. Hyderabad learners can see a class before deciding.",
+      "items": [
+        {
+          "icon": "rocket",
+          "title": "Forward Deployed AI Engineer",
+          "text": "AWS, Kubernetes and AI security, for any stack",
+          "href": "/programs/forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "layers",
+          "title": "Salesforce Forward Deployed AI Engineer",
+          "text": "Agentforce, Data 360, Apex and AIforce",
+          "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+        },
+        {
+          "icon": "plug",
+          "title": "ServiceNow Forward Deployed AI Engineer",
+          "text": "AI agents, IntegrationHub, ITSM and SecOps",
+          "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+        },
+        {
+          "title": "Workday, Snowflake, Databricks and Fabric FDE",
+          "text": "Four more programs with the same business and AI modules",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "icon": "pin",
+          "title": "Free Saturday class in Gachibowli",
+          "text": "About two hours on campus at Meenakshi Tech Park every Saturday afternoon. Free, in person.",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "icon": "globe",
+          "title": "Live online FDE course",
+          "text": "Evening and weekend batches on IST and PST, the more affordable way to learn from anywhere.",
+          "href": "/online-fde-course"
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "theme": "tint",
+      "id": "guides",
+      "title": "More FDE guides",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "FDE Hub",
+          "text": "Every guide, the delivery loop, skills matrix, market and the 90-day roadmap.",
+          "meta": "Hub",
+          "href": "/fde-hub"
+        },
+        {
+          "icon": "search",
+          "title": "What is a forward deployed AI engineer?",
+          "text": "The role, what postings ask for, demand, pay and who gets hired.",
+          "meta": "Role guide",
+          "href": "/what-is-a-forward-deployed-ai-engineer"
+        },
+        {
+          "icon": "route",
+          "title": "How to become an FDE in India",
+          "text": "Anchor skills, routes by background, planning horizons and a portfolio project.",
+          "meta": "Roadmap",
+          "href": "/how-to-become-fde-india"
+        },
+        {
+          "icon": "check",
+          "title": "FDE skills and portfolio checklist",
+          "text": "Score yourself across ten capability domains and the evidence each needs.",
+          "meta": "Checklist",
+          "href": "/fde-skills-portfolio-checklist"
+        },
+        {
+          "icon": "mic",
+          "title": "FDE interview questions",
+          "text": "18 questions with model answers, two scenarios and a scoring rubric.",
+          "meta": "Interview prep",
+          "href": "/fde-interview-questions"
+        },
+        {
+          "icon": "switch",
+          "title": "FDE vs forward deployed software engineer",
+          "text": "Where software delivery depth overlaps with AI deployment, and where it differs.",
+          "meta": "Comparison",
+          "href": "/fde-vs-forward-deployed-software-engineer"
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "tight": true,
+      "content": [
+        {
+          "note": "Written by **Manikanta Kona**, founder of Edify Nuva. Reviewed by the Edify Nuva Academic Quality Team. Last reviewed 20 November 2026. [Evidence methodology](/website-facts)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Add client delivery to your AI skills",
+      "body": "Use the skills checklist to find which enterprise delivery seams are still missing from your applied AI evidence, then talk them through with an advisor or at a free Saturday class in Gachibowli.",
+      "ctas": [
+        {
+          "label": "Open the skills checklist",
+          "href": "/fde-skills-portfolio-checklist"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

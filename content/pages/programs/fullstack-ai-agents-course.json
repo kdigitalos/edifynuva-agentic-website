@@ -1,0 +1,792 @@
+{
+  "path": "/programs/fullstack-ai-agents-course",
+  "title": "Full Stack AI Developer Course in Hyderabad | Edify Nuva",
+  "description": "A full stack developer course with AI agents: TypeScript, React, Next.js, Node and FastAPI, then RAG, agents and MCP in a shipped product. Hyderabad or online.",
+  "course": {
+    "name": "FullStack & AI Agents",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "family": "Software and cloud",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Programs",
+          "href": "/programs"
+        },
+        {
+          "label": "FullStack & AI Agents"
+        }
+      ],
+      "badge": "React, Next.js, Node, FastAPI, MCP",
+      "title": "Full Stack Developer and AI Agents course in Hyderabad and online",
+      "lead": "A code-first program: TypeScript, React, Next.js, Node and FastAPI, then AI products with agents, RAG and MCP, shipped to users.",
+      "ctas": [
+        {
+          "label": "Apply or request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "Free Saturday class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "included",
+        "title": "What is included",
+        "items": [
+          "**12 curriculum sections**, from foundations to a portfolio project",
+          "**Hero project:** Production agentic SaaS, React app + LangGraph backend + MCP",
+          "Edify Nuva **Agent-Ready FullStack Engineer** certificate",
+          "Resume, LinkedIn and **mock interview** support",
+          "Learn **on campus in Gachibowli** or **live online**"
+        ],
+        "cta": {
+          "label": "Get the brochure",
+          "href": "#apply"
+        }
+      }
+    },
+    {
+      "type": "logos",
+      "title": "Where our FullStack & AI alumni work",
+      "rows": [
+        [
+          {
+            "name": "Microsoft",
+            "src": "/assets/images/logos/microsoft.webp"
+          },
+          {
+            "name": "Amazon",
+            "src": "/assets/images/logos/amazon.webp"
+          },
+          {
+            "name": "Salesforce",
+            "src": "/assets/images/logos/salesforce.webp"
+          },
+          {
+            "name": "ServiceNow",
+            "src": "/assets/images/logos/servicenow.webp"
+          },
+          {
+            "name": "Deloitte",
+            "src": "/assets/images/logos/deloitte.webp"
+          },
+          {
+            "name": "Accenture",
+            "src": "/assets/images/logos/accenture.svg"
+          },
+          {
+            "name": "Adobe",
+            "src": "/assets/images/logos/adobe.webp"
+          },
+          {
+            "name": "PepsiCo",
+            "src": "/assets/images/logos/pepsico.png"
+          },
+          {
+            "name": "Cognizant",
+            "src": "/assets/images/logos/cognizant.png"
+          }
+        ],
+        [
+          {
+            "name": "Infosys",
+            "src": "/assets/images/logos/infosys.svg"
+          },
+          {
+            "name": "TCS",
+            "src": "/assets/images/logos/tcs.svg"
+          },
+          {
+            "name": "Wipro",
+            "src": "/assets/images/logos/wipro.svg"
+          },
+          {
+            "name": "Capgemini",
+            "src": "/assets/images/logos/capgemini.png"
+          },
+          {
+            "name": "HCLTech",
+            "src": "/assets/images/logos/hcl.webp"
+          },
+          {
+            "name": "Tech Mahindra",
+            "src": "/assets/images/logos/techmahindra.png"
+          },
+          {
+            "name": "LTIMindtree",
+            "src": "/assets/images/logos/ltimindtree.webp"
+          },
+          {
+            "name": "Mphasis",
+            "src": "/assets/images/logos/mphasis.webp"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "In short",
+      "title": "What is the FullStack & AI Agents program?",
+      "body": [
+        "A full-stack AI engineer builds the whole product, the interface people use, the back end and data behind it, and the agents, retrieval and tools that make it intelligent, and ships it safely to users.",
+        "Most full-stack courses end at a CRUD app; most AI courses end at a chatbot. This program ends only when you have shipped a deployed product with a streaming React front end, a secure API, agents with MCP tools and RAG, and evals, guardrails and observability behind it."
+      ],
+      "points": [
+        {
+          "icon": "check",
+          "title": "Front end",
+          "text": "HTML, CSS, Tailwind & TypeScript; React & Next.js App Router; Streaming chat & generative UI with the AI SDK; Testing, accessibility & performance"
+        },
+        {
+          "icon": "check",
+          "title": "Back end & AI",
+          "text": "Node / FastAPI APIs, auth & PostgreSQL; LLM engineering, structured outputs & tools; RAG with pgvector & embeddings; Agents with Claude Agent SDK, OpenAI Agents SDK & LangGraph"
+        },
+        {
+          "icon": "check",
+          "title": "Ship",
+          "text": "MCP servers & third-party integrations; Evals, guardrails & tracing; CI/CD, Docker & cloud deployment; Coding-agent workflows with Claude Code & Cursor"
+        }
+      ]
+    },
+    {
+      "type": "curriculum",
+      "id": "curriculum",
+      "kicker": "Curriculum",
+      "title": "FullStack & AI Agents curriculum",
+      "sections": [
+        {
+          "title": "Fundamentals of IT & AI",
+          "meta": "5 modules",
+          "summary": "How the web, software and AI systems fit together, and where a full-stack engineer works in the 2026 stack.",
+          "modules": [
+            {
+              "title": "How Software & the Web Work",
+              "text": "Client-server, HTTP, REST and JSON; Browsers, DNS and hosting; Operating systems, terminals and Git; Cloud basics, compute, storage, networking"
+            },
+            {
+              "title": "The AI Landscape in 2026",
+              "text": "Frontier models, Claude, GPT, Gemini, and open weights; From chatbots to agents: tool use and reasoning; MCP, A2A and agent interoperability; AI engineering as part of full-stack work"
+            },
+            {
+              "title": "How LLMs Work",
+              "text": "Tokens, context windows and cost; Non-determinism and its product consequences; Structured outputs and tool calling at a glance; What LLMs can and cannot do in an app"
+            },
+            {
+              "title": "Developer Environment & Coding Agents",
+              "text": "VS Code, Node, Python and uv setup; Git and GitHub workflows; Claude Code and Cursor as pair programmers; Reviewing AI-generated code"
+            },
+            {
+              "title": "Responsible AI & Security Basics",
+              "text": "Privacy, consent and PII in apps; Prompt injection and AI-specific risks; EU AI Act and NIST AI RMF overview; Secure-by-default habits"
+            }
+          ]
+        },
+        {
+          "title": "Foundations of Web, HTML, CSS & JavaScript",
+          "meta": "6 modules",
+          "summary": "The front-end fundamentals every AI product still needs.",
+          "modules": [
+            {
+              "title": "HTML & Semantic Structure",
+              "text": "Document structure and semantic elements; Forms, inputs and accessibility; Media and metadata; SEO basics"
+            },
+            {
+              "title": "CSS, Layout & Responsive Design",
+              "text": "Box model, Flexbox and Grid; Responsive design and media queries; Tailwind CSS; Design tokens and theming"
+            },
+            {
+              "title": "Modern JavaScript",
+              "text": "ES modules, let / const, arrow functions; Arrays, objects and destructuring; Promises, async / await and fetch; Error handling and debugging"
+            },
+            {
+              "title": "DOM, Events & Browser APIs",
+              "text": "DOM manipulation and events; Local storage and web APIs; Streaming responses with fetch and SSE; Performance basics"
+            },
+            {
+              "title": "TypeScript Fundamentals",
+              "text": "Types, interfaces and generics; Typing API responses and LLM outputs; tsconfig and tooling; Migrating JavaScript to TypeScript"
+            },
+            {
+              "title": "Tooling, npm, Vite & Testing",
+              "text": "npm / pnpm and package management; Vite build tooling; Vitest and Playwright basics; Linting and formatting"
+            }
+          ]
+        },
+        {
+          "title": "Modern Frontend with React & Next.js",
+          "meta": "6 modules",
+          "summary": "Build the interfaces AI products need, streaming, generative UI and real-time state.",
+          "modules": [
+            {
+              "title": "React Fundamentals",
+              "text": "Components, props and JSX; State, events and lists; Hooks, useState, useEffect, useRef; Component design"
+            },
+            {
+              "title": "State, Data Fetching & Forms",
+              "text": "Context and reducers; TanStack Query and server state; React Hook Form and Zod validation; Optimistic updates"
+            },
+            {
+              "title": "Next.js App Router",
+              "text": "Routing, layouts and server components; Server actions and route handlers; Rendering strategies and caching; Deployment on Vercel"
+            },
+            {
+              "title": "Building AI Chat & Streaming UIs",
+              "text": "Vercel AI SDK and useChat; Streaming tokens and tool-call rendering; Generative UI components; Handling errors, retries and cancellation"
+            },
+            {
+              "title": "Design Systems & Component Libraries",
+              "text": "shadcn/ui and Radix; Accessibility and keyboard navigation; Dark mode and theming; Storybook basics"
+            },
+            {
+              "title": "Frontend Testing & Performance",
+              "text": "Testing Library and Playwright; Core Web Vitals; Bundle analysis and lazy loading; Monitoring front-end errors"
+            }
+          ]
+        },
+        {
+          "title": "Backend with Node.js & TypeScript",
+          "meta": "5 modules",
+          "summary": "APIs, auth and data, the backbone of any app, AI or not.",
+          "modules": [
+            {
+              "title": "Node.js & Express / Fastify",
+              "text": "Node runtime and modules; REST APIs with Express or Fastify; Middleware, validation and errors; OpenAPI documentation"
+            },
+            {
+              "title": "Databases, PostgreSQL & Prisma",
+              "text": "Relational modeling and SQL; Prisma or Drizzle ORM; Migrations and seeding; pgvector for embeddings"
+            },
+            {
+              "title": "Authentication & Authorization",
+              "text": "Sessions, JWT and OAuth; Auth.js, Clerk or Supabase Auth; Role-based access control; Securing AI endpoints"
+            },
+            {
+              "title": "Real-Time & Background Jobs",
+              "text": "WebSockets and Server-Sent Events; Queues with BullMQ and Redis; Long-running agent jobs; Webhooks"
+            },
+            {
+              "title": "Node.js Testing & API Security",
+              "text": "Vitest and supertest; Rate limiting and CORS; Input validation and OWASP basics; Secrets management"
+            }
+          ]
+        },
+        {
+          "title": "Python & FastAPI for AI Services",
+          "meta": "5 modules",
+          "summary": "The language of AI tooling, and the service layer agents run behind.",
+          "modules": [
+            {
+              "title": "Python Fundamentals for JavaScript Developers",
+              "text": "Syntax, types and collections; Functions, classes and modules; Virtual environments and uv; Python vs JavaScript idioms"
+            },
+            {
+              "title": "Typing, Pydantic & Async Python",
+              "text": "Type hints and Pydantic models; asyncio and httpx; Concurrency for LLM calls; Testing with pytest"
+            },
+            {
+              "title": "FastAPI Services",
+              "text": "Routes, dependency injection and validation; Streaming responses and background tasks; Auth and rate limiting; OpenAPI and client generation"
+            },
+            {
+              "title": "SQL & Data Access in Python",
+              "text": "SQLAlchemy and Alembic; PostgreSQL and pgvector; Query performance; Data privacy and PII handling"
+            },
+            {
+              "title": "Docker & Deploying Python Services",
+              "text": "Dockerfiles and compose; Deploying to Railway, Fly.io, AWS or GCP; Environment configuration; Health checks and logging"
+            }
+          ]
+        },
+        {
+          "title": "LLM Engineering",
+          "meta": "5 modules",
+          "summary": "Work with models as an engineer, reliably, cheaply and safely.",
+          "modules": [
+            {
+              "title": "Model APIs, Anthropic, OpenAI, Google & Open Weights",
+              "text": "Messages and Responses APIs; System prompts and multi-turn; Model selection, quality, cost, latency; Running open-weight models with Ollama"
+            },
+            {
+              "title": "Prompt & Context Engineering",
+              "text": "Instruction design and examples; Context engineering, what goes in the window; Prompt caching and extended thinking; Prompt versioning"
+            },
+            {
+              "title": "Structured Outputs & Tool Calling",
+              "text": "JSON schema and Zod / Pydantic outputs; Function and tool calling patterns; Parallel tools and error handling; Computer use and browser tools (overview)"
+            },
+            {
+              "title": "Multimodal, Vision, Audio & Documents",
+              "text": "Image and PDF understanding; Speech-to-text and text-to-speech; Document extraction pipelines; Multimodal UI patterns"
+            },
+            {
+              "title": "Cost, Latency, Caching & Fine-Tuning",
+              "text": "Token accounting and budgets; Caching, batching and routing; Streaming for perceived latency; When to fine-tune vs prompt vs RAG"
+            }
+          ]
+        },
+        {
+          "title": "RAG & Knowledge Features",
+          "meta": "5 modules",
+          "summary": "Ground your product in its own data, and prove the retrieval works.",
+          "modules": [
+            {
+              "title": "Embeddings & Vector Search",
+              "text": "Embedding models; pgvector, Qdrant, Pinecone and Chroma; Similarity search and filtering; Indexing at scale"
+            },
+            {
+              "title": "Document Processing & Chunking",
+              "text": "Parsing PDFs, HTML and office docs; Chunking strategies and metadata; Incremental ingestion; Permission-aware retrieval"
+            },
+            {
+              "title": "Advanced RAG",
+              "text": "Hybrid search and reranking; Query rewriting; Agentic RAG; Citations and grounding verification"
+            },
+            {
+              "title": "Memory & Personalization",
+              "text": "Short-term vs long-term memory; User and session memory patterns; Summarization; Privacy in memory systems"
+            },
+            {
+              "title": "Evaluating Retrieval",
+              "text": "Retrieval metrics; RAG eval frameworks; Golden datasets; Iterating on quality"
+            }
+          ]
+        },
+        {
+          "title": "Agentic AI, Frameworks & Patterns",
+          "meta": "6 modules",
+          "summary": "Build agents that finish the job, with the frameworks product teams use.",
+          "modules": [
+            {
+              "title": "Agent Architectures",
+              "text": "The agent loop, perceive, reason, act; ReAct, plan-and-execute and reflection; Single vs multi-agent; When not to build an agent"
+            },
+            {
+              "title": "Claude Agent SDK",
+              "text": "Agent loop, built-in tools and subagents; Hooks, skills and memory; Building a research and support agent; Deployment patterns"
+            },
+            {
+              "title": "OpenAI Agents SDK & Vercel AI SDK Agents",
+              "text": "Agents, tools, handoffs and guardrails; Responses API; AI SDK agent loops in TypeScript; Choosing a framework"
+            },
+            {
+              "title": "LangGraph & Stateful Workflows",
+              "text": "Graphs, state and persistence; Human-in-the-loop interrupts; Long-running and background agents; LangGraph Platform"
+            },
+            {
+              "title": "Multi-Agent Orchestration & Human-in-the-Loop",
+              "text": "Supervisor and swarm patterns; Handoffs and shared state; Approval gates and escalation; Failure handling"
+            },
+            {
+              "title": "Agent UX Patterns",
+              "text": "Showing plans, tools and progress; Confirmations and undo; Trust and transparency in UI; Feedback capture"
+            }
+          ]
+        },
+        {
+          "title": "MCP & Tool Engineering",
+          "meta": "4 modules",
+          "summary": "Connect agents to your product and the world, safely and reusably.",
+          "modules": [
+            {
+              "title": "Model Context Protocol Fundamentals",
+              "text": "Hosts, clients, servers, tools, resources and prompts; Transports and auth; The MCP ecosystem; Security model"
+            },
+            {
+              "title": "Building MCP Servers in TypeScript & Python",
+              "text": "MCP SDKs; Exposing your app's APIs as tools; Tool contracts agents understand; Testing and publishing"
+            },
+            {
+              "title": "Tool Design & Reliability",
+              "text": "Idempotent, safe tool design; Error contracts and retries; Confirmation and approval patterns; Tool evaluation"
+            },
+            {
+              "title": "Integrating Third-Party Services & Enterprise MCP",
+              "text": "Stripe, Slack, GitHub and Google Workspace tools; Salesforce and ServiceNow MCP servers; Webhooks and events; Permissions across boundaries"
+            }
+          ]
+        },
+        {
+          "title": "Evals, Guardrails & Observability",
+          "meta": "5 modules",
+          "summary": "The discipline that separates demos from products.",
+          "modules": [
+            {
+              "title": "Evaluation Fundamentals",
+              "text": "What to measure and why; Golden datasets and rubrics; Offline vs online evaluation; Evals in CI"
+            },
+            {
+              "title": "LLM-as-Judge & Agent Evals",
+              "text": "Judge design and calibration; Trajectory and tool-use evals; Braintrust, LangSmith, Langfuse and promptfoo; Regression suites"
+            },
+            {
+              "title": "Guardrails & Safety Engineering",
+              "text": "Input and output guardrails; Prompt injection and jailbreak defense; PII and content filtering; Permission boundaries for tools"
+            },
+            {
+              "title": "Observability, Tracing & Cost Monitoring",
+              "text": "OpenTelemetry for LLM apps; Traces and token accounting; Dashboards and alerts; Debugging agent failures"
+            },
+            {
+              "title": "Red-Teaming & Product Safety",
+              "text": "Attack taxonomies; Automated red-teaming; Abuse prevention and rate limiting; Incident response"
+            }
+          ]
+        },
+        {
+          "title": "DevOps, Deployment & AI-Native Development",
+          "meta": "5 modules",
+          "summary": "Ship and run full-stack AI products, with coding agents as part of the team.",
+          "modules": [
+            {
+              "title": "CI/CD & Cloud Deployment",
+              "text": "GitHub Actions pipelines; Vercel, Railway, Fly.io and AWS; Environments and secrets; Preview deployments"
+            },
+            {
+              "title": "Docker, Containers & Infrastructure",
+              "text": "Docker and compose for full-stack apps; Managed databases and Redis; Infrastructure as code basics; Scaling and cost"
+            },
+            {
+              "title": "Monitoring, Analytics & Product Metrics",
+              "text": "Error tracking with Sentry; Product analytics with PostHog; AI feature metrics, usage, quality, cost; Feature flags"
+            },
+            {
+              "title": "Claude Code, Cursor & Spec-Driven Development",
+              "text": "Claude Code workflows, CLAUDE.md and skills; Cursor agent mode; Spec-first and test-first with agents; Code review of AI-generated code"
+            },
+            {
+              "title": "Building Your Own Coding Agent (Overview)",
+              "text": "Repository tools and sandboxing; Plan, edit, run, test loop; Safety and evaluation; Where coding agents fit in a team"
+            }
+          ]
+        },
+        {
+          "title": "Capstone, Portfolio & Career",
+          "meta": "3 modules",
+          "summary": "A production full-stack AI product with agents, evals and users, verifiable by employers.",
+          "modules": [
+            {
+              "title": "Capstone, Full-Stack AI Product",
+              "text": "Next.js front end with streaming chat and generative UI; FastAPI or Node back end with auth, PostgreSQL and pgvector; Agents with Claude Agent SDK or LangGraph, MCP tools and RAG; Evals, guardrails, tracing and deployment with a public verification URL"
+            },
+            {
+              "title": "MCP Server & Integration Project",
+              "text": "Expose your product as an MCP server; Integrate a third-party service; Tool evaluation and safety; Demo in Claude and Cursor"
+            },
+            {
+              "title": "Portfolio, GitHub & Interviews",
+              "text": "GitHub portfolio with READMEs and demos; Resume rewrite around shipped products; Full-stack and AI interview practice, system design and live coding; Introductions to employers where your role fits"
+            }
+          ]
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Download the full syllabus",
+          "href": "#apply"
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "theme": "tint",
+      "kicker": "Real-time projects",
+      "title": "Projects you build in class",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "rocket",
+          "title": "Production agentic SaaS, React app + LangGraph backend + MCP",
+          "text": "Build an end-to-end fullstack AI agent product, React 19 frontend, FastAPI + LangGraph backend, MCP server, evals, shipped to users with cost, safety, and observability dialled in."
+        },
+        {
+          "icon": "layers",
+          "title": "Agent admin + observability dashboard",
+          "text": "Ship a React/TanStack Query admin console, agent run history, eval scoreboard, prompt diff viewer, cost & latency analytics, backed by FastAPI + ClickHouse."
+        },
+        {
+          "icon": "plug",
+          "title": "Real-time multi-user agent collab app",
+          "text": "Build a real-time collaborative agent workspace, Yjs CRDT, WebSocket streaming from a LangGraph backend, presence + cursors, auth + tenancy."
+        },
+        {
+          "icon": "code",
+          "title": "Your AI fullstack agent product in a controlled project environment",
+          "text": "Pick a partner workflow. Ship a production fullstack agent product, React app, FastAPI + LangGraph backend, MCP server, evals, to a partner team that's running it for users."
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "kicker": "Tools you'll master",
+      "title": "Tools you work with",
+      "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Vite",
+        "Tailwind",
+        "shadcn/ui",
+        "TanStack Query",
+        "Zustand",
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL",
+        "Redis",
+        "OpenAI",
+        "Anthropic",
+        "Hugging Face",
+        "LangChain",
+        "LangGraph",
+        "LangSmith",
+        "MCP",
+        "Pinecone",
+        "v0",
+        "Cursor AI",
+        "Playwright",
+        "Vitest",
+        "Docker",
+        "Kubernetes",
+        "GitHub",
+        "GitHub Actions",
+        "Terraform",
+        "AWS",
+        "Vercel"
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "Careers",
+      "title": "Roles this course prepares you for",
+      "items": [
+        {
+          "icon": "rise",
+          "title": "Full-Stack Developer (AI products)",
+          "text": "Build web applications with AI features end to end."
+        },
+        {
+          "icon": "rise",
+          "title": "AI Application Engineer",
+          "text": "Ship chat, agent and RAG features into products."
+        },
+        {
+          "icon": "rise",
+          "title": "Frontend Engineer (React / Next.js)",
+          "text": "AI-native interfaces with streaming and generative UI."
+        },
+        {
+          "icon": "rise",
+          "title": "Backend Engineer (Node / FastAPI)",
+          "text": "APIs, data and agent services behind AI products."
+        },
+        {
+          "icon": "rise",
+          "title": "Agentic AI Engineer",
+          "text": "Multi-agent systems with MCP tools and evals."
+        },
+        {
+          "icon": "rise",
+          "title": "MCP / Integration Engineer",
+          "text": "Expose products as MCP servers and integrate third-party tools."
+        },
+        {
+          "icon": "rise",
+          "title": "Product Engineer",
+          "text": "Own features from design to deployment in AI startups."
+        },
+        {
+          "icon": "rise",
+          "title": "Founding Engineer",
+          "text": "Build the first version of an AI product."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "navy",
+      "kicker": "Certification",
+      "title": "Agent-Ready FullStack Engineer certificate",
+      "body": "For the successful design, build, and production deployment of a fullstack agent product, React/Next.js app, FastAPI + LangGraph backend, MCP server, and eval harness, graded against the 2026 Agent-Ready rubric.",
+      "points": [
+        {
+          "icon": "shield",
+          "title": "Mapped to known credentials",
+          "text": "The course work is mapped to LangChain Academy badges, AWS Solutions Architect, and Vercel certifications. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+        },
+        {
+          "icon": "shield",
+          "title": "Project artifact included",
+          "text": "The certificate names your project and links to the deployed React app + FastAPI/LangGraph backend + MCP server + eval harness."
+        },
+        {
+          "icon": "shield",
+          "title": "Enhanced skill validation",
+          "text": "Graded against the 2026 Agent-Ready rubric: React/Next.js architecture, FastAPI design, LangGraph orchestration, MCP integration, evals, and cost guardrails. No pass/fail, a level 1-5 band."
+        },
+        {
+          "icon": "shield",
+          "title": "Verifiable on a public URL",
+          "text": "Each credential has a public verification page recruiters can check in 10 seconds, no PDF back-and-forth."
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "kicker": "Two ways to learn",
+      "title": "On campus in Gachibowli, or live online",
+      "lead": "Same curriculum, same mentors, same project. Only the schedule changes.",
+      "items": [
+        {
+          "tag": "Hyderabad campus",
+          "title": "On campus at Meenakshi Tech Park",
+          "body": "Learn in person with mentors in the room. Visit first at the free Saturday afternoon class.",
+          "list": [
+            "Weekday and weekend batches",
+            "Live code and configuration reviews",
+            "Free class every Saturday afternoon"
+          ],
+          "ctas": [
+            {
+              "label": "Book a Saturday seat",
+              "href": "/free-fde-class-hyderabad"
+            }
+          ]
+        },
+        {
+          "tag": "Live online",
+          "visual": "zones",
+          "title": "Live online, on IST and PST",
+          "body": "Evening and weekend live classes with 1:1 mentoring and a trainer in every class.",
+          "list": [
+            "A trainer teaches every class",
+            "IST and PST batches"
+          ],
+          "ctas": [
+            {
+              "label": "Talk to an advisor",
+              "href": "#apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "quotes": true,
+      "kicker": "Your instructors",
+      "title": "Who teaches the course",
+      "items": [
+        {
+          "name": "Manikanta Kona",
+          "photo": "/assets/images/people/manikanta-kona.png",
+          "role": "Founder, Edify",
+          "quote": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning."
+        },
+        {
+          "name": "Ravi Krishna",
+          "photo": "/assets/images/people/ravi-krishna.png",
+          "role": "Chief Technologist, Edify",
+          "quote": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions."
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "kicker": "Career support",
+      "title": "Career support that comes with the course",
+      "lead": "Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "doc",
+          "title": "Portfolio",
+          "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+        },
+        {
+          "icon": "user",
+          "title": "Resume",
+          "text": "A one-page resume rebuilt around the systems you built, your course project and its business outcome."
+        },
+        {
+          "icon": "handshake",
+          "title": "LinkedIn and introductions",
+          "text": "LinkedIn profile work, plus introductions to employers where your background fits the role."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Questions about this course",
+      "lead": "Something missing? Book a 20‑minute advisor call.",
+      "open": true,
+      "items": [
+        {
+          "q": "Do I need a CS background or prior fullstack experience?",
+          "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom, BBA, and zero React or Python exposure is assumed. The opening modules cover JavaScript/TypeScript, Python, and the web platform from scratch. What you do need is consistency and regular practice."
+        },
+        {
+          "q": "Will I actually ship a production app, or only build toy demos?",
+          "a": "You ship a one. Every learner deploys a project fullstack agent product, a React/Next.js app, a FastAPI + LangGraph backend, an MCP server with auth, and an eval harness, to a live URL on Vercel + a Python host. Every lab, project, and the project are live artifacts you can demo to recruiters, not slide decks."
+        },
+        {
+          "q": "Which framework + AI stack will I use?",
+          "a": "Frontend: React 19, Next.js App Router, TypeScript, Tailwind, server components, streaming UI. Backend: FastAPI, Python, async I/O, Postgres, Redis. AI layer: LangGraph for agent orchestration, MCP servers for tools, evals + observability, plus cost & safety guardrails."
+        },
+        {
+          "q": "Will I learn evals, observability, and cost guardrails?",
+          "a": "Yes, they're a first-class section, not a footnote. You build an eval harness for your agent flows, wire tracing + observability dashboards, and ship cost & safety guardrails (token budgets, rate limits, prompt-injection defenses) before you're allowed to call the project done."
+        },
+        {
+          "q": "How is the learning workload structured?",
+          "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+        },
+        {
+          "q": "Is placement support really 1:1, and which companies hire fullstack AI engineers?",
+          "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+        },
+        {
+          "q": "Online, weekend, or on-campus?",
+          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same fullstack agent project, only the schedule changes."
+        },
+        {
+          "q": "What if I fall behind, or can't continue mid-class?",
+          "a": "Freeze your seat for up to 90 days and rejoin the next class, no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "See the classroom before you decide",
+      "body": "Join a free class at our Gachibowli campus any Saturday afternoon, or book a 20-minute call with an advisor from anywhere.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

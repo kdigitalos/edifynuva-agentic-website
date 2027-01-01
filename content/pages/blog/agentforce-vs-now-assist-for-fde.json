@@ -1,0 +1,256 @@
+{
+ "path": "/blog/agentforce-vs-now-assist-for-fde",
+ "title": "Agentforce vs Now Assist: Comparing Enterprise AI Agents",
+ "description": "Agentforce vs Now Assist, now ServiceNow Otto, compared from the deployer's seat: agent design, MCP support, testing and governance, from vendor documentation.",
+ "card": {
+  "category": "Blog",
+  "date": "2026-11-22",
+  "summary": "Agentforce and ServiceNow's agent platform compared for deployers: renamed features, design, MCP, testing, governance and which to learn first.",
+  "read": "6 min",
+  "topic": "Platforms"
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Agentforce vs Now Assist: a deployer's comparison",
+   "description": "Salesforce Agentforce and ServiceNow Now Assist (now ServiceNow Otto) compared from the deployer's seat: design, MCP, testing and governance, from vendor docs.",
+   "mainEntityOfPage": "https://www.edifynuva.com/blog/agentforce-vs-now-assist-for-fde",
+   "publisher": {
+    "@id": "https://www.edifynuva.com/#org"
+   },
+   "datePublished": "2026-11-22",
+   "dateModified": "2026-11-22"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Blog",
+     "href": "/blog"
+    },
+    {
+     "label": "Agentforce vs Now Assist"
+    }
+   ],
+   "badge": "Platforms, 22 Nov 2026, 6 min read",
+   "title": "Agentforce vs Now Assist: a deployer's comparison",
+   "lead": [
+    "Agentforce and ServiceNow's agent platform, Now Assist, now branded ServiceNow Otto, both put AI agents to work on enterprise data, but Agentforce starts from customer and sales data while ServiceNow starts from IT and operations workflows. For an FDE the differences are in how you design routing, connect systems, test and get governance sign-off."
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "The short answer",
+     "id": "short-answer"
+    },
+    "Agentforce and ServiceNow's agent platform solve the same problem, putting AI agents to work on enterprise data, but they start from different systems of record: Salesforce from customer, sales and service data, ServiceNow from IT, employee and operations workflows. For a forward deployed engineer, the platform is usually chosen before you arrive, so the useful question is not which is better but how the deployment work differs on each.",
+    "This comparison sticks to features the vendors document, with links, and it reads them from the deployer's side: what you design, what you connect, how you test, and how you govern.",
+    {
+     "h2": "First, the names have changed",
+     "id": "names"
+    },
+    "Both vendors renamed key parts of their AI products in the last year, and old tutorials will confuse you if you do not know it.",
+    {
+     "ul": [
+      "**Now Assist is now branded ServiceNow Otto.** ServiceNow's August 2026 release notes for ITSM state that \"Now Assist, Moveworks, and 'AI Experience' branding has been renamed to ServiceNow Otto\" across labels and documentation ([ServiceNow release notes](https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-now-assist.html)). Job postings and older courses will keep saying Now Assist for a while. In this post we use both names.",
+      "**Agentforce topics are now subagents.** Salesforce's own guide says \"Topics are now subagents\", and the Topic Selector is now the Agent Router ([Salesforce Agentforce guide](https://www.salesforce.com/agentforce/legacy-guide/)).",
+      "**Data Cloud is now Data 360.** Salesforce renamed its data platform at Dreamforce 2025 as part of Agentforce 360 ([Salesforce Ben](https://www.salesforceben.com/salesforce-data-cloud-renamed-to-data-360-as-part-of-agentforce-360/))."
+     ]
+    },
+    {
+     "h2": "Side by side, from the deployer's seat",
+     "id": "compare"
+    },
+    {
+     "table": [
+      [
+       "What you deal with",
+       "Salesforce Agentforce",
+       "ServiceNow (Now Assist, now ServiceNow Otto)"
+      ],
+      [
+       "Where agents are built",
+       "Agentforce Builder",
+       "AI Agent Studio"
+      ],
+      [
+       "Unit of design",
+       "Subagents (formerly topics), each with a classification description, scope, instructions and actions",
+       "AI agents with tools, run inside agentic workflows"
+      ],
+      [
+       "How actions are implemented",
+       "Flow, Apex, prompt templates, MuleSoft API, External Service and predictive models",
+       "Platform workflows and tools, plus custom skills built in the AI Skill Kit"
+      ],
+      [
+       "Data the agent reasons over",
+       "CRM records and Data 360",
+       "Platform records, knowledge bases and the Knowledge Graph"
+      ],
+      [
+       "Connecting to outside tools through MCP",
+       "Native MCP client, plus partner MCP servers listed on AgentExchange",
+       "MCP Client inside AI Agent Studio"
+      ],
+      [
+       "Letting outside agents in through MCP",
+       "Salesforce Hosted MCP Servers",
+       "MCP Server Console, new in the Zurich release"
+      ],
+      [
+       "Testing before launch",
+       "Agentforce Testing Center",
+       "Simulation, execution logs and versioning in AI Agent Studio; evaluation tools in the AI Skill Kit"
+      ],
+      [
+       "Watching it in production",
+       "Agentforce Command Center",
+       "AI Agent Analytics dashboard"
+      ],
+      [
+       "Governance",
+       "Org permissions and the agent's scope and instructions",
+       "Control Tower, AI Guardian, and AI Risk and Compliance content aligned to the EU AI Act and NIST AI RMF"
+      ]
+     ]
+    },
+    "Sources for the table: Salesforce's [Agentforce 3 announcement](https://www.salesforce.com/news/press-releases/2025/06/23/agentforce-3-announcement/) and [Agentforce guide](https://www.salesforce.com/agentforce/legacy-guide/), the [Hosted MCP Servers announcement](https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mcp-servers-are-now-generally-available), and ServiceNow's [AI tools overview](https://www.servicenow.com/docs/r/intelligent-experiences/enable-ai-experiences/sn-ai-impl-overview-tools.html), [MCP Client docs](https://www.servicenow.com/docs/r/intelligent-experiences/enable-ai-experiences/mcp-client.html) and [MCP Server Console release notes](https://www.servicenow.com/docs/r/zurich/release-notes/mcp-server-console-rn.html). Features vary by edition, license and release, so confirm against the customer's org.",
+    {
+     "h2": "Design: routing language versus workflow",
+     "id": "design"
+    },
+    "On Agentforce, much of your design effort goes into how the agent routes a request. Salesforce's guide explains that the reasoning engine picks a subagent using only its name and classification description, then loads that subagent's instructions and actions. Two subagents with overlapping descriptions will steal each other's requests. The same guide recommends keeping an agent to 10 to 15 subagents, and warns that instructions are interpreted by the model and are non-deterministic, so they do not replace coded business rules. Hard rules belong in Flow or Apex, or in Agent Script, which Salesforce introduced for more deterministic control.",
+    "On ServiceNow, agents usually sit inside a workflow the platform already runs: an incident, a request, a case. Much of your design effort goes into which steps the agent owns, which tools it may call, and where the existing workflow takes back control. If you know ITSM processes, a large part of the design is already familiar.",
+    {
+     "note": "**Deployer's takeaway:** on Agentforce, test routing early with deliberately ambiguous requests. On ServiceNow, map the existing workflow states before giving an agent any tool that changes them."
+    },
+    {
+     "h2": "Integration: both now speak MCP",
+     "id": "integration"
+    },
+    "Both platforms now support the Model Context Protocol in both directions. Salesforce announced a native MCP client so Agentforce agents can connect to any MCP-compliant server. ServiceNow's MCP Client lets agents in AI Agent Studio use externally hosted MCP tools. Going the other way, Salesforce Hosted MCP Servers and ServiceNow's MCP Server Console let agents outside the platform reach into it.",
+    "In practice this means a deployment rarely stays on one platform. A ServiceNow agent may need a customer's Salesforce account history, or an Agentforce agent may need to open an IT ticket. The engineer who can reason about identity, permissions and logging across that boundary is the one who gets trusted with production. [MCP explained for forward deployed engineers](/blog/mcp-explained-for-forward-deployed-engineers) walks through the protocol with an example.",
+    {
+     "h2": "Testing and monitoring",
+     "id": "testing"
+    },
+    "Salesforce describes Agentforce Testing Center as simulating behavior \"at scale with state injection and AI-driven evals\", and Command Center as its observability layer for agents in production. ServiceNow's AI Agent Studio lets you simulate tasks, view execution logic, read execution logs and track versions, and its AI Agent Analytics dashboard reports usage and execution volume.",
+    "Neither tool writes your test cases. The categories that matter, including what the agent must never do, still come from discovery with the customer. [Evals for enterprise AI agents](/blog/evals-for-enterprise-ai-agents) covers how to build them.",
+    {
+     "h2": "Governance: who will say yes to launch",
+     "id": "governance"
+    },
+    "On ServiceNow, governance has its own product surface. ServiceNow documents Control Tower for managing AI models and agents from intake through deployment, AI Guardian for monitoring generative output for offensive content, sensitive topics and security threats, and AI Risk and Compliance with prebuilt content aligned to the EU AI Act and the NIST AI Risk Management Framework. Expect the customer's risk team to ask how your agent is registered and monitored there.",
+    "On Salesforce, the first line of control is the org itself: what the running user can see and do, plus the scope and instructions you give each subagent. Expect the customer's Salesforce architects to review permissions as closely as the agent's behavior.",
+    {
+     "h2": "Which one should you learn first?",
+     "id": "which"
+    },
+    "Pick the one closest to the work you already know, and learn the other well enough to integrate with it.",
+    {
+     "ul": [
+      "**Start with Salesforce** if you come from sales, service or marketing operations, or already hold Salesforce admin or developer experience. The [Salesforce Forward Deployed AI Engineer](/programs/salesforce-forward-deployed-ai-engineer-course) track builds on that.",
+      "**Start with ServiceNow** if you come from IT support, ITSM, HR service delivery or operations. The [ServiceNow Forward Deployed AI Engineer](/programs/servicenow-forward-deployed-ai-engineer-course) track builds on that.",
+      "**Start platform neutral** if you are a software engineer with no platform background. The [Forward Deployed AI Engineer](/programs/forward-deployed-ai-engineer-course) track teaches the method on frontier model APIs first."
+     ]
+    },
+    "Hyderabad is a strong place to have either skill. On AmbitionBox it has the largest city sample of reported [Salesforce developer salaries](https://www.ambitionbox.com/profile/salesforce-developer-salary) (10.4k) and [ServiceNow developer salaries](https://www.ambitionbox.com/profile/servicenow-developer-salary) (7.3k) in India. That measures reported salaries, not open jobs, but it shows where the platform work is concentrated. See [Hyderabad's GCC boom and FDE jobs](/blog/hyderabad-gcc-boom-and-fde-jobs) for the local picture.",
+    {
+     "h2": "The skills that transfer between them",
+     "id": "transfer"
+    },
+    "Strip away the product names and the deployment work is the same on both: find the decision worth automating, connect the agent to data with the right identity, keep hard rules out of prompts, test against cases from work, and drive adoption after launch. Salesforce says firms in its FDE Partner Network have driven one-third of all successful Agentforce implementations ([Salesforce, 15 April 2026](https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/)), a reminder that deployment skill, not product access, is what separates a pilot from production."
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Platform questions from learners",
+   "open": true,
+   "items": [
+    {
+     "q": "Is Now Assist the same as ServiceNow Otto?",
+     "a": "ServiceNow's August 2026 release notes say Now Assist, Moveworks and AI Experience branding was renamed to ServiceNow Otto. Older material and many job postings still use Now Assist."
+    },
+    {
+     "q": "What is the difference between Agentforce and ServiceNow AI agents?",
+     "a": "Agentforce agents start from Salesforce customer, sales and service data and are built from subagents with instructions and actions. ServiceNow agents are built in AI Agent Studio and usually run inside IT, employee and operations workflows. Both support MCP and both have testing and monitoring tools."
+    },
+    {
+     "q": "Should I learn Agentforce or ServiceNow AI first?",
+     "a": "The one closest to your current experience. Sales, service or CRM background points to Agentforce. IT service, HR service or operations background points to ServiceNow."
+    },
+    {
+     "q": "Does Edify Nuva teach both?",
+     "a": "Yes, as two separate tracks: Salesforce Forward Deployed AI Engineer and ServiceNow Forward Deployed AI Engineer, on campus in Gachibowli and live online."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "cols": true,
+   "id": "related",
+   "title": "Read next",
+   "items": [
+    {
+     "icon": "plug",
+     "title": "MCP explained for forward deployed engineers",
+     "text": "How the Model Context Protocol connects agents to Salesforce, ServiceNow and legacy systems.",
+     "meta": "Practice",
+     "href": "/blog/mcp-explained-for-forward-deployed-engineers"
+    },
+    {
+     "icon": "check",
+     "title": "Evals for enterprise AI agents",
+     "text": "Test sets, rubric grading, regression and human review before launch.",
+     "meta": "Practice",
+     "href": "/blog/evals-for-enterprise-ai-agents"
+    },
+    {
+     "icon": "pin",
+     "title": "Hyderabad's GCC boom and FDE jobs",
+     "text": "Where forward deployed and applied AI roles sit inside Hyderabad's capability centers.",
+     "meta": "Hyderabad",
+     "href": "/blog/hyderabad-gcc-boom-and-fde-jobs"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "tight": true,
+   "content": [
+    {
+     "note": "Published 22 November 2026 by Edify Nuva. Every figure links to its source and was checked on 20 to 22 November 2026. [Evidence methodology](/website-facts)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Not sure which platform track fits you?",
+   "body": "An advisor maps your background to one of the seven FDE programs. In Hyderabad, bring your questions to a free Saturday class at the Gachibowli campus.",
+   "ctas": [
+    {
+     "label": "Compare the FDE programs",
+     "href": "/forward-deployed-engineer-course"
+    },
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+  "path": "/programs",
+  "title": "AI Courses in Hyderabad: FDE, Salesforce, ServiceNow",
+  "description": "Every Edify Nuva course: forward deployed engineering, Salesforce, ServiceNow, Workday, AI and data, full stack. In Hyderabad or live online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Programs"
+        }
+      ],
+      "badge": "Five program families, Campus and live online",
+      "title": "AI courses in Hyderabad and live online",
+      "lead": "Start with a forward deployed engineer program, or go deep on one platform: Salesforce, ServiceNow, Workday, AI and data, or full stack development.",
+      "ctas": [
+        {
+          "label": "Explore all programs",
+          "href": "#program-list"
+        },
+        {
+          "label": "Ask an advisor",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ],
+      "chips": [
+        {
+          "label": "FDE",
+          "href": "#forward-deployed-engineering"
+        },
+        {
+          "label": "Salesforce",
+          "href": "#salesforce"
+        },
+        {
+          "label": "ServiceNow",
+          "href": "#servicenow"
+        },
+        {
+          "label": "Workday",
+          "href": "#workday"
+        }
+      ],
+      "aside": {
+        "type": "included",
+        "title": "Every program includes",
+        "items": [
+          "**Live classes** on campus in Gachibowli or online, with evening and weekend batches",
+          "A **production-style project** with an AI agent layer, reviewed by mentors",
+          "**1:1 code review** from practicing engineers",
+          "**Career support**: portfolio, resume, LinkedIn and mock interviews",
+          "**Fees in writing** from an advisor before you pay anything"
+        ],
+        "cta": {
+          "label": "Get the brochure",
+          "href": "#apply"
+        }
+      }
+    },
+    {
+      "type": "split",
+      "kicker": "Not sure where to begin?",
+      "title": "Choose by the role you want",
+      "body": [
+        "Start from the job you want, not the tool that is trending. An advisor maps your background to a practical learning path and shows you a class project before you enroll.",
+        "New to the field? Read [what a forward deployed engineer does](/what-is-a-forward-deployed-ai-engineer) and [how the seven FDE programs compare](/forward-deployed-engineer-course)."
+      ],
+      "ctas": [
+        {
+          "label": "Book an advisor call",
+          "href": "#apply"
+        }
+      ],
+      "points": [
+        {
+          "icon": "graduate",
+          "title": "Students",
+          "text": "Start with a full stack, data or FDE program and graduate with a shipped project. [For students](/fde-course-for-students)."
+        },
+        {
+          "icon": "switch",
+          "title": "Career switchers",
+          "text": "Pick the role closest to the work you already know: support, testing, analysis or operations. [For career switchers](/fde-course-for-career-switchers)."
+        },
+        {
+          "icon": "rise",
+          "title": "Working professionals",
+          "text": "Go deeper on the platform you already run, in weekend and evening batches. [For working professionals](/fde-course-for-working-professionals)."
+        }
+      ]
+    },
+    {
+      "type": "catalog",
+      "id": "program-list",
+      "theme": "tint",
+      "kicker": "The full catalog",
+      "title": "Every course, grouped by family",
+      "lead": "Forward deployed engineering comes first. The other courses go deep on one role or platform.",
+      "families": [
+        {
+          "name": "Forward deployed engineering",
+          "items": [
+            {
+              "title": "Forward Deployed AI Engineer",
+              "href": "/programs/forward-deployed-ai-engineer-course",
+              "meta": "AWS, Terraform, Kubernetes, AI security"
+            },
+            {
+              "title": "Salesforce Forward Deployed AI Engineer",
+              "href": "/programs/salesforce-forward-deployed-ai-engineer-course",
+              "meta": "Agentforce, Data 360, Apex, AIforce"
+            },
+            {
+              "title": "ServiceNow Forward Deployed AI Engineer",
+              "href": "/programs/servicenow-forward-deployed-ai-engineer-course",
+              "meta": "AI agents, IntegrationHub, ITSM, SecOps"
+            },
+            {
+              "title": "Workday Forward Deployed AI Engineer",
+              "href": "/programs/workday-forward-deployed-ai-engineer-course",
+              "meta": "HCM, Extend, Orchestrate, Sana"
+            },
+            {
+              "title": "Snowflake Forward Deployed AI Engineer",
+              "href": "/programs/snowflake-forward-deployed-ai-engineer-course",
+              "meta": "Snowpark, Dynamic Tables, Cortex, Streamlit"
+            },
+            {
+              "title": "Databricks Forward Deployed AI Engineer",
+              "href": "/programs/databricks-forward-deployed-ai-engineer-course",
+              "meta": "Lakeflow, Unity Catalog, MLflow, Genie"
+            },
+            {
+              "title": "Microsoft Fabric Forward Deployed AI Engineer",
+              "href": "/programs/microsoft-fabric-forward-deployed-ai-engineer-course",
+              "meta": "OneLake, Data Factory, Power BI, data agents"
+            }
+          ]
+        },
+        {
+          "name": "ServiceNow",
+          "items": [
+            {
+              "title": "ServiceNow AI Platform Admin (ITSM)",
+              "href": "/programs/servicenow-admin-course",
+              "meta": "Administration, ITSM"
+            },
+            {
+              "title": "ServiceNow AI Platform Developer (ITSM)",
+              "href": "/programs/servicenow-development-course",
+              "meta": "Development, ITSM"
+            },
+            {
+              "title": "ServiceNow ITAM",
+              "href": "/courses/servicenow-itam-course",
+              "meta": "Hardware and software assets"
+            },
+            {
+              "title": "ServiceNow ITOM",
+              "href": "/courses/servicenow-itom-course",
+              "meta": "Discovery, service mapping, events"
+            },
+            {
+              "title": "ServiceNow training, all applications",
+              "href": "/programs/servicenow-masters-course",
+              "meta": "All applications"
+            }
+          ]
+        },
+        {
+          "name": "Salesforce",
+          "items": [
+            {
+              "title": "Salesforce training, all clouds",
+              "href": "/programs/salesforce-all-clouds-masters-course",
+              "meta": "All clouds"
+            },
+            {
+              "title": "Salesforce Admin",
+              "href": "/courses/salesforce-admin-course",
+              "meta": "Administration"
+            },
+            {
+              "title": "Salesforce Dev (Apex and LWC)",
+              "href": "/programs/salesforce-development-course",
+              "meta": "Apex, LWC"
+            },
+            {
+              "title": "Salesforce BA and Consultant",
+              "href": "/programs/salesforce-masters-course",
+              "meta": "Business and consulting"
+            },
+            {
+              "title": "Salesforce Data 360",
+              "href": "/programs/salesforce-data-cloud-course",
+              "meta": "Unified data"
+            }
+          ]
+        },
+        {
+          "name": "Workday",
+          "items": [
+            {
+              "title": "Workday HCM",
+              "href": "/programs/workday-hcm-course",
+              "meta": "10 sections, 31 modules"
+            },
+            {
+              "title": "Workday Finance",
+              "href": "/programs/workday-finance-course",
+              "meta": "8 sections, 16 modules"
+            },
+            {
+              "title": "Workday Integrations",
+              "href": "/programs/workday-integrations-course",
+              "meta": "8 sections, 21 modules"
+            },
+            {
+              "title": "Workday Analytics",
+              "href": "/programs/workday-analytics-course",
+              "meta": "7 sections, 15 modules"
+            },
+            {
+              "title": "Workday Recruiting",
+              "href": "/programs/workday-recruiting-course",
+              "meta": "7 sections, 14 modules"
+            },
+            {
+              "title": "Workday Payroll",
+              "href": "/programs/workday-payroll-course",
+              "meta": "7 sections, 14 modules"
+            },
+            {
+              "title": "Workday Time Tracking and Absence",
+              "href": "/programs/workday-time-absence-course",
+              "meta": "6 sections, 13 modules"
+            }
+          ]
+        },
+        {
+          "name": "AI and data",
+          "items": [
+            {
+              "title": "AI Engineer: GenAI and Agentic",
+              "href": "/programs/ai-agentic-engineer-course",
+              "meta": "GenAI, agentic"
+            },
+            {
+              "title": "Data Analyst and AI",
+              "href": "/programs/data-analyst-course",
+              "meta": "Analytics"
+            },
+            {
+              "title": "Data Engineering and AI",
+              "href": "/programs/ai-data-engineering-course",
+              "meta": "Data engineering"
+            },
+            {
+              "title": "Snowflake Data Engineering",
+              "href": "/programs/snowflake-data-engineering-course",
+              "meta": "Snowpark, Dynamic Tables, Cortex"
+            },
+            {
+              "title": "Databricks Data Engineering",
+              "href": "/programs/databricks-data-engineering-course",
+              "meta": "Spark, Delta Lake, Unity Catalog"
+            },
+            {
+              "title": "Microsoft Fabric Data Engineering",
+              "href": "/programs/microsoft-fabric-data-engineering-course",
+              "meta": "OneLake, Data Factory, Power BI"
+            },
+            {
+              "title": "Power BI and AI Agents",
+              "href": "/programs/power-bi-course",
+              "meta": "Business intelligence"
+            },
+            {
+              "title": "AI Product Manager",
+              "href": "/programs/ai-product-manager-course",
+              "meta": "Product strategy"
+            }
+          ]
+        },
+        {
+          "name": "Application stack",
+          "items": [
+            {
+              "title": "Modern Business Analyst with GenAI",
+              "href": "/programs/business-analyst-course",
+              "meta": "Business analysis"
+            },
+            {
+              "title": "Python and AI Agents",
+              "href": "/programs/python-ai-agents-course",
+              "meta": "Python engineering"
+            },
+            {
+              "title": "FullStack and AI Agents",
+              "href": "/programs/fullstack-ai-agents-course",
+              "meta": "Full stack"
+            },
+            {
+              "title": "Full Stack Java",
+              "href": "/programs/full-stack-java-course",
+              "meta": "Java engineering"
+            },
+            {
+              "title": "Multi Cloud DevOps and AI",
+              "href": "/programs/multicloud-devops-ai-agents-course",
+              "meta": "Cloud and platform"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "See the learning experience before you decide",
+      "body": "Join a demo, inspect a project and ask what is included. An advisor confirms current schedules and enrollment terms. In Hyderabad, come to the free class at the campus any Saturday afternoon.",
+      "ctas": [
+        {
+          "label": "Book a demo",
+          "href": "#apply"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

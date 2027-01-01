@@ -1,0 +1,438 @@
+{
+ "path": "/fde-interview-questions",
+ "title": "FDE Interview Questions with Model Answers | Edify Nuva",
+ "description": "18 forward deployed engineer interview questions with model answers, the FRAME method for ambiguous scenarios, a scoring rubric and portfolio defense questions.",
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Forward Deployed AI Engineer Interview Questions and Scenarios",
+   "mainEntityOfPage": "https://www.edifynuva.com/fde-interview-questions",
+   "author": {
+    "@type": "Person",
+    "name": "Manikanta Kona",
+    "jobTitle": "Founder, Edify Nuva"
+   },
+   "publisher": {
+    "@id": "https://www.edifynuva.com/#org"
+   },
+   "datePublished": "2026-08-05",
+   "dateModified": "2026-11-20"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "FDE Hub",
+     "href": "/fde-hub"
+    },
+    {
+     "label": "FDE interview questions"
+    }
+   ],
+   "badge": "Interview preparation, 18 questions, Updated 20 November 2026",
+   "title": "Forward deployed AI engineer interview questions and scenarios",
+   "lead": [
+    "Forward deployed AI engineer interviews test whether you can reason through an ambiguous customer problem, design a production system, set data and identity boundaries, evaluate model behavior, handle failure and measure adoption. Answer by stating assumptions, comparing options, choosing a bounded path and naming the evidence that would make you stop or change direction.",
+    "Below: a method for ambiguous scenarios, 18 questions with what a strong answer covers, two practice scenarios, a scoring rubric and the questions interviewers use to test your portfolio."
+   ],
+   "ctas": [
+    {
+     "label": "Check your readiness",
+     "href": "/fde-skills-portfolio-checklist"
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "kicker": "The method",
+   "title": "How should you answer an ambiguous FDE scenario? Use FRAME",
+   "body": [
+    "Do not jump from a vague problem straight to a model or framework. Interviewers score the path you take more than the tool you name.",
+    "The case study round is often decisive: [one 2026 analysis](https://getperspective.ai/blog/forward-deployed-engineer-interview-questions-2026-prep-guide) describes a 45 to 60 minute ambiguous case with the lowest pass rate, around 40%, and the highest weight, around 30%, of any stage. The full loop is described in [what a forward deployed AI engineer is](/what-is-a-forward-deployed-ai-engineer#interview)."
+   ],
+   "points": [
+    {
+     "icon": "target",
+     "title": "Frame the outcome",
+     "text": "What changes for whom, and how will we know?"
+    },
+    {
+     "icon": "search",
+     "title": "Reveal constraints",
+     "text": "Data, permissions, risk, budget, timeline, owners."
+    },
+    {
+     "icon": "layers",
+     "title": "Assess options",
+     "text": "Including a deterministic workflow or no AI at all."
+    },
+    {
+     "icon": "route",
+     "title": "Make a bounded plan",
+     "text": "A thin first slice with a clear stop condition."
+    },
+    {
+     "icon": "shield",
+     "title": "Evidence the decision",
+     "text": "What release, rollback, adoption and impact will be measured."
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "theme": "tint",
+   "content": [
+    {
+     "h2": "Which role and discovery questions come up?",
+     "id": "role-discovery"
+    },
+    {
+     "h3": "1. What is a forward deployed AI engineer?"
+    },
+    "**What a strong answer covers:** Include customer or business embedding, engineering ownership, discovery through production, adoption, a measurable outcome and the fact that employers define the role differently.",
+    {
+     "h3": "2. What is your anchor discipline?"
+    },
+    "**What a strong answer covers:** Name the capability in which you can deliver independently, then explain the adjacent deployment gaps you deliberately closed.",
+    {
+     "h3": "3. A customer asks for an AI agent to reduce support cost. What do you ask first?"
+    },
+    "**What a strong answer covers:** Ask about users, tasks, volume, current workflow, quality and cost baselines, knowledge sources, permissions, unacceptable failures and success criteria. Challenge whether an agent is the right intervention.",
+    {
+     "h3": "4. What would make you stop an AI project?"
+    },
+    "**What a strong answer covers:** No material problem, poor or unauthorized data, unacceptable harm, no viable control, cost above value, a better deterministic option, no accountable owner or no credible evaluation.",
+    {
+     "h2": "Which architecture and integration questions come up?",
+     "id": "architecture"
+    },
+    {
+     "h3": "5. Design an enterprise knowledge assistant with role-based access."
+    },
+    "**What a strong answer covers:** Cover source authority, ingestion, metadata, authorization-aware retrieval, model gateway, citations, validation, audit, deletion, feedback and separate evaluation of retrieval and answers.",
+    {
+     "h3": "6. How would you integrate AI with ServiceNow or Salesforce?"
+    },
+    "**What a strong answer covers:** Define the system of record, API or event pattern, identity, field mapping, idempotency, rate limits, retries, audit, human approval, failure handling and reconciliation.",
+    {
+     "h3": "7. When would you use an agent instead of a deterministic workflow?"
+    },
+    "**What a strong answer covers:** Use an agent for bounded interpretation, planning or tool selection when risk can be controlled. Keep fixed policy, permissions and irreversible actions deterministic.",
+    {
+     "h3": "8. How do you make a prototype production-ready?"
+    },
+    "**What a strong answer covers:** Add representative evaluation, tests, identity, security, resilience, environment separation, CI/CD, observability, cost controls, UAT, approvals, rollback, a runbook and adoption measures.",
+    {
+     "h2": "Which RAG, agent and evaluation questions come up?",
+     "id": "rag-evals"
+    },
+    {
+     "h3": "9. Your RAG system produces fluent but unsupported answers. How do you diagnose it?"
+    },
+    "**What a strong answer covers:** Separate retrieval from generation. Inspect filters, chunking, metadata, lexical and semantic retrieval, reranking, context assembly, prompt behavior and citation mapping.",
+    {
+     "h3": "10. How would you build a golden dataset?"
+    },
+    "**What a strong answer covers:** Sample task categories with authorization; include common, edge, rare and adversarial cases; define expected outcomes and rubrics; document provenance; reserve holdout cases and version every change.",
+    {
+     "h3": "11. Can an LLM judge another LLM?"
+    },
+    "**What a strong answer covers:** Yes, as one signal. Calibrate against human labels, test for bias, use task-specific rubrics, inspect disagreement and keep human review for high-impact decisions.",
+    {
+     "h3": "12. How do you prevent excessive agency?"
+    },
+    "**What a strong answer covers:** Minimum tools and permissions, explicit schemas, validation, allowlists, budgets, step limits, approvals, reversible operations, audit and tested escalation.",
+    {
+     "h3": "13. What is your release threshold?"
+    },
+    "**What a strong answer covers:** There is no universal number. Define thresholds by task and risk, including critical-case conditions, evaluator confidence, latency, cost and rollback triggers.",
+    {
+     "h2": "Which security, operations and adoption questions come up?",
+     "id": "operations"
+    },
+    {
+     "h3": "14. A retrieved document instructs the agent to export records. What happens?"
+    },
+    "**What a strong answer covers:** Treat retrieved content as untrusted data. It cannot grant authority. Tool policy, authorization and downstream services must reject the action and preserve safe incident evidence.",
+    {
+     "h3": "15. Model quality drops after a provider update. What do you do?"
+    },
+    "**What a strong answer covers:** Confirm the regression, contain risky use, activate rollback or fallback, compare versions on the golden set, communicate impact and release only after the evidence recovers.",
+    {
+     "h3": "16. The system is healthy but usage is falling. What next?"
+    },
+    "**What a strong answer covers:** Study workflow fit, trust, quality by cohort, training, incentives, friction, overrides and support signals. Treat low adoption as a product and change problem.",
+    {
+     "h3": "17. A customer demands an unsafe two-week launch. What do you say?"
+    },
+    "**What a strong answer covers:** Name the missing evidence and its consequence, offer a bounded pilot or read-only mode, define the fastest safe gate plan and document residual risk and the accountable authority.",
+    {
+     "h3": "18. How do you leave a customer self-sufficient?"
+    },
+    "**What a strong answer covers:** Hand over architecture, ownership, runbook, evaluations, dashboards, incident history, enablement, change controls and reusable components, then test that the customer can operate them."
+   ]
+  },
+  {
+   "type": "features",
+   "cols": 2,
+   "kicker": "Practice",
+   "title": "Two scenarios to rehearse out loud",
+   "lead": "Talk through each with FRAME. A strong answer covers at least the three moves listed.",
+   "items": [
+    {
+     "icon": "handshake",
+     "title": "Enterprise service-resolution agent",
+     "text": [
+      "A 4,000-person company wants an agent to retrieve knowledge, recommend a resolution and update the system of record. Knowledge quality and access vary; incorrect updates can trigger compliance incidents.",
+      "**1.** Start recommendation-first for a bounded case category.",
+      "**2.** Use authorization-aware retrieval and human approval.",
+      "**3.** Define quality, safety, cost, rollback and adoption evidence."
+     ]
+    },
+    {
+     "icon": "rise",
+     "title": "Sales opportunity assistant",
+     "text": [
+      "A CRM team wants summaries, next actions and outreach using CRM, email and usage data. Legal is concerned about personal data; sellers distrust automation.",
+      "**1.** Separate recommendation, drafting and send authority.",
+      "**2.** Define source, freshness and field-level access.",
+      "**3.** Measure adoption and outcome without false causality."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "theme": "tint",
+   "title": "How are FDE interview answers scored?",
+   "lead": "A six-dimension rubric. Record a practice answer and check which column each part lands in.",
+   "columns": [
+    "Dimension",
+    "Weak answer",
+    "Strong answer"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Problem framing",
+      "Accepts the proposed solution",
+      "Finds the root issue and compares interventions"
+     ]
+    },
+    {
+     "cells": [
+      "Architecture",
+      "Names tools",
+      "Explains boundaries, identity, failure and trade-offs"
+     ]
+    },
+    {
+     "cells": [
+      "Evaluation",
+      "Uses generic accuracy",
+      "Builds representative, calibrated release evidence"
+     ]
+    },
+    {
+     "cells": [
+      "Security",
+      "Adds a safety filter",
+      "Designs least privilege, audit and containment"
+     ]
+    },
+    {
+     "cells": [
+      "Operations",
+      "Says \"monitor it\"",
+      "Connects SLOs, incident response, fallback, cost and quality"
+     ]
+    },
+    {
+     "cells": [
+      "Adoption",
+      "Assumes users adopt",
+      "Measures workflow behavior and impact against a baseline"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "kicker": "Portfolio defense",
+   "title": "Which questions will test your portfolio?",
+   "body": [
+    "Expect a reviewer to pick one project and push on it. Rehearse an honest answer to each of these before any loop.",
+    "Take-homes make this harder: [one published guide to OpenAI's process](https://www.aced.io/guides/openai-forward-deployed-engineer-interview) describes roughly a week to submit working code, a running app and a recorded walkthrough, then defend it live."
+   ],
+   "list": [
+    "Which decision was yours?",
+    "What evidence changed your plan?",
+    "What failed, and how was it detected?",
+    "What breaks at ten times the volume?",
+    "Which control is easiest to bypass?",
+    "What impact can you prove rather than infer?",
+    "What would you build differently now?"
+   ],
+   "ctas": [
+    {
+     "label": "Check your portfolio evidence",
+     "href": "/fde-skills-portfolio-checklist",
+     "style": "ghost"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "About this interview guide",
+   "open": true,
+   "items": [
+    {
+     "q": "What do FDE interviews test?",
+     "a": "Production coding, system design, customer discovery, AI evaluation, security, deployment trade-offs, incident judgment, adoption and communication. The exact process varies by employer."
+    },
+    {
+     "q": "How should I answer an ambiguous FDE scenario?",
+     "a": "Frame the outcome, reveal constraints, assess options, make a bounded plan and define the evidence required for release, rollback, adoption and impact."
+    },
+    {
+     "q": "Are these confidential employer interview questions?",
+     "a": "No. This is an independent Edify Nuva preparation guide based on public role capabilities. It does not reproduce confidential employer questions or claim to predict any company's interview process. Use it to practice transferable capabilities."
+    },
+    {
+     "q": "Where can I practice FDE interviews with feedback?",
+     "a": "Edify Nuva's FDE programs include mock FDE interviews as part of career support. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Learn it with Edify Nuva",
+   "title": "Where to go from this guide",
+   "lead": "Each FDE program ends with a mock interview built on scenarios like these, defended against a project you actually shipped. Try a free class first if you are in Hyderabad.",
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Forward Deployed AI Engineer",
+     "text": "AWS, Kubernetes and AI security, for any stack",
+     "href": "/programs/forward-deployed-ai-engineer-course"
+    },
+    {
+     "icon": "layers",
+     "title": "Salesforce Forward Deployed AI Engineer",
+     "text": "Agentforce, Data 360, Apex and AIforce",
+     "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
+    },
+    {
+     "icon": "plug",
+     "title": "ServiceNow Forward Deployed AI Engineer",
+     "text": "AI agents, IntegrationHub, ITSM and SecOps",
+     "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
+    },
+    {
+     "title": "Workday, Snowflake, Databricks and Fabric FDE",
+     "text": "Four more programs with the same business and AI modules",
+     "href": "/forward-deployed-engineer-course"
+    },
+    {
+     "icon": "pin",
+     "title": "Free Saturday class in Gachibowli",
+     "text": "About two hours on campus at Meenakshi Tech Park every Saturday afternoon. Free, in person.",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "icon": "globe",
+     "title": "Live online FDE course",
+     "text": "Evening and weekend batches on IST and PST, the more affordable way to learn from anywhere.",
+     "href": "/online-fde-course"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "cols": true,
+   "theme": "tint",
+   "id": "guides",
+   "title": "More FDE guides",
+   "items": [
+    {
+     "icon": "layers",
+     "title": "FDE Hub",
+     "text": "Every guide, the delivery loop, skills matrix, market and the 90-day roadmap.",
+     "meta": "Hub",
+     "href": "/fde-hub"
+    },
+    {
+     "icon": "search",
+     "title": "What is a forward deployed AI engineer?",
+     "text": "The role, what postings ask for, demand, pay and who gets hired.",
+     "meta": "Role guide",
+     "href": "/what-is-a-forward-deployed-ai-engineer"
+    },
+    {
+     "icon": "route",
+     "title": "How to become an FDE in India",
+     "text": "Anchor skills, routes by background, planning horizons and a portfolio project.",
+     "meta": "Roadmap",
+     "href": "/how-to-become-fde-india"
+    },
+    {
+     "icon": "check",
+     "title": "FDE skills and portfolio checklist",
+     "text": "Score yourself across ten capability domains and the evidence each needs.",
+     "meta": "Checklist",
+     "href": "/fde-skills-portfolio-checklist"
+    },
+    {
+     "icon": "switch",
+     "title": "FDE vs forward deployed software engineer",
+     "text": "Where software delivery depth overlaps with AI deployment, and where it differs.",
+     "meta": "Comparison",
+     "href": "/fde-vs-forward-deployed-software-engineer"
+    },
+    {
+     "icon": "switch",
+     "title": "FDE vs applied AI engineer",
+     "text": "Model and product depth against the customer deployment mandate.",
+     "meta": "Comparison",
+     "href": "/fde-vs-applied-ai-engineer"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "tight": true,
+   "content": [
+    {
+     "note": "Written by **Manikanta Kona**, founder of Edify Nuva. Reviewed by the Edify Nuva Academic Quality Team. Last reviewed 20 November 2026. [Evidence methodology](/website-facts)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Rehearse before the loop",
+   "body": "Bring one scenario to a free Saturday class at our Gachibowli campus, or book a 20-minute call with an advisor from anywhere.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Talk to an advisor",
+     "href": "#apply",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

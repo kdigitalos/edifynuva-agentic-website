@@ -1,0 +1,223 @@
+{
+  "path": "/knowledge-base",
+  "title": "AI and Enterprise Platform Knowledge Base | Edify Nuva",
+  "description": "Plain answers on AI agents, RAG, MCP, Agentforce, ServiceNow, Snowflake, Databricks, Fabric and the FDE role, each with examples and linked sources.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base"
+        }
+      ],
+      "title": "AI and enterprise platform knowledge base",
+      "lead": "Short, plain answers to the questions learners ask us most. Each one has a comparison or an example, and links to where the facts came from.",
+      "ctas": [
+        {
+          "label": "Open the glossary",
+          "href": "/knowledge-base/glossary",
+          "style": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "boardHands",
+        "alt": "A system diagram being drawn on a whiteboard"
+      }
+    },
+    {
+      "type": "kb",
+      "groups": [
+        {
+          "title": "AI agents",
+          "icon": "robot",
+          "text": "How agents work, what they connect to, and how to keep them under control.",
+          "items": [
+            {
+              "href": "/knowledge-base/what-is-an-ai-agent"
+            },
+            {
+              "href": "/knowledge-base/agentic-ai-vs-generative-ai"
+            },
+            {
+              "href": "/knowledge-base/what-is-rag"
+            },
+            {
+              "href": "/knowledge-base/rag-vs-fine-tuning"
+            },
+            {
+              "href": "/knowledge-base/what-is-graphrag"
+            },
+            {
+              "href": "/knowledge-base/mcp-vs-api"
+            },
+            {
+              "href": "/knowledge-base/mcp-vs-a2a"
+            },
+            {
+              "href": "/knowledge-base/langgraph-vs-langchain"
+            },
+            {
+              "href": "/knowledge-base/what-are-ai-guardrails"
+            },
+            {
+              "href": "/knowledge-base/what-is-prompt-injection"
+            },
+            {
+              "href": "/knowledge-base/human-in-the-loop-ai"
+            },
+            {
+              "href": "/knowledge-base/what-is-context-engineering"
+            },
+            {
+              "href": "/knowledge-base/what-is-a-vector-database"
+            },
+            {
+              "href": "/blog/mcp-explained-for-forward-deployed-engineers"
+            },
+            {
+              "href": "/blog/evals-for-enterprise-ai-agents"
+            }
+          ]
+        },
+        {
+          "title": "Enterprise platforms",
+          "icon": "layers",
+          "text": "Salesforce, ServiceNow, Workday, Snowflake, Databricks and Microsoft Fabric.",
+          "items": [
+            {
+              "href": "/knowledge-base/what-is-agentforce",
+              "logo": "/assets/images/logos/salesforce.webp"
+            },
+            {
+              "href": "/knowledge-base/what-is-salesforce-data-360",
+              "logo": "/assets/images/logos/salesforce.webp"
+            },
+            {
+              "href": "/knowledge-base/what-is-servicenow-otto",
+              "logo": "/assets/images/logos/servicenow.webp"
+            },
+            {
+              "href": "/knowledge-base/servicenow-ai-control-tower",
+              "logo": "/assets/images/logos/servicenow.webp"
+            },
+            {
+              "href": "/knowledge-base/what-is-workday-extend",
+              "logo": "/assets/images/logos/workday.svg"
+            },
+            {
+              "href": "/knowledge-base/what-is-snowflake-cortex",
+              "logo": "/assets/images/logos/snowflake.svg"
+            },
+            {
+              "href": "/knowledge-base/snowflake-vs-databricks",
+              "logo": "/assets/images/logos/databricks.svg"
+            },
+            {
+              "href": "/knowledge-base/what-is-unity-catalog",
+              "logo": "/assets/images/logos/databricks.svg"
+            },
+            {
+              "href": "/knowledge-base/microsoft-fabric-and-onelake",
+              "logo": "/assets/images/logos/fabric.svg"
+            },
+            {
+              "href": "/blog/agentforce-vs-now-assist-for-fde"
+            }
+          ]
+        },
+        {
+          "title": "The FDE role",
+          "icon": "briefcase",
+          "text": "What a forward deployed engineer does, and how the job compares with others.",
+          "items": [
+            {
+              "href": "/knowledge-base/fde-vs-solutions-engineer-vs-consultant"
+            },
+            {
+              "href": "/knowledge-base/can-you-become-an-fde-without-coding"
+            },
+            {
+              "href": "/knowledge-base/poc-vs-pilot"
+            },
+            {
+              "href": "/what-is-a-forward-deployed-ai-engineer"
+            },
+            {
+              "href": "/fde-vs-applied-ai-engineer"
+            },
+            {
+              "href": "/fde-vs-forward-deployed-software-engineer"
+            },
+            {
+              "href": "/how-to-become-fde-india"
+            },
+            {
+              "href": "/career-guidance/is-fde-right-for-you"
+            },
+            {
+              "href": "/career-guidance/first-90-days-as-an-fde"
+            }
+          ]
+        },
+        {
+          "title": "Platform careers",
+          "icon": "path",
+          "text": "Which path to pick, and what each one asks you to learn.",
+          "items": [
+            {
+              "href": "/knowledge-base/salesforce-admin-vs-developer",
+              "logo": "/assets/images/logos/salesforce.webp"
+            },
+            {
+              "href": "/knowledge-base/servicenow-admin-vs-developer",
+              "logo": "/assets/images/logos/servicenow.webp"
+            },
+            {
+              "href": "/career-guidance/salesforce-developer-to-salesforce-fde"
+            },
+            {
+              "href": "/career-guidance/servicenow-developer-to-servicenow-fde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "title": "Take it further",
+      "items": [
+        {
+          "icon": "book",
+          "title": "Glossary",
+          "text": "Short definitions of the terms you will hear in class and on projects.",
+          "href": "/knowledge-base/glossary"
+        },
+        {
+          "icon": "compass",
+          "title": "Career guidance",
+          "text": "Roadmaps for students, switchers and platform developers.",
+          "href": "/career-guidance"
+        },
+        {
+          "icon": "chat",
+          "title": "FDE interview questions",
+          "text": "What interviewers ask, and how to answer with evidence.",
+          "href": "/fde-interview-questions"
+        },
+        {
+          "icon": "calendar",
+          "title": "Free Saturday class",
+          "text": "Ask a trainer in person in Gachibowli, or live online.",
+          "href": "/free-fde-class-hyderabad"
+        }
+      ]
+    }
+  ]
+}

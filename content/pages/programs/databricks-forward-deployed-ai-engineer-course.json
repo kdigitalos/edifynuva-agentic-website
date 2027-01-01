@@ -1,0 +1,289 @@
+{
+  "path": "/programs/databricks-forward-deployed-ai-engineer-course",
+  "title": "Databricks Forward Deployed Engineer Course | Edify Nuva",
+  "description": "Databricks FDE training: Delta Lake, Lakeflow, Unity Catalog, MLflow and Genie, with Spark taught. In person in Hyderabad or live online.",
+  "program": "Databricks Forward Deployed AI Engineer",
+  "course": {
+    "name": "Databricks Forward Deployed AI Engineer course",
+    "description": "Databricks FDE training: Delta Lake, Lakeflow, Unity Catalog, MLflow and Genie, with Spark taught. In person in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Databricks FDE"
+        }
+      ],
+      "logo": "/assets/images/logos/databricks.svg",
+      "title": "Databricks Forward Deployed AI Engineer course",
+      "lead": [
+        "Learn to deliver AI on a Databricks lakehouse that is governed, traced and easy to hand over.",
+        "For data engineers who know SQL and Python. Apache Spark is taught in the program."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "30: 10 platform, 10 AI, 10 business"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "You build",
+          "value": "An order exception workbench"
+        },
+        {
+          "label": "Suits",
+          "value": "Data engineers who know SQL and Python"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "devChecked",
+        "alt": "An engineer in glasses at a laptop"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What does a Databricks forward deployed engineer do?",
+      "body": [
+        "A Databricks FDE takes messy client data to a trusted table, then to a dashboard or agent that answers a business question. They own the pipeline, the evaluation and the handoff.",
+        "You keep a record of which data, model and prompt produced every answer, so the client can check it later."
+      ],
+      "points": [
+        {
+          "title": "Build the lakehouse",
+          "text": "Delta Lake, PySpark and declarative pipelines with explicit quality rules."
+        },
+        {
+          "title": "Govern it",
+          "text": "Unity Catalog permissions checked across tables, files, jobs and consumers."
+        },
+        {
+          "title": "Prove the AI",
+          "text": "MLflow traces, versioned evals and human review for every agent."
+        }
+      ]
+    },
+    {
+      "type": "layers",
+      "tone": "gray",
+      "id": "curriculum",
+      "program": "databricks",
+      "title": "30 modules, and 20 of them are shared by every FDE program",
+      "lead": "The Business and Product and AI and Data modules are the same for every learner. The Databricks modules are yours."
+    },
+    {
+      "type": "table",
+      "title": "The business modules, applied to Databricks",
+      "lead": "From the fourth module on, every Business and Product lesson has a task on your own platform.",
+      "columns": [
+        "Business module",
+        "Your task on Databricks"
+      ],
+      "rows": [
+        [
+          "Process redesign, data and baselines",
+          "Build the event log in a notebook and compute the median and spread per step"
+        ],
+        [
+          "Priorities, business case and AI cost",
+          "Estimate cluster and model-serving cost for the pilot volume"
+        ],
+        [
+          "Requirements that can be tested",
+          "Write requirements for the feature and evaluation tables, including refresh times"
+        ],
+        [
+          "Designing AI solutions and prototypes",
+          "Build the knowledge index and the retrieval step, and record which chunks were used for each answer"
+        ],
+        [
+          "Evals, responsible AI and data protection",
+          "Store eval sets and results with versions, and track which model and prompt each run used"
+        ],
+        [
+          "Proposal, go-live, adoption and enablement",
+          "Hand over jobs, model and prompt versions, and the eval pipeline"
+        ],
+        [
+          "Measure, operate and expand",
+          "Run drift checks on inputs and results, and compare eval runs across model versions"
+        ]
+      ]
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "How you learn to run a client project",
+      "lead": "Four stages, each closed by evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "split",
+      "title": "What you build, and how it is checked",
+      "body": [
+        "**The build.** One Order Fulfillment Exception Workbench, from bronze data to a governed dashboard and assistant.",
+        "**The finish.** A final demonstration, with 75 of 100 points suggested to complete.",
+        "**The AI layer.** You also build one admissions agent for CampusBridge, a fictional education company, in ten stages, and then harden, deploy and defend it.",
+        "**The business layer.** It closes with a mock FDE interview: a client case, a pilot cut to its minimum and a five-minute pitch to an executive."
+      ],
+      "media": {
+        "src": "codeReview",
+        "alt": "Two engineers looking at code on a large screen"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "The AI modules add FastAPI, LangGraph, the Claude Agent SDK, MCP, Neo4j, Langfuse and promptfoo.",
+      "items": [
+        "Auto Loader",
+        "Lakeflow",
+        "Delta Lake",
+        "Unity Catalog",
+        "Databricks SQL",
+        "Genie",
+        "MLflow",
+        "Declarative Automation Bundles"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "SQL joins, aggregation and window functions, Python with tests, and basic Git. Apache Spark is taught in the program.",
+        "The AI modules use Python, SQL, HTML, CSS and JavaScript. Preparation videos and a readiness test get you ready before the first live class."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same program taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the Databricks FDE course",
+      "items": [
+        {
+          "q": "What is a Databricks forward deployed engineer?",
+          "a": "A data and AI engineer who works with one client to solve a business problem on their Databricks lakehouse, from ingestion to an evaluated agent, and stays until people use it."
+        },
+        {
+          "q": "Does the course cover MLflow and Genie?",
+          "a": "Yes. Genie is covered with Databricks SQL and dashboards. MLflow is covered with governed retrieval, evaluation and tracing."
+        },
+        {
+          "q": "Can I study in person in Hyderabad?",
+          "a": "Yes, at our campus in Meenakshi Tech Park, Gachibowli. Learners outside Hyderabad join live online classes with a trainer, on IST and PST batches."
+        },
+        {
+          "q": "Do I get placement support?",
+          "a": "Yes: resume and portfolio work, LinkedIn profile help, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "An advisor shares the current fee in writing before you pay anything. [Request a callback](#apply) and we send it with the next batch dates."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free class, Databricks FDE page",
+        "button": "Reserve my seat"
+      }
+    },
+    {
+      "type": "programs",
+      "title": "Compare the other FDE programs",
+      "except": "databricks",
+      "ctas": [
+        {
+          "label": "See all seven side by side",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

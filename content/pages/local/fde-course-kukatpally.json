@@ -1,0 +1,234 @@
+{
+  "path": "/fde-course-kukatpally",
+  "title": "FDE and AI Course Near Kukatpally, KPHB | Edify Nuva",
+  "description": "Forward deployed engineer and AI courses for Kukatpally and KPHB learners. Metro to Raidurg with one change at Ameerpet, or join the same class live online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Kukatpally"
+        }
+      ],
+      "title": "FDE and AI courses for Kukatpally and KPHB",
+      "lead": [
+        "Take the metro with one change, or come by road past HITEC City. On days you cannot travel, the live online batches teach the same program."
+      ],
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "By metro",
+          "value": "Red Line, change at Ameerpet, then Blue Line"
+        },
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Also",
+          "value": "Live online evening batches"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hydNight",
+        "alt": "Evening traffic under the metro line in Hyderabad"
+      }
+    },
+    {
+      "type": "split",
+      "title": "A good base for students and first jobs",
+      "body": [
+        "Kukatpally is one of the largest residential suburbs in the northwest of the city, connected by road to HITEC City ([Wikipedia](https://en.wikipedia.org/wiki/Kukatpally)).",
+        "Many people here are finishing a degree or commuting to west Hyderabad already. A program that builds a complete client project gives a fresher something concrete to talk about."
+      ],
+      "list": [
+        "Final-year students: start with the AI and Data modules",
+        "Office commuters: a weekend batch means one trip, not five",
+        "Long commute: take the program live online from home"
+      ],
+      "media": {
+        "src": "devYellow",
+        "alt": "A developer working on a laptop at a bright desk"
+      }
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven programs for Kukatpally learners",
+      "lead": "In person at Gachibowli or live online from home. The modules are the same."
+    },
+    {
+      "type": "location",
+      "title": "Kukatpally to Meenakshi Tech Park",
+      "body": [
+        "Kukatpally and KPHB Colony are on the Red Line. Change to the Blue Line at Ameerpet and ride to Raidurg, the last station."
+      ],
+      "routesTitle": "Ways to get here",
+      "routes": [
+        {
+          "from": "By metro",
+          "how": "Red Line to Ameerpet, then Blue Line to Raidurg, then an auto or cab."
+        },
+        {
+          "from": "By road",
+          "how": "Come through HITEC City toward Gachibowli. The map link opens the exact building."
+        }
+      ],
+      "photo": {
+        "src": "/assets/images/campus/building.webp",
+        "alt": "Meenakshi Tech Park, Gachibowli"
+      }
+    },
+    {
+      "type": "people",
+      "title": "Alumni of our Hyderabad classes",
+      "items": [
+        {
+          "name": "Gopi Neelam",
+          "photo": "/assets/images/alumni/gopi-neelam.webp",
+          "role": "Android Developer",
+          "company": "Virtusa",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Abhisek Mishra",
+          "photo": "/assets/images/alumni/abhisek-mishra.webp",
+          "role": "DevOps Engineer",
+          "company": "TCS",
+          "program": "Multi Cloud DevOps and AI"
+        },
+        {
+          "name": "Shivani Singh",
+          "photo": "/assets/images/alumni/shivani-singh.webp",
+          "role": "Senior Analyst Data Scientist",
+          "company": "Infosys",
+          "program": "AI and Data Science"
+        },
+        {
+          "name": "Srikanth Anantharam",
+          "photo": "/assets/images/alumni/srikanth-anantharam.webp",
+          "role": "Senior Software Engineer",
+          "company": "Wipro",
+          "program": "FullStack and AI Agents"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+    },
+    {
+      "type": "courses",
+      "title": "Other courses people from Kukatpally take",
+      "groups": [
+        {
+          "title": "Full stack and cloud",
+          "items": [
+            [
+              "Full Stack and AI Agents",
+              "/programs/fullstack-ai-agents-course"
+            ],
+            [
+              "Full Stack Java",
+              "/programs/full-stack-java-course"
+            ],
+            [
+              "Python and AI Agents",
+              "/programs/python-ai-agents-course"
+            ],
+            [
+              "Multi Cloud DevOps and AI",
+              "/programs/multicloud-devops-ai-agents-course"
+            ]
+          ]
+        },
+        {
+          "title": "AI and data",
+          "items": [
+            [
+              "AI Engineer: GenAI and Agentic",
+              "/programs/ai-agentic-engineer-course"
+            ],
+            [
+              "Data Engineering and AI",
+              "/programs/ai-data-engineering-course"
+            ],
+            [
+              "Power BI and AI Agents",
+              "/programs/power-bi-course"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from Kukatpally",
+      "items": [
+        {
+          "q": "Is there a branch in Kukatpally?",
+          "a": "No. Our one Hyderabad campus is in Gachibowli. Kukatpally learners come by metro or road, or join live online classes."
+        },
+        {
+          "q": "Is the online class recorded or live?",
+          "a": "Live. A trainer teaches it and answers you in class."
+        },
+        {
+          "q": "Can freshers join the FDE program?",
+          "a": "Yes. Preparation videos cover Python, SQL and web basics, and a readiness test tells you when to begin. See [FDE for students](/fde-course-for-students)."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Saturday class, Kukatpally page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

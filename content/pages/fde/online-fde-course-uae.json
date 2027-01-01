@@ -1,0 +1,197 @@
+{
+  "path": "/online-fde-course-uae",
+  "title": "AI Course in Dubai and the UAE: Live Online FDE Training",
+  "description": "A live online AI course for Dubai, the UAE, Saudi Arabia and Qatar, focused on forward deployed engineering. India evening batches suit Gulf evenings.",
+  "course": {
+    "name": "Forward Deployed AI Engineer, live online, UAE and the Gulf",
+    "description": "A live online forward deployed engineer course for the UAE, Saudi Arabia and Qatar. India evening batches land in the early evening in Dubai and Riyadh.",
+    "modes": [
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Live online",
+          "href": "/online-fde-course"
+        },
+        {
+          "label": "UAE and the Gulf"
+        }
+      ],
+      "title": "Live online AI and FDE course for Dubai and the UAE",
+      "lead": [
+        "Learn live with a trainer from Dubai, Abu Dhabi, Riyadh or Doha. Indian evening batches fall in your early evening, so study fits after work."
+      ],
+      "ctas": [
+        {
+          "label": "Ask for the class times",
+          "href": "#apply"
+        },
+        {
+          "label": "Join the free live class",
+          "href": "#demo",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Classes",
+          "value": "Live with a trainer"
+        },
+        {
+          "label": "Best fit",
+          "value": "Evening and weekend, IST"
+        },
+        {
+          "label": "Programs",
+          "value": "All seven FDE programs"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday, 9:30 AM in Dubai"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "dubai",
+        "alt": "The Dubai skyline from above"
+      }
+    },
+    {
+      "type": "table",
+      "title": "What India time means in the Gulf",
+      "lead": "India is 1 hour 30 minutes ahead of the UAE and 2 hours 30 minutes ahead of Saudi Arabia and Qatar, all year.",
+      "columns": [
+        "Class time in India",
+        "Dubai and Abu Dhabi",
+        "Riyadh and Doha"
+      ],
+      "rows": [
+        [
+          "11:00 AM",
+          "9:30 AM",
+          "8:30 AM"
+        ],
+        [
+          "5:00 PM",
+          "3:30 PM",
+          "2:30 PM"
+        ],
+        [
+          "7:00 PM",
+          "5:30 PM",
+          "4:30 PM"
+        ],
+        [
+          "8:30 PM",
+          "7:00 PM",
+          "6:00 PM"
+        ]
+      ],
+      "note": "An advisor confirms the class times of the next batch before you enroll."
+    },
+    {
+      "type": "programs",
+      "title": "Seven programs, all taught live"
+    },
+    {
+      "type": "split",
+      "title": "A small time difference makes live study easy",
+      "body": [
+        "The Gulf is close enough to India that you can join the same evening batch as learners in Hyderabad, ask questions and get your screen looked at in class.",
+        "Teams across the region run Salesforce, ServiceNow, Workday and Microsoft platforms. Pick the program for the one you work on."
+      ],
+      "list": [
+        "IT and platform teams in government, banking and retail",
+        "Consultants working for system integrators",
+        "Family members of residents who are returning to work"
+      ],
+      "media": {
+        "src": "trioStanding",
+        "alt": "Three colleagues looking at a laptop together"
+      }
+    },
+    {
+      "type": "steps",
+      "title": "What a live online class is like",
+      "items": [
+        {
+          "title": "A trainer teaches every class",
+          "text": "The trainer builds in front of you and stops when someone is stuck."
+        },
+        {
+          "title": "You share your screen",
+          "text": "When your build breaks, the trainer looks at it with you in class."
+        },
+        {
+          "title": "You practice between classes",
+          "text": "Guided labs move your own project forward on your own laptop."
+        },
+        {
+          "title": "You get your work reviewed",
+          "text": "A mentor goes through your code and write-ups one to one."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from learners in the Gulf",
+      "items": [
+        {
+          "q": "Do you have a center in Dubai?",
+          "a": "No. The campus is in Hyderabad, India. Learners in the UAE and the Gulf study live online."
+        },
+        {
+          "q": "Do classes run in the evening for Dubai?",
+          "a": "Yes. An 8:30 PM class in India is 7:00 PM in Dubai and 6:00 PM in Riyadh."
+        },
+        {
+          "q": "Can I attend in person when I visit India?",
+          "a": "Yes. Online learners are welcome at the Gachibowli campus. Call +91 99635 71616 before you come."
+        },
+        {
+          "q": "Can my company train a team?",
+          "a": "Yes. See [training for organizations](/for-organizations)."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "demo",
+      "title": "Join a free live class on Saturday",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "Your time",
+          "value": "Saturday, 9:30 AM in Dubai"
+        },
+        {
+          "label": "India time",
+          "value": "Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free online class, UAE and the Gulf page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

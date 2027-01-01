@@ -1,0 +1,274 @@
+{
+ "path": "/agentic-coe",
+ "title": "Agentic AI Center of Excellence for Enterprises | Edify Nuva",
+ "description": "An agentic AI center of excellence for enterprise teams: plan, build, run and scale AI agents on ServiceNow and Salesforce, co-engineered with your platform.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "For organizations",
+     "href": "/for-organizations"
+    },
+    {
+     "label": "Agentic COE"
+    }
+   ],
+   "badge": "Center of Excellence, For enterprise teams",
+   "title": "Agentic AI Center of Excellence",
+   "lead": "The Edify Nuva Agentic Center of Excellence helps enterprise teams plan, build, deploy and run production AI agents on ServiceNow and Salesforce. We co-engineer with your platform owners instead of consulting from a slide deck.",
+   "ctas": [
+    {
+     "label": "Scope a pilot",
+     "href": "#apply"
+    },
+    {
+     "label": "Email the enterprise team",
+     "href": "mailto:corporate@edifynuva.com",
+     "style": "ghost",
+     "icon": "mail"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Pilot",
+     "value": "One agent in your tenant, eight weeks"
+    },
+    {
+     "label": "Platforms",
+     "value": "ServiceNow and Salesforce"
+    },
+    {
+     "label": "Building since",
+     "value": "2016"
+    },
+    {
+     "label": "Agentic stack since",
+     "value": "2024"
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "kicker": "Why a COE, not a project",
+   "title": "Why agents need an operating model",
+   "body": [
+    "A one-off pilot ships one agent. A COE rewires how your platform team builds, so the next fifty agents ship without us.",
+    "The first agent goes live in your own tenant, running tickets, cases and workflows."
+   ],
+   "list": [
+    "Your engineers sit in every working session and own the code",
+    "Every agent ships with its own eval suite",
+    "Knowledge transfer is part of the plan from week one"
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "tint",
+   "kicker": "What we do",
+   "title": "Four ways to work with us",
+   "lead": "Most teams start with Strategy and Build. Run and Enable come once the first agents are live and you want to scale.",
+   "cols": 4,
+   "items": [
+    {
+     "icon": "search",
+     "title": "Strategy: where to start",
+     "text": [
+      "A 2 to 4 week engagement. We audit your top workflows, map them to agent patterns, score them by ROI and feasibility and produce a six-quarter roadmap.",
+      "**Workflow audit with 50+ tickets sampled, Agent pattern mapping, Roadmap and business case**"
+     ]
+    },
+    {
+     "icon": "code",
+     "title": "Build: ship the first agents",
+     "text": [
+      "An 8 to 12 week engagement per agent. Your developers sit in every working session, own the code and ship to your tenant.",
+      "**Now Assist and AI Agent Studio, Agentforce and Atlas reasoning, LangGraph and MCP orchestration**"
+     ]
+    },
+    {
+     "icon": "shield",
+     "title": "Run: production support",
+     "text": [
+      "An ongoing managed service for the agents in your tenant: drift detection, prompt tuning, eval suite upkeep and monthly performance reviews.",
+      "**Eval suite per agent, Drift and cost monitoring, Monthly tuning sprints**"
+     ]
+    },
+    {
+     "icon": "graduate",
+     "title": "Enable: scale your team",
+     "text": [
+      "Bespoke training for your platform engineers, business analysts and admins, using the same curriculum as our public programs, taught to your team.",
+      "**On-site or hybrid, Class sizes of 8 to 40, Agents shipped in class**"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "platforms",
+   "kicker": "Platforms we specialize in",
+   "title": "ServiceNow and Salesforce are our two specialties",
+   "items": [
+    {
+     "logo": "/assets/images/logos/servicenow.webp",
+     "kicker": "ServiceNow",
+     "title": "Now Assist and AI Agent Studio",
+     "text": "Virtual Agent migration, custom skills, AI Agent Studio orchestration and workflow agents across the service desk.",
+     "items": [
+      {
+       "title": "ITSM",
+       "text": "Incident, request and change workflow agents"
+      },
+      {
+       "title": "HRSD",
+       "text": "Employee service and onboarding agents"
+      },
+      {
+       "title": "CSM",
+       "text": "Customer service case agents"
+      },
+      {
+       "title": "ITOM",
+       "text": "Operations and event workflow agents"
+      }
+     ]
+    },
+    {
+     "logo": "/assets/images/logos/salesforce.webp",
+     "kicker": "Salesforce",
+     "title": "Agentforce and Atlas reasoning",
+     "text": "Custom Agentforce topics, Data Cloud grounded retrieval and Atlas-driven multi-step workflows.",
+     "items": [
+      {
+       "title": "Sales",
+       "text": "Agentforce topics for sales teams"
+      },
+      {
+       "title": "Service",
+       "text": "Service Cloud agentic flows"
+      },
+      {
+       "title": "Marketing",
+       "text": "Marketing Cloud agentic flows"
+      },
+      {
+       "title": "CPQ",
+       "text": "Quote and pricing workflows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "navy",
+   "kicker": "Why us",
+   "title": "What a training institute adds",
+   "lead": "The engineers who build agents with you also teach the curriculum on weekends.",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "users",
+     "title": "Co-engineered: your team owns the code",
+     "text": "No black box. Every working session is paired with your platform engineers, every commit goes to your repository and every prompt is documented in your runbook."
+    },
+    {
+     "icon": "graduate",
+     "title": "Pipeline: a built-in hiring pool",
+     "text": "When your COE needs to staff up, you can meet Edify Nuva graduates trained on the platform you are building on, taught by the same instructors who work with your team."
+    },
+    {
+     "icon": "target",
+     "title": "Eval-first: we measure before we ship",
+     "text": "Every agent comes with an eval suite of golden cases, regression tests and drift checks. You deploy on numbers your audit team can read, not on vibes."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "kicker": "How we engage",
+   "title": "Three commercial models",
+   "columns": [
+    "Model",
+    "What you get",
+    "Best for"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "**Fixed-price pilot**",
+      "One agent in eight weeks. A scoped use case, a fixed deliverable and a fixed fee. The lowest-risk way to start.",
+      "A first-time COE"
+     ]
+    },
+    {
+     "cells": [
+      "**Quarterly retainer**",
+      "A pod of 2 to 4 of our engineers embedded in your platform team for a quarter, scoped for 3 to 5 agents, pairing on every pull request and transferring knowledge as we go.",
+      "Scaling teams"
+     ]
+    },
+    {
+     "cells": [
+      "**Managed COE**",
+      "We run strategy, build, run and enable for 12 months or more while your team participates and absorbs. By month 12, your team runs it without us.",
+      "Fast-moving enterprises"
+     ]
+    }
+   ],
+   "note": "Fees are confirmed in writing for each engagement."
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Six honest answers about engaging the COE",
+   "items": [
+    {
+     "q": "Where do most engagements start?",
+     "a": "With an eight-week fixed-price pilot. We pick one workflow, ship one agent and transfer ownership to your team. Many teams then move to a quarterly retainer."
+    },
+    {
+     "q": "Do you replace our system integrator?",
+     "a": "No. We co-engineer. Most clients keep their SI for everything else and bring us in specifically for agentic work."
+    },
+    {
+     "q": "What about data security and compliance?",
+     "a": "Every engagement starts with a security review. We work inside your tenant, within your data residency rules and with your identity and access management."
+    },
+    {
+     "q": "Do you build outside ServiceNow and Salesforce?",
+     "a": "Selectively. If your stack is Microsoft (Copilot Studio and Fabric) or pure LLM (LangGraph and MCP), we engage where there is a fit, but those two platforms are where our depth is."
+    },
+    {
+     "q": "How do you measure success?",
+     "a": "Per agent: deflection rate, time to resolution, cost per resolution and eval suite pass rate. Per engagement: the number of agents in production owned by your team, not ours."
+    },
+    {
+     "q": "Can you also train our internal team?",
+     "a": "Yes. That is the Enable track, and it is how most engagements end: the curriculum from our programs, taught on-site to your platform engineers. See the [ServiceNow FDE](/programs/servicenow-forward-deployed-ai-engineer-course) and [Salesforce FDE](/programs/salesforce-forward-deployed-ai-engineer-course) programs for what that covers."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Scope your first agent",
+   "body": "Email [corporate@edifynuva.com](mailto:corporate@edifynuva.com) or request a call. The enterprise team replies the same day with a scoping call invite.",
+   "ctas": [
+    {
+     "label": "Scope a pilot",
+     "href": "#apply"
+    },
+    {
+     "label": "Email the enterprise team",
+     "href": "mailto:corporate@edifynuva.com",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

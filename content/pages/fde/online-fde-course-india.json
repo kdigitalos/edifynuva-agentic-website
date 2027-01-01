@@ -1,0 +1,196 @@
+{
+  "path": "/online-fde-course-india",
+  "title": "Forward Deployed Engineer Course in India, Live Online",
+  "description": "A live online forward deployed engineer course for Bengaluru, Pune, Chennai, Delhi NCR, Mumbai and all of India. Evening and weekend batches on IST.",
+  "course": {
+    "name": "Forward Deployed AI Engineer, live online, India",
+    "description": "A live online forward deployed engineer course for Bengaluru, Pune, Chennai, Delhi NCR, Mumbai and all of India. Evening and weekend batches on IST.",
+    "modes": [
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Live online",
+          "href": "/online-fde-course"
+        },
+        {
+          "label": "India"
+        }
+      ],
+      "title": "Live online FDE course across India",
+      "lead": [
+        "Join a trainer live from Bengaluru, Pune, Chennai, Delhi NCR, Mumbai, Vizag, Vijayawada or your home town. Evening and weekend batches run on Indian time."
+      ],
+      "ctas": [
+        {
+          "label": "Ask for the class times",
+          "href": "#apply"
+        },
+        {
+          "label": "Join the free live class",
+          "href": "#demo",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Classes",
+          "value": "Live with a trainer"
+        },
+        {
+          "label": "Batches",
+          "value": "Evening and weekend, IST"
+        },
+        {
+          "label": "Programs",
+          "value": "All seven FDE programs"
+        },
+        {
+          "label": "Near Hyderabad?",
+          "value": "Study in person instead"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "womanHome",
+        "alt": "A woman working on a laptop at home"
+      }
+    },
+    {
+      "type": "table",
+      "title": "In person or live online: which should you choose?",
+      "lead": "Hyderabad learners do best in the room. Everyone else gets the same program live.",
+      "columns": [
+        "If you are",
+        "Choose",
+        "Why"
+      ],
+      "rows": [
+        [
+          "In Hyderabad",
+          "[In person at Gachibowli](/fde-course-hyderabad)",
+          "Your trainer and batch are in the room"
+        ],
+        [
+          "Working in another city",
+          "Live online, evenings or weekends",
+          "No move and no break from work"
+        ],
+        [
+          "A student outside Hyderabad",
+          "Live online, with labs between classes",
+          "Fits around college hours"
+        ],
+        [
+          "In Hyderabad with odd shifts",
+          "Live online, with campus visits",
+          "Ask an advisor which batch lines up"
+        ]
+      ]
+    },
+    {
+      "type": "programs",
+      "title": "Seven programs, all taught live"
+    },
+    {
+      "type": "split",
+      "title": "Why FDE skills travel well inside India",
+      "body": [
+        "Companies that run Salesforce, ServiceNow, Workday or a cloud data platform have teams in several Indian cities, and the skill of delivering AI on those platforms is the same in each.",
+        "Glassdoor India showed an average of ₹14.6 LPA for forward deployed engineers in November 2026, from a small sample. The [salary guide](/forward-deployed-engineer-salary) explains the ranges and their sources."
+      ],
+      "list": [
+        "Data engineers: Snowflake, Databricks or Microsoft Fabric",
+        "CRM and service teams: Salesforce or ServiceNow",
+        "HR technology teams: Workday"
+      ],
+      "media": {
+        "src": "studentBench",
+        "alt": "A student working on a laptop on a park bench"
+      }
+    },
+    {
+      "type": "steps",
+      "title": "What a live online class is like",
+      "items": [
+        {
+          "title": "A trainer teaches every class",
+          "text": "The trainer builds in front of you and stops when someone is stuck."
+        },
+        {
+          "title": "You share your screen",
+          "text": "When your build breaks, the trainer looks at it with you in class."
+        },
+        {
+          "title": "You practice between classes",
+          "text": "Guided labs move your own project forward on your own laptop."
+        },
+        {
+          "title": "You get your work reviewed",
+          "text": "A mentor goes through your code and write-ups one to one."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from learners across India",
+      "items": [
+        {
+          "q": "Which is a good online FDE course in India?",
+          "a": "Look for three things: classes taught live, a full module list you can read before paying, and a project a trainer reviews. Our seven programs publish all their modules, and you can sit in a free live class first."
+        },
+        {
+          "q": "Are the classes in English?",
+          "a": "Yes. Classes are taught in English."
+        },
+        {
+          "q": "Can I visit the campus?",
+          "a": "Yes. Online learners are welcome at Meenakshi Tech Park, Gachibowli. Call +91 99635 71616 before you come."
+        },
+        {
+          "q": "What do I need at home?",
+          "a": "A laptop, a steady connection and a headset. Your trainer shares the setup steps before the first class."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "demo",
+      "title": "Join a free live class on Saturday",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "Your time",
+          "value": "Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "India time",
+          "value": "Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free online class, India page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

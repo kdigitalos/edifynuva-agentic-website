@@ -1,0 +1,210 @@
+{
+ "path": "/resources/blog/production-ai-agent-lifecycle",
+ "title": "How to Deploy AI Agents: From Prompt to Production",
+ "description": "How to deploy AI agents step by step: scope, tools, context, guardrails, evaluation, human approval, deployment and monitoring, plus a release checklist.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Journal",
+     "href": "/blog"
+    },
+    {
+     "label": "AI Engineering"
+    }
+   ],
+   "badge": "AI Engineering, Architecture, Evaluation",
+   "title": "How to deploy AI agents, from prompt to production",
+   "lead": "A useful production agent is a controlled workflow with tools, evidence, permissions, tests, human decisions and an operating owner. It is not a clever prompt wrapped in a chat window.",
+   "ctas": [
+    {
+     "label": "Follow the lifecycle",
+     "href": "#scope"
+    },
+    {
+     "label": "Explore the AI Engineer course",
+     "href": "/programs/ai-agentic-engineer-course",
+     "style": "ghost"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Read",
+     "value": "12 minutes"
+    },
+    {
+     "label": "Level",
+     "value": "Intermediate"
+    },
+    {
+     "label": "Reviewed",
+     "value": "12 August 2026"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "What you will learn",
+     "id": "learn"
+    },
+    {
+     "ul": [
+      "How to choose a bounded agent use case.",
+      "How tools, context, approvals and guardrails fit together.",
+      "How to evaluate quality before and after release.",
+      "Which artifacts make an agent project defensible in an interview."
+     ]
+    },
+    {
+     "note": "The lifecycle in five stages: scope, design, evaluate, release, observe."
+    },
+    {
+     "h2": "1. Start with a decision, not a model",
+     "id": "scope"
+    },
+    "Choose one user, one measurable job and a clear boundary. “Answer employee policy questions and create an HR case when evidence is insufficient” is testable. “Build an HR super-agent” is not. Write the success condition, prohibited actions, escalation rule and data boundary before choosing a framework.",
+    {
+     "h2": "2. Turn the job into an explicit workflow",
+     "id": "design"
+    },
+    "List the information the agent needs, the tools it may call and the state that must survive between steps. Prefer a deterministic workflow when the route is already known. Use an agent when the system genuinely needs to select among tools or decide the next step from changing context.",
+    {
+     "ul": [
+      "**Instructions.** Define the objective, constraints and completion criteria.",
+      "**Tools.** Use narrow contracts, validated inputs and typed outputs.",
+      "**Handoffs.** Transfer work only with the context the next owner needs.",
+      "**State.** Persist only what the workflow requires and policy allows."
+     ]
+    },
+    {
+     "h2": "3. Treat context as governed input",
+     "id": "context"
+    },
+    "More context is not automatically better. Retrieval should return current, permission-appropriate evidence with enough metadata to verify the answer. Tool responses, conversation state and retrieved documents all need size, sensitivity and freshness rules. If MCP is used, each server is a trust boundary with its own authorization and audit needs.",
+    {
+     "h2": "4. Put controls around consequential actions",
+     "id": "safety"
+    },
+    {
+     "ul": [
+      "Validate tool inputs on the server, not only in the prompt.",
+      "Use least-privilege identities and separate read from write operations.",
+      "Require human approval for high-impact or irreversible actions.",
+      "Prevent instructions in retrieved content from changing system policy.",
+      "Record who requested, approved and executed each action.",
+      "Define a safe fallback when evidence or a dependency is unavailable."
+     ]
+    },
+    {
+     "h2": "5. Evaluate the behavior, not the demo",
+     "id": "evaluate"
+    },
+    "Build an evaluation set from normal tasks, edge cases, policy refusals, tool failures and adversarial inputs. Measure task completion, evidence quality, correct tool selection, argument validity, policy adherence, handoff quality, latency and cost. A change should not ship when it improves a showcase answer but breaks a critical case.",
+    {
+     "table": [
+      [
+       "Layer",
+       "What to test",
+       "Evidence"
+      ],
+      [
+       "Answer",
+       "Correctness, grounding, relevance",
+       "Reference answer and cited source"
+      ],
+      [
+       "Tool use",
+       "Right tool, valid arguments, safe retries",
+       "Trace assertions"
+      ],
+      [
+       "Policy",
+       "Permissions, refusal, approval",
+       "Expected control outcome"
+      ],
+      [
+       "System",
+       "Latency, cost, availability",
+       "Operational thresholds"
+      ]
+     ]
+    },
+    {
+     "h2": "6. Release with an owner and feedback loop",
+     "id": "operate"
+    },
+    "Use versioned prompts and tool schemas, a staged rollout, dashboards and rollback criteria. Review traces for recurring failure patterns and convert them into new evaluation cases. Production feedback improves the system only when it becomes structured evidence.",
+    {
+     "note": "The strongest agent portfolio is not the one with the most tools. It is the one that can explain its boundaries, prove its behavior and fail safely."
+    },
+    {
+     "h2": "Portfolio artifact",
+     "id": "portfolio"
+    },
+    "Document one agent with a one-page problem brief, workflow diagram, tool contracts, threat model, evaluation dataset, scored results, sample traces and release checklist. That package demonstrates more engineering judgment than an untested chatbot repository.",
+    {
+     "h2": "Primary sources",
+     "id": "sources"
+    },
+    {
+     "ul": [
+      "[OpenAI Agents SDK documentation](https://openai.github.io/openai-agents-python/)",
+      "[Model Context Protocol architecture](https://modelcontextprotocol.io/docs/learn/architecture)",
+      "[MCP security best practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)",
+      "[NIST AI Resource Center](https://airc.nist.gov/)"
+     ]
+    },
+    {
+     "note": "Written by the Edify Nuva curriculum team. Technical review required quarterly. Last reviewed 12 August 2026."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "kicker": "Keep going",
+   "title": "Continue on the AI engineering path",
+   "items": [
+    {
+     "icon": "graduate",
+     "title": "AI Engineer, GenAI & Agentic AI curriculum",
+     "text": "Where this lifecycle is taught end to end.",
+     "meta": "Program",
+     "href": "/programs/ai-agentic-engineer-course"
+    },
+    {
+     "icon": "rocket",
+     "title": "Forward Deployed AI Engineer",
+     "text": "Run this lifecycle inside a customer team until the system is adopted.",
+     "meta": "FDE program",
+     "href": "/programs/forward-deployed-ai-engineer-course"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ship one agent you can defend",
+   "body": "Our programs end with an agent that has boundaries, tests, traces and an owner, not a chatbot repository.",
+   "ctas": [
+    {
+     "label": "Talk to an advisor",
+     "href": "#apply"
+    },
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+  "path": "/fde-course-hyderabad",
+  "title": "FDE Course in Hyderabad, In Person at Gachibowli Campus",
+  "description": "Take the FDE course in Hyderabad in person at Meenakshi Tech Park, Gachibowli. General, Agentforce and ServiceNow AI tracks, and a free class every Saturday.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Hyderabad campus"
+        }
+      ],
+      "badge": "On campus in Gachibowli, Free class every Saturday afternoon",
+      "title": "FDE course in Hyderabad, taught in the room",
+      "lead": "Edify Nuva teaches the Forward Deployed Engineer (FDE) course in person at its Hyderabad campus, 11th Floor, Meenakshi Tech Park, B-Block, Gachibowli. Choose from seven programs and sit in a free class any Saturday afternoon before you decide.",
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Programs",
+          "value": "Seven, one per platform"
+        },
+        {
+          "label": "Batches",
+          "value": "Weekday and weekend"
+        },
+        {
+          "label": "Nearest metro",
+          "value": "Raidurg, Blue Line"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "/assets/images/stock/class-front.webp",
+        "alt": "Students working at laptops in a classroom",
+        "pos": "center"
+      }
+    },
+    {
+      "type": "numbers",
+      "title": "Companies our alumni work at"
+    },
+    {
+      "type": "stats",
+      "kicker": "Why Hyderabad",
+      "title": "The city where enterprise AI gets deployed",
+      "lead": "Forward deployed engineers work inside the companies that run enterprise software. Hyderabad holds a large share of those companies' India teams, and FDE openings in India now name the city.",
+      "items": [
+        {
+          "value": "Around 515",
+          "label": "Global capability centers in Hyderabad as of March 2026, employing more than 3 lakh people and making up about 20% of India's GCCs.",
+          "source": {
+            "name": "FICCI and Anarock via Telangana Today",
+            "date": "Sep 2026",
+            "url": "https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report"
+          }
+        },
+        {
+          "value": "1,807%",
+          "label": "Year on year rise in FDE job postings in India in June 2026. Listings named Hyderabad alongside Bengaluru, Chennai, New Delhi and Mumbai.",
+          "source": {
+            "name": "Indeed data via PTI",
+            "date": "Oct 2026",
+            "url": "https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770"
+          }
+        },
+        {
+          "value": "10.4k",
+          "label": "Salesforce developer salaries reported from Hyderabad on AmbitionBox, the largest sample of any Indian city.",
+          "source": {
+            "name": "AmbitionBox",
+            "date": "Nov 2026",
+            "url": "https://www.ambitionbox.com/profile/salesforce-developer-salary"
+          }
+        },
+        {
+          "value": "7.3k",
+          "label": "ServiceNow developer salaries reported from Hyderabad on AmbitionBox, again the largest city sample in India.",
+          "source": {
+            "name": "AmbitionBox",
+            "date": "Nov 2026",
+            "url": "https://www.ambitionbox.com/profile/servicenow-developer-salary"
+          }
+        }
+      ],
+      "note": "Posting growth is from a small base and counts job postings, not hires. Salary report counts show where platform developers work, not how many jobs are open."
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven FDE programs on campus",
+      "lead": "All of them share the business and AI modules. Choose the platform you want to work on."
+    },
+    {
+      "type": "split",
+      "kicker": "On campus",
+      "title": "What learning at Meenakshi Tech Park is like",
+      "body": [
+        "Classes run on the 11th floor of B-Block. Mentors are in the room while you build, so a failing API call or a broken eval gets fixed on your screen, not over a chat thread.",
+        "You work on the same customer-style missions as the online cohort. What changes is the room: pair programming, whiteboard design reviews and your batch sitting next to you."
+      ],
+      "list": [
+        "Weekday batches for students and anyone between jobs",
+        "Weekend batches for people with full-time jobs",
+        "Campus and advisor hours: Mon to Sun, 7 AM to 9 PM IST",
+        "Freeze your seat for up to 90 days if you need a break"
+      ],
+      "media": {
+        "src": "charminar",
+        "alt": "Charminar in Hyderabad under a blue sky"
+      }
+    },
+    {
+      "type": "gallery",
+      "kicker": "Photos",
+      "title": "Inside the Gachibowli campus",
+      "items": [
+        {
+          "src": "/assets/images/campus/w15.webp",
+          "alt": "A packed Edify Nuva session with mentors at the Gachibowli campus",
+          "caption": "A full room for a career session with mentors"
+        },
+        {
+          "src": "/assets/images/campus/w09.webp",
+          "alt": "A cohort of Edify Nuva learners in a group photo at a campus event",
+          "caption": "A cohort at a campus event"
+        },
+        {
+          "src": "/assets/images/campus/summit-1.webp",
+          "alt": "Stage at the AI Education Summit in Gachibowli, 2 October 2026",
+          "caption": "AI Education Summit, Gachibowli, 2 October 2026"
+        },
+        {
+          "src": "/assets/images/campus/summit-2.webp",
+          "alt": "Attendees at the AI Education Summit in Gachibowli, October 2026",
+          "caption": "Learners and industry guests at the summit"
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "theme": "navy",
+      "id": "saturday",
+      "kicker": "Free every Saturday",
+      "title": "Sit in a free FDE class at the campus this Saturday",
+      "body": [
+        "Spend about two hours in a class before you pay for anything. Watch a mentor build a small AI agent, see a finished project and ask an advisor about tracks, batches and fees.",
+        "Full details, directions and what to bring are on the [free Saturday class page](/free-fde-class-hyderabad)."
+      ],
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "When",
+          "value": "Every Saturday afternoon. The start time is confirmed when you reserve."
+        },
+        {
+          "icon": "clock",
+          "label": "Length",
+          "value": "About 2 hours"
+        },
+        {
+          "icon": "pin",
+          "label": "Where",
+          "value": "11th Floor, Meenakshi Tech Park, B-Block, Gachibowli"
+        },
+        {
+          "icon": "wallet",
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "agenda": [
+        {
+          "time": "Part 1",
+          "title": "Orientation: what forward deployed engineers do"
+        },
+        {
+          "time": "Part 2",
+          "title": "Live build of a small AI agent"
+        },
+        {
+          "time": "Part 3",
+          "title": "Walkthrough of a finished project"
+        },
+        {
+          "time": "Part 4",
+          "title": "Questions with an advisor"
+        }
+      ],
+      "form": {
+        "title": "Reserve a Saturday seat",
+        "sub": "An advisor confirms the start time with you.",
+        "source": "Saturday campus class, Hyderabad hub",
+        "programLabel": "Track you are curious about",
+        "button": "Reserve my seat",
+        "modes": false
+      }
+    },
+    {
+      "type": "location",
+      "kicker": "Getting here",
+      "title": "Reaching the campus from across west Hyderabad",
+      "body": [
+        "The campus is in Gachibowli, close to Raidurg, the western end of the Hyderabad Metro Blue Line. From Raidurg station, take an auto or cab for the last stretch.",
+        "Travel time depends on traffic. Please call or WhatsApp before your first visit so the team expects you."
+      ]
+    },
+    {
+      "type": "rows",
+      "title": "Coming from your part of Hyderabad",
+      "items": [
+        {
+          "title": "Gachibowli",
+          "href": "/fde-course-gachibowli",
+          "text": "The campus is here"
+        },
+        {
+          "title": "HITEC City",
+          "href": "/fde-course-hitec-city",
+          "text": "Blue Line to Raidurg"
+        },
+        {
+          "title": "Madhapur",
+          "href": "/fde-course-madhapur",
+          "text": "Three stops to Raidurg"
+        },
+        {
+          "title": "Kondapur",
+          "href": "/fde-course-kondapur",
+          "text": "By road through Kothaguda"
+        },
+        {
+          "title": "Financial District",
+          "href": "/fde-course-financial-district",
+          "text": "By road from Nanakramguda"
+        },
+        {
+          "title": "Kukatpally and KPHB",
+          "href": "/fde-course-kukatpally",
+          "text": "Metro with one change"
+        },
+        {
+          "title": "Ameerpet",
+          "href": "/fde-course-ameerpet",
+          "text": "Blue Line with no change"
+        },
+        {
+          "title": "Jubilee Hills",
+          "href": "/fde-course-jubilee-hills",
+          "text": "West along Road No. 36"
+        },
+        {
+          "title": "Banjara Hills",
+          "href": "/fde-course-banjara-hills",
+          "text": "By road through Jubilee Hills"
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "kicker": "Alumni",
+      "title": "People who learned with Edify Nuva",
+      "lead": "Alumni, named, with the program each one completed. Edify Nuva has taught in Hyderabad since 2016.",
+      "items": [
+        {
+          "name": "Sadhan Reddy Maddula",
+          "photo": "/assets/images/alumni/sadhan-reddy-maddula.webp",
+          "role": "Lead Software Engineer",
+          "company": "Optum",
+          "program": "FullStack & AI Agents"
+        },
+        {
+          "name": "Krupa Varma",
+          "photo": "/assets/images/alumni/krupa-varma.webp",
+          "role": "Senior Software Analyst",
+          "company": "Accenture",
+          "program": "FullStack & AI Agents"
+        },
+        {
+          "name": "Bhargav Kumar Murala",
+          "photo": "/assets/images/alumni/bhargav-kumar-murala.webp",
+          "role": "Associate Consultant",
+          "company": "HCLTech",
+          "program": "Salesforce BA / Consultant"
+        },
+        {
+          "name": "Shivani Singh",
+          "photo": "/assets/images/alumni/shivani-singh.webp",
+          "role": "Senior Analyst Data Scientist",
+          "company": "Infosys",
+          "program": "AI & Data Science"
+        },
+        {
+          "name": "Shaik Sibash Pasha",
+          "photo": "/assets/images/alumni/shaik-sibash-pasha.webp",
+          "role": "AI Engineer",
+          "program": "AI Engineer, GenAI and Agentic"
+        },
+        {
+          "name": "Suman Kulkarni",
+          "photo": "/assets/images/alumni/suman-kulkarni.webp",
+          "role": "Lead Administrator",
+          "company": "Wipro",
+          "program": "Multi Cloud DevOps & AI"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+      "ctas": [
+        {
+          "label": "Meet more alumni",
+          "href": "/alumni",
+          "style": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about studying FDE in Hyderabad",
+      "open": true,
+      "items": [
+        {
+          "q": "Where is the Edify Nuva campus in Hyderabad?",
+          "a": "11th Floor, Meenakshi Tech Park, B-Block, Gachibowli, Hyderabad 500032. The nearest metro station is Raidurg on the Blue Line. Call +91 99635 71616 before your first visit so the team expects you."
+        },
+        {
+          "q": "Which FDE course should I take in Hyderabad?",
+          "a": "Pick the platform you already work on: Salesforce, ServiceNow, Workday, Snowflake, Databricks or Microsoft Fabric. Take the general program if you work across several stacks. An advisor maps your background to a program on a call or at the Saturday class."
+        },
+        {
+          "q": "Do you offer Salesforce Agentforce training in Hyderabad?",
+          "a": "Yes. The [Salesforce Forward Deployed AI Engineer](/programs/salesforce-forward-deployed-ai-engineer-course) track covers Agentforce 360, Data 360, MCP, evaluation and governance, and is taught on the Gachibowli campus and live online."
+        },
+        {
+          "q": "Is there ServiceNow AI training on campus?",
+          "a": "Yes. The [ServiceNow Forward Deployed AI Engineer](/programs/servicenow-forward-deployed-ai-engineer-course) track covers Now Assist, AI Agent Studio, MCP and AI Control Tower governance, on campus and live online."
+        },
+        {
+          "q": "Are there weekday and weekend batches on campus?",
+          "a": "Yes, both. An advisor shares the current batch timings and the next cohort dates, because they change from cohort to cohort."
+        },
+        {
+          "q": "How much does the FDE course in Hyderabad cost?",
+          "a": "The fee depends on the program and format. An advisor sends the current fee and payment options in writing before you pay."
+        },
+        {
+          "q": "Is there placement support?",
+          "a": "Yes. Career support covers resume and portfolio preparation, LinkedIn work, mock interviews and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+        }
+      ]
+    }
+  ]
+}

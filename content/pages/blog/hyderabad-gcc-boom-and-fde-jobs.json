@@ -1,0 +1,282 @@
+{
+ "path": "/blog/hyderabad-gcc-boom-and-fde-jobs",
+ "title": "FDE Jobs in Hyderabad GCCs: Where the Roles Sit | Edify Nuva",
+ "description": "Where forward deployed and applied AI jobs sit inside Hyderabad's global capability centers, what the roles are called and what GCC hiring managers screen for.",
+ "card": {
+  "category": "Blog",
+  "date": "2026-11-22",
+  "summary": "Around 515 GCCs in Hyderabad: the three places FDE and applied AI work appears, the titles to search, and a 90-day plan for local candidates.",
+  "read": "6 min",
+  "topic": "Hyderabad"
+ },
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Hyderabad's GCC boom and where FDE jobs show up",
+   "description": "Hyderabad has around 515 GCCs. Where forward deployed and applied AI roles sit inside them, what they are called, and what GCC hiring managers screen for.",
+   "mainEntityOfPage": "https://www.edifynuva.com/blog/hyderabad-gcc-boom-and-fde-jobs",
+   "publisher": {
+    "@id": "https://www.edifynuva.com/#org"
+   },
+   "datePublished": "2026-11-22",
+   "dateModified": "2026-11-22"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Blog",
+     "href": "/blog"
+    },
+    {
+     "label": "Hyderabad GCCs and FDE jobs"
+    }
+   ],
+   "badge": "Hyderabad, 22 Nov 2026, 6 min read",
+   "title": "Hyderabad's GCC boom and where FDE jobs show up",
+   "lead": [
+    "Where forward deployed work sits inside Hyderabad’s global capability centers, and which job titles to search for."
+   ]
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "The short answer",
+     "id": "short-answer"
+    },
+    "Hyderabad has around 515 global capability centers employing more than 3 lakh people, about 20% of India's GCCs, according to a FICCI and Anarock report ([Telangana Today, 13 September 2026](https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report)). Forward deployed and applied AI work shows up in three places in that ecosystem: AI teams inside GCCs that deploy agents for their own parent company, Salesforce and ServiceNow platform teams adding agents to systems they already run, and services firms that deploy AI for outside clients.",
+    "This post looks at each of the three, what the job tends to be called, and what each one screens for, so you can aim your preparation at the employers actually based in the city.",
+    {
+     "h2": "Hyderabad in numbers",
+     "id": "numbers"
+    },
+    {
+     "table": [
+      [
+       "Figure",
+       "Value",
+       "Source"
+      ],
+      [
+       "GCCs in Hyderabad, as of March 2026",
+       "Around 515",
+       "[FICCI and Anarock via Telangana Today](https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report)"
+      ],
+      [
+       "People employed by those GCCs",
+       "More than 3 lakh",
+       "[FICCI and Anarock via Telangana Today](https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report)"
+      ],
+      [
+       "New GCCs expected within a year",
+       "50 to 70",
+       "[FICCI and Anarock via Telangana Today](https://telanganatoday.com/hyderabad-has-515-gccs-another-50-70-expected-within-a-year-report)"
+      ],
+      [
+       "New GCCs attracted by October 2025",
+       "40, the highest in the country",
+       "[Deccan Herald, 21 March 2026](https://www.deccanherald.com/business/telangana-it-exports-hit-rs-313-lakh-crore-amid-services-sector-surge-3939905)"
+      ],
+      [
+       "Telangana IT exports, 2024 to 25",
+       "Rs 3.13 lakh crore, up 16.6%",
+       "[Deccan Herald, 21 March 2026](https://www.deccanherald.com/business/telangana-it-exports-hit-rs-313-lakh-crore-amid-services-sector-surge-3939905)"
+      ],
+      [
+       "Telangana IT employment",
+       "9.39 lakh",
+       "[Deccan Herald, 21 March 2026](https://www.deccanherald.com/business/telangana-it-exports-hit-rs-313-lakh-crore-amid-services-sector-surge-3939905)"
+      ],
+      [
+       "GCCs across India, FY2026",
+       "2,117, with 2.36 million talent",
+       "[Zinnov and nasscom](https://zinnov.com/centers-of-excellence/zinnov-nasscom-india-gcc-landscape-2026-report/)"
+      ]
+     ]
+    },
+    "The GCC count matters for FDE careers for a specific reason. A GCC is owned by its parent company, so when it builds an AI agent, the \"customer\" is an internal business unit somewhere in the world. That is forward deployed work with an internal client: for example, discovery with a claims team in the US, a build in Gachibowli and a rollout across several time zones.",
+    {
+     "h2": "Where FDE and applied AI roles show up",
+     "id": "where"
+    },
+    "Very few Hyderabad postings will say \"Forward Deployed Engineer\" on the title line. The same work sits under different names depending on who employs you.",
+    {
+     "table": [
+      [
+       "Where the role sits",
+       "What it is often called",
+       "What you deploy",
+       "What they screen for"
+      ],
+      [
+       "AI or automation team inside a GCC",
+       "AI Engineer, GenAI Engineer, Applied AI Engineer, AI Solutions Engineer",
+       "Agents and retrieval systems for the parent company's operations",
+       "Production engineering, evals, working with business teams overseas"
+      ],
+      [
+       "Salesforce or ServiceNow platform team inside a GCC",
+       "Agentforce Developer, ServiceNow AI or Now Assist Developer, Platform Engineer",
+       "Agent features on the CRM or ITSM platform the company already runs",
+       "Platform depth plus agent design, permissions and testing"
+      ],
+      [
+       "Services and consulting firm",
+       "Forward Deployed Engineer, AI Deployment Engineer, GenAI Implementation Engineer",
+       "Agents for outside clients, often on Salesforce or ServiceNow",
+       "Client-facing delivery, speed, and evidence that pilots reached production"
+      ]
+     ]
+    },
+    "The second row is where Hyderabad stands out. AmbitionBox has more reported [Salesforce developer salaries](https://www.ambitionbox.com/profile/salesforce-developer-salary) (10.4k) and [ServiceNow developer salaries](https://www.ambitionbox.com/profile/servicenow-developer-salary) (7.3k) from Hyderabad than from any other Indian city. That counts reported salaries, not vacancies, but it tells you the platform teams that will add agents next are already concentrated here. The comparison in [Agentforce vs Now Assist for FDEs](/blog/agentforce-vs-now-assist-for-fde) explains what changes when those teams start deploying agents.",
+    "The third row connects Hyderabad to the global FDE story. Salesforce's FDE Partner Network includes Accenture, Deloitte, Capgemini, Cognizant, IBM Consulting and Tata Consultancy Services among more than 30 firms ([Salesforce, 15 April 2026](https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/)), and those firms run large delivery operations in India. Why the vendors set these networks up is covered in [Why every AI company is hiring forward deployed engineers](/blog/why-every-ai-company-is-hiring-forward-deployed-engineers).",
+    {
+     "h2": "What the demand data says about Hyderabad",
+     "id": "demand"
+    },
+    "The direct evidence for FDE demand in Hyderabad is genuine but thin, and it is worth reading carefully.",
+    {
+     "ul": [
+      "Indeed data reported by PTI shows FDE postings in India rose 1,807% year on year in June 2026, and Hyderabad was one of the cities with listings ([People Matters, 15 October 2026](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770)). The rise is from a small base.",
+      "A keyword search on Glassdoor India showed [86 forward deployed engineer listings in Hyderabad](https://www.glassdoor.co.in/Job/hyderabad-india-forward-deployed-engineer-jobs-SRCH_IL.0,15_IC2865319_KO16,41.htm) on 20 November 2026. Keyword results include near matches and change daily.",
+      "ServiceNow's research with Pearson expects agentic AI to redefine 10.35 million roles in India by 2030, and lists implementation consultants among the roles most augmented ([ServiceNow, 30 July 2025](https://newsroom.servicenow.com/press-releases/details/2025/Indias-leap-to-AI-Maturity-begins-with-skills-as-Agentic-AI-expected-to-redefine-10-35-million-jobs-by-2030-New-ServiceNow-Report-2025/default.aspx)). That is a national forecast, not a Hyderabad one."
+     ]
+    },
+    "Put together: the title is new in the city, the adjacent platform and AI engineering work is large, and the GCC base keeps growing. The practical move is to target the adjacent titles and bring FDE skills to them.",
+    {
+     "h2": "What GCC hiring managers look for that vendors do not",
+     "id": "gcc-lens"
+    },
+    "A vendor FDE moves between customers every few months. A GCC engineer usually stays with one parent company and owns what they build for years. That changes the interview.",
+    {
+     "ul": [
+      "**Domain fluency.** GCCs in banking, insurance, pharma and retail want you to understand their processes. A portfolio agent built for a domain you are targeting beats a generic chatbot.",
+      "**Ownership after launch.** Expect questions about monitoring, incident handling and how you would update an agent when the parent changes a policy. Show a regression eval and a runbook, as described in [Evals for enterprise AI agents](/blog/evals-for-enterprise-ai-agents).",
+      "**Working across time zones.** Discovery often happens on calls with teams in the US or Europe. Show you can run a structured interview remotely and write a clear one-page summary.",
+      "**Internal governance.** GCCs answer to the parent company's risk and security teams. Knowing how to document an agent for a security review is a differentiator."
+     ]
+    },
+    {
+     "h2": "Questions to ask before you accept a GCC AI role",
+     "id": "ask"
+    },
+    "Titles in this market are loose, so ask what the job actually involves. The answers tell you whether it will build forward deployed experience or something narrower.",
+    {
+     "ul": [
+      "**Who are the internal customers, and will I talk to them directly?** If every request arrives through a project manager, you will not practice discovery.",
+      "**Has anything this team built reached production users?** Ask for one example and how its success was measured.",
+      "**Who owns an agent after launch?** Ownership after release is where the deepest learning happens.",
+      "**Which platforms and which identity provider will I work with?** This tells you which integration skills you will build.",
+      "**How are agents reviewed by risk and security?** A clear answer signals a team that ships, not one stuck in pilots."
+     ]
+    },
+    {
+     "h2": "A 90-day plan for a Hyderabad candidate",
+     "id": "plan"
+    },
+    {
+     "ol": [
+      "**Weeks 1 and 2: choose your row.** GCC AI team, GCC platform team or services firm. Your current background usually decides it.",
+      "**Weeks 3 to 8: build one deep project** in a domain that Hyderabad GCCs work in, with integration, permissions, an eval set and a launch note.",
+      "**Weeks 9 to 10: rewrite your profile** around the titles in the table above, not only \"FDE\".",
+      "**Weeks 11 to 12: apply and practice** with the [FDE interview questions](/fde-interview-questions), using your project as the answer to every scenario."
+     ]
+    },
+    "These are planning steps, not promises. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline. For pay data and its limits, read the [FDE salary guide](/forward-deployed-engineer-salary).",
+    {
+     "h2": "Learning FDE in Hyderabad",
+     "id": "learn"
+    },
+    "Edify Nuva has taught in Hyderabad since 2016, and the campus is on the 11th floor of Meenakshi Tech Park in Gachibowli. The [FDE course in Hyderabad](/fde-course-hyderabad) runs all seven programs in person: general, Salesforce, ServiceNow, Workday, Snowflake, Databricks and Microsoft Fabric. Every Saturday afternoon there is a free class of about two hours where you can watch a small agent being built and ask an advisor which of the rows above fits you."
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions from Hyderabad candidates",
+   "open": true,
+   "items": [
+    {
+     "q": "How many GCCs are there in Hyderabad?",
+     "a": "Around 515 as of March 2026, employing more than 3 lakh people and making up about 20% of India's GCCs, according to a FICCI and Anarock report."
+    },
+    {
+     "q": "Do GCCs in Hyderabad hire forward deployed engineers?",
+     "a": "Some use the title, but most of the equivalent work is posted as AI Engineer, Applied AI Engineer, GenAI Engineer or as Salesforce and ServiceNow developer roles that now include agents."
+    },
+    {
+     "q": "Is Hyderabad good for Salesforce and ServiceNow careers?",
+     "a": "It has the largest city sample of reported Salesforce and ServiceNow developer salaries in India on AmbitionBox, which suggests a large concentration of platform teams. That is a salary sample, not a job count."
+    },
+    {
+     "q": "Where can I learn FDE skills in Hyderabad?",
+     "a": "Edify Nuva teaches all seven FDE programs on campus at Meenakshi Tech Park in Gachibowli and runs a free class there every Saturday afternoon."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "cols": true,
+   "id": "related",
+   "title": "Read next",
+   "items": [
+    {
+     "icon": "rise",
+     "title": "Why every AI company is hiring forward deployed engineers",
+     "text": "The 2026 deployment money, in order, and what it means for a learner in India.",
+     "meta": "Market",
+     "href": "/blog/why-every-ai-company-is-hiring-forward-deployed-engineers"
+    },
+    {
+     "icon": "layers",
+     "title": "Agentforce vs Now Assist for FDEs",
+     "text": "The two enterprise agent platforms compared from the deployer's seat.",
+     "meta": "Platforms",
+     "href": "/blog/agentforce-vs-now-assist-for-fde"
+    },
+    {
+     "icon": "users",
+     "title": "A week in the life of a forward deployed engineer",
+     "text": "An illustrative five days at a customer, from discovery to a pilot launch.",
+     "meta": "Careers",
+     "href": "/blog/fde-week-in-the-life"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "tight": true,
+   "content": [
+    {
+     "note": "Published 22 November 2026 by Edify Nuva. Every figure links to its source and was checked on 20 to 22 November 2026. [Evidence methodology](/website-facts)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Come see the course in Gachibowli",
+   "body": "Every Saturday afternoon, about two hours, free and in person at Meenakshi Tech Park. Watch a small agent get built, walk through a project and ask an advisor about your route. The start time is confirmed when you reserve.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "FDE course in Hyderabad",
+     "href": "/fde-course-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

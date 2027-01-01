@@ -1,0 +1,295 @@
+{
+  "path": "/free-fde-class-hyderabad",
+  "title": "Free AI Class in Hyderabad Every Saturday | Edify Nuva",
+  "description": "A free, in-person FDE class every Saturday afternoon at Meenakshi Tech Park, Gachibowli, Hyderabad. Watch a mentor build an AI agent live. Reserve a seat.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Free Saturday class"
+        }
+      ],
+      "badge": "Free, In person, Every Saturday afternoon",
+      "title": "A free AI class in Hyderabad, every Saturday",
+      "lead": "Every Saturday afternoon, Edify Nuva runs a free, in-person forward deployed engineering class at its Gachibowli campus, on the 11th floor of Meenakshi Tech Park. In about two hours you watch a mentor build a small AI agent, walk through a finished project and put your questions to an advisor.",
+      "ctas": [
+        {
+          "label": "Reserve a seat",
+          "href": "#reserve"
+        },
+        {
+          "label": "Outside Hyderabad? Join online",
+          "href": "#online",
+          "style": "ghost"
+        }
+      ],
+      "facts": [
+        {
+          "label": "When",
+          "value": "Saturday afternoons"
+        },
+        {
+          "label": "Length",
+          "value": "About 2 hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        },
+        {
+          "label": "Where",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "seminar",
+        "alt": "People at a workshop in a bright room"
+      }
+    },
+    {
+      "type": "event",
+      "theme": "tint",
+      "id": "reserve",
+      "kicker": "Reserve a seat",
+      "title": "This Saturday at Meenakshi Tech Park",
+      "body": [
+        "Reserve below and an advisor confirms the start time with you. Have a track in mind already? Tell the advisor on that call, so they can prepare for your questions."
+      ],
+      "facts": [
+        {
+          "icon": "calendar",
+          "label": "When",
+          "value": "Every Saturday afternoon. The start time is confirmed when you reserve."
+        },
+        {
+          "icon": "clock",
+          "label": "Length",
+          "value": "About 2 hours"
+        },
+        {
+          "icon": "pin",
+          "label": "Where",
+          "value": "11th Floor, Meenakshi Tech Park, B-Block, Gachibowli, Hyderabad 500032"
+        },
+        {
+          "icon": "wallet",
+          "label": "Cost",
+          "value": "Free. No card, nothing to sign."
+        },
+        {
+          "icon": "laptop",
+          "label": "Bring",
+          "value": "A laptop if you want to follow along. Optional."
+        }
+      ],
+      "agenda": [
+        {
+          "time": "Part 1",
+          "title": "Orientation: what a forward deployed engineer does and how the seven FDE programs differ"
+        },
+        {
+          "time": "Part 2",
+          "title": "Live build: a mentor builds a small AI agent that calls tools, in code"
+        },
+        {
+          "time": "Part 3",
+          "title": "Project walkthrough: a finished customer-style project, from brief to evals"
+        },
+        {
+          "time": "Part 4",
+          "title": "Questions with an advisor: tracks, batches, fees and your background"
+        }
+      ],
+      "form": {
+        "title": "Reserve a Saturday seat",
+        "sub": "Free, in person, at the Gachibowli campus.",
+        "source": "Saturday campus class, Free class page",
+        "programLabel": "Track you are curious about",
+        "button": "Reserve my seat",
+        "modes": false
+      }
+    },
+    {
+      "type": "features",
+      "kicker": "Who it is for",
+      "title": "Come if you are deciding whether FDE is for you",
+      "lead": "You do not need to code to attend. The mentor does the building; you watch, ask and judge the teaching for yourself.",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "graduate",
+          "title": "Students and fresh graduates",
+          "text": "See what FDE work looks like before you pick a course. Tell the advisor your branch and year and they suggest a track and a batch.",
+          "href": "/fde-course-for-students",
+          "more": "FDE course for students"
+        },
+        {
+          "icon": "switch",
+          "title": "Career switchers",
+          "text": "From support, testing, operations or a non-IT degree? Ask how the program rebuilds Python and APIs from the ground up.",
+          "href": "/fde-course-for-career-switchers",
+          "more": "FDE course for career switchers"
+        },
+        {
+          "icon": "rise",
+          "title": "Working professionals",
+          "text": "Developers, Salesforce and ServiceNow professionals checking whether a weekend campus batch fits around a full-time job.",
+          "href": "/fde-course-for-working-professionals",
+          "more": "FDE course for working professionals"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "Before you come",
+      "title": "What to bring",
+      "body": "Nothing is required. These help you get more out of the two hours.",
+      "list": [
+        "A laptop, if you want to follow the live build on your own screen",
+        "Your resume or a short note on your background, if you want an advisor's view on which track fits",
+        "A photo ID, in case the building's front desk asks for one",
+        "Your questions about fees, batch timings and the online option"
+      ],
+      "media": {
+        "src": "/assets/images/campus/gachibowli-class.webp",
+        "alt": "A trainer at a whiteboard with learners working on laptops"
+      }
+    },
+    {
+      "type": "location",
+      "kicker": "Directions",
+      "title": "How to reach Meenakshi Tech Park",
+      "body": [
+        "Edify Nuva is on the 11th floor of B-Block, Meenakshi Tech Park, in Gachibowli. Raidurg, at the Mindspace junction and the western end of the Hyderabad Metro Blue Line, is the nearest metro station. Take an auto or cab from there for the last stretch.",
+        "Travel time depends on traffic. If you are running late, call or WhatsApp so the team knows."
+      ],
+      "routesTitle": "Getting here",
+      "routes": [
+        {
+          "icon": "route",
+          "from": "By metro",
+          "how": "Blue Line to Raidurg, the last stop. Coming on the Red Line, change at Ameerpet."
+        },
+        {
+          "icon": "route",
+          "from": "From HITEC City or Madhapur",
+          "how": "Raidurg is one stop from HITEC City station and three from Madhapur. [Route details](/fde-course-hitec-city)"
+        },
+        {
+          "icon": "route",
+          "from": "From Jubilee Hills or Banjara Hills",
+          "how": "Blue Line from Jubilee Hills Check Post or Road No 5 Jubilee Hills, or by road over the Durgam Cheruvu cable bridge. [Jubilee Hills](/fde-course-jubilee-hills) and [Banjara Hills](/fde-course-banjara-hills) routes"
+        },
+        {
+          "icon": "pin",
+          "from": "From elsewhere in Gachibowli",
+          "how": "Use the map link above. [Gachibowli route notes](/fde-course-gachibowli)"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "kicker": "Afterwards",
+      "title": "What happens after the class",
+      "lead": "There is no sales pitch at the end and nothing to sign. If you want to go further, these are the next steps, at your pace.",
+      "items": [
+        {
+          "title": "Think it over",
+          "text": "Take the brochure home and decide in your own time."
+        },
+        {
+          "title": "Counselling call, if you want one",
+          "text": "A 20-minute advisor call maps your background to the right track and timeline."
+        },
+        {
+          "title": "Readiness check",
+          "text": "A short programming and problem-solving check confirms the track fits where you are."
+        },
+        {
+          "title": "Choose campus or online",
+          "text": "Pick a weekday or weekend batch in Gachibowli, or a live online batch."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "See the Hyderabad campus",
+          "href": "/fde-course-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "navy",
+      "id": "online",
+      "kicker": "Outside Hyderabad",
+      "title": "Join the free online demo instead",
+      "body": [
+        "If you cannot reach Gachibowli, join the free online demo class. It runs live every Saturday at 11:00 AM IST and lasts about 2 hours.",
+        "Times are in India Standard Time. Ask an advisor for the matching US session."
+      ],
+      "points": [
+        {
+          "icon": "globe",
+          "title": "Every Saturday, 11:00 AM IST",
+          "text": "Free, live online, about 2 hours."
+        },
+        {
+          "icon": "laptop",
+          "title": "The same four parts",
+          "text": "Orientation, a live build, a project walkthrough and questions."
+        },
+        {
+          "icon": "rise",
+          "title": "The affordable way to learn",
+          "text": "The [live online FDE course](/online-fde-course) runs weekend and evening batches on IST and PST."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Reserve an online demo seat",
+          "href": "#apply"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the Saturday class",
+      "open": true,
+      "items": [
+        {
+          "q": "Is the Saturday class in Hyderabad really free?",
+          "a": "Yes. There is no fee, no card to enter and no obligation to enroll."
+        },
+        {
+          "q": "Do I need to know how to code?",
+          "a": "No. A mentor does the live build. You watch, ask questions and decide whether the teaching suits you."
+        },
+        {
+          "q": "Can I walk in without reserving?",
+          "a": "Please reserve or call +91 99635 71616 first so the team expects you and has a seat ready."
+        },
+        {
+          "q": "Is this the same as the online demo class?",
+          "a": "They follow the same format but are separate sessions. The campus class is in person on Saturday afternoon. The online demo is live on Saturday at 11:00 AM IST."
+        },
+        {
+          "q": "Can I visit the campus on another day?",
+          "a": "Yes. Campus and advisor hours are Mon to Sun, 7 AM to 9 PM IST. Call or WhatsApp to confirm your visit first."
+        }
+      ]
+    }
+  ]
+}

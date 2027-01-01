@@ -1,0 +1,165 @@
+{
+  "path": "/learning-experience",
+  "title": "The Edify Nuva Learning Experience: Live Classes, Projects",
+  "description": "How Edify Nuva teaches: live mentor-led classes, guided labs, production-style projects and mentor review, on campus in Gachibowli, Hyderabad or live online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Learning experience"
+        }
+      ],
+      "badge": "Learning experience, From concept to evidence",
+      "title": "The Edify Nuva learning experience",
+      "lead": "Edify Nuva combines live mentor-led teaching, guided practice, production-style projects, mentor feedback and portfolio evidence. Here is how the process works, so you can judge it before choosing a program or a way to learn.",
+      "ctas": [
+        {
+          "label": "See the five stages",
+          "href": "#stages"
+        },
+        {
+          "label": "Join a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "seminarFront",
+        "alt": "People listening at a workshop"
+      }
+    },
+    {
+      "type": "split",
+      "kicker": "Choose with evidence",
+      "title": "See a class and inspect the work before you enroll",
+      "body": [
+        "Use demos, project examples and program curricula to see what is taught, what you practice and how your work is reviewed. Nothing on this page asks you to take our word for it."
+      ],
+      "ctas": [
+        {
+          "label": "Explore learner projects",
+          "href": "/projects"
+        }
+      ],
+      "media": {
+        "src": "groupLaptop",
+        "alt": "A group working around one laptop"
+      }
+    },
+    {
+      "type": "steps",
+      "id": "stages",
+      "theme": "tint",
+      "kicker": "The learning process",
+      "title": "Five stages from understanding to defensible work",
+      "lead": "The exact activities vary by program, but the evidence loop stays the same.",
+      "items": [
+        {
+          "title": "Understand",
+          "text": "Live instruction connects each concept to a role, a workflow, a system or a customer problem."
+        },
+        {
+          "title": "Practice",
+          "text": "Guided labs and exercises build fluency with tools, decisions and failure handling."
+        },
+        {
+          "title": "Build",
+          "text": "Projects combine requirements, implementation, testing, documentation and presentation."
+        },
+        {
+          "title": "Review",
+          "text": "Mentor feedback helps you find gaps, revise your work and explain your trade-offs."
+        },
+        {
+          "title": "Demonstrate",
+          "text": "Portfolio evidence, project walkthroughs and interview practice make your capability visible to an employer."
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "kicker": "Explore before choosing",
+      "title": "Start with the question you have now",
+      "lead": "Start with the program directory if you know the role. Start with demos or projects if you want to inspect the experience first.",
+      "cols": 2,
+      "items": [
+        {
+          "icon": "play",
+          "title": "See the work: projects and demos",
+          "text": [
+            "Inspect practical project examples and attend a live class before deciding.",
+            "[Project gallery](/projects), [Free Saturday class](/free-fde-class-hyderabad), [Free online demo](/online-fde-course#demo)"
+          ]
+        },
+        {
+          "icon": "route",
+          "title": "Choose a path: programs and career support",
+          "text": [
+            "Compare program focus, review career preparation and ask an advisor to map your starting point.",
+            "[Compare all programs](/programs), [Career preparation and placement support](/placement), [The alumni community](/alumni)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "theme": "tint",
+      "kicker": "Learning formats",
+      "title": "One evidence standard, three ways to join",
+      "lead": "An advisor confirms the formats, schedules and access available for each cohort.",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "building",
+          "title": "Hyderabad campus",
+          "text": [
+            "Classroom learning at the Gachibowli campus with in-person guidance and advisor support. Campus and advisor hours: Monday to Sunday, 7 AM to 9 PM IST."
+          ],
+          "href": "/fde-course-hyderabad",
+          "more": "The Hyderabad campus"
+        },
+        {
+          "icon": "globe",
+          "title": "Live online",
+          "text": [
+            "Instructor-led cohorts for remote learners, with the same program-specific project and review expectations."
+          ],
+          "href": "/online-fde-course",
+          "more": "Live online classes"
+        },
+        {
+          "icon": "play",
+          "title": "Free demos",
+          "text": [
+            "Watch the teaching style, ask questions and see the expected project work before enrolling. In Hyderabad, the free class runs at the campus every Saturday afternoon; online, the free demo runs every Saturday at 11:00 AM IST."
+          ],
+          "href": "/online-fde-course#demo",
+          "more": "The free online demo"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Choose the experience with clear expectations",
+      "body": "Ask what you will build, how it will be reviewed and which format is available for the next cohort.",
+      "ctas": [
+        {
+          "label": "Talk to an advisor",
+          "href": "#apply"
+        },
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

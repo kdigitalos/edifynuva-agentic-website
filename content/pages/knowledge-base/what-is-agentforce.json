@@ -1,0 +1,180 @@
+{
+  "path": "/knowledge-base/what-is-agentforce",
+  "title": "What Is Salesforce Agentforce? How It Works | Edify Nuva",
+  "description": "Agentforce is the Salesforce platform for building AI agents that work with your CRM data. Learn its parts, the 2026 name changes and which skills to build.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "Agentforce is the Salesforce platform for building AI agents that work with your CRM data.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is Salesforce Agentforce?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What is Salesforce Agentforce?",
+      "lead": "Agentforce is the Salesforce platform for building and running AI agents. An agent reads a request, picks the right skill set, and uses Salesforce data and automations to act on it, inside the permissions you set.",
+      "aside": {
+        "type": "photo",
+        "src": "serviceTeam",
+        "alt": "A customer service team with headsets"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "The parts of an Agentforce agent"
+        },
+        {
+          "table": [
+            [
+              "Part",
+              "What it does",
+              "Example"
+            ],
+            [
+              "Subagent (was Topic)",
+              "One area of work with its own instructions",
+              "Order changes"
+            ],
+            [
+              "Instructions",
+              "What to do and what to avoid, in plain language",
+              "Never promise a delivery date"
+            ],
+            [
+              "Actions",
+              "The steps it can take",
+              "Flows, Apex, prompt templates, APIs"
+            ],
+            [
+              "Agent Router (was Topic Selector)",
+              "Sends each request to the right subagent",
+              "Billing question goes to Billing"
+            ]
+          ]
+        },
+        "Salesforce changed these names in April 2026, so older tutorials and exam notes still say Topics ([Salesforce guide](https://www.salesforce.com/agentforce/legacy-guide/)).",
+        {
+          "h2": "How a request is handled"
+        },
+        {
+          "flow": [
+            [
+              "Customer",
+              "\"Change my delivery address\""
+            ],
+            [
+              "Router",
+              "Chooses the Order changes subagent"
+            ],
+            [
+              "Action",
+              "A Flow checks whether the order has shipped"
+            ],
+            [
+              "Reply",
+              "Address updated, case logged"
+            ]
+          ]
+        },
+        {
+          "h2": "Where the data and safeguards come from"
+        },
+        "Agents draw on CRM records and on Data 360 for information held elsewhere. Requests to a language model pass through the Einstein Trust Layer, which includes grounding in your data, zero data retention by the model provider and toxicity detection ([Salesforce](https://www.salesforce.com/agentforce/how-it-works/)).",
+        {
+          "h2": "What to learn first"
+        },
+        {
+          "ol": [
+            "Salesforce basics: objects, permissions and Flow.",
+            "One agent with one subagent and two actions.",
+            "Testing with a fixed list of customer requests, including awkward ones.",
+            "Apex, for actions that Flow cannot handle."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Salesforce: How Agentforce works",
+              "https://www.salesforce.com/agentforce/how-it-works/"
+            ],
+            [
+              "Salesforce: Agentforce guide with 2026 name changes",
+              "https://www.salesforce.com/agentforce/legacy-guide/"
+            ],
+            [
+              "Salesforce: Agentforce announcement",
+              "https://www.salesforce.com/news/press-releases/2024/09/12/agentforce-announcement/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is Agentforce the same as Einstein Copilot?",
+          "a": "Agentforce grew out of it. Salesforce announced Agentforce in September 2024 and moved its earlier copilot under that name."
+        },
+        {
+          "q": "Do I need to code to use Agentforce?",
+          "a": "Not for many agents, because Flow and plain-language instructions go a long way. Custom actions and integrations need Apex or API skills."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is Salesforce Data 360?",
+          "text": "Data 360 is the new name for Salesforce Data Cloud.",
+          "href": "/knowledge-base/what-is-salesforce-data-360"
+        },
+        {
+          "title": "Salesforce admin vs developer: which path fits you?",
+          "text": "Salesforce admins configure the platform with clicks.",
+          "href": "/knowledge-base/salesforce-admin-vs-developer"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "Salesforce Admin course",
+          "text": "Configure Salesforce, automate with Flow and build agents.",
+          "href": "/courses/salesforce-admin-course"
+        }
+      ]
+    }
+  ]
+}

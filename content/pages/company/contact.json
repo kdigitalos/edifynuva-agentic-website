@@ -1,0 +1,205 @@
+{
+ "path": "/contact",
+ "title": "Contact Edify Nuva: Gachibowli Campus, Phone and WhatsApp",
+ "description": "Contact Edify Nuva: call +91 99635 71616 or WhatsApp +91 95151 75554, 7 AM to 9 PM IST any day, or visit Meenakshi Tech Park, Gachibowli, Hyderabad.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Contact"
+    }
+   ],
+   "badge": "Talk to a course advisor, 20-minute call",
+   "title": "Contact Edify Nuva",
+   "lead": "Call Edify Nuva on +91 99635 71616 or WhatsApp +91 95151 75554, any day from 7 AM to 9 PM IST. Whether you are picking a track, asking about placements, exploring corporate training or a partnership in your region, pick the channel that fits and we get back the same business day.",
+   "ctas": [
+    {
+     "label": "Book an advisor call",
+     "href": "#apply"
+    },
+    {
+     "label": "WhatsApp us",
+     "href": "https://wa.me/919515175554",
+     "style": "ghost",
+     "icon": "chat"
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "kicker": "Reach us",
+   "title": "Pick the channel that fits",
+   "lead": "All four reach the same team. WhatsApp is fastest for course questions, email suits corporate enquiries and the phone line takes callback requests.",
+   "cols": 4,
+   "items": [
+    {
+     "icon": "chat",
+     "title": "WhatsApp: the fastest path",
+     "text": [
+      "Send a question and we usually reply within an hour during business hours, 7 AM to 9 PM IST, Monday to Sunday.",
+      "[+91 95151 75554](https://wa.me/919515175554) for course questions and demo class invites."
+     ]
+    },
+    {
+     "icon": "phone",
+     "title": "Phone: talk directly",
+     "text": [
+      "India: [+91 99635 71616](tel:+919963571616). US desk: [+1 256 388 7766](tel:+12563887766).",
+      "Monday to Sunday, 7 AM to 9 PM IST. Outside those hours, request a callback any time and we book you into the next slot."
+     ]
+    },
+    {
+     "icon": "mail",
+     "title": "Email: for long questions",
+     "text": [
+      "Best for corporate training enquiries, alumni stories, and press or partnership requests. Each desk has its own address, listed below."
+     ]
+    },
+    {
+     "icon": "building",
+     "title": "Visit: the Hyderabad campus",
+     "text": [
+      "Book a visit to the Gachibowli campus. We confirm the classroom schedule and make sure an advisor or instructor is free when you arrive.",
+      "Easiest way in: the [free Saturday afternoon class](/free-fde-class-hyderabad)."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "side": true,
+   "kicker": "Email",
+   "title": "Write to the right desk",
+   "lead": "Email and form enquiries get a reply the same business day.",
+   "items": [
+    {
+     "icon": "mail",
+     "title": "hello@edifynuva.com",
+     "text": "Course questions, alumni stories, press and partnership requests",
+     "href": "mailto:hello@edifynuva.com"
+    },
+    {
+     "icon": "handshake",
+     "title": "corporate@edifynuva.com",
+     "text": "Corporate and B2B training, and the Agentic COE",
+     "href": "mailto:corporate@edifynuva.com"
+    },
+    {
+     "icon": "users",
+     "title": "placements@edifynuva.com",
+     "text": "Recruiters hiring from Edify Nuva classes",
+     "href": "mailto:placements@edifynuva.com"
+    },
+    {
+     "icon": "shield",
+     "title": "support@edifynuva.com",
+     "text": "Grievances, payment support, privacy requests and website corrections",
+     "href": "mailto:support@edifynuva.com"
+    }
+   ]
+  },
+  {
+   "type": "location",
+   "kicker": "Headquarters",
+   "title": "Hyderabad HQ and campus",
+   "body": [
+    "Edify Nuva, 11th Floor, Meenakshi Tech Park, B-Block, Gachibowli, Hyderabad, Telangana 500032, India.",
+    "Visits are by appointment. Class schedules change, and booking ahead means an advisor or instructor is there to meet you."
+   ],
+   "photo": {
+    "src": "/assets/images/campus/building.webp",
+    "alt": "Meenakshi Tech Park exterior in Gachibowli, Hyderabad",
+    "pos": "center 40%"
+   }
+  },
+  {
+   "type": "split",
+   "theme": "tint",
+   "kicker": "Outside Hyderabad",
+   "title": "Not near Gachibowli? Plan it with an advisor",
+   "body": [
+    "Tell us your city and the program you want. An advisor confirms the right way for you to learn, the visit hours and exact directions before you travel, or sets you up in a live online batch."
+   ],
+   "points": [
+    {
+     "icon": "globe",
+     "title": "Live online from anywhere",
+     "text": "Evening and weekend batches on IST and PST, plus a free online demo every Saturday at 11:00 AM IST. See the [online FDE course](/online-fde-course)."
+    },
+    {
+     "icon": "calendar",
+     "title": "Visit by appointment",
+     "text": "Book through [phone](tel:+919963571616), [WhatsApp](https://wa.me/919515175554) or [email](mailto:hello@edifynuva.com) with the subject line Centre visit."
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "kicker": "Request a callback",
+   "title": "Leave your number and an advisor calls you back",
+   "body": [
+    "Tell us what you are asking about and an advisor calls within one working day. Outside business hours, we reply first thing the next morning IST."
+   ],
+   "list": [
+    "Program choice and next cohort dates",
+    "Fees and payment options, shared by an advisor",
+    "Corporate training, hiring and partnerships"
+   ],
+   "form": {
+    "id": "contact-form",
+    "title": "Request a callback",
+    "source": "Contact page",
+    "programLabel": "I am asking about",
+    "programs": [
+     "Forward Deployed AI Engineer",
+     "Salesforce Forward Deployed AI Engineer",
+     "ServiceNow Forward Deployed AI Engineer",
+     "Another Edify Nuva program",
+     "Corporate training or the Agentic COE",
+     "Hiring Edify Nuva graduates",
+     "A partnership",
+     "Not sure yet, help me choose"
+    ],
+    "button": "Request a callback"
+   }
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Six honest answers about reaching us",
+   "items": [
+    {
+     "q": "How fast will someone get back to me?",
+     "a": "WhatsApp: usually within an hour during business hours. Email and the form: the same business day. Outside hours, we reply first thing the next morning IST."
+    },
+    {
+     "q": "Can I just walk in?",
+     "a": "Please confirm a visit first. Class schedules can change, and an appointment ensures an advisor or instructor is available when you arrive. The free Saturday afternoon class is open to anyone who reserves a seat."
+    },
+    {
+     "q": "I am exploring corporate or B2B training. Where do I start?",
+     "a": "Email [corporate@edifynuva.com](mailto:corporate@edifynuva.com) or read about the [Agentic COE](/agentic-coe). Our enterprise team replies the same day with a scoping call invite."
+    },
+    {
+     "q": "Where do I report a grievance or complaint?",
+     "a": "Email [support@edifynuva.com](mailto:support@edifynuva.com) with your class ID. A senior team member reviews every grievance within 24 hours."
+    },
+    {
+     "q": "Can I speak to an alumnus before enrolling?",
+     "a": "Yes. Tell your advisor the track and city you are considering and we connect you with two or three graduates from that class. No script, just their honest take."
+    },
+    {
+     "q": "I am a recruiter. How do I hire from your alumni?",
+     "a": "Email [placements@edifynuva.com](mailto:placements@edifynuva.com) with your roles and stack. We send a shortlist from the active 2026 classes within 48 hours."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+  "path": "/programs/forward-deployed-ai-engineer-course",
+  "title": "Forward Deployed AI Engineer Course in Hyderabad and Online",
+  "description": "A forward deployed AI engineer course on AWS: 30 modules across business, AI agents, Kubernetes and AI security. In person in Hyderabad or live online.",
+  "program": "Forward Deployed AI Engineer",
+  "course": {
+    "name": "Forward Deployed AI Engineer course",
+    "description": "Learn forward deployed engineering on AWS: 30 modules across business, AI agents, Kubernetes and AI security. In person in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs",
+          "href": "/forward-deployed-engineer-course"
+        },
+        {
+          "label": "Forward Deployed AI Engineer"
+        }
+      ],
+      "logo": null,
+      "title": "Forward Deployed AI Engineer course",
+      "lead": [
+        "Learn to find the problem worth solving, build the AI agent that solves it and run it on a cloud platform you can secure and recover.",
+        "This is the program for people who want to deploy on any stack. It suits cloud, DevOps and security engineers best."
+      ],
+      "ctas": [
+        {
+          "label": "Apply for the next batch",
+          "href": "#apply"
+        },
+        {
+          "label": "Sit in a free class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Modules",
+          "value": "30: 10 platform, 10 AI, 10 business"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "You build",
+          "value": "An AI agent and its cloud platform"
+        },
+        {
+          "label": "Suits",
+          "value": "Cloud, DevOps and security engineers"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "startupTeam",
+        "alt": "A team working through a build on one screen"
+      }
+    },
+    {
+      "type": "split",
+      "title": "What does a forward deployed AI engineer do?",
+      "body": [
+        "A forward deployed AI engineer works with one client at a time. They watch how the work is done, choose a problem AI can help with, build the agent, connect it to the client’s systems and stay until people use it.",
+        "In this program the platform layer is the cloud itself: accounts, networks, clusters, pipelines, monitoring and security. An AI agent is only as dependable as the place it runs."
+      ],
+      "points": [
+        {
+          "title": "On the business side",
+          "text": "You scope a use case, cost it, test it and measure what changed."
+        },
+        {
+          "title": "On the AI side",
+          "text": "You build one admissions agent in ten stages, then deploy it to run unattended."
+        },
+        {
+          "title": "On the platform side",
+          "text": "You build a private AWS landing zone, a Kubernetes platform and the security around the models."
+        }
+      ]
+    },
+    {
+      "type": "layers",
+      "tone": "gray",
+      "id": "curriculum",
+      "program": "general",
+      "title": "30 modules, and 20 of them are shared by every FDE program",
+      "lead": "The Business and Product and AI and Data modules are the same for every learner. The Cloud and platform engineering modules are yours."
+    },
+    {
+      "type": "table",
+      "title": "The business modules, applied to the general platform",
+      "lead": "From the fourth module on, every Business and Product lesson has a task on your own platform.",
+      "columns": [
+        "Business module",
+        "Your task"
+      ],
+      "rows": [
+        [
+          "Process redesign, data and baselines",
+          "Build the baseline query and a small script that flags records failing the six quality checks"
+        ],
+        [
+          "Priorities, business case and AI cost",
+          "Build a small cost calculator: low and high usage, cost per task, payback and sensitivity"
+        ],
+        [
+          "Requirements that can be tested",
+          "Write the requirements as tickets with criteria, and set up the traceability table"
+        ],
+        [
+          "Designing AI solutions and prototypes",
+          "Build the tools as small read-only services with clear descriptions and duplicate protection for any write"
+        ],
+        [
+          "Evals, responsible AI and data protection",
+          "Add filters, logging, a stop switch and duplicate protection, and write the security tests"
+        ],
+        [
+          "Proposal, go-live, adoption and enablement",
+          "Write the runbook, build and test the stop switch and rollback, and set the release schedule"
+        ],
+        [
+          "Measure, operate and expand",
+          "Add alerts for cost, latency and “never” breaches, and write one reusable pattern"
+        ]
+      ]
+    },
+    {
+      "type": "gates",
+      "tone": "ink",
+      "title": "How you learn to run a client project",
+      "lead": "Four stages, each closed by evidence and a decision to go, change or stop."
+    },
+    {
+      "type": "split",
+      "title": "What you build, and how it is checked",
+      "body": [
+        "**The build.** The CampusBridge platform, from a bare cloud account to a secured, recoverable estate.",
+        "**The finish.** A capstone: build the platform from zero, then recover from a stolen key and ransomware.",
+        "**The AI layer.** You also build one admissions agent for CampusBridge, a fictional education company, in ten stages, and then harden, deploy and defend it.",
+        "**The business layer.** It closes with a mock FDE interview: a client case, a pilot cut to its minimum and a five-minute pitch to an executive."
+      ],
+      "media": {
+        "src": "boardTwo",
+        "alt": "Two engineers planning a system on a whiteboard"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "The tools and technologies you learn in the AI and Data and Platform engineering tracks.",
+      "groups": [
+        {
+          "title": "AI and Data",
+          "note": "Build, test and ship the agent.",
+          "items": [
+            "scikit-learn",
+            "PyTorch",
+            "Ollama",
+            "MLflow",
+            "FastAPI",
+            "Pydantic",
+            "Claude API",
+            "OpenAI API",
+            "LiteLLM",
+            "PostgreSQL with pgvector",
+            "dlt",
+            "dbt",
+            "Databricks",
+            "Databricks Apps",
+            "Docling",
+            "Ragas",
+            "Neo4j",
+            "Neo4j GraphRAG",
+            "LangChain",
+            "LangGraph",
+            "FastMCP",
+            "MCP Inspector",
+            "Claude Agent SDK",
+            "Claude Code",
+            "A2A SDK",
+            "CrewAI",
+            "n8n",
+            "Langfuse",
+            "promptfoo",
+            "Guardrails AI",
+            "Presidio"
+          ]
+        },
+        {
+          "title": "Platform engineering",
+          "note": "Run it on a secure, observable cloud platform. Docker and GitHub Actions are used in both tracks.",
+          "items": [
+            "AWS",
+            "Linux",
+            "Terraform",
+            "Docker",
+            "Kubernetes",
+            "Amazon EKS",
+            "Helm",
+            "GitHub Actions",
+            "Argo CD",
+            "Prometheus",
+            "Grafana",
+            "OpenTelemetry",
+            "Velero",
+            "vLLM",
+            "Falco",
+            "Wazuh"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "Python, Git, a Linux shell and YAML. Preparation videos and a readiness test cover them before you start.",
+        "The AI modules use Python, SQL, HTML, CSS and JavaScript. Preparation videos and a readiness test get you ready before the first live class."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same program taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the FDE course",
+      "items": [
+        {
+          "q": "What is a forward deployed AI engineer course?",
+          "a": "It teaches the whole job: finding a client’s problem, building the AI agent, running it on a secure platform and proving the result. At Edify Nuva the general program has 30 modules: 10 in Business and Product, 10 in AI and Data and 10 in platform engineering."
+        },
+        {
+          "q": "Who should take the general FDE program?",
+          "a": "Cloud, DevOps and security engineers, and developers who want to work on any stack. If you already work on Salesforce, ServiceNow, Workday, Snowflake, Databricks or Microsoft Fabric, take the program for that platform instead."
+        },
+        {
+          "q": "Do I need to know AWS or Kubernetes before I start?",
+          "a": "No. The platform modules start from Linux and AWS basics. You need Python, Git, a Linux shell and YAML, and preparation videos cover those before the first class."
+        },
+        {
+          "q": "Can I study in person in Hyderabad?",
+          "a": "Yes, at our campus in Meenakshi Tech Park, Gachibowli. Learners outside Hyderabad join live online classes with a trainer, on IST and PST batches."
+        },
+        {
+          "q": "Do I get placement support?",
+          "a": "Yes: resume and portfolio work, LinkedIn profile help, mock interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "An advisor shares the current fee in writing before you pay anything. [Request a callback](#apply) and we send it with the next batch dates."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free class, FDE page",
+        "button": "Reserve my seat"
+      }
+    },
+    {
+      "type": "programs",
+      "title": "Compare the other FDE programs",
+      "except": "general",
+      "ctas": [
+        {
+          "label": "See all seven side by side",
+          "href": "/forward-deployed-engineer-course",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

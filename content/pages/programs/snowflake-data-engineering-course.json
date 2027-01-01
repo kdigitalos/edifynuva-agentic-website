@@ -1,0 +1,338 @@
+{
+  "path": "/programs/snowflake-data-engineering-course",
+  "title": "Snowflake Training in Hyderabad and Online | Edify Nuva",
+  "description": "Snowflake data engineering training: Snowpipe, Snowpark, Dynamic Tables, Iceberg, governance, cost and Cortex. In person in Hyderabad or live online.",
+  "course": {
+    "name": "Snowflake Data Engineering course",
+    "description": "Snowflake data engineering training: Snowpipe, Snowpark, Dynamic Tables, Iceberg, governance, cost and Cortex. In person in Hyderabad or live online.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Courses",
+          "href": "/programs"
+        },
+        {
+          "label": "Snowflake Data Engineering"
+        }
+      ],
+      "logo": "/assets/images/logos/snowflake.svg",
+      "title": "Snowflake training in Hyderabad and online",
+      "lead": [
+        "Learn to load raw events into Snowflake once, turn them into governed tables, and publish an answer people can check.",
+        "For engineers who already know SQL and Python."
+      ],
+      "ctas": [],
+      "facts": [
+        {
+          "label": "Curriculum",
+          "value": "10 modules, each with a lab"
+        },
+        {
+          "label": "You build",
+          "value": "One pipeline, from raw events to a governed answer"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "To finish",
+          "value": "75 of 100 points, with a result for every module"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "devSmile",
+        "alt": "An engineer at a desk with several screens"
+      }
+    },
+    {
+      "type": "split",
+      "title": "Who is the Snowflake data engineering course for?",
+      "body": [
+        "It suits data engineers, SQL developers and analysts who write Python and want to run a complete pipeline on Snowflake, from the first file load to an app a business team uses.",
+        "You work on one project from the first module to the last. The right answer is known in advance, so every module can be checked against it."
+      ],
+      "points": [
+        {
+          "title": "Pipelines",
+          "text": "Batch and streaming loads, Snowpark Python, Dynamic Tables, Streams and Tasks."
+        },
+        {
+          "title": "Governance and cost",
+          "text": "Masking and row access tested by identity, Query Profile, budgets and alerts."
+        },
+        {
+          "title": "Analytics and AI",
+          "text": "Semantic views, Cortex Analyst, Cortex Search and a read-only agent."
+        }
+      ]
+    },
+    {
+      "type": "curriculum",
+      "lead": "10 modules, each ending in a lab. Open a line to see the lessons.",
+      "sections": [
+        {
+          "title": "Architecture, account setup and access",
+          "meta": "Module 1",
+          "summary": "Run workloads with deliberate compute and role boundaries.",
+          "modules": [
+            "Storage, warehouses and serverless compute",
+            "RAW, CURATED and ANALYTICS schemas with least-privilege roles",
+            "A small warehouse with suspension and statement limits",
+            "Python connector or Snowpark sign-in with no secrets in code",
+            "Table privileges tested as each identity"
+          ],
+          "lab": "An analyst reads curated data but cannot write to RAW, and the loader cannot export analytics."
+        },
+        {
+          "title": "SQL, semi-structured data and modeling",
+          "meta": "Module 2",
+          "summary": "Turn source records into clean tables at the right grain.",
+          "modules": [
+            "Order, order-line and shipment-event grains",
+            "VARIANT, path access and FLATTEN with explicit casts",
+            "Duplicate and conflict rules before MERGE",
+            "Curated tables with keys and relationship tests",
+            "Receipts, accepted events and quarantine, reconciled"
+          ],
+          "lab": "Load the practice data and get the known answer. Duplicate receipts leave the result unchanged."
+        },
+        {
+          "title": "Batch and streaming ingestion",
+          "meta": "Module 3",
+          "summary": "Choose ingestion by source behavior, freshness and recovery needs.",
+          "modules": [
+            "File formats, stages and scoped storage integration",
+            "Mixed-quality file loads with explicit error options",
+            "A Snowpipe Streaming exercise",
+            "Offsets, checkpoints, replay and business duplicates kept apart",
+            "Late arrivals, restarts and measured lag"
+          ],
+          "lab": "Batch and streaming produce the same curated events, and a replayed file changes nothing."
+        },
+        {
+          "title": "Snowpark Python and reusable processing",
+          "meta": "Module 4",
+          "summary": "Move your Python skills to processing inside Snowflake.",
+          "modules": [
+            "Snowpark sessions and lazy DataFrames",
+            "Python and SQL compared on the same data",
+            "Typed validation close to the data",
+            "UDFs and procedures with a pinned runtime",
+            "Nulls, malformed input and reruns"
+          ],
+          "lab": "The Snowpark pipeline and the SQL reference agree on accepted, rejected and curated results."
+        },
+        {
+          "title": "Dynamic Tables, Streams and Tasks",
+          "meta": "Module 5",
+          "summary": "Automate transformations with explicit refresh and recovery.",
+          "modules": [
+            "Dependencies, freshness, deletes and side effects",
+            "A dynamic table and its actual refresh mode",
+            "A streams-and-tasks alternative",
+            "External actions kept in an orchestrator",
+            "Failure, pause, resume and backfill"
+          ],
+          "lab": "The automated result matches the reference, with lag and the last good refresh on show."
+        },
+        {
+          "title": "Lakehouse, Iceberg and data sharing",
+          "meta": "Module 6",
+          "summary": "Decide when to share data or open it to another engine.",
+          "modules": [
+            "Native tables against Apache Iceberg",
+            "Managed, external, Horizon and Open Catalog compared",
+            "Catalog and storage permissions checked separately",
+            "A restricted provider and consumer share",
+            "Schema changes and revoked access"
+          ],
+          "lab": "Complete one interoperability or sharing scenario, with its limits written down."
+        },
+        {
+          "title": "Governance, data quality and access",
+          "meta": "Module 7",
+          "summary": "Prove quality and security on everything you publish.",
+          "modules": [
+            "Data classification, retention and stewardship",
+            "Masking, row access and tags, tested by identity",
+            "Duplicate, referential, freshness and measure checks",
+            "Derived objects, shares, exports and caches reviewed",
+            "Access revoked, then tested again"
+          ],
+          "lab": "Two teams each see only their own rows and fields, and an over-broad table is caught before release."
+        },
+        {
+          "title": "Performance, observability and cost",
+          "meta": "Module 8",
+          "summary": "Tune workloads while results stay correct and cost stays visible.",
+          "modules": [
+            "A baseline with volume, concurrency and cache state",
+            "Query Profile before resizing: pruning, spills and queues",
+            "SQL changes compared with warehouse sizing",
+            "Freshness and failure alerts with an owner",
+            "Resource monitors and budgets for serverless and AI"
+          ],
+          "lab": "Run a before-and-after benchmark with the same correct output and a working alert."
+        },
+        {
+          "title": "Semantic views, Cortex Analyst and agents",
+          "meta": "Module 9",
+          "summary": "Put a plain-language interface over a verified metric.",
+          "modules": [
+            "The late-order metric in a semantic view",
+            "Cortex Analyst tested on ambiguous questions and joins",
+            "A Cortex Search service over approved guidance",
+            "A read-only agent with separate tools",
+            "30 test cases, including restricted and adversarial ones"
+          ],
+          "lab": "The assistant returns the right permitted metric, with evidence, and never shows restricted content."
+        },
+        {
+          "title": "Data app, testing, deployment and handoff",
+          "meta": "Module 10",
+          "summary": "Deliver something a customer can accept and run.",
+          "modules": [
+            "A Streamlit dashboard with cohorts, counts and freshness",
+            "Cache isolation tested with two users",
+            "Everything versioned, with grants and secrets kept apart",
+            "Full regression and an isolated deployment",
+            "Demo, pilot, runbook and launch decision"
+          ],
+          "lab": "Another engineer deploys your package, gets the same result and follows your runbook."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "title": "One project, checked at every module",
+      "body": [
+        "You build an Order Fulfillment Exception Workbench that answers one question: which orders are late, and why. Raw events go in, and a governed Streamlit app with a read-only assistant comes out.",
+        "The practice data is made up and the correct answer is fixed, so a wrong join, a repeated file or a leaked row shows up at once.",
+        "**The final demo runs end to end:** source, ingest, transform, govern, semantic metric, app, AI assistant.",
+        "To complete the course you need 75 of 100 points, a result for every module and an accepted final demo."
+      ],
+      "media": {
+        "src": "datacentre",
+        "alt": "An engineer with a laptop in a data center"
+      },
+      "reverse": true
+    },
+    {
+      "type": "tags",
+      "title": "Tools you work with",
+      "body": "You practice in a non-production workspace with synthetic data and a small, agreed budget.",
+      "items": [
+        "Snowflake",
+        "Python",
+        "Snowpipe Streaming",
+        "Snowpark",
+        "Dynamic Tables",
+        "Streams and Tasks",
+        "Apache Iceberg",
+        "Query Profile",
+        "Cortex Analyst",
+        "Cortex Search",
+        "Streamlit",
+        "Git"
+      ]
+    },
+    {
+      "type": "split",
+      "title": "What to know before you start",
+      "body": [
+        "You need SQL joins, aggregation, window functions and data modeling, and Python functions, packages, exceptions and tests. Git helps.",
+        "A short readiness exercise comes first: remove duplicate events with a fixed tie-break, explain what a one-to-many join does to a count, and split valid records from invalid ones in Python."
+      ],
+      "ctas": [
+        {
+          "label": "Ask an advisor if you are ready",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Learn in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Classes on the 11th floor of Meenakshi Tech Park, Gachibowli, on weekday and weekend batches. Your trainer is in the room.",
+          "ctas": [
+            {
+              "label": "See the campus",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "The same course taught live on evening and weekend batches, on IST and PST. You ask questions in class and a trainer reviews your work.",
+          "ctas": [
+            {
+              "label": "See live online classes",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about Snowflake training",
+      "items": [
+        {
+          "q": "Do I need Snowflake experience before I join?",
+          "a": "No. The first module of the Snowflake data engineering course covers architecture, account setup, warehouses and roles. You do need working SQL and Python, because the course moves quickly into loading, transforming and testing data."
+        },
+        {
+          "q": "Does the course cover Cortex AI?",
+          "a": "Yes. One module covers semantic views, Cortex Analyst, Cortex Search and a read-only agent. It comes near the end on purpose, after you have built and secured the data that the assistant reads."
+        },
+        {
+          "q": "Does the course prepare me for SnowPro certification?",
+          "a": "The Snowflake data engineering course teaches the working skills behind the exam topics, but it follows its own assessment and is not a SnowPro exam preparation course. If certification is your goal, tell an advisor and we will suggest how to plan for it alongside the classes."
+        },
+        {
+          "q": "How is this different from the Snowflake FDE program?",
+          "a": "The Snowflake Data Engineering course covers the platform only: ten modules and one pipeline project. The [Snowflake FDE program](/programs/snowflake-forward-deployed-ai-engineer-course) adds ten business modules and ten AI modules, so you also learn to scope the client’s problem and build the agent on top."
+        },
+        {
+          "q": "Can I take the course online?",
+          "a": "Yes. The Snowflake Data Engineering course runs in person in Gachibowli, Hyderabad, and live online on evening and weekend batches. Online learners join the same live lessons with a trainer, ask questions in class and have their labs reviewed."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "See a class before you decide",
+      "body": "Join a free class on any Saturday, or ask an advisor which batch fits your work.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "line"
+        }
+      ]
+    }
+  ]
+}

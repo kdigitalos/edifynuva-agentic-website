@@ -1,0 +1,83 @@
+{
+ "path": "/404",
+ "noindex": true,
+ "title": "Page Not Found: Find Your Course or Guide | Edify Nuva",
+ "description": "The Edify Nuva page you asked for could not be found. Continue from the homepage, browse every program or explore the resources library.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Page not found"
+    }
+   ],
+   "badge": "404, Page not found",
+   "title": "This page has moved on",
+   "lead": "The address may be outdated, or the page may have been removed. Continue from the homepage or explore the current resources library.",
+   "ctas": [
+    {
+     "label": "Go to the homepage",
+     "href": "/"
+    },
+    {
+     "label": "Explore resources",
+     "href": "/blog",
+     "style": "ghost"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Popular pages",
+   "title": "You may be looking for",
+   "cols": true,
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Forward Deployed AI Engineer",
+     "text": "The flagship program",
+     "href": "/programs/forward-deployed-ai-engineer-course"
+    },
+    {
+     "icon": "layers",
+     "title": "All programs",
+     "text": "AI, FDE, Salesforce, ServiceNow and software",
+     "href": "/programs"
+    },
+    {
+     "icon": "search",
+     "title": "FDE knowledge hub",
+     "text": "Guides, comparisons and interview prep",
+     "href": "/fde-hub"
+    },
+    {
+     "icon": "pin",
+     "title": "Contact and campus",
+     "text": "Phone, WhatsApp, email and directions",
+     "href": "/contact"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Still cannot find it?",
+   "body": "Tell an advisor what you were looking for and we point you to the right page or program.",
+   "ctas": [
+    {
+     "label": "Request a callback",
+     "href": "#apply"
+    },
+    {
+     "label": "Contact us",
+     "href": "/contact",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

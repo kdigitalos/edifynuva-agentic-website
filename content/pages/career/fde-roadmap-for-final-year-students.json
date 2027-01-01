@@ -1,0 +1,284 @@
+{
+ "path": "/career-guidance/fde-roadmap-for-final-year-students",
+ "title": "FDE for Freshers: Roadmap for Final Year B.Tech and MCA",
+ "description": "A semester by semester roadmap to forward deployed engineering for B.Tech and MCA students in India: what to build and which fresher jobs lead to FDE work.",
+ "card": {
+  "category": "Career guidance",
+  "date": "2026-11-22",
+  "summary": "What B.Tech and MCA students should build each semester, and which first jobs lead toward forward deployed engineering.",
+  "read": "7 min",
+  "topic": "Students"
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Career guidance",
+     "href": "/career-guidance"
+    },
+    {
+     "label": "Roadmap for final year students"
+    }
+   ],
+   "badge": "Career guidance, Students",
+   "title": "FDE for freshers: a roadmap for final year B.Tech and MCA students",
+   "lead": "Use your remaining semesters to build the engineering basics and one complete, customer-style AI deployment, then take a first job that puts your code near customers: implementation, platform or AI engineering. Very few forward deployed engineer postings hire at zero experience, so the goal is to walk into your first FDE interview after a first role, with a portfolio that already looks like the job."
+  },
+  {
+   "type": "stats",
+   "kicker": "Read this before you plan",
+   "title": "What the postings say about freshers",
+   "items": [
+    {
+     "value": "12%",
+     "label": "Share of FDE postings open to entry level candidates with 0 to 2 years of experience, among postings that state a level. 60% ask for 3 to 5 years.",
+     "source": {
+      "name": "Bloomberry, 1,000 postings",
+      "date": "Jan 2026",
+      "url": "https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/"
+     }
+    },
+    {
+     "value": "89%",
+     "label": "AI FDE postings that name Python, in an analysis of 113 postings collected from January to July 2026.",
+     "source": {
+      "name": "Alexey Grigorev",
+      "date": "Jul 2026",
+      "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+     }
+    },
+    {
+     "value": "1,807%",
+     "label": "Year on year rise in FDE postings in India in June 2026, from a small base, with listings in Bengaluru, Hyderabad, Chennai, New Delhi, Mumbai and remote.",
+     "source": {
+      "name": "Indeed data via PTI",
+      "date": "Oct 2026",
+      "url": "https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770"
+     }
+    }
+   ],
+   "note": "Demand is rising fast, but the entry door is narrow. That is why this plan aims your first job one step to the side of FDE."
+  },
+  {
+   "type": "journey",
+   "theme": "tint",
+   "kicker": "B.Tech, semester by semester",
+   "title": "What to build in each semester",
+   "lead": "If you are already in semester 7, do semesters 5 and 6 together in the next eight weeks. Every step ends with something an interviewer can open.",
+   "items": [
+    {
+     "when": "Semester 5",
+     "title": "Write Python every week",
+     "text": "Choose Python, Git and SQL over a fifth new language. Finish one small tool that reads a file you own, such as your own marks or a club's event sheet, and push it to GitHub with a README and tests."
+    },
+    {
+     "when": "Semester 6",
+     "title": "Ship an API someone else can call",
+     "text": "A FastAPI service with login, a PostgreSQL table and a Dockerfile, running somewhere other than your laptop. In the summer break, take any internship where your code reaches a user. That beats a certificate."
+    },
+    {
+     "when": "Semester 7",
+     "title": "Build your first agent, then test it",
+     "text": "Retrieval over documents you have permission to use, one tool the agent can call, and a written test set of questions with expected answers. Placement drives start this semester, so have the repository public before the first one."
+    },
+    {
+     "when": "Semester 8",
+     "title": "Run your project as an engagement",
+     "text": "A user, a measured baseline, a two week pilot and an evaluation report. The section below shows how."
+    },
+    {
+     "when": "First job",
+     "title": "Get near the customer",
+     "text": "Ask to join client calls, write the meeting notes, own one integration. Keep adding each shipped piece of work to your portfolio as a short case study."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "kicker": "MCA students",
+   "title": "The same plan, compressed into four semesters",
+   "lead": "MCA has been a two year program since the 2020-21 session, after [AICTE cut it from three years](https://news.careers360.com/aicte-reduces-duration-of-mca-degree-course-2-years). You have less time, so each semester carries more.",
+   "columns": [
+    "Semester",
+    "Build",
+    "Show at the end"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Semester 1",
+      "Python, SQL and Git alongside your coursework",
+      "A tested script on GitHub with a clear README"
+     ]
+    },
+    {
+     "cells": [
+      "Semester 2",
+      "A FastAPI service with a database, in Docker",
+      "A deployed URL and the repository behind it"
+     ]
+    },
+    {
+     "cells": [
+      "Semester 3",
+      "A retrieval agent with one tool and a test set",
+      "An evaluation report listing what failed and what you fixed"
+     ]
+    },
+    {
+     "cells": [
+      "Semester 4",
+      "Your internship or final project, run as an engagement",
+      "Baseline, pilot result and a one page case study"
+     ]
+    }
+   ],
+   "note": "If you did a BCA or B.Sc in computers, you may already have semester 1. Start at semester 2 and use the time for a second project."
+  },
+  {
+   "type": "split",
+   "theme": "navy",
+   "kicker": "The part most students skip",
+   "title": "Turn your final year project into your first engagement",
+   "body": [
+    "Most final year projects are built for a viva. Build yours for a user. Find one inside your college: the exam cell, the placement office, the library or a hostel office. Each one answers the same questions from students again and again.",
+    "Interview the person who answers them. Count how many queries arrive in a week and how long each takes. Build an agent that drafts answers from approved documents, with a human sending the reply. Run it for two weeks, then compare against the count you took first. Ask your guide to treat the pilot report as part of the submission."
+   ],
+   "points": [
+    {
+     "icon": "search",
+     "title": "Discovery note",
+     "text": "Who the user is, the problem in their words, and what success looks like to them."
+    },
+    {
+     "icon": "target",
+     "title": "Baseline",
+     "text": "The number you measured before you built anything."
+    },
+    {
+     "icon": "shield",
+     "title": "Evaluation report",
+     "text": "Your test questions, the wrong answers you found and the fixes."
+    },
+    {
+     "icon": "rise",
+     "title": "Pilot result",
+     "text": "The same number after two weeks, and what the user said about it."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Your first job",
+   "title": "Which fresher jobs lead to FDE work?",
+   "lead": "Pick the first role for how close it puts you to customers and production, not for its title. The [India FDE guide](/how-to-become-fde-india) lists the job titles to search later.",
+   "items": [
+    {
+     "icon": "building",
+     "title": "Engineer on a client project at an IT services firm",
+     "text": "Ask for the delivery team, not the bench. Client calls from your first year are the experience FDE postings ask for."
+    },
+    {
+     "icon": "layers",
+     "title": "Salesforce or ServiceNow developer",
+     "text": "Platform roles hire freshers in volume and lead straight to Agentforce and Now Assist delivery."
+    },
+    {
+     "icon": "plug",
+     "title": "Implementation engineer at a software company",
+     "text": "You configure and integrate the product for each new customer, which is FDE work without the AI layer."
+    },
+    {
+     "icon": "spark",
+     "title": "AI engineer at a startup or GCC",
+     "text": "Smaller teams put juniors on production systems faster. Check that your code ships to users."
+    },
+    {
+     "icon": "chat",
+     "title": "Technical support engineer on an AI product",
+     "text": "Only if the team lets support engineers write fixes and tests. Ask in the interview."
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "theme": "tint",
+   "kicker": "Alumni",
+   "title": "Alumni now in engineering roles",
+   "lead": "Edify Nuva alumni, the role each holds today and the program each completed.",
+   "items": [
+    {
+     "name": "Shaik Sibash Pasha",
+     "photo": "/assets/images/alumni/shaik-sibash-pasha.webp",
+     "role": "AI Engineer",
+     "program": "AI Engineer, GenAI & Agentic"
+    },
+    {
+     "name": "Vineet Upadhyay",
+     "photo": "/assets/images/alumni/vineet-upadhyay.webp",
+     "role": "Software Development Engineer",
+     "company": "The Citco Group Limited",
+     "program": "FullStack & AI Agents"
+    },
+    {
+     "name": "Jagadeesh Samatham",
+     "photo": "/assets/images/alumni/jagadeesh-samatham.webp",
+     "role": "Senior Software Engineer",
+     "company": "FocalCXM",
+     "program": "FullStack & AI Agents"
+    }
+   ],
+   "note": "Each outcome reflects the person's own effort and background. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+  },
+  {
+   "type": "faq",
+   "title": "Questions final year students ask",
+   "open": true,
+   "items": [
+    {
+     "q": "Can I get an FDE job straight from campus?",
+     "a": "It happens, but rarely. Among FDE postings that state a level, [12% are entry level](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/). Apply to those, and in parallel take a first role from the list above so you are not waiting on a narrow door."
+    },
+    {
+     "q": "My college teaches Java and C. Should I switch to Python?",
+     "a": "Keep Java for placement tests if your target companies ask for it, and add Python for your projects. In one analysis of 113 AI FDE postings, [89% named Python](https://aishippingblog.com/p/what-ai-forward-deployed-engineers)."
+    },
+    {
+     "q": "Is my CGPA or my portfolio more important?",
+     "a": "Campus drives often filter on CGPA first, so keep it above your target companies' cutoff. Past that cutoff, a deployed project with a baseline and an evaluation report is what separates you in the technical round."
+    },
+    {
+     "q": "What if my college does not allow a user for the final project?",
+     "a": "Build the same project on synthetic data modeled on a process, and say so in the README. Never use personal data from students or staff without written permission."
+    },
+    {
+     "q": "How is this different from the FDE course for students?",
+     "a": "This page is a plan you can follow on your own. The [FDE course for students](/fde-course-for-students) is Edify Nuva's taught version, with mentors, batches timed around exams and a customer-style project."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "See a small agent built live before you plan your semesters",
+   "body": "In Hyderabad, come to the free Saturday afternoon class at our Gachibowli campus and bring your project idea. Outside Hyderabad, join the free online demo every Saturday at 11:00 AM IST.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Join the online demo",
+     "href": "/online-fde-course#demo",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

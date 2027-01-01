@@ -1,0 +1,151 @@
+{
+  "path": "/knowledge-base/what-are-ai-guardrails",
+  "title": "What Are AI Guardrails? Types and Examples | Edify Nuva",
+  "description": "AI guardrails are checks that limit what an AI system can read, say and do. See the four places to put them, with an example for a customer service agent.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "AI guardrails are checks that limit what an AI system can read, say and do.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What are AI guardrails?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "What are AI guardrails?",
+      "lead": "AI guardrails are the checks around a model that control what goes in, what comes out and which actions it may take. Some are filters, some are permissions and some are people. A good system uses several, because each one misses things.",
+      "aside": {
+        "type": "photo",
+        "src": "officePair",
+        "alt": "Colleagues checking work on a laptop"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Four places to put them"
+        },
+        {
+          "table": [
+            [
+              "Where",
+              "What it stops",
+              "Example"
+            ],
+            [
+              "Input",
+              "Off-topic or harmful requests",
+              "Decline a request for medical advice"
+            ],
+            [
+              "Data access",
+              "Reading what the user may not see",
+              "Search only this customer's records"
+            ],
+            [
+              "Action",
+              "Doing too much",
+              "Refunds above a set limit need approval"
+            ],
+            [
+              "Output",
+              "Unsafe or unsupported answers",
+              "Hide card numbers, require a source"
+            ]
+          ]
+        },
+        "Cloud platforms sell parts of this ready-made. Amazon Bedrock Guardrails, for example, offers content filters, denied topics, word filters and sensitive information filters ([AWS](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)). Those cover input and output. Data access and actions remain yours to design.",
+        {
+          "h2": "Put the hard limits in code"
+        },
+        "An instruction in a prompt is a request, and a model can be talked out of it. If a refund must never exceed a limit, enforce it in the refund tool, so the request fails no matter what the model says.",
+        {
+          "h2": "How to test a guardrail"
+        },
+        {
+          "ul": [
+            "Collect requests it should block, and requests that look similar but should pass.",
+            "Run both lists before launch and after every change.",
+            "Track how often good requests get blocked. A guardrail that annoys everyone gets switched off."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "AWS: Amazon Bedrock Guardrails",
+              "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html"
+            ],
+            [
+              "OWASP: LLM01 Prompt Injection",
+              "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Are guardrails the same as a system prompt?",
+          "a": "No. A system prompt guides behavior. A guardrail is a separate check that still works when the model ignores its instructions."
+        },
+        {
+          "q": "Do guardrails slow the system down?",
+          "a": "Each check adds some delay. Simple rules run almost instantly, while checks that call another model take longer, so save those for risky requests."
+        },
+        {
+          "q": "Who decides what the guardrails should be?",
+          "a": "The business owner, with legal and security. The engineer turns those decisions into checks and shows the evidence that they work."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is prompt injection, and how do you limit it?",
+          "text": "Prompt injection is text that tricks an AI system into following an attacker's instructions.",
+          "href": "/knowledge-base/what-is-prompt-injection"
+        },
+        {
+          "title": "What does human in the loop mean in AI?",
+          "text": "Human in the loop means a person reviews or approves what an AI system does at set points.",
+          "href": "/knowledge-base/human-in-the-loop-ai"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        }
+      ]
+    }
+  ]
+}

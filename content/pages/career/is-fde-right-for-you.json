@@ -1,0 +1,228 @@
+{
+ "path": "/career-guidance/is-fde-right-for-you",
+ "title": "Forward Deployed Engineer Pros and Cons: 10 Questions",
+ "description": "Forward deployed engineer pros and cons in ten honest questions: what each answer means, and which nearby AI role to pick if FDE is not the right fit.",
+ "card": {
+  "category": "Career guidance",
+  "date": "2026-11-22",
+  "summary": "Ten honest questions about code, customers, travel and ownership that tell you whether FDE fits, or which nearby role fits better.",
+  "read": "5 min",
+  "topic": "Switchers"
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Career guidance",
+     "href": "/career-guidance"
+    },
+    {
+     "label": "Is FDE right for you"
+    }
+   ],
+   "badge": "Career guidance, Switchers",
+   "title": "Forward deployed engineer pros and cons: is it right for you?",
+   "lead": "Forward deployed engineering suits people who like writing production code and also like being in the room when a customer's system breaks. Answer the ten questions below honestly; each answer tells you whether to aim for FDE now, build toward it, or choose a neighboring role."
+  },
+  {
+   "type": "table",
+   "kicker": "The self check",
+   "title": "Ten questions, and what each answer means",
+   "columns": [
+    "Question",
+    "If yes",
+    "If no"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "1. Do you want to write code on most working days?",
+      "Good sign. Builder FDE roles, the largest group, are 70 to 90% coding ([Bloomberry](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/)).",
+      "Look at solutions or sales engineering, where the same study puts coding at 30 to 40%."
+     ]
+    },
+    {
+     "cells": [
+      "2. Can you travel or work from a customer's office?",
+      "Good sign. 68% of FDE postings in that study require travel.",
+      "Consider an applied AI engineer role, or internal tools roles with under 5% travel."
+     ]
+    },
+    {
+     "cells": [
+      "3. Do you enjoy problems that arrive with no spec?",
+      "That is the job. Most engagements start with a sponsor describing a pain, not a requirement.",
+      "Product engineering on a well defined backlog may suit you better."
+     ]
+    },
+    {
+     "cells": [
+      "4. Can you explain a trade-off to a non-engineer and take pushback?",
+      "You will do it weekly with sponsors and process owners.",
+      "Practice it. It can be learned, but interviews test it directly."
+     ]
+    },
+    {
+     "cells": [
+      "5. Would you rather go deep on models than broad on systems?",
+      "Read [FDE vs applied AI engineer](/fde-vs-applied-ai-engineer). Applied AI may be the better fit.",
+      "FDE breadth, across data, integration and adoption, will suit you."
+     ]
+    },
+    {
+     "cells": [
+      "6. Are you comfortable owning the result after go-live?",
+      "FDE work does not end at launch. You stay until it is used.",
+      "Project delivery or consulting roles with a clear handover may fit better."
+     ]
+    },
+    {
+     "cells": [
+      "7. Do you already have engineering work experience?",
+      "Apply now. 60% of postings that state a level ask for 3 to 5 years.",
+      "Only 12% are entry level. Plan a first role, as in our [final year roadmap](/career-guidance/fde-roadmap-for-final-year-students)."
+     ]
+    },
+    {
+     "cells": [
+      "8. Do you already work on Salesforce or ServiceNow?",
+      "Stay on your platform. See the [Salesforce](/career-guidance/salesforce-developer-to-salesforce-fde) and [ServiceNow](/career-guidance/servicenow-developer-to-servicenow-fde) paths.",
+      "The general FDE program fits."
+     ]
+    },
+    {
+     "cells": [
+      "9. Can you practice outside class or work most weeks?",
+      "You can make the move while employed.",
+      "Wait until you can. Attending without building rarely works."
+     ]
+    },
+    {
+     "cells": [
+      "10. Do you want the work, or mainly the title?",
+      "Good. The work is what interviews test.",
+      "Be careful. Titles vary by employer, and a [salary guide](/forward-deployed-engineer-salary) shows wide ranges."
+     ]
+    }
+   ],
+   "note": "Figures in rows 1, 2 and 7 come from Bloomberry's analysis of 1,000 FDE postings, updated January 2026.",
+   "lead": "Answer each question with a plain yes or no before you read the columns. If you hesitate, the answer is probably no for now, and that is useful to know before you spend months on a course."
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "side": true,
+   "kicker": "Your result",
+   "title": "What your answers add up to",
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Yes to most, including 7",
+     "text": "Apply now and build one engagement-style case study while you do. Start with the [interview questions](/fde-interview-questions)."
+    },
+    {
+     "icon": "route",
+     "title": "Yes to most, but no to 7",
+     "text": "FDE fits you; the timing does not yet. Take a first role near customers and keep building."
+    },
+    {
+     "icon": "code",
+     "title": "No to 1 or 9",
+     "text": "The code is the part you cannot skip. Fix that first, or choose solutions engineering or product management."
+    },
+    {
+     "icon": "users",
+     "title": "No to 2, 3 or 6",
+     "text": "You may be happier in applied AI, platform or product engineering. These are strong careers too."
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "kicker": "Other strong paths",
+   "title": "Not every good AI career is an FDE career",
+   "lead": "Edify Nuva alumni who chose neighboring paths, with the role each holds today and the program each completed.",
+   "items": [
+    {
+     "name": "Ravikiran Garimella",
+     "photo": "/assets/images/alumni/ravikiran-garimella.webp",
+     "role": "Manager",
+     "company": "Sandoz",
+     "program": "AI Product Manager"
+    },
+    {
+     "name": "Shivani Singh",
+     "photo": "/assets/images/alumni/shivani-singh.webp",
+     "role": "Senior Analyst Data Scientist",
+     "company": "Infosys",
+     "program": "AI & Data Science"
+    },
+    {
+     "name": "Meghna Basak",
+     "photo": "/assets/images/alumni/meghna-basak.webp",
+     "role": "UI/UX Design Lead",
+     "company": "IGT",
+     "program": "FullStack & AI Agents"
+    },
+    {
+     "name": "Sadhan Reddy Maddula",
+     "photo": "/assets/images/alumni/sadhan-reddy-maddula.webp",
+     "role": "Lead Software Engineer",
+     "company": "Optum",
+     "program": "FullStack & AI Agents"
+    }
+   ],
+   "note": "Each outcome reflects the person's own effort and background. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions people ask before deciding",
+   "open": true,
+   "items": [
+    {
+     "q": "Is FDE a sales job?",
+     "a": "No. The engineering version of the role ships production code. Some postings use the title for sales engineering, so read the coding and travel lines before you apply. [What is a forward deployed AI engineer](/what-is-a-forward-deployed-ai-engineer) explains the three kinds of job behind the title."
+    },
+    {
+     "q": "I am an introvert. Can I still do FDE work?",
+     "a": "Many good FDEs are. The job needs clear writing and calm conversations with a few people, not public speaking."
+    },
+    {
+     "q": "I scored mixed. What should I do?",
+     "a": "Sit in on a class and build something small. How you feel after a live build tells you more than any quiz."
+    },
+    {
+     "q": "Does FDE pay more than my current role?",
+     "a": "Often, but the data is thin. Glassdoor India shows an [average FDE salary of ₹14.6 LPA](https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm) from 52 salaries, mostly from people with 1 to 3 years of experience. Treat it as a direction, not an offer. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    },
+    {
+     "q": "Can an advisor help me decide?",
+     "a": "Yes. Advisors at the Saturday class and the online demo will map your answers to a track, or tell you honestly if a different program fits better."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Test your answers in a class",
+   "body": "In Hyderabad, come to the free Saturday afternoon class at our Gachibowli campus, about two hours with a live agent build. Outside Hyderabad, join the free online demo every Saturday at 11:00 AM IST.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Join the online demo",
+     "href": "/online-fde-course#demo",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

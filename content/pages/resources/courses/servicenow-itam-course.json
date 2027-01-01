@@ -1,0 +1,987 @@
+{
+ "path": "/courses/servicenow-itam-course",
+ "title": "ServiceNow ITAM Course in Hyderabad and Online | Edify Nuva",
+ "description": "A ServiceNow ITAM course: hardware and software asset management, SAM Pro, publisher packs and license reconciliation on a PDI. Hyderabad campus or online.",
+ "course": {
+  "name": "ServiceNow ITAM",
+  "modes": [
+   "Onsite",
+   "Online"
+  ]
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "navy",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Programs",
+     "href": "/programs"
+    },
+    {
+     "label": "ServiceNow ITAM"
+    }
+   ],
+   "badge": "ServiceNow, ITAM, HAM, SAM Pro, Enrolling now",
+   "title": "ServiceNow ITAM course",
+   "lead": "Master ServiceNow IT Asset Management end to end. Configure Hardware and Software Asset Management, deploy Software Models with publisher packs, and run license reconciliation on a production-depth tenant.",
+   "ctas": [
+    {
+     "label": "Download the brochure",
+     "href": "#apply"
+    },
+    {
+     "label": "Free Saturday class",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Curriculum",
+     "value": "11 sections, 92 modules"
+    },
+    {
+     "label": "Learn",
+     "value": "Gachibowli campus or live online"
+    },
+    {
+     "label": "Format",
+     "value": "Live + 1:1 mentorship"
+    },
+    {
+     "label": "Batches",
+     "value": "IST and PST"
+    }
+   ],
+   "aside": {
+    "type": "included",
+    "title": "What you will ship",
+    "items": [
+     "**A production HAM workspace** for hardware assets",
+     "**A SAM Pro implementation** for software assets",
+     "**License compliance reporting**",
+     "**A portfolio recruiters trust:** three apps on a Personal Developer Instance, an agent verification URL and a CSA and CAD aligned credential"
+    ],
+    "cta": {
+     "label": "Contact a ServiceNow advisor",
+     "href": "#apply"
+    }
+   }
+  },
+  {
+   "type": "logos",
+   "title": "Where our ServiceNow alumni work",
+   "rows": [
+    [
+     {
+      "name": "Microsoft",
+      "src": "/assets/images/logos/microsoft.webp"
+     },
+     {
+      "name": "Amazon",
+      "src": "/assets/images/logos/amazon.webp"
+     },
+     {
+      "name": "Salesforce",
+      "src": "/assets/images/logos/salesforce.webp"
+     },
+     {
+      "name": "ServiceNow",
+      "src": "/assets/images/logos/servicenow.webp"
+     },
+     {
+      "name": "Deloitte",
+      "src": "/assets/images/logos/deloitte.webp"
+     },
+     {
+      "name": "Accenture",
+      "src": "/assets/images/logos/accenture.svg"
+     },
+     {
+      "name": "Adobe",
+      "src": "/assets/images/logos/adobe.webp"
+     },
+     {
+      "name": "PepsiCo",
+      "src": "/assets/images/logos/pepsico.png"
+     },
+     {
+      "name": "Cognizant",
+      "src": "/assets/images/logos/cognizant.png"
+     }
+    ],
+    [
+     {
+      "name": "Infosys",
+      "src": "/assets/images/logos/infosys.svg"
+     },
+     {
+      "name": "TCS",
+      "src": "/assets/images/logos/tcs.svg"
+     },
+     {
+      "name": "Wipro",
+      "src": "/assets/images/logos/wipro.svg"
+     },
+     {
+      "name": "Capgemini",
+      "src": "/assets/images/logos/capgemini.png"
+     },
+     {
+      "name": "HCLTech",
+      "src": "/assets/images/logos/hcl.webp"
+     },
+     {
+      "name": "Tech Mahindra",
+      "src": "/assets/images/logos/techmahindra.png"
+     },
+     {
+      "name": "LTIMindtree",
+      "src": "/assets/images/logos/ltimindtree.webp"
+     },
+     {
+      "name": "Mphasis",
+      "src": "/assets/images/logos/mphasis.webp"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "kicker": "Current programs",
+   "title": "Where ITAM fits in today’s ServiceNow programs",
+   "body": [
+    "The [ServiceNow training program](/programs/servicenow-masters-course) covers ITSM, ITAM and ITOM together, along with HRSD, CSM, GRC and SPM implementation, and finishes with AI agents.",
+    "Ready to own the customer outcome, not only the platform? The [ServiceNow Forward Deployed AI Engineer](/programs/servicenow-forward-deployed-ai-engineer-course) program takes you from discovery to a governed, adopted deployment."
+   ],
+   "ctas": [
+    {
+     "label": "See the full ServiceNow training",
+     "href": "/programs/servicenow-masters-course"
+    },
+    {
+     "label": "ServiceNow FDE program",
+     "href": "/programs/servicenow-forward-deployed-ai-engineer-course",
+     "style": "ghost"
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "tint",
+   "kicker": "What you leave with",
+   "title": "What you finish with",
+   "cols": 4,
+   "items": [
+    {
+     "icon": "spark",
+     "title": "Agent-Ready skills",
+     "text": "Build, deploy and monitor AI Agents in AI Agent Studio that drive production workflows across the Now Platform, not chatbot demos."
+    },
+    {
+     "icon": "rocket",
+     "title": "A shipped project",
+     "text": "A live multi-app ServiceNow implementation (ITSM + AI Agents) deployed through Update Sets and Git, running on a Personal Developer Instance with a public verification URL."
+    },
+    {
+     "icon": "shield",
+     "title": "Verifiable credential",
+     "text": "The 2026 Agent-Ready rubric mapped to CSA, CAD and CIS competencies, graded 1 to 5, with a public verification URL recruiters can check."
+    },
+    {
+     "icon": "handshake",
+     "title": "Placement support",
+     "text": "GitHub and LinkedIn portfolio rewrite, a ServiceNow-tuned resume rebuild and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    }
+   ]
+  },
+  {
+   "type": "journey",
+   "kicker": "Four phases",
+   "title": "How the course builds up",
+   "items": [
+    {
+     "when": "Foundations",
+     "title": "Platform Admin & Scripting",
+     "text": "Data model, tables, dictionary, ACLs and impersonation; client and server scripting with Business Rules, Client Scripts and UI Policies; GlideRecord, GlideSystem, Script Includes and GlideAjax patterns; ITIL 4, Flow Designer and AI Agent Studio fundamentals. **You ship:** a custom scoped application with a full security model, server-side automation and the first AI Agent wired into Flow Designer."
+    },
+    {
+     "when": "Modern development",
+     "title": "UI Builder, IDE and the Now Experience",
+     "text": "Now Experience Framework components, data binding, state and events; custom components with JSX, lifecycle hooks and the Now Design System; VS Code with the ServiceNow CLI, TypeScript and a Git workflow; Service Portal, Employee Center and Agent Workspace integration. **You ship:** a production-grade Workspace built code-first with the ServiceNow IDE, deployed through Git with full bidirectional sync."
+    },
+    {
+     "when": "Quality and integrations",
+     "title": "ATF, REST, GraphQL and Integration Hub",
+     "text": "Automated Test Framework with Now Assist for test creation; REST, GraphQL, Scripted REST APIs and OAuth 2.0; Integration Hub spokes for Teams, Slack, AWS, Azure and Salesforce; CI/CD with GitHub Actions and Build Agents. **You ship:** a fully tested, multi-integration ServiceNow application with a Git-driven CI/CD pipeline replacing manual update sets."
+    },
+    {
+     "when": "Generative and agentic AI",
+     "title": "Deploy AI Agents across ITSM, HRSD, CSM and ITOM",
+     "text": "Use AI Agent Studio, Now Assist and the AI Agent Orchestrator with Workflow Data Fabric. Build agents that perceive, reason, act and learn, the four pillars of agentic AI on the Now Platform. **You ship:** one production-ready ServiceNow solution that connects platform, workspace, integrations and AI agents, with a public verification URL."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "side": true,
+   "kicker": "Asset management in depth",
+   "title": "IT Asset Management (ITAM)",
+   "lead": "Manage hardware, software and cloud-asset lifecycles as connected cost, compliance, risk and service workflows. These modules are taught in the ServiceNow training curriculum.",
+   "items": [
+    {
+     "icon": "check",
+     "title": "ITAM Foundations & the Asset/CI Model",
+     "text": "Asset versus configuration-item distinction and why both exist; Hardware, software, consumable and cloud asset classes; Asset lifecycle, request, procure, receive, stock, assign, maintain, reclaim, retire; Model categories, models and asset-CI synchronization; ITAM roles, ownership and data stewardship"
+    },
+    {
+     "icon": "check",
+     "title": "Hardware Asset Management",
+     "text": "Stockrooms, stock rules and inventory audits; Procurement, receiving and asset registration; Assignment, transfers and chain of custody; Repairs, warranties, leases and vendor contracts; Reclamation, secure disposal and data-erasure evidence"
+    },
+    {
+     "icon": "check",
+     "title": "Software Asset Management",
+     "text": "Software entitlements, licenses and metrics; Discovery-driven installation data and normalization; License compliance, reconciliation and true-up; Publisher packs and audit response; Cost optimization, unused licenses and reharvesting"
+    },
+    {
+     "icon": "check",
+     "title": "Contracts, Vendors & Financials",
+     "text": "Contracts, renewals, warranties and expirations; Vendor management and performance; Cost models, depreciation and TCO views; Budgeting and chargeback concepts; Renewal workflows and notifications"
+    },
+    {
+     "icon": "check",
+     "title": "AI & Automation in ITAM",
+     "text": "AI-agent opportunities across the asset lifecycle; Automated offboarding and asset recovery workflows; Audit-response automation with evidence controls; Approval, disposal and data-erasure guardrails; Lab: laptop lifecycle from approved request to secure disposal with CMDB reconciliation"
+    }
+   ],
+   "ctas": [
+    {
+     "label": "See the ServiceNow training curriculum",
+     "href": "/programs/servicenow-masters-course"
+    }
+   ]
+  },
+  {
+   "type": "curriculum",
+   "id": "curriculum",
+   "kicker": "Course curriculum",
+   "title": "Curriculum: 11 sections, 92 modules",
+   "lead": "The platform, scripting, testing, integration and implementation sections every ServiceNow track builds on, including the ITOM implementation track that feeds the CMDB your asset data depends on.",
+   "sections": [
+    {
+     "title": "ServiceNow Platform Administration",
+     "meta": "10 modules",
+     "summary": "How modern apps work, how teams ship them with Agile, where compute & cloud fit, and how AI plugs into the 2026 stack.",
+     "modules": [
+      {
+       "title": "Introduction to ServiceNow and the Now Platform",
+       "text": "Understanding ServiceNow and the Now Platform; Cloud computing fundamentals and where ServiceNow fits (SaaS to aPaaS); ServiceNow technology stack and architecture; Platform concepts: instances, environments, data model; Product portfolio across IT, Employee, Customer, and Business workflows; CSA certification path and learning resources; Setting up your Personal Developer Instance (PDI)."
+      },
+      {
+       "title": "ServiceNow UI & Navigation",
+       "text": "ServiceNow interface layout: Banner, Navigator, Content Frame; Working with Lists (multiple records) and Forms (single records); Using Global Search, Filters, and Breadcrumbs; Personalization (user-level) vs Configuration (admin-level); Configuring lists, forms, choice lists, and reference fields; Organizing navigation with Applications and Modules; UI branding and customization."
+      },
+      {
+       "title": "ServiceNow Data & Database Fundamentals",
+       "text": "Understanding data, databases, tables, records, and fields; The role of sys_id in ServiceNow; Types of tables: Base, Extended (inheritance), Custom; Relationships: Extending vs Referencing; Exploring the data model: Tables, Dictionary, Schema Map; Data types and field types in ServiceNow; CMDB (Configuration Management Database); Creating custom tables and fields; Import Sets for data integration; Update Sets for configuration migration."
+      },
+      {
+       "title": "Users, Groups, Roles & Access Controls",
+       "text": "User administration and management; Groups for organizing people and work assignment; Roles as bundles of permissions; Access Control Lists (ACLs) for data security; ACL operations: Create, Read, Write, Delete; ACL evaluation process and best practices; Implementing least privilege security; Testing access with impersonation."
+      },
+      {
+       "title": "Customization & Scripting",
+       "text": "Client-side vs Server-side scripting; Configuration vs Customization; UI Policies for no-code form behavior; Client Scripts for browser-based logic; Business Rules for server-side automation; UI Actions for custom buttons and links; Data Policies for server-side validation; Script Includes for reusable code; Choosing the right tool for each requirement."
+      },
+      {
+       "title": "ITIL Foundations",
+       "text": "ITIL 4 framework and Service Value System (SVS); The 7 ITIL Guiding Principles; The Four Dimensions of Service Management; 34 ITIL 4 practices and ServiceNow mapping; Core ITSM processes: Incident, Problem, Change, Request; Service Desk, Knowledge Management, and Service Catalog; ITIL metrics and KPIs; ITIL certification path."
+      },
+      {
+       "title": "Flows, Workflows, Automation & Autonomous Systems",
+       "text": "Understanding flows and workflows; Types of flows: User, Data, Process, Logic; Manual vs Digital workflows; Levels of automation: Basic, Process, Intelligent; Autonomous systems vs simple automation; ServiceNow Flow Designer; Playbooks and Workflow Studio; Field automation scenarios."
+      },
+      {
+       "title": "AI Agent Studio",
+       "text": "Understanding AI Agents vs traditional automation; The four pillars: Perceive, Reason, Act, Learn; Agentic AI architecture and framework; AI Agent Orchestrator and specialized agents; Workflow Data Fabric for unified data access; Now Assist and AI models (LLM, SLM); Building and configuring AI agents; Field applications across IT, HR, Customer Service, Security."
+      },
+      {
+       "title": "Platform Analytics & Reports",
+       "text": "Reporting vs Performance Analytics; Report types: Bar, Pie, Line, List, Pivot, Gauge, Score; Building reports with Report Designer; Analytics Q&A (natural language queries); Creating and configuring dashboards; Performance Analytics: Indicators, Breakdowns, Data Collections; KPIs and metrics by process (Incident, Change, Request, Problem); Report governance and best practices."
+      },
+      {
+       "title": "Building Custom Applications",
+       "text": "Why build custom apps in ServiceNow; Application development lifecycle; Three design layers: Business, Data, and UI; ServiceNow platform architecture (layer cake); Scoped development process; Building tables, forms, workflows, and reports for custom apps; Update Set deployment; Application Repository for version control; App Engine and Studio."
+      }
+     ]
+    },
+    {
+     "title": "Web Development Foundations",
+     "meta": "5 modules",
+     "summary": "Front-end fundamentals essential for ServiceNow developers working with Service Portal, UI Builder, and modern client-side scripting.",
+     "modules": [
+      {
+       "title": "HTML5 Complete Guide",
+       "text": "Introduction to Web Development & Client-Server Architecture; HTML Document Structure & Semantic HTML5; Text, Links & Media Elements; Lists & Tables; Forms & Input Elements with Validation; Accessibility Best Practices."
+      },
+      {
+       "title": "CSS3 Complete Guide",
+       "text": "CSS Fundamentals & Selectors (Specificity); Box Model, Typography & Colors; Layouts & Positioning; Flexbox for One-Dimensional Layouts; CSS Grid for Two-Dimensional Layouts; Responsive Design & Media Queries; Transitions & Animations; CSS Variables & Modern Features."
+      },
+      {
+       "title": "JavaScript Fundamentals",
+       "text": "JavaScript Basics & Integration with HTML; Variables (let, const) & Data Types; Operators (Arithmetic, Comparison, Logical); Control Flow (if/else, switch); Loops (for, while, do-while, for…in, for…of); Functions (Declaration, Expression, Arrow Functions); Scope & Hoisting."
+      },
+      {
+       "title": "JavaScript Functions & Arrays",
+       "text": "Advanced Functions (Arrow Functions, IIFE); Callbacks & Higher-Order Functions; Closures & Function Scope; Recursion; Arrays: Creating, Accessing, Modifying; Mutating Methods (push, pop, splice, sort); Non-Mutating Methods (slice, concat, join); Array Iteration (forEach, map, filter, reduce, find, some, every); Destructuring & Spread Operator."
+      },
+      {
+       "title": "JavaScript Objects & Asynchronous Programming",
+       "text": "**Objects & ES6+ Features:** Objects: Creating, Accessing, Methods; Object Destructuring & Spread Operator; Object Methods (keys, values, entries, assign); Template Literals & Multi-line Strings; Enhanced Object Literals; Computed Property Names; ES6+ String Methods; Symbols & Iterators; let, const & Block Scope. **Asynchronous JavaScript:** Synchronous vs Asynchronous JavaScript; Call Stack, Web APIs & Event Loop; Callbacks & Callback Hell; Promises (Creating, Chaining, Handling Errors); Promise Methods (all, race, allSettled, any); Async/Await Syntax; Error Handling with try/catch; Fetch API for HTTP Requests; Working with REST APIs; Local Storage & Session Storage."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow Scripting",
+     "meta": "8 modules",
+     "summary": "Deep dive into platform scripting, from client-side form behavior to server-side automation, GlideRecord queries, and reusable Script Includes.",
+     "modules": [
+      {
+       "title": "Scripting Overview",
+       "text": "What is platform scripting?; When and why to script (and when *not* to); Where do scripts execute?; Application Scope; Condition Builder vs JavaScript; Client-side vs Server-side scripting overview; Mozilla Rhino JavaScript engine; ECMAScript 2021 (ES12) standards; Scoped vs Global applications; ServiceNow APIs overview; The Syntax Editor and Context-Sensitive Help."
+      },
+      {
+       "title": "Client Scripts",
+       "text": "**Client Script Types:** onLoad Client Scripts: Form initialization and default values; onChange Client Scripts: Field-level validation and auto-population; onSubmit Client Scripts: Final validation and confirmation; onCellEdit Client Scripts: List view inline editing. **Client-side APIs:** g_form object methods; g_user object methods; g_scratchpad for client-server data passing. **Best Practices:** Reference field names (not labels); Minimize server lookups for performance; Debugging Client Scripts: browser developer tools, console logging, troubleshooting."
+      },
+      {
+       "title": "UI Policies",
+       "text": "What is a UI Policy?: Defining behavior and visibility of fields on a form; Mandatory, Visible, and Read-only states; UI Policy Configuration: Conditions, execution after Client Scripts, Reverse-if-false; UI Policy Actions: Set field values, control field visibility, make fields mandatory; Performance benefits: no scripting required, faster load times, easier maintenance; When to use: baseline incident form examples, Priority field configuration."
+      },
+      {
+       "title": "Business Rules",
+       "text": "**Business Rule Fundamentals:** Server-side scripts that run on record operations; When to run: Insert, Update, Delete, Query. **Business Rule Types:** Before Business Rules: Data validation and field population; After Business Rules: Related record updates; Async Business Rules: Background processing without blocking; Display Business Rules: Query/display optimization; Query Business Rules: Filter records. **Configuration & Best Practices:** Business Rule Configuration: When to run, conditions, advanced scripting; The current and previous objects: accessing field values, comparing old vs new, current.update() and setAbortAction(); Business Rule triggers: complex conditions, evaluating previous values, IIFEs; Best practices: preventing recursive Business Rules, order of execution, performance."
+      },
+      {
+       "title": "GlideSystem API",
+       "text": "**Common GlideSystem Methods:** gs.log(): Logging for debugging; gs.addInfoMessage(): User feedback messages; gs.addErrorMessage(): Error notifications; gs.warn(): Warning messages. **User Information Methods:** gs.getUserID(): Get current user ID; gs.getUserName(): Get current username; gs.getUser(): Get user object. **Date and Time Methods:** gs.now(): Current date/time; gs.nowDateTime(): Current datetime object; gs.daysAgo(): Calculate past dates; gs.beginningOfLastMonth(): Date calculations. **Events in ServiceNow:** gs.eventQueue(): Trigger events; Event-driven automation; Practical use of GlideSystem methods in Business Rules."
+      },
+      {
+       "title": "GlideRecord",
+       "text": "**GlideRecord Fundamentals:** Server-side database queries; The four-step pattern: Create to Query to Loop to Process. **CRUD Operations:** Create: initialize() and insert(); Read: query() and next(); Update: setValue() and update(); Delete: deleteRecord() and deleteMultiple(). **Query Building:** addQuery() with operators (=, !=, <, >, LIKE, IN, etc.); addEncodedQuery() for complex conditions; addNullQuery() and addNotNullQuery(); orderBy() and orderByDesc(); setLimit() for performance. **Advanced GlideRecord:** Dot-Walking: accessing reference field properties, multi-level dot-walking, performance; GlideRecordSecure for ACL enforcement; GlideAggregate for reporting; getRowCount() vs GlideAggregate; Server lookup best practices: minimize server lookups, g_scratchpad, GlideAjax, GlideRecord performance impact."
+      },
+      {
+       "title": "Script Includes",
+       "text": "**Script Include Overview:** Runs server-side only; No default objects available; Data (parameters) passed from calling script; Must be called to run. **Script Include Configuration:** Name: Script Include name (no spaces/special characters); API Name: Scope and script name; Glide AJAX enabled (Client callable); Mobile callable; Sandbox enabled; Application scope; Accessible from (Global vs Scoped); Active checkbox; Description. **Script Include Types:** Classless Script Includes: Simple reusable functions; Class-based Script Includes: OOP approach with initialize(); Client-callable Script Includes: GlideAjax integration. **Calling Script Includes:** From Business Rules; From other Script Includes; From Client Scripts via GlideAjax; From UI Actions; From Scheduled Jobs. **GlideAjax Pattern:** Creating client-callable Script Includes; Asynchronous server-side data retrieval; Callback functions and response handling; Passing parameters between client and server."
+      },
+      {
+       "title": "Flow Designer Scripting",
+       "text": "Flow Designer Overview: parity with Workflow, natural language and low-code approach; Core Concepts: Actions, Subflows, Triggers, Flow Variables; Scripting in Flow Designer: when to add custom scripts, script step configuration, accessing flow variables; Action and Subflow easy discovery; Error Handler: catching errors in flows, running actions/subflows on error, error states (Completed / Error caught / Error skipped); Best practices: evaluating core actions before scripting, field use cases."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow UI Builder",
+     "meta": "5 modules",
+     "summary": "Build modern, responsive workspaces and portals using the Now Experience Framework, custom components, and state management patterns.",
+     "modules": [
+      {
+       "title": "UI Builder Fundamentals & Getting Started",
+       "text": "Introduction to UI Builder and modern web development; UI Builder vs Traditional Development (Service Portal, Classic UI); Now Experience Framework (UXF) and component architecture; UI Builder Interface: Canvas, component panel, configuration; Preview modes (Desktop, Tablet, Mobile); Pages, variants, and URL routing; Component Library: Layout, data display, input, navigation; Creating and configuring your first page."
+      },
+      {
+       "title": "Components, Pages & Data Binding",
+       "text": "Component anatomy: properties, data bindings, events, styles; Working with Data Resources: Look Up, Create, Update, Delete, Aggregate; Query conditions, filtering, and optimization; Data Binding: syntax, expressions, one-way and two-way binding; Client State Management: creating, managing, and passing state; Data Brokers for server-side scripts; Dynamic Lists, Repeaters, and collections; Forms and Input Handling with validation; Conditional Rendering and role-based visibility; Performance optimization and caching strategies."
+      },
+      {
+       "title": "Advanced Component Development",
+       "text": "Custom component architecture (HTML/JSX, JavaScript, CSS); Creating components: structure, properties schema, JSX templates; Component Properties: types, validation, defaults; Component Events: dispatching, handlers, event-driven communication; Component Lifecycle hooks (mount, update, unmount); State Management: component-level state and immutable patterns; Styling: component-scoped CSS and Now Design System; Working with Data: HTTP effects, API calls, error handling; Advanced Patterns: compound components, render props, HOCs; Testing: unit testing, rendering, event handling."
+      },
+      {
+       "title": "Client State Management & Event Handling",
+       "text": "State architecture levels: component, page, application, session; Complex state structures: objects, arrays, nested state; Computed properties and data transformation; Event handling: types, propagation, handler patterns; Form State Management: multi-step forms, validation, workflows; Async State: loading states, error handling, optimistic updates; Event Bus Pattern for cross-component messaging; URL State Management and deep linking; State Debugging with DevTools; Performance optimization: memoization, debouncing, throttling."
+      },
+      {
+       "title": "Integration, Deployment & Best Practices",
+       "text": "Platform Integration: Agent Workspace, Employee Center; Flow Designer Integration and execution patterns; Service Catalog Integration: custom forms and workflows; REST API Integration: consuming and creating endpoints; Security & Access Control: RBAC, input validation, XSS prevention; Application Deployment: Dev to Test to Prod workflow, Update Sets; Version Control: Git integration and branch strategies; Performance Optimization: lazy loading, code splitting, caching; Accessibility (a11y): WCAG compliance, keyboard navigation, ARIA; Testing Strategies: unit, integration, cross-browser testing; Monitoring & Analytics: performance, usage, error tracking; Best Practices: code organization, documentation, security."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow IDE",
+     "meta": "5 modules",
+     "summary": "A code-first development experience using VS Code, the ServiceNow CLI, and Git, featuring a project-based learning path with the Safety Incident Management application.",
+     "modules": [
+      {
+       "title": "Introduction to ServiceNow IDE",
+       "text": "What is ServiceNow IDE: code-first approach and modern development; Evolution: Platform UI to Studio to IDE; ServiceNow IDE vs Studio: comparison and use cases; IDE Architecture: VS Code, CLI tool, Git integration; IDE Development Workflow: Initialize to Develop to Build to Deploy to Test to Iterate; When to Use IDE vs Studio and hybrid approaches; Benefits for developers, teams, and organizations; IDE Limitations and infrastructure requirements; Getting started checklist and prerequisites; Course Project: Safety Incident Management Application."
+      },
+      {
+       "title": "IDE Setup & Workspace Configuration",
+       "text": "Software Installation: VS Code, Git, ServiceNow CLI; VS Code Extensions: ServiceNow Extension Pack and productivity tools; Workspace Setup: structure, organization, configuration files; Instance Connection: Basic Auth, OAuth, multiple instances; Creating Your First Application: wizard, package.json, tsconfig.json; VS Code Configuration: snippets, IntelliSense, formatting, linting; Testing the Setup: verification, CLI, build, deployment."
+      },
+      {
+       "title": "Application Architecture & Structure",
+       "text": "Application Folder Structure: directories, organization, build output; The index.ts File: entry point, table definitions, metadata; Defining Tables and Fields: syntax, field types, validation; Server-Side Code: business rules, script includes, API endpoints; Client-Side Code: client scripts, UI policies, form behaviors; Using Third-Party Libraries: npm packages, type definitions; Metadata Explorer: browsing, pulling records, converting UI to code."
+      },
+      {
+       "title": "Building Applications with IDE",
+       "text": "Application Development Workflow: Design to Develop to Build to Deploy to Test to Iterate; Building the Safety Incident Application: requirements, data model, business rules; Implementing script includes and client scripts; Building and Deploying: compilation, transpilation, deployment; Testing in Instance: verification, validation, integration testing; Debugging Techniques: VS Code debugging, breakpoints, troubleshooting; Syncing Changes: bidirectional sync, conflict resolution; Working with UI Components and Service Portal; Testing Strategies: Jest, integration, mock data, automation; Performance Optimization and profiling; Documentation: standards, README, API docs."
+      },
+      {
+       "title": "Source Control & Deployment",
+       "text": "Git Version Control: why Git, Update Sets limitations, workflows; Initializing Git Repository: .gitignore, commits, remote setup; Branch Strategy: GitFlow, main/develop branches, feature branches; Sync Capability: instance to IDE, metadata sync, conflict resolution; Converting Existing Applications: assessment, migration, refactoring; Multi-Instance Deployment: Dev to Test to Prod workflows; CI/CD: pipeline architecture, GitHub Actions, automation, quality gates; Metadata Explorer: advanced operations, bulk operations; Rollback and Recovery: Git strategies, versioning, disaster recovery; Best Practices: deployment checklists, verification, security."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow Testing",
+     "meta": "10 modules",
+     "summary": "A comprehensive testing track covering the Automated Test Framework (ATF), AI-powered test generation with Now Assist, performance testing, CI/CD integration, and User Acceptance Testing.",
+     "modules": [
+      {
+       "title": "Introduction to ServiceNow Testing",
+       "text": "Overview of ServiceNow architecture and instances; Key modules: ITSM, ITOM, HRSD, CSM, ITAM; Understanding the Now Platform and metadata-driven architecture; ServiceNow release cycles; ROI of automated testing: 90% reduction in testing effort; Unit Testing: Testing individual components (scripts, business rules); Functional Testing: Validating business logic and workflows; Integration Testing: Verifying interactions between modules and external systems; Regression Testing: Ensuring existing features work after changes; Performance Testing: Assessing speed and reliability under load; Security Testing: Identifying vulnerabilities and data protection; User Acceptance Testing (UAT): Business validation of requirements; New: Agentic AI Testing: Testing AI agents and autonomous workflows."
+      },
+      {
+       "title": "Automated Test Framework (ATF) Essentials",
+       "text": "**ATF Overview:** What is ATF and its evolution (introduced in Istanbul release); ATF architecture and components; Benefits: 90% reduction in testing effort. **ATF Building Blocks:** Test Suites: Containers grouping related test cases; Test Cases: Individual scenarios with sequences of steps; Test Steps: Building blocks (Open Form, Set Field Values, Click Button); Test Templates: Predefined step lists for common scenarios; Test Data: Parameterized data sets for multiple test runs; New: Reusable Tests: Modular test components (NEW in Yokohama). **Test Step Library:** Pre-built test step library: Form field validation, button clicks, navigation, UI element validation, record operations; Server-side test steps: Business rules, script includes, workflows; Client-side test steps: UI policies, client scripts, form interactions; API test steps: REST/SOAP endpoint validation; Declarative Action test steps: Visibility and click actions."
+      },
+      {
+       "title": "Advanced ATF Techniques",
+       "text": "Introduction to Reusable Tests feature; Benefits: DRY principle, reduced duplication, improved consistency; JavaScript coding in ATF; Script includes for test logic; Best practices for maintainability; Workflows and Flow Designer: Approval chains, task routing; Service Catalog: Catalog items, variables, order guides; SLAs: Start, pause, stop conditions testing; Notifications and Emails: Verifying email triggers; Business Rules: Server-side script validation; Client Scripts and UI Policies: Form behavior testing; Recording test steps through UI interaction; Handling workspace URLs and navigation; Testing Agent Workspace and Service Operations Workspace."
+      },
+      {
+       "title": "AI-Powered Testing with Now Assist",
+       "text": "Overview of Generative AI in ServiceNow testing; Now Assist for Test Creation feature; Benefits: Reduced test creation time, accessibility for non-technical users; Generating ATF tests from natural language prompts; Writing effective test descriptions; AI-powered test step prediction; Self-healing test scripts; Predictive test coverage analysis; Autonomous testing capabilities; AI agents for test maintenance."
+      },
+      {
+       "title": "AI Agent Testing",
+       "text": "Understanding AI Agent Studio (Yokohama Release); AI Agent Orchestrator for managing multiple agents; Types of AI agents: ITSM, CSM, HR, SecOps; Pre-built vs custom AI agents; Validating AI agent behavior and responses; Testing agentic workflows and decision-making; Verifying AI agent tool integrations; Optimize knowledge base data for AI Search; Monitor performance with analytics dashboards; Testing supervised vs autonomous execution modes."
+      },
+      {
+       "title": "Performance Testing in ServiceNow",
+       "text": "Introduction to Performance Profiling feature; Setting up performance tests; Warmup runs and sequential execution; Cloud Runner for consistent baseline results; Analyzing performance metrics; Performance comparisons across releases; Gatling: Scalable load testing framework; BlazeMeter: Cloud-based performance testing; Tricentis NeoLoad: ServiceNow-specific performance testing; Identifying field user scenarios."
+      },
+      {
+       "title": "Integration Testing",
+       "text": "REST API Explorer for testing; Validating endpoints, authentication, and payloads; Testing data exchange and integrity; Automating API tests with ATF; Inbound and outbound integrations; Testing transform maps and import sets; Third-party system integrations; MID Server connectivity validation; Error handling and retry mechanisms."
+      },
+      {
+       "title": "CI/CD and DevOps Integration",
+       "text": "Understanding CI/CD in ServiceNow context; App Engine Studio and scoped applications; New: ServiceNow Studio enhancements (Zurich); GitHub Actions for ATF (sncicd-tests-run); Automated test triggers on code commits; Introduction to Build Agents for external CI/CD; Automated build, test, and deployment workflows; Replacing manual update set exports; Best practices for Build Agent implementation; Deployment pipeline automation; Pipeline visibility and traceability."
+      },
+      {
+       "title": "Upgrade Testing Strategies",
+       "text": "Bi-annual release cycles (Q1 and Q3); Recent releases: Xanadu to Yokohama to Zurich; Types of changes: API updates, schema changes, UI modifications; Cloning production to sub-production environment; Instance backup and rollback strategies; Running regression test suite; Go/No-Go decision criteria."
+      },
+      {
+       "title": "User Acceptance Testing",
+       "text": "Defining UAT scope and objectives; Creating test scenarios from business requirements; Identifying test personas and roles; Building test plans and scripts; Preparing testers and communication; Capturing test evidence (screenshots, documentation); Pass/Fail criteria and actual results; Defect management and resolution; Business sign-off and acceptance."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow Integrations",
+     "meta": "5 modules",
+     "summary": "Master inbound and outbound integrations using REST, GraphQL, Integration Hub, and pre-built Spokes for popular enterprise systems.",
+     "modules": [
+      {
+       "title": "Integration Fundamentals",
+       "text": "What is Integration?; Integration types: Inbound, Outbound, and Bidirectional; Integration components: Endpoints, Payloads, Headers, Authentication; Data formats: JSON, XML, CSV; Integration methods in ServiceNow; Step-by-step integration process; Field use cases and best practices; Key terminology and glossary."
+      },
+      {
+       "title": "REST API Integration",
+       "text": "REST architecture principles; HTTP methods: GET, POST, PUT, PATCH, DELETE; REST components: Endpoints, Headers, Body, Status Codes; Authentication methods: Basic Auth, OAuth 2.0, API Keys; Request/Response lifecycle; Error handling and retry logic; Rate limiting and performance optimization; Testing with Postman and REST API Explorer; Field integration scenarios."
+      },
+      {
+       "title": "ServiceNow REST API",
+       "text": "ServiceNow Table API; ServiceNow Import Set API; ServiceNow Aggregate API; Scripted REST APIs; Field use cases: employee onboarding automation, IT support ticket automation, meeting room booking systems, emergency response integration, executive dashboards, mobile app integrations; Performance optimization techniques; Security considerations."
+      },
+      {
+       "title": "GraphQL Integration",
+       "text": "What is GraphQL and why use it?; GraphQL vs REST comparison; GraphQL components: Schema, Query, Resolver; Queries, Mutations, and Subscriptions; GraphQL in ServiceNow; GraphiQL Explorer tool; Real-time data with subscriptions; Performance benefits and use cases; Building dashboards with GraphQL; Mobile app optimization."
+      },
+      {
+       "title": "Integration Hub",
+       "text": "Integration Hub architecture; Flow Designer fundamentals; Understanding Spokes and Actions; Pre-built spokes: Microsoft Teams, Slack, JIRA, AWS, Azure, Salesforce; Connection and credential management; Creating custom actions; Error handling in flows; Monitoring and troubleshooting; Field automation scenarios."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow ITSM Implementation",
+     "meta": "13 modules",
+     "summary": "End-to-end ITSM implementation covering CMDB, CSDM, the core ITIL processes (Incident, Problem, Change, Knowledge, Service Catalog), and go-live readiness, with hands-on labs throughout.",
+     "modules": [
+      {
+       "title": "ITSM Implementation Overview",
+       "text": "ServiceNow ITSM Platform Introduction; ITIL 4 Best Practices Alignment; Implementation Methodology & Phases; Workshop-Driven Approach (Roadmap, Process, Technical, Requirements); Stakeholder Management & Change Management; Success Metrics & KPIs 🧪 Lab 1.1: Setting up your ITSM implementation project plan."
+      },
+      {
+       "title": "Configuration Management Database (CMDB)",
+       "text": "CMDB Fundamentals: Why it’s your single source of truth; CI Classes and Configuration Items; Relationships and Dependency Mapping; Discovery and Service Mapping; CMDB Health and Data Quality; Integration with ITSM Processes; CI Class hierarchy and structure; Automated Discovery configuration; Visual Service Maps creation; Impact analysis capabilities; CMDB audit and compliance 🧪 Lab 1.2: Building and populating your CMDB structure 🧪 Lab 1.3, Creating CI relationships and service maps."
+      },
+      {
+       "title": "Common Service Data Model (CSDM)",
+       "text": "CSDM Framework and 5 Data Domains; Service Hierarchy: Business to Application to Technical to Infrastructure; 34 ITIL Practices alignment; CSDM Maturity Model (Foundation to Crawl to Walk to Run to Fly); Implementing CSDM with CMDB; Business Capability mapping; Business Application vs Application Service; Service modeling best practices; Foundation data requirements 🧪 Lab 1.4: Designing a CSDM-compliant service structure 🧪 Lab 1.5, Mapping business services to technical infrastructure."
+      },
+      {
+       "title": "Service Portfolio Management (SPM)",
+       "text": "Service Portfolio vs Service Catalog; Service Lifecycle Management; Service Offerings and Tiers; Cost Management and Pricing; Digital Portfolio Management; Creating business and technical services; Service Builder configuration; Performance tracking and KPIs; Integration with Service Catalog 🧪 Lab 2.1: Building a complete service portfolio 🧪 Lab 2.2, Configuring service offerings and tiers."
+      },
+      {
+       "title": "Incident Management Implementation",
+       "text": "Complete Incident Lifecycle; Multi-channel incident creation; Intelligent Assignment and Routing; Priority Matrix configuration; Major Incident Management; AI-Powered capabilities (Now Assist); Assignment rules and groups; SLA definitions and workflows; VIP user handling; Incident categorization; Resolution workflows; Integration with Knowledge Management 🧪 Lab 2.3: Configuring incident management workflows 🧪 Lab 2.4, Setting up assignment rules and SLAs 🧪 Lab 2.5, Major incident process implementation."
+      },
+      {
+       "title": "Problem Management Implementation",
+       "text": "Reactive vs Proactive Problem Management; Root Cause Analysis techniques; Known Error Database (KEDB); Problem Workflow configuration; Integration with Incident Management; Problem identification from incident trends; Problem states and lifecycle; Workaround documentation; Root cause analysis tools; Problem task management 🧪 Lab 2.6: Implementing problem management workflows 🧪 Lab 2.7, Creating known errors and linking incidents."
+      },
+      {
+       "title": "Change Management Implementation",
+       "text": "Multimodal Change Framework; Normal, Standard, and Emergency Changes; Risk Assessment configuration; Change Advisory Board (CAB) setup; Approval Policies and Workflows; Conflict Detection; Change models configuration; Risk conditions and calculations; CAB Workbench setup; Approval engine configuration; Change calendar and blackout periods; Integration with CMDB for impact analysis 🧪 Lab 3.1: Configuring change management processes 🧪 Lab 3.2, Setting up CAB workflows and meetings 🧪 Lab 3.3, Creating standard change templates 🧪 Lab 3.4, Implementing approval policies."
+      },
+      {
+       "title": "Knowledge Management Implementation",
+       "text": "Knowledge Base architecture; Article types and templates; Lifecycle Management (Creation to Review to Publication to Retirement); Search optimization; Integration with Incident/Problem/Service Catalog; Knowledge base structure; Approval workflows; Article feedback and ratings; Multi-language support; Knowledge analytics 🧪 Lab 3.5: Setting up knowledge bases 🧪 Lab 3.6, Creating article templates and workflows 🧪 Lab 3.7, Configuring knowledge for incident deflection."
+      },
+      {
+       "title": "Service Catalog & Request Management",
+       "text": "Service Catalog structure; Catalog Items vs Order Guides; Request Fulfillment workflows; Approval routing; Portal customization; Catalog Builder; Variable sets and variables; Workflow configuration; Shopping cart functionality; Request fulfillment automation 🧪 Lab 3.8: Building catalog items and categories 🧪 Lab 3.9, Creating order guides for onboarding."
+      },
+      {
+       "title": "ITSM Integration & Automation",
+       "text": "Integration Hub overview; Email integration for incident/request creation; Third-party tool integrations; Flow Designer for automation; IntegrationHub spokes; Inbound email configuration; REST API integrations; Common integrations (Active Directory, monitoring tools); Automation best practices 🧪 Lab 4.1: Configuring email integration for incidents 🧪 Lab 4.2, Creating automated workflows with Flow Designer."
+      },
+      {
+       "title": "Reporting & Analytics",
+       "text": "ITSM Dashboards and Reports; Performance Analytics; Key Performance Indicators (KPIs); Executive scorecards; Custom report creation; Pre-built ITSM dashboards; Report Builder; Scheduled reports; Data visualization; Metric definitions 🧪 Lab 4.3: Creating ITSM performance dashboards 🧪 Lab 4.4, Building custom reports for stakeholders."
+      },
+      {
+       "title": "Implementation Best Practices & Go-Live",
+       "text": "Configuration vs Customization; Update set management; Testing strategies (UAT); Data migration approaches; Training and communication plans; Phased rollout strategies; Hypercare support planning; Common implementation pitfalls; Platform upgrades and compatibility; Security and access control; Performance optimization; Change management for go-live 🧪 Lab 4.5: Creating a go-live checklist and plan."
+      },
+      {
+       "title": "Real-World Case Study & Workshop",
+       "text": "Comprehensive Implementation Scenario; Work through a complete ITSM implementation project; Apply workshop methodology; Requirements gathering exercise; Design and configuration decisions; Stakeholder presentations 🧪 Group Exercise: Teams work on implementing ITSM for a fictional company; Presentation, Each team presents their implementation approach."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow HRSD Implementation",
+     "meta": "11 modules",
+     "summary": "Implement HR Service Delivery from the ground up, including the new Hiring Experiences suite, Employee Center Pro, Journey Management, and Now Assist AI Agents introduced in Zurich.",
+     "modules": [
+      {
+       "title": "ServiceNow HRSD Overview",
+       "text": "Understanding ServiceNow HR Service Delivery (HRSD) and value proposition; Key features and applications within HRSD; HRSD architecture and security model; Application scoping and its benefits; Licensing packages: Professional vs Enterprise; HRSD platform capabilities and benefits; Application architecture and components; Security model and scoped applications; Global vs scoped applications; Pre-installed plugins and store apps; Roles and access management 🧪 Lab Activities: Navigate HRSD applications, review pre-installed components."
+      },
+      {
+       "title": "Manage & Secure HR Access",
+       "text": "HR groups, roles, and skills configuration; Generate and manage HR profiles; Security and governance controls; Advanced work assignment configuration; Secure access to HR Centers of Excellence (COE); HR organizational structure and roles; HR skills management; Case assignment options: Assignment Rules, Matching Rules, AWA; HR profiles vs user records; Delegated development; COE security configuration; Locking down HR administration 🧪 Lab 2.1: Manage HR Groups and Roles 🧪 Lab 2.2, Manage HR Skills 🧪 Lab 2.3, Generate and Manage HR Profiles 🧪 Lab 2.4, Restricted Caller Access 🧪 Lab 2.5, Create HR Catalog Items 🧪 Lab 2.6, Configure Advanced Work Assignment 🧪 Lab 2.7, Secure Access to HR COE."
+      },
+      {
+       "title": "Hiring Experiences (NEW in Zurich)",
+       "text": "**Hiring Experiences Suite:** Hiring Tab (Manager Hub): Hiring managers view, track, and decide on applications; collaborate with recruiters; available via Manager Hub in Employee Center Pro; Applicant Center: Magic link-based portal for applicants to view applications, complete tasks, schedule interviews, communicate with hiring teams, and provide feedback (no password required); Recruiter Workspace: Centralized platform with KPI dashboards, job requisition tracking, stakeholder collaboration, draft and post requisitions to ATS systems; Interview Management & Scheduling: Structured workflows, flexible scheduling, applicant self-scheduling, automated reminders, feedback collection, panelist selection, interviewer comparison; Integration with external ATS (Applicant Tracking Systems). **Now Assist AI Agents for Hiring (Zurich):** Create Job Requisition (Agentic Workflow): AI agents gather inputs from managers via conversational questions, conduct compliance checks, and generate a fully formed job requisition; Schedule Interview (Agentic Workflow): AI interprets scheduling intent, finds optimal time slots, drafts communications, and handles calendar invites automatically (60%+ time reduction). **Lab Activities:** Configure Hiring Tab in Manager Hub; Set up Applicant Center with magic link authentication; Create and manage job requisitions via Recruiter Workspace; Test Now Assist job requisition creation workflow; Configure interview scheduling automation."
+      },
+      {
+       "title": "HRSD Configure",
+       "text": "**Core Configuration:** HRSD tables and components; Core HRSD settings using Guided Setup; Case assignment strategies; Sensitive case handling; Localization and internationalization; HRSD table structure and COE tables; HR Guided Setup wizard; HR properties configuration; Case assignment methods (Templates, Rules, AWA); Agent Workspace for HR Case Management; Employee Relations and Anonymous Report Center; I18N and localization considerations. **Zurich Release: HRSD Configure New Features:** HR Multi-Instance Integration (HR MII) v2.0: Centralized HR service delivery in shared service models across ServiceNow instances; ad-hoc approvals and Universal Tasks on remote cases; new URL task type; External flag in HR Profile; KB article magic links for consumer employees; Wrapper HR Services; Document Templates: Enhanced Signing & Filling, PDF template signing on Mobile Browser and Now Mobile via ServiceNow Sign, Adobe Sign, and DocuSign; full-tab signing eliminates scrolling; one-click redirection from Agent Workspace to fill or sign both PDF and HTML templates; Lifecycle Events Logging: Detailed execution logs (Error, Info, Debug levels) accessible directly within the case for self-service troubleshooting 🧪 Lab 3.1, Restricted Caller Access 🧪 Lab 3.2, Create HR Catalog Items 🧪 Lab 3.3, Configure Advanced Work Assignment."
+      },
+      {
+       "title": "HR Case Management",
+       "text": "Employee Center Pro configuration; HR case lifecycle and management; HR services and templates configuration; HR document management; Employee Center Pro setup and content management; Content Publishing and Campaigns; HR case creation and workflow; Universal Request for HR; HR services and categorization (COE, Topic Category, Topic Details); HR templates and task types; Response templates; HR document templates (HTML and PDF); E-signature and document generation; Employee Document Management (EDM); Bulk HR case creation 🧪 Lab 4.1: Manage Content on Employee Center Pro 🧪 Lab 4.2, HR Document Templates 🧪 Lab 4.3, Create Bulk HR Cases 🧪 Lab 4.4, Create HR Document Template 🧪 Lab 4.5, HR Service and HR Case Template."
+      },
+      {
+       "title": "Employee Engagement",
+       "text": "HR Knowledge Management; HR Service Catalog configuration; HR Knowledge base structure and organization; Knowledge article creation and management; Roles and responsibilities (Owners, Managers, Contributors); Knowledge translations and localization; User criteria and access control; HR Catalog major components; Catalog item creation using Manage HR Catalog; Variables and variable sets; Record producers 🧪 Lab 5.1: HR Knowledge Management 🧪 Lab 5.2, Manage HR Service Catalog."
+      },
+      {
+       "title": "Journey Management",
+       "text": "Employee Journey Management framework; Lifecycle Events for Enterprise; Journey Designer and Journey Accelerator; Pre-Hire Experience for early engagement; Growth Experiences (formerly Talent Development); Alumni Center and offboarding journeys; Employee Journey Management overview; Lifecycle Events Enterprise vs standard; Activity sets and activities; Activity triggers and audience targeting; Activity containers and field mapping; Journey Designer integration; Journey Accelerator plans and templates; Journey template management and delegation; Bulk task management; Learning Posts for embedded training."
+      },
+      {
+       "title": "HR / ITSM / CSM Integrations",
+       "text": "HR integrations architecture; Inbound and outbound integration flows; Pre-built and custom integrations; Integration Hub and Spokes for HR; ServiceNow integration categories; HR integrations plugin and capabilities; Inbound integration process flow (pull data); Outbound integration process flow (push data); Pre-built integrations (e.g., First Advantage); Custom integration configuration; ESM Integrations Framework; Integration Hub overview; Spokes and their capabilities; Sources, web services, and schema mappings."
+      },
+      {
+       "title": "Track HR Progress",
+       "text": "HR dashboards and reports; Platform Analytics for HR; HR surveys and Listening Posts (deprecation-aware); HR dashboards (Overview, Manager, Agent); Report Designer and report creation; Service Level Agreements (SLAs); Platform Analytics vs Reporting; Data collection jobs and KPI scorecards; HR survey configuration; Survey Designer and trigger conditions; Assessment metrics and categories; Pulse surveys and themes; Pulse dashboards and analytics."
+      },
+      {
+       "title": "HR Now Assist & Agentic AI",
+       "text": "**Now Assist Overview for HRSD:** Generative AI vs Agentic AI in ServiceNow HRSD context; Now Assist skills vs AI Agent collections; HR Service Delivery AI Agent Collection (v4) overview; Agentic workflow architecture: AI agents, human oversight, approval gates; Data privacy, governance, and security considerations for AI in HR."
+      },
+      {
+       "title": "HR Reports and Analytics",
+       "text": "Advanced reporting techniques; Performance Analytics deep dive; Business intelligence for HR; Advanced report creation; Custom dashboards; Performance Analytics content packs; KPI definition and tracking; Trend analysis and forecasting."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow CSM Implementation",
+     "meta": "10 modules",
+     "summary": "Implement Customer Service Management across B2C, B2B, B2B2C, and B2B2E models, covering interactions, cases, products, escalations, Major Issue Management, and Now Assist for CSM.",
+     "modules": [
+      {
+       "title": "Introduction to CSM",
+       "text": "ServiceNow Customer Service Management overview and value proposition; Key CSM features and applications; CSM architecture and application scoping; Interaction and Case Management processes; End-to-end processes and the “Better Together” principle; Customer service context and definitions; Customer expectations and social media integration; CSM and ITSM integration examples; Application scopes (Global vs Scoped); Guided Setup for CSM; Plugins and Store applications."
+      },
+      {
+       "title": "Business Models",
+       "text": "**B2C (Business-to-Consumer):** Consumer records and Consumer Users; Households and household members; Consumer addresses and address types; Consumer Service Portal access and self-registration. **B2B (Business-to-Business):** Customer Accounts and account hierarchy; Contacts and contact relationships; Account addresses; Business Portal access and self-registration. **B2B2C & B2B2E:** Multi-level data models; Account-Consumer relationships. **Portal & Messaging:** Configurable Portal widgets; Engagement Messenger."
+      },
+      {
+       "title": "Interaction",
+       "text": "Interaction definition and management; Omni-channel process flow for interactions; Customer interaction capabilities; Interaction state transitions; Lookup and Verify functionality; Customer Central; Response Templates; Email-to-Interaction process flow; Virtual Agent with NLU (Natural Language Understanding); Agent Chat capabilities; CSM Configurable Workspace for live agents; Public and private chat conversations; Quick actions and Conversation Autopilot."
+      },
+      {
+       "title": "Products and Services",
+       "text": "**Product Model Management:** Products vs Services definitions; Product types (tangible and intangible); Product Model tables and hierarchy; Product Model characteristics. **Install Base Management:** Sold Products; Install Base Items and Installed Products; Install Base hierarchy; Tracking Install Base Item attributes. **Contracts and Entitlements:** Contract definitions and management; Entitlement selection process; Entitlement workflows."
+      },
+      {
+       "title": "Case",
+       "text": "**CSM Configurable Workspace:** Workspace navigation and UI components; Case creation and work activity tracking; Form Header and Form Ribbon configuration; Contact Time Zone and Follow the Sun features. **Case Types:** Case Types definition and architecture; When to use Case Types; Case Type configuration; Case Type hierarchy."
+      },
+      {
+       "title": "Case Initiation",
+       "text": "**Routing and Assignment:** Manual vs automatic routing options; Advanced Work Assignment (AWA) and AWA components; Agent Affinity: Historical, Related Task, Account Team. **Case Initiation as an Agent:** Case creation methods; Service Definitions and Case Types; Service Selector and Case Type Selector. **Case through Service Catalog:** Service Catalog configuration; Record Producers; Contextual search during Case creation; Service Definitions with Record Producers."
+      },
+      {
+       "title": "Case in Progress",
+       "text": "**Case Tasks:** Case Task definition and creation; Case Task assignment; Case Task Service Definitions. **Case Action Status and Blocking Tasks:** Action Status indicators; Blocking Tasks configuration; Pre-configured flows. **Case Summaries:** Case Action Summary creation; Publication and notification options. **Escalations:** Escalation benefits and outcomes; Case and Account escalations; Escalation process flow; De-escalation process; Roles for managing escalations."
+      },
+      {
+       "title": "Case Resolution, Closure & Major Case Management",
+       "text": "**Case Resolution & Closure:** Resolve Case process; Post Case Review: creation, approval workflows, publishing; Close Cases in Resolved State: manual and automatic closure; Customer Satisfaction Surveys: configuration, trigger conditions, distribution. **Major Issue Management (MIM):** Benefits and outcomes; Major Case definition; Affected Customers and Recipient Lists; From Case to Major Case workflow; Parent and child Major Cases; Approve and reject Major Cases; Roles and permissions. **Targeted Communications:** Publication process; Creating Recipient Lists; Building Publications; Publishing with or without approval."
+      },
+      {
+       "title": "Now Assist for CSM",
+       "text": "**Now Assist Overview:** Introduction to Now Assist for CSM; AI and Generative AI capabilities; Benefits and value proposition; Integration with CSM workflows. **Agent Assist Features:** Case summarization with AI; Intelligent response suggestions; Similar case recommendations; Knowledge article suggestions; Sentiment analysis and customer intent detection. **Automation and Productivity:** Automated case categorization and routing; AI-powered workflow automation; Predictive case resolution; Agent productivity analytics. **Configuration and Setup:** Now Assist enablement and licensing; Configuration best practices; Training AI models for CSM use cases; Security and privacy considerations."
+      },
+      {
+       "title": "CSM Analytics",
+       "text": "**Persona-Based Dashboards:** Benefits and outcomes of metrics; Performance Analytics for CSM; Responsive Dashboards overview. **Dashboard by Persona:** Customer Service Agent Dashboard; Customer Service Manager Dashboard; Customer Service Executive Dashboard; Case Spotlight. **CSM Dashboard Configuration:** Data sources for dashboards; Analytics Hub usage; Platform Analytics vs Data Visualizations; Spotlight for CSM setup."
+      }
+     ]
+    },
+    {
+     "title": "ServiceNow ITOM Implementation",
+     "meta": "10 modules",
+     "summary": "Complete IT Operations Management track: CMDB, MID Server, Discovery, Service Mapping, Event Management, AIOps with Health Log Analytics, Cloud Management, and Service Observability, all aligned with Zurich-release enhancements.",
+     "modules": [
+      {
+       "title": "ITOM Fundamentals & Architecture",
+       "text": "**Introduction to ServiceNow ITOM:** What is IT Operations Management?; ITOM vs ITSM: Understanding the difference; ITOM value proposition and business outcomes; ITOM product packages: Visibility, Professional, Enterprise. **ITOM Architecture Overview:** ServiceNow platform architecture; ITOM application suite components; Data flow and integration points; CSDM (Common Service Data Model) alignment. **Zurich Release Highlights for ITOM:** AI Agent Fabric and Agent2Agent protocol; Integration Hub with AI Agents; Now Assist for ITOM (Generative AI); Workflow Data Fabric enhancements; Service Observability expansions; Synthetic monitoring capabilities."
+      },
+      {
+       "title": "Configuration Management Database (CMDB)",
+       "text": "**CMDB Fundamentals:** Purpose and importance of CMDB; Configuration Items (CIs) and CI Classes; CI relationships and dependencies; CMDB data model and class hierarchy. **CMDB Design & Architecture:** CI Class Manager; Extending the CMDB data model; Normalization and reconciliation rules; Data quality and governance. **CMDB Health:** CMDB Health dashboard; Health metrics and KPIs; Identification rules; Duplicate detection and management; Orphan CI management; Stale data cleanup. **Service Graph Connectors:** Third-party data integration; Certified connectors (SCCM, VMware vCenter, AWS Config); Service Graph import sets; Data transformation and mapping. **Hands-On Labs:** Configure CMDB classes and relationships; Create identification rules; Set up CMDB Health dashboards; Implement Service Graph Connector."
+      },
+      {
+       "title": "MID Server Configuration & Management",
+       "text": "**MID Server Fundamentals:** What is a MID Server?; MID Server architecture and components; Communication with ServiceNow instance; Security considerations. **MID Server Installation & Configuration:** System requirements (Windows / Linux); Installation procedures; MID Server clustering; High availability configuration; Proxy and firewall considerations. **MID Server Operations:** MID Server status monitoring; Troubleshooting common issues; MID Server logs analysis; Performance optimization; Upgrade procedures. **Credential Management:** Credential types and storage; Credential affinity; CyberArk integration for secure credential resolution; SSH key management. **Hands-On Labs:** Install and configure MID Server; Set up MID Server cluster; Configure credentials and affinity; Troubleshoot MID Server issues."
+      },
+      {
+       "title": "ServiceNow Discovery",
+       "text": "**Discovery Fundamentals:** Discovery overview and architecture; Discovery phases (Scanning, Classification, Identification, Exploration); Probes and Sensors; ECC Queue processing. **Discovery Configuration:** Discovery schedules; IP ranges and network definitions; Discovery behavior settings; Port probes and protocols (SNMP, SSH, WMI, PowerShell). **Discovery Patterns:** Pattern-based discovery; Pattern anatomy and structure; Creating and customizing patterns; Pattern debugging and testing; Horizontal discovery patterns. **Cloud Discovery (Zurich Enhancements):** AWS Discovery and credential-free agents; Azure VM discovery with multiple NICs/IPs; GCP resource discovery; Kubernetes discovery; Multi-cloud visibility. **Agent Client Collector (ACC):** ACC architecture and deployment; ACC-M (Metrics) and ACC-L (Logs); Agent-based vs agentless discovery; ACC fleet management. **Hands-On Labs:** Configure and run Discovery schedules; Create custom Discovery patterns; Set up Cloud Discovery for AWS / Azure; Deploy Agent Client Collector."
+      },
+      {
+       "title": "Service Mapping",
+       "text": "**Service Mapping Fundamentals:** Service Mapping vs Discovery; Business services and application services; Entry points and connection attributes; Service Map visualization. **Service Mapping Configuration:** Creating application services; Configuring entry points; Top-down vs bottom-up mapping; Service Mapping patterns. **Advanced Service Mapping:** Dynamic CI Groups; Tag-based service mapping; Cloud service mapping; Container and Kubernetes mapping. **Service Mapping Maintenance:** Reconciliation with Discovery; Managing mapped services; Service health indicators; Impact analysis. **Hands-On Labs:** Create application services with entry points; Configure top-down service mapping; Map cloud-native services; Analyze service dependencies."
+      },
+      {
+       "title": "Event Management",
+       "text": "**Event Management Fundamentals:** Events vs Alerts; Event lifecycle; Event Management architecture; Integration with monitoring tools. **Event Collection & Processing:** Connector types (Push / Pull); MID Server event connectors; REST API event ingestion; Event rules and field mapping; Event transformation. **Alert Management:** Alert creation from events; Alert correlation rules; Alert aggregation and grouping; Alert severity and priority; Alert remediation workflows. **AIOps & Event Management:** Predictive AIOps; AI-powered alert correlation; Automated alert grouping; Now Assist for ITOM: Alert Assist; Express List for live alerts; Integrations Launchpad. **Service Operations Workspace:** Workspace configuration; Dashboard customization; Alert triage workflows; Incident creation from alerts. **Hands-On Labs:** Configure monitoring connectors; Create event rules and mappings; Set up alert correlation rules; Configure Service Operations Workspace."
+      },
+      {
+       "title": "Health Log Analytics (HLA) & Metric Intelligence",
+       "text": "**Health Log Analytics:** HLA architecture; Log data ingestion; Anomaly detection; Predictive AIOps capabilities; Alert generation from log patterns. **Metric Intelligence:** Metric collection and storage; Adaptive thresholds; Anomaly detection on metrics; Heat maps and visualization; Integration with ACC-M. **Operational Intelligence:** Machine learning models; Pattern recognition; Capacity planning; Performance trending. **Hands-On Labs:** Configure HLA data inputs; Set up metric anomaly detection; Create custom dashboards for metrics."
+      },
+      {
+       "title": "Orchestration & Automation",
+       "text": "**Orchestration Fundamentals:** Orchestration vs Flow Designer; Workflow activities; MID Server orchestration; Credential requirements. **Flow Designer for ITOM:** Subflows and actions; ITOM-specific flows; Error handling; Approval processes. **Playbooks & Remediation:** Automated remediation workflows; Self-healing infrastructure; Runbook automation; Integration with Change Management. **Zurich Automation Enhancements:** Agentic playbooks; AI-driven orchestration; Integration Hub with AI Agents; Cross-enterprise workflow automation. **Hands-On Labs:** Create automated remediation flows; Build ITOM playbooks; Configure self-healing scenarios."
+      },
+      {
+       "title": "Cloud Management",
+       "text": "**Cloud Provisioning & Governance:** Cloud Management architecture; Cloud accounts configuration; Resource catalogs; Provisioning workflows. **Cloud Cost Management:** Cloud spend visibility; Cost optimization recommendations; Budget alerts; Chargeback / showback. **Multi-Cloud Management:** AWS, Azure, GCP integration; Unified cloud dashboard; Policy enforcement; Compliance management. **Hands-On Labs:** Configure cloud account integration; Create cloud catalog items; Set up cost management dashboards."
+      },
+      {
+       "title": "Service Observability",
+       "text": "**Service Observability Overview:** Unified service health view; Integration with third-party APM tools; No-migration data approach. **Observability Integrations:** Datadog integration; Dynatrace integration; Splunk integration; New Relic integration; AppDynamics integration. **Synthetic Monitoring:** Website and API monitoring; Response time checks; Response body validation; MID Server-based checks; Instance-based checks. **Hands-On Labs:** Configure Service Observability; Set up synthetic monitoring; Create unified health dashboards."
+      }
+     ]
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Download the full syllabus",
+     "href": "#apply"
+    }
+   ]
+  },
+  {
+   "type": "tags",
+   "kicker": "Tools you will master",
+   "title": "Tools you work with",
+   "body": "The same tools ServiceNow teams run in production, used inside one connected project rather than isolated exercises.",
+   "items": [
+    "ServiceNow",
+    "Studio / App Engine",
+    "UI Builder",
+    "Service Portal",
+    "Flow Designer",
+    "Now Assist",
+    "AI Agent Studio",
+    "Virtual Agent",
+    "Predictive Intelligence",
+    "Automated Test Framework",
+    "Performance Analytics",
+    "CMDB",
+    "MID Server",
+    "Discovery",
+    "Service Mapping",
+    "Event Management",
+    "Integration Hub",
+    "JavaScript",
+    "GlideRecord",
+    "REST API",
+    "GraphQL",
+    "OpenAI",
+    "LangChain",
+    "LangGraph",
+    "MCP",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Azure",
+    "Cursor AI"
+   ]
+  },
+  {
+   "type": "features",
+   "theme": "tint",
+   "kicker": "Real-time projects",
+   "title": "Projects you build in class",
+   "lead": "Three full production projects, each threaded through the entire curriculum, plus a capstone in a controlled project environment.",
+   "cols": 2,
+   "items": [
+    {
+     "icon": "rocket",
+     "title": "Hero project: ITSM agent on Now Assist",
+     "text": [
+      "Build an end-to-end Service Desk on ITSM: Virtual Agent intake, Flow Designer routing, and a Now Assist co-pilot that summarizes incidents, suggests resolutions and writes work notes for agents.",
+      "**01** A live ITSM tenant with incident, request and problem workflows wired through Flow Designer. **02** A Virtual Agent topic that takes intake from the portal and Slack and routes to the right assignment group. **03** A Now Assist co-pilot that summarizes incidents, drafts customer updates and auto-fills work notes. **04** An AI Agent Studio agent that closes recurring L1 tickets such as password resets and access requests without human touch.",
+      "ITSM, Now Assist, Virtual Agent, Flow Designer, AI Agent Studio"
+     ]
+    },
+    {
+     "icon": "users",
+     "title": "Enterprise: HRSD onboarding agent",
+     "text": [
+      "Ship an Employee Center onboarding experience: HRSD cases, IntegrationHub flows to an enterprise HCM, and an AI agent that answers policy questions and provisions accounts on day one.",
+      "HRSD, Employee Center, IntegrationHub, GlideScript"
+     ]
+    },
+    {
+     "icon": "route",
+     "title": "Real-time: ITOM incident auto-triage",
+     "text": [
+      "Stream events from MID Server and observability tools into Event Management, classify them with Predictive Intelligence, and auto-create ITSM incidents with AI-drafted impact summaries.",
+      "ITOM, Event Management, Predictive Intelligence, MID Server"
+     ]
+    },
+    {
+     "icon": "target",
+     "title": "Capstone: your AI ServiceNow agent in a controlled project environment",
+     "text": [
+      "Pick a partner workflow. Deploy a production agent into a ServiceNow tenant, Now Assist plus AI Agent Studio, that handles tickets, drafts updates and speeds up resolution.",
+      "The project brief covers full scope, sample deployment contexts, milestones and the grading rubric (PDF, 14 pages). Ask an advisor for a copy."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "navy",
+   "kicker": "Program certification",
+   "title": "The certificate you finish with",
+   "body": [
+    "Edify Nuva institute certificate: **Agent-Ready ServiceNow Engineer**. Awarded for the successful design, build and production deployment of an AI agent on ServiceNow Now Assist and AI Agent Studio, evaluated against the 2026 Agent-Ready rubric and CSA and CAD competencies."
+   ],
+   "points": [
+    {
+     "icon": "shield",
+     "title": "Mapped to known certifications",
+     "text": "CSA, CAD and CIS, names hiring managers already scan for on resumes."
+    },
+    {
+     "icon": "doc",
+     "title": "Project artifact included",
+     "text": "The certificate names your project and links to the deployed Now Assist and AI Agent Studio artifact."
+    },
+    {
+     "icon": "check",
+     "title": "Enhanced skill validation",
+     "text": "Graded on ITSM design, Flow Designer build, Now Assist deployment, safety and monitoring. No pass or fail, a level 1 to 5 band."
+    },
+    {
+     "icon": "globe",
+     "title": "Verifiable on a public URL",
+     "text": "Each credential has a public verification page recruiters can check in seconds, with no PDF back and forth."
+    }
+   ]
+  },
+  {
+   "type": "people",
+   "theme": "tint",
+   "quotes": true,
+   "kicker": "Your instructors",
+   "title": "Who teaches the course",
+   "lead": "The curriculum is rewritten every platform release, so when hiring managers ask about Software Asset Management, CMDB health or AI Agent Studio sub-flows, you have already built it.",
+   "items": [
+    {
+     "name": "Manikanta Kona",
+     "photo": "/assets/images/people/manikanta-kona.png",
+     "pos": "center 20%",
+     "role": "Founder, Edify Nuva, Enterprise AI Architect",
+     "quote": "15 years of enterprise platform architecture at AT&T, Salesforce, Cox Communications and Broadcom. M.S. in Engineering, Purdue University."
+    },
+    {
+     "name": "Ravi Krishna",
+     "photo": "/assets/images/people/ravi-krishna.png",
+     "pos": "center 20%",
+     "role": "Chief Technologist, Edify Nuva",
+     "quote": "Ten years at Edify Nuva, eight of them shipping DevOps in production. Hyderabad-based and hands-on with the unglamorous parts of the platform everyone else skips."
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "kicker": "Job placement support",
+   "title": "Career support that comes with the course",
+   "lead": "GitHub, LinkedIn and resume work, run one to one. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+   "cols": 3,
+   "items": [
+    {
+     "icon": "doc",
+     "title": "Portfolio",
+     "text": "Guidance on building a GitHub that showcases your Update Sets, the Now Assist and AI Agent Studio project, Flow Designer flows and a working PDI link, reviewed one to one, not through a template."
+    },
+    {
+     "icon": "user",
+     "title": "Resume",
+     "text": "A one-page resume rebuilt around the ServiceNow modules you implemented (ITSM, HRSD, ITOM), the agent you deployed and the business outcome."
+    },
+    {
+     "icon": "handshake",
+     "title": "LinkedIn and introductions",
+     "text": "Profile tuning, interview practice and role-fit introductions where available. You leave with a plan and contacts, not a generic good luck."
+    }
+   ]
+  },
+  {
+   "type": "modes",
+   "theme": "navy",
+   "kicker": "Two ways to learn",
+   "title": "On campus in Gachibowli, or live online",
+   "lead": "Same curriculum, same mentors, same three production projects and Now Assist + AI Agent Studio capstone. Only the schedule changes.",
+   "items": [
+    {
+     "tag": "Hyderabad campus",
+     "title": "On campus at Meenakshi Tech Park",
+     "body": "Learn in person on the 11th floor of Meenakshi Tech Park, B-Block, Gachibowli. Visit first at the free Saturday afternoon class.",
+     "list": [
+      "Weekday and weekend batches",
+      "Mentors in the room for reviews",
+      "Free class every Saturday afternoon"
+     ],
+     "ctas": [
+      {
+       "label": "Book a Saturday seat",
+       "href": "/free-fde-class-hyderabad"
+      }
+     ]
+    },
+    {
+     "tag": "Live online",
+     "visual": "zones",
+     "title": "Live online, on IST and PST",
+     "body": "Weekend and evening live classes. Format: Live + 1:1 mentorship. A trainer teaches every class.",
+     "list": [
+      "A trainer teaches every class",
+      "IST and PST batches"
+     ],
+     "ctas": [
+      {
+       "label": "Talk to an advisor",
+       "href": "#apply"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about this course",
+   "lead": "Straight answers on prerequisites, the platform, certifications and placement. If something is missing, book a 20-minute advisor call. No slides, no pitch.",
+   "items": [
+    {
+     "q": "Do I need a CS background or prior ServiceNow experience?",
+     "a": "No on both counts. Learners also come from non-CS streams such as mechanical, electrical, BCom and BBA, and no ServiceNow exposure is assumed. The opening modules cover the platform model, tables and GlideScript from scratch. What you do need is consistency and regular practice."
+    },
+    {
+     "q": "Do I get a ServiceNow developer instance to work on?",
+     "a": "Yes. Every learner provisions a free Personal Developer Instance (PDI) from the start and keeps it for the full program. Every lab and project is built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
+    },
+    {
+     "q": "Which ServiceNow modules and AI tools will I actually build with?",
+     "a": "Core: ITSM, HRSD, ITOM, Service Portal, IntegrationHub and Flow Designer. AI track: Now Assist (case summaries, work-note generation, code assist), AI Agent Studio for agentic flows, Predictive Intelligence for classification and Virtual Agent for conversational intake."
+    },
+    {
+     "q": "Will I be ready for CSA, CAD and CIS certifications?",
+     "a": "Yes. The curriculum is mapped to CSA (Certified System Administrator) and CAD (Certified Application Developer); enterprise-track learners also prepare for CIS-ITSM or CIS-HR. We run two full mock exams and reimburse the voucher fee on a first-attempt pass."
+    },
+    {
+     "q": "How is the learning workload structured?",
+     "a": "The program combines live mentor-led classes, guided labs, project work and optional support sessions. An advisor can explain the current class format before enrollment."
+    },
+    {
+     "q": "Online, weekend or on campus?",
+     "a": "All three. On campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same capstone. Only the schedule changes."
+    },
+    {
+     "q": "What if I fall behind, or cannot continue mid-class?",
+     "a": "Freeze your seat for up to 90 days and rejoin the next class at no extra fee. TAs run catch-up sessions every Saturday for learners who need additional support, and recordings of every live session stay available for the lifetime of your account."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "See the classroom before you decide",
+   "body": "Join a free class at our Gachibowli campus any Saturday afternoon, or book a 20-minute advisor call. We map your current role to the right ServiceNow track and walk you through a class project.",
+   "ctas": [
+    {
+     "label": "Book an advisor call",
+     "href": "#apply"
+    },
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

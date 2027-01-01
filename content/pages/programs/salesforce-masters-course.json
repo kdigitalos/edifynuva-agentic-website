@@ -1,0 +1,780 @@
+{
+  "path": "/programs/salesforce-masters-course",
+  "title": "Salesforce Business Analyst Course in Hyderabad | Edify Nuva",
+  "description": "A Salesforce business analyst and consultant course: run discovery, map processes, write user stories and design Agentforce use cases. Hyderabad or online.",
+  "course": {
+    "name": "Salesforce BA / Consultant",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  },
+  "family": "Salesforce",
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "navy",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Programs",
+          "href": "/programs"
+        },
+        {
+          "label": "Salesforce BA / Consultant"
+        }
+      ],
+      "badge": "Discovery, Process design, Agentforce use cases",
+      "title": "Salesforce Business Analyst and Consultant course",
+      "lead": "Run discovery, map processes, write user stories and design Agentforce use cases that Salesforce teams can build and adopt.",
+      "ctas": [
+        {
+          "label": "Apply or request a callback",
+          "href": "#apply"
+        },
+        {
+          "label": "Free Saturday class",
+          "href": "/free-fde-class-hyderabad",
+          "style": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "included",
+        "title": "What is included",
+        "items": [
+          "**12 curriculum sections**, from foundations to a portfolio project",
+          "**Hero project:** Service Cloud agent on Agentforce",
+          "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
+          "Resume, LinkedIn and **mock interview** support",
+          "Learn **on campus in Gachibowli** or **live online**"
+        ],
+        "cta": {
+          "label": "Get the brochure",
+          "href": "#apply"
+        }
+      }
+    },
+    {
+      "type": "logos",
+      "title": "Where our Salesforce & Agentforce alumni work",
+      "rows": [
+        [
+          {
+            "name": "Microsoft",
+            "src": "/assets/images/logos/microsoft.webp"
+          },
+          {
+            "name": "Amazon",
+            "src": "/assets/images/logos/amazon.webp"
+          },
+          {
+            "name": "Salesforce",
+            "src": "/assets/images/logos/salesforce.webp"
+          },
+          {
+            "name": "ServiceNow",
+            "src": "/assets/images/logos/servicenow.webp"
+          },
+          {
+            "name": "Deloitte",
+            "src": "/assets/images/logos/deloitte.webp"
+          },
+          {
+            "name": "Accenture",
+            "src": "/assets/images/logos/accenture.svg"
+          },
+          {
+            "name": "Adobe",
+            "src": "/assets/images/logos/adobe.webp"
+          },
+          {
+            "name": "PepsiCo",
+            "src": "/assets/images/logos/pepsico.png"
+          },
+          {
+            "name": "Cognizant",
+            "src": "/assets/images/logos/cognizant.png"
+          }
+        ],
+        [
+          {
+            "name": "Infosys",
+            "src": "/assets/images/logos/infosys.svg"
+          },
+          {
+            "name": "TCS",
+            "src": "/assets/images/logos/tcs.svg"
+          },
+          {
+            "name": "Wipro",
+            "src": "/assets/images/logos/wipro.svg"
+          },
+          {
+            "name": "Capgemini",
+            "src": "/assets/images/logos/capgemini.png"
+          },
+          {
+            "name": "HCLTech",
+            "src": "/assets/images/logos/hcl.webp"
+          },
+          {
+            "name": "Tech Mahindra",
+            "src": "/assets/images/logos/techmahindra.png"
+          },
+          {
+            "name": "LTIMindtree",
+            "src": "/assets/images/logos/ltimindtree.webp"
+          },
+          {
+            "name": "Mphasis",
+            "src": "/assets/images/logos/mphasis.webp"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "In short",
+      "title": "What is the Salesforce BA / Consultant program?",
+      "body": [
+        "A Salesforce BA / Consultant turns business requirements into configured, tested and adopted Salesforce solutions, and now into governed Agentforce agents.",
+        "Most business-analyst courses end at user stories and process maps. This program ends only when your requirements run as working Flows, Sales and Service Cloud configuration and Agentforce agents, delivered through DevOps Center with UAT evidence and adoption metrics."
+      ],
+      "points": [
+        {
+          "icon": "check",
+          "title": "Discover",
+          "text": "Stakeholder discovery & interviews; Current-state process mapping (BPMN); Epics, user stories & acceptance criteria; Agent use-case & guardrail specs"
+        },
+        {
+          "icon": "check",
+          "title": "Configure",
+          "text": "Data model, security & sharing; Flow Builder automation; Sales & Service Cloud setup; Agentforce topics, actions & prompts"
+        },
+        {
+          "icon": "check",
+          "title": "Deliver",
+          "text": "Test plans, UAT & defect triage; DevOps Center & release management; Training, change management & go-live; Adoption & value measurement"
+        }
+      ]
+    },
+    {
+      "type": "curriculum",
+      "id": "curriculum",
+      "kicker": "Curriculum",
+      "title": "Salesforce BA / Consultant curriculum",
+      "sections": [
+        {
+          "title": "Salesforce Platform & the 2026 Stack for BAs",
+          "meta": "4 modules",
+          "summary": "How Salesforce is layered today, Data 360, Customer 360, Agentforce and AIforce, and what a business analyst is expected to know about each layer.",
+          "modules": [
+            {
+              "title": "CRM Fundamentals & the Customer 360 Apps",
+              "text": "What a CRM does, leads, accounts, contacts, opportunities, cases; Customer 360 apps: Sales, Service, Field, Marketing, Commerce, Revenue, Industries; Editions, licences, AppExchange and AgentExchange; BA and consultant career pathways and certifications"
+            },
+            {
+              "title": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
+              "text": "Data 360, integration, federation and harmonization; Customer 360, apps, semantics and workflow intelligence; Agentforce, the digital workforce of job-ready agents; AIforce, the live interface layer: Claudeforce, Slackforce, Coworker"
+            },
+            {
+              "title": "Navigating Lightning, Setup & Dev Orgs",
+              "text": "App Launcher, navigation, record pages and related lists; Setup menu, Object Manager and where configuration lives; Creating a Developer Edition org and Trailhead Playground; Release cycle and reading release notes as a BA"
+            },
+            {
+              "title": "Salesforce Guardian, Zero Data Retention & the Trust Layer, BA View",
+              "text": "What Salesforce Guardian and Zero Data Retention promise; Einstein Trust Layer controls a BA must capture as requirements; Model partners and what to ask about model choice; Translating trust controls into acceptance criteria"
+            }
+          ]
+        },
+        {
+          "title": "Business Analysis Foundations & Agile Delivery",
+          "meta": "5 modules",
+          "summary": "The BA role, agile ways of working and the artefacts every Salesforce project runs on.",
+          "modules": [
+            {
+              "title": "The Modern Salesforce BA Role",
+              "text": "BA responsibilities across discovery, design, build, test and adoption; BA vs admin vs consultant vs product owner; BABOK knowledge areas applied to Salesforce; Working with architects, developers and admins"
+            },
+            {
+              "title": "Agile & Scrum for Salesforce Projects",
+              "text": "Scrum roles, events and artefacts; Sprint planning, refinement, review and retrospective; Kanban and hybrid delivery on Salesforce programs; Jira, Azure DevOps and Salesforce DevOps Center work items"
+            },
+            {
+              "title": "Epics, User Stories & Acceptance Criteria",
+              "text": "Writing INVEST user stories for Salesforce features; Acceptance criteria in Given-When-Then; Splitting epics and mapping stories to configuration; Definition of ready and definition of done"
+            },
+            {
+              "title": "Backlog Management & Prioritization",
+              "text": "MoSCoW, WSJF and value-effort prioritization; Story mapping and release planning; Managing dependencies across clouds and integrations; Estimation with story points and T-shirt sizing"
+            },
+            {
+              "title": "Documentation & GenAI for BAs",
+              "text": "BRD, FRD, solution design document and RTM templates; Using Agentforce Coworker and Claude to draft stories and process docs; Reviewing AI-generated requirements for accuracy; Version control and living documentation"
+            }
+          ]
+        },
+        {
+          "title": "Stakeholder Discovery & Requirements Elicitation",
+          "meta": "5 modules",
+          "summary": "Run discovery that produces testable, traceable requirements and surfaces where agents add value.",
+          "modules": [
+            {
+              "title": "Stakeholder Analysis & Engagement",
+              "text": "Stakeholder maps, RACI and influence-interest grids; Executive sponsors, process owners and end users; Communication plans and cadence; Managing conflicting priorities"
+            },
+            {
+              "title": "Interviews, Workshops & Observation",
+              "text": "Interview guides and active listening; Facilitating discovery workshops and design sprints; Job shadowing and current-state observation; Capturing pain points, KPIs and success measures"
+            },
+            {
+              "title": "Requirements Elicitation Techniques",
+              "text": "Brainstorming, surveys, document analysis and prototyping; Functional vs non-functional requirements; Data, integration, security and reporting requirements; Traceability matrix from requirement to configuration"
+            },
+            {
+              "title": "Agent Use-Case Discovery",
+              "text": "Identifying tasks suited to Agentforce agents vs Flow vs humans; Volume, variability and risk assessment for automation; Defining agent scope, topics, guardrails and escalation paths; Writing agent user stories and acceptance criteria"
+            },
+            {
+              "title": "Requirements Validation & Sign-Off",
+              "text": "Walkthroughs, reviews and playback sessions; Prototyping with dev orgs and screen flows; Managing change requests and scope creep; Formal sign-off and baselining"
+            }
+          ]
+        },
+        {
+          "title": "Process Analysis & Modeling",
+          "meta": "5 modules",
+          "summary": "Map current and future state so configuration and agents follow the business, not the other way round.",
+          "modules": [
+            {
+              "title": "Process Mapping with BPMN 2.0",
+              "text": "BPMN events, activities, gateways, swimlanes; Current-state (as-is) mapping; Tools: Lucidchart, Miro, Elements.cloud; Process documentation standards"
+            },
+            {
+              "title": "Value Streams & Root-Cause Analysis",
+              "text": "Value stream mapping and waste identification; Five whys, fishbone and Pareto analysis; Cycle time, handoffs and rework metrics; Prioritizing process improvements"
+            },
+            {
+              "title": "Future-State Design with Salesforce & Agents",
+              "text": "To-be process mapping onto Salesforce objects and Flows; Where an agent, a Flow or a human handles each step; Human-in-the-loop, approvals and escalation design; Designing for measurability from day one"
+            },
+            {
+              "title": "Data Flow & Integration Mapping",
+              "text": "Context diagrams and data flow diagrams; Systems of record and integration touchpoints; Data dictionary and field mapping documents; Identifying Data 360 and MuleSoft needs"
+            },
+            {
+              "title": "Fit-Gap Analysis & Solution Options",
+              "text": "Standard vs configuration vs custom vs AppExchange; Fit-gap templates and decision logs; Estimating effort with admins and developers; Presenting options and trade-offs to stakeholders"
+            }
+          ]
+        },
+        {
+          "title": "Salesforce Configuration for BAs",
+          "meta": "6 modules",
+          "summary": "Enough hands-on configuration to solution, prototype and validate, security, data model, Lightning and Flow.",
+          "modules": [
+            {
+              "title": "Users, Profiles, Permission Sets & Sharing",
+              "text": "Users, licences and profiles; Permission sets and permission set groups; OWD, role hierarchy and sharing rules; Documenting the security model as requirements"
+            },
+            {
+              "title": "Objects, Fields, Relationships & Record Types",
+              "text": "Standard and custom objects and fields; Lookup, master-detail and junction objects; Record types, page layouts and picklists; Schema Builder and data model documentation"
+            },
+            {
+              "title": "Lightning Apps, Pages & Dynamic Forms",
+              "text": "Lightning App Builder and app design; Record pages, Dynamic Forms and Dynamic Actions; List views, Kanban and Path; Prototyping user experience for playback"
+            },
+            {
+              "title": "Flow Builder Essentials",
+              "text": "Record-triggered and scheduled flows; Screen flows for guided processes; Approval processes and Flow Orchestration; Reading, testing and documenting Flows"
+            },
+            {
+              "title": "Reports, Dashboards & Tableau Next",
+              "text": "Report types, formats and filters; Dashboards and subscriptions; Tableau Next and Tableau Knowledge overview; Defining KPIs and reporting requirements"
+            },
+            {
+              "title": "Data Management & Data Quality",
+              "text": "Data Import Wizard and Data Loader; Duplicate and matching rules; Data migration planning and cleansing; Why data quality decides agent accuracy"
+            }
+          ]
+        },
+        {
+          "title": "Sales Cloud & Service Cloud Solutioning",
+          "meta": "5 modules",
+          "summary": "Solution the two most common implementations end to end, with the packaged agents that now come with them.",
+          "modules": [
+            {
+              "title": "Sales Cloud, Lead-to-Cash",
+              "text": "Lead capture, assignment and conversion; Accounts, contacts, opportunities, products and price books; Sales processes, stages and forecasting; Quotes, orders and Revenue Cloud handoff"
+            },
+            {
+              "title": "Sales Agents, Piper & Hunter",
+              "text": "Piper for inbound qualification and meeting booking; Hunter for outbound prospecting; Requirements for channels, topics and rep handoff; Pipeline KPIs for agents"
+            },
+            {
+              "title": "Service Cloud, Case-to-Resolution",
+              "text": "Case management, assignment and escalation rules; Omni-Channel routing, queues and Service Console; Knowledge management and article lifecycle; Entitlements, milestones and SLAs"
+            },
+            {
+              "title": "Service Agents, Casey, Paige & Fin",
+              "text": "Casey across voice, SMS, WhatsApp and chat; Paige for IT and HR employee service; Fin for complex customer workflows; Escalation and human handoff requirements"
+            },
+            {
+              "title": "Industry & Cross-Cloud Considerations",
+              "text": "Industries clouds and when they fit; Field Service, Marketing and Commerce touchpoints; Experience Cloud portals for customers and partners; Multi-cloud data and process consistency"
+            }
+          ]
+        },
+        {
+          "title": "Agentforce 360 Solution Design",
+          "meta": "6 modules",
+          "summary": "Design agents the way you design processes: scope, instructions, actions, trust and tests. Aligns with the Agentforce Specialist certification.",
+          "modules": [
+            {
+              "title": "Agentforce Architecture for BAs",
+              "text": "Atlas Reasoning Engine and how agents plan; Koa and model choice, Anthropic, Google, AWS, OpenAI; Employee vs customer-facing agents; Licensing and consumption basics for estimates"
+            },
+            {
+              "title": "Agent Builder, Topics, Instructions & Scope",
+              "text": "Defining an agent job description and scope; Writing topics, classification descriptions and instructions; Standard vs custom topics; Reviewing conversations in the Builder preview"
+            },
+            {
+              "title": "Agent Actions & Flow Requirements",
+              "text": "Action types, Flow, prompt template, Apex, API; Specifying inputs, outputs and instructions for actions; Confirmation, approval and read-only guardrails; Working with admins and developers on actions"
+            },
+            {
+              "title": "Prompt Builder & Grounding Requirements",
+              "text": "Prompt templates for email, field generation and flex use; Grounding with CRM fields and Data 360; Reviewing and versioning prompts with stakeholders; Prompt quality criteria"
+            },
+            {
+              "title": "Trust Layer & Responsible AI Requirements",
+              "text": "Data masking, toxicity detection and audit trail; Zero Data Retention and Salesforce Guardian; Responsible AI checklist as acceptance criteria; Agent Fabric and governance reporting requirements"
+            },
+            {
+              "title": "Agentforce Testing Center & Agent UAT",
+              "text": "Generating test utterances from stories; Batch testing and reading results; Agent UAT scripts and edge cases; Go-live criteria for an agent"
+            }
+          ]
+        },
+        {
+          "title": "Data 360 & Analytics Requirements",
+          "meta": "4 modules",
+          "summary": "Define the unified data and reporting agents and stakeholders depend on.",
+          "modules": [
+            {
+              "title": "Data 360 Concepts for BAs",
+              "text": "Data streams, harmonization and unified profiles; Data spaces and permissions; Identity resolution rules; Where Data 360 fits in a solution design"
+            },
+            {
+              "title": "Zero Copy & Integration Requirements",
+              "text": "Zero Copy across Snowflake, BigQuery and AWS; MuleSoft and Informatica, capturing integration needs; Source-to-target mapping documents; Working with data engineers and architects"
+            },
+            {
+              "title": "Calculated Insights, Segments & Activation",
+              "text": "Defining insights such as lifetime value; Segments and activation requirements; Enrichments back to CRM; Measuring impact"
+            },
+            {
+              "title": "Analytics & Slackforce Surfaces for Stakeholders",
+              "text": "KPI definition and dashboard requirements; Tableau Next and semantic layer basics; Slackforce Surfaces, live shared views for stakeholder teams; Agent performance reporting"
+            }
+          ]
+        },
+        {
+          "title": "AIforce Adoption & Change Management",
+          "meta": "5 modules",
+          "summary": "Lead adoption of Salesforce inside Claude, Slack and the Lightning Coworker, the new BA and consultant mandate.",
+          "modules": [
+            {
+              "title": "AIforce Overview, What Changes for Users",
+              "text": "AIforce as the live interface layer above the stack; Claudeforce, Slackforce, Agentforce Coworker and the Headless Toolkit; Permissions inheritance and Zero Data Retention; Beta status and stakeholder expectation setting"
+            },
+            {
+              "title": "Claudeforce Rollout Planning",
+              "text": "Salesforce in Claude, plugin installed from AgentExchange; The 37 sales skills and which teams benefit; Pilot design, success metrics and feedback loops; Scaling from pilot to organization"
+            },
+            {
+              "title": "Slackforce, Slack CRM & Surfaces in Practice",
+              "text": "Slack CRM, updating records from conversations; Slackforce Surfaces for team rituals and reviews; Channel design and governance; Training material for Slack-first users"
+            },
+            {
+              "title": "Change Management & Training",
+              "text": "ADKAR and Prosci basics applied to Salesforce; Training plans, champions and communication; Adoption metrics and Lightning Usage app; Handling resistance and feedback"
+            },
+            {
+              "title": "Governance Requirements Across Interfaces",
+              "text": "Audit trail and approval controls for actions from Claude and Slack; Agent Fabric inventory and policy requirements; Incident process when AI acts incorrectly; Presenting governance evidence to leadership"
+            }
+          ]
+        },
+        {
+          "title": "Testing, UAT, Release & Go-Live",
+          "meta": "5 modules",
+          "summary": "Own quality and release from test strategy through hypercare.",
+          "modules": [
+            {
+              "title": "Test Strategy & Test Planning",
+              "text": "Test levels, unit, system, integration, UAT, regression; Test plans, test cases and traceability; Test data and sandbox strategy; Defect lifecycle and severity"
+            },
+            {
+              "title": "UAT Facilitation & Defect Triage",
+              "text": "UAT scripts from acceptance criteria; Running UAT sessions and capturing feedback; Triage, prioritization and retest; UAT sign-off"
+            },
+            {
+              "title": "Release Management with DevOps Center",
+              "text": "Sandboxes, change sets and DevOps Center pipelines; Release notes, cutover plans and rollback; Deploying agents, prompts and Flows across environments; Release readiness checklists"
+            },
+            {
+              "title": "Go-Live & Hypercare",
+              "text": "Go / no-go criteria; Data migration cutover; Hypercare support model and issue tracking; Transition to run and continuous improvement"
+            },
+            {
+              "title": "Measuring Value & Continuous Improvement",
+              "text": "Baseline vs post-go-live KPIs; Agent containment, escalation and CSAT; Adoption dashboards and feedback loops; Backlog for the next release"
+            }
+          ]
+        },
+        {
+          "title": "Consulting Skills & Client Delivery",
+          "meta": "4 modules",
+          "summary": "The skills partners hire for, workshops, estimation, proposals and communication.",
+          "modules": [
+            {
+              "title": "Consulting Fundamentals & Delivery Methodologies",
+              "text": "Partner delivery models and roles; Salesforce project phases and gates; Statements of work, scope and assumptions; Time and materials vs fixed price"
+            },
+            {
+              "title": "Workshop Facilitation & Presentation Skills",
+              "text": "Designing and running client workshops; Playbacks, demos and storytelling; Handling difficult stakeholders; Executive summaries and decision papers"
+            },
+            {
+              "title": "Estimation, Proposals & Solution Documents",
+              "text": "Estimating configuration, agents and integrations; Solution design document and RTM; Risk, assumption, issue and dependency logs; Proposal and pre-sales support"
+            },
+            {
+              "title": "Working with Architects, Developers & Admins",
+              "text": "Handoffs and definition of done across roles; Reading technical designs and integration specs; Code-free review of Apex and LWC deliverables; Escalation and governance forums"
+            }
+          ]
+        },
+        {
+          "title": "Capstone, Certifications & Career",
+          "meta": "3 modules",
+          "summary": "Bring it together in one client-style delivery and prepare for certification and interviews.",
+          "modules": [
+            {
+              "title": "Capstone, Sales + Service + Agentforce Delivery",
+              "text": "Discovery pack, BPMN maps and user stories; Configured Sales and Service Cloud with Piper and Casey; Claude and Slack enabled for a pilot team with governance evidence; UAT, release and value report with a public verification URL"
+            },
+            {
+              "title": "Certification Preparation",
+              "text": "Salesforce Certified Business Analyst; Salesforce Certified Administrator; Agentforce Specialist and AI Associate; Exam strategy and practice questions"
+            },
+            {
+              "title": "Portfolio, Resume & Interviews",
+              "text": "Portfolio of artefacts, stories, maps, designs, dashboards; Resume rewrite around outcomes and clouds; BA and consultant interview case studies; Introductions to employers where your role fits"
+            }
+          ]
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Download the full syllabus",
+          "href": "#apply"
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "theme": "tint",
+      "kicker": "Real-time projects",
+      "title": "Projects you build in class",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "rocket",
+          "title": "Service Cloud agent on Agentforce",
+          "text": "Build an end-to-end Service Cloud workspace, Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarizes cases, drafts replies, and closes tier-1 tickets without a human in the loop."
+        },
+        {
+          "icon": "layers",
+          "title": "Sales Cloud + Einstein revenue copilot",
+          "text": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals."
+        },
+        {
+          "icon": "plug",
+          "title": "Data Cloud unification stream",
+          "text": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops."
+        },
+        {
+          "icon": "code",
+          "title": "Your AI Salesforce agent in a controlled project environment",
+          "text": "Pick a partner workflow. Deploy a production agent into a Salesforce org, Agentforce + Atlas Reasoning + Data Cloud, that handles cases, drafts updates, and accelerates service & sales resolution."
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "kicker": "Tools you'll master",
+      "title": "Tools you work with",
+      "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+      "items": [
+        "Salesforce",
+        "Sales Cloud",
+        "Service Cloud",
+        "Marketing Cloud",
+        "Data Cloud",
+        "Experience Cloud",
+        "Agentforce",
+        "Atlas Reasoning",
+        "Einstein",
+        "Flow Builder",
+        "Apex",
+        "LWC",
+        "SOQL / SOSL",
+        "OmniStudio",
+        "Salesforce CPQ",
+        "Visualforce",
+        "MuleSoft",
+        "Tableau",
+        "Heroku",
+        "Salesforce CLI",
+        "Workbench",
+        "Trailhead",
+        "OpenAI",
+        "LangChain",
+        "LangGraph",
+        "MCP",
+        "Git",
+        "GitHub",
+        "AWS",
+        "Slack",
+        "DevOps Center",
+        "Cursor AI"
+      ]
+    },
+    {
+      "type": "rows",
+      "side": true,
+      "kicker": "Careers",
+      "title": "Roles this course prepares you for",
+      "items": [
+        {
+          "icon": "rise",
+          "title": "Salesforce Business Analyst",
+          "text": "Run discovery, write user stories and own UAT for Salesforce programs."
+        },
+        {
+          "icon": "rise",
+          "title": "Salesforce Functional Consultant",
+          "text": "Configure Sales and Service Cloud solutions against signed-off requirements."
+        },
+        {
+          "icon": "rise",
+          "title": "Salesforce Administrator",
+          "text": "Own the security model, data model, Flows, reports and release hygiene."
+        },
+        {
+          "icon": "rise",
+          "title": "Agentforce Consultant",
+          "text": "Scope, design and govern Agentforce agents grounded in Data Cloud."
+        },
+        {
+          "icon": "rise",
+          "title": "Sales Cloud / Service Cloud Consultant",
+          "text": "Deliver lead-to-cash and case-to-resolution processes end to end."
+        },
+        {
+          "icon": "rise",
+          "title": "Salesforce Product Owner",
+          "text": "Prioritize the backlog and translate business value into platform roadmaps."
+        },
+        {
+          "icon": "rise",
+          "title": "CRM Implementation Consultant",
+          "text": "Lead implementation workstreams from discovery to adoption."
+        },
+        {
+          "icon": "rise",
+          "title": "Salesforce QA / UAT Lead",
+          "text": "Plan test strategy, coordinate UAT and sign off releases."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "navy",
+      "kicker": "Certification",
+      "title": "Agent-Ready Salesforce Engineer certificate",
+      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent-Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "points": [
+        {
+          "icon": "shield",
+          "title": "Mapped to known credentials",
+          "text": "The course work is mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+        },
+        {
+          "icon": "shield",
+          "title": "Project artifact included",
+          "text": "The certificate names your project and links to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact."
+        },
+        {
+          "icon": "shield",
+          "title": "Enhanced skill validation",
+          "text": "Graded against the 2026 Agent-Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail, a level 1-5 band."
+        },
+        {
+          "icon": "shield",
+          "title": "Verifiable on a public URL",
+          "text": "Each credential has a public verification page recruiters can check in 10 seconds, no PDF back-and-forth."
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "kicker": "Two ways to learn",
+      "title": "On campus in Gachibowli, or live online",
+      "lead": "Same curriculum, same mentors, same project. Only the schedule changes.",
+      "items": [
+        {
+          "tag": "Hyderabad campus",
+          "title": "On campus at Meenakshi Tech Park",
+          "body": "Learn in person with mentors in the room. Visit first at the free Saturday afternoon class.",
+          "list": [
+            "Weekday and weekend batches",
+            "Live code and configuration reviews",
+            "Free class every Saturday afternoon"
+          ],
+          "ctas": [
+            {
+              "label": "Book a Saturday seat",
+              "href": "/free-fde-class-hyderabad"
+            }
+          ]
+        },
+        {
+          "tag": "Live online",
+          "visual": "zones",
+          "title": "Live online, on IST and PST",
+          "body": "Evening and weekend live classes with 1:1 mentoring and a trainer in every class.",
+          "list": [
+            "A trainer teaches every class",
+            "IST and PST batches"
+          ],
+          "ctas": [
+            {
+              "label": "Talk to an advisor",
+              "href": "#apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "theme": "tint",
+      "quotes": true,
+      "kicker": "Your instructors",
+      "title": "Who teaches the course",
+      "items": [
+        {
+          "name": "Manikanta Kona",
+          "photo": "/assets/images/people/manikanta-kona.png",
+          "role": "Founder, Edify",
+          "quote": "Purdue alumnus and Enterprise AI Architect, bringing an enterprise-architecture perspective to practical AI learning."
+        },
+        {
+          "name": "Ravi Krishna",
+          "photo": "/assets/images/people/ravi-krishna.png",
+          "role": "Chief Technologist, Edify",
+          "quote": "Ravi combines a strong AI engineering background with cloud and DevOps expertise to build and deploy practical AI solutions."
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "kicker": "Career support",
+      "title": "Career support that comes with the course",
+      "lead": "Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline.",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "doc",
+          "title": "Portfolio",
+          "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+        },
+        {
+          "icon": "user",
+          "title": "Resume",
+          "text": "A one-page resume rebuilt around the systems you built, your course project and its business outcome."
+        },
+        {
+          "icon": "handshake",
+          "title": "LinkedIn and introductions",
+          "text": "LinkedIn profile work, plus introductions to employers where your background fits the role."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Questions about this course",
+      "lead": "Something missing? Book a 20‑minute advisor call.",
+      "open": true,
+      "items": [
+        {
+          "q": "Do I need a CS background or prior CRM/Sales experience?",
+          "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom, BBA, and zero Salesforce or CRM exposure is assumed. The opening modules cover the platform data model, Setup, and declarative tooling from scratch. What you do need is consistency and regular practice."
+        },
+        {
+          "q": "Do I get a Salesforce dev org to build on?",
+          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
+        },
+        {
+          "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
+          "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+        },
+        {
+          "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
+          "a": "You actually build. The Agentforce track is hands-on, you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a dev org. Nothing in the agent track is theory-only."
+        },
+        {
+          "q": "How is the learning workload structured?",
+          "a": "The program combines live mentor-led classes, guided labs, project work, and optional support sessions. An advisor can explain the current class format before enrolment."
+        },
+        {
+          "q": "Is placement support really 1:1, and which companies hire?",
+          "a": "Yes. Career support includes portfolio and profile preparation, interview practice, and role-fit introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location, or timeline."
+        },
+        {
+          "q": "Online, weekend, or on-campus?",
+          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project, only the schedule changes."
+        },
+        {
+          "q": "What if I fall behind, or can't continue mid-class?",
+          "a": "Freeze your seat for up to 90 days and rejoin the next class, no extra fee. TAs run catch-up sessions every Saturday for learners needing additional support, and recordings of every live session are available for the lifetime of your account."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "See the classroom before you decide",
+      "body": "Join a free class at our Gachibowli campus any Saturday afternoon, or book a 20-minute call with an advisor from anywhere.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ]
+    }
+  ]
+}

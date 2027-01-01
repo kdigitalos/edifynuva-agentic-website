@@ -1,0 +1,438 @@
+{
+  "path": "/forward-deployed-engineer-course",
+  "title": "Forward Deployed Engineer (FDE) Course: Hyderabad and Online",
+  "description": "Compare every forward deployed engineer course we teach: general, Salesforce, ServiceNow, Workday, Snowflake, Databricks and Fabric. Hyderabad or online.",
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FDE programs"
+        }
+      ],
+      "title": "Forward deployed engineer (FDE) course",
+      "lead": [
+        "A forward deployed engineer works inside a client's team, turns a business problem into a working AI system and stays until people use it.",
+        "Edify Nuva teaches the role in seven programs. All of them share the same business and AI modules, and you pick the platform."
+      ],
+      "ctas": [
+        {
+          "label": "Ask which program fits you",
+          "href": "#apply"
+        },
+        {
+          "label": "Compare the seven programs",
+          "href": "#tracks",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Programs",
+          "value": "Seven, one per platform"
+        },
+        {
+          "label": "Shared modules",
+          "value": "10 business, 10 AI and data"
+        },
+        {
+          "label": "Learn",
+          "value": "In person in Hyderabad or live online"
+        },
+        {
+          "label": "Teaching since",
+          "value": "2016"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "officePair",
+        "alt": "Colleagues checking work on a laptop"
+      }
+    },
+    {
+      "type": "numbers",
+      "title": "Companies our alumni work at"
+    },
+    {
+      "type": "table",
+      "id": "tracks",
+      "tone": "gray",
+      "title": "The seven FDE programs, side by side",
+      "lead": "Business and Product and AI and Data are the same 20 modules in every program. The platform modules change.",
+      "columns": [
+        "Program",
+        "Platform modules",
+        "Suits",
+        "You build"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "[Forward Deployed AI Engineer](/programs/forward-deployed-ai-engineer-course)",
+            "10",
+            "Cloud, DevOps and security engineers",
+            "The CampusBridge platform, from a bare cloud account to a secured, recoverable estate"
+          ]
+        },
+        {
+          "cells": [
+            "[Salesforce Forward Deployed AI Engineer](/programs/salesforce-forward-deployed-ai-engineer-course)",
+            "65",
+            "Salesforce admins, developers and consultants",
+            "Verified configuration, code, integrations and agents in a Salesforce practice org"
+          ]
+        },
+        {
+          "cells": [
+            "[ServiceNow Forward Deployed AI Engineer](/programs/servicenow-forward-deployed-ai-engineer-course)",
+            "153",
+            "ServiceNow administrators, developers and implementers",
+            "One governed instance for a fictional company, GlobalTech, built out across twelve programs"
+          ]
+        },
+        {
+          "cells": [
+            "[Workday Forward Deployed AI Engineer](/programs/workday-forward-deployed-ai-engineer-course)",
+            "12",
+            "Workday administrators, integrators and HR implementers",
+            "Northstar People Operations, a fictional company built module by module, with access and replay tested throughout"
+          ]
+        },
+        {
+          "cells": [
+            "[Snowflake Forward Deployed AI Engineer](/programs/snowflake-forward-deployed-ai-engineer-course)",
+            "10",
+            "Data engineers who already know SQL and Python",
+            "One Order Fulfillment Exception Workbench, from raw events to a governed app and assistant"
+          ]
+        },
+        {
+          "cells": [
+            "[Databricks Forward Deployed AI Engineer](/programs/databricks-forward-deployed-ai-engineer-course)",
+            "10",
+            "Data engineers who know SQL and Python. Spark is taught",
+            "One Order Fulfillment Exception Workbench, from bronze data to a governed dashboard and assistant"
+          ]
+        },
+        {
+          "cells": [
+            "[Microsoft Fabric Forward Deployed AI Engineer](/programs/microsoft-fabric-forward-deployed-ai-engineer-course)",
+            "10",
+            "Data engineers who know SQL and Python. Spark, KQL and DAX are taught",
+            "One Order Fulfillment Exception Workbench, from source to Power BI, a live event view and a data agent"
+          ]
+        }
+      ],
+      "note": "Not sure? Follow the system you already work in. If you work across several, take the general program."
+    },
+    {
+      "type": "tracks",
+      "tone": "gray",
+      "id": "alignment",
+      "title": "Three tracks, aligned to one client project",
+      "lead": "Pick a program. The platform changes and the way of working stays the same. Every stage ends at a gate, where the client decides to go, change or stop."
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "What the work looks like",
+      "title": "A week in the life of a forward deployed engineer",
+      "body": [
+        "The mix changes with each engagement, but almost every FDE week contains discovery, code, evaluation and a conversation about value. This is the rhythm the program rehearses.",
+        "It is also why the role is hard to fill. Solutions engineers demo and advise, consultants recommend and leave, core engineers build for every customer at once. The FDE writes production code for one customer and stays until it works there."
+      ],
+      "points": [
+        {
+          "icon": "users",
+          "title": "Monday",
+          "text": "Workshop with the customer's operations leads to lock the first agent use case and its success metric."
+        },
+        {
+          "icon": "layers",
+          "title": "Tuesday",
+          "text": "Map data sources, permissions and integration points. Write the architecture and risk memo."
+        },
+        {
+          "icon": "code",
+          "title": "Wednesday",
+          "text": "Build the agent, tools, retrieval and guardrails while pairing with the customer's engineers."
+        },
+        {
+          "icon": "shield",
+          "title": "Thursday",
+          "text": "Run the eval suite against golden cases, fix the failures, review with security."
+        },
+        {
+          "icon": "rocket",
+          "title": "Friday",
+          "text": "Ship to a pilot group, instrument adoption and write the field report for the product team."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "kicker": "Why now",
+      "title": "AI companies started hiring deployers in 2026",
+      "lead": "Models stopped being the bottleneck. Getting them to work inside a business became the problem, and the largest AI and cloud companies set up dedicated units to solve it.",
+      "items": [
+        {
+          "value": "Roughly $9B",
+          "label": "Committed to forward deployed engineering by Anthropic, OpenAI, AWS, Microsoft and Google Cloud between 4 May and 15 July 2026.",
+          "source": {
+            "name": "Forrester",
+            "date": "Jul 2026",
+            "url": "https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/"
+          }
+        },
+        {
+          "value": "7,300+",
+          "label": "US job postings for forward deployed engineers in the first nine months of 2026, against about 1,200 in all of 2025.",
+          "source": {
+            "name": "Lightcast data via CNBC",
+            "date": "Oct 2026",
+            "url": "https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html"
+          }
+        },
+        {
+          "value": "1,807%",
+          "label": "Year on year rise in FDE postings in India in June 2026, with listings in Bengaluru, Hyderabad, Chennai, New Delhi, Mumbai and remote.",
+          "source": {
+            "name": "Indeed data via PTI",
+            "date": "Oct 2026",
+            "url": "https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770"
+          }
+        }
+      ],
+      "note": "Growth is from a small base and counts postings, not hires. Lightcast calls FDE [the fastest growing AI job](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job). Forrester's total is its own estimate and includes outside investors' money."
+    },
+    {
+      "type": "news",
+      "title": "Who is building forward deployed teams",
+      "lead": "Five moves from 2026 that turned a Palantir job title into a hiring category. Each links to the original report.",
+      "items": [
+        {
+          "source": "Constellation Research",
+          "date": "11 May 2026",
+          "title": "OpenAI launches the OpenAI Deployment Company with $4 billion from 19 backers, and agrees to buy Tomoro, bringing about 150 forward deployed engineers and deployment specialists",
+          "url": "https://www.constellationr.com/insights/news/openai-launches-openai-deployment-company-acquires-tomoro"
+        },
+        {
+          "source": "Anthropic",
+          "date": "2 Oct 2026",
+          "title": "Anthropic commits $100 million to the Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027",
+          "url": "https://anthropic.com/news/claude-frontier-academy"
+        },
+        {
+          "source": "Salesforce Newsroom",
+          "date": "15 Apr 2026",
+          "title": "Salesforce launches an FDE Partner Network of more than 30 firms, including Accenture, Deloitte, Capgemini, Cognizant and Tata Consultancy Services",
+          "url": "https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/"
+        },
+        {
+          "source": "CNBC",
+          "date": "2 Jul 2026",
+          "title": "Microsoft commits $2.5 billion and 6,000 employees to Microsoft Frontier Co., its new AI implementation unit",
+          "url": "https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html"
+        },
+        {
+          "source": "CNBC",
+          "date": "30 Jun 2026",
+          "title": "AWS puts $1 billion into a new Forward Deployed Engineering unit that embeds engineers with customers",
+          "url": "https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html"
+        }
+      ]
+    },
+    {
+      "type": "audience",
+      "id": "who",
+      "kicker": "Who it is for",
+      "title": "Who takes a forward deployed engineer course",
+      "lead": "People arrive from three directions. What changes is what you need to add first.",
+      "items": [
+        {
+          "tab": "Students and freshers",
+          "sub": "B.Tech, BCA, MCA, B.Sc",
+          "icon": "graduate",
+          "title": "Build the portfolio most freshers do not have",
+          "body": [
+            "Most FDE postings ask for experience, so the honest goal for a fresher is a first role in AI, platform or implementation engineering with the FDE skill set already in hand.",
+            "You finish with an engagement case study that shows you can talk to a business and ship code, which is rare at entry level."
+          ],
+          "photo": {
+            "src": "classSmile",
+            "alt": "Learners smiling in a lecture hall"
+          },
+          "cta": {
+            "label": "FDE course for students",
+            "href": "/fde-course-for-students"
+          }
+        },
+        {
+          "tab": "Career switchers",
+          "sub": "Support, testing, operations, non-IT",
+          "icon": "switch",
+          "title": "Bring the customer half, learn the engineering half",
+          "body": [
+            "If you have handled customers, processes or operations, you already know half of the FDE job. The gap is production code: Python, APIs, agents and integration.",
+            "Evening and weekend batches let you learn without leaving your current job."
+          ],
+          "photo": {
+            "src": "leadMan",
+            "alt": "A man leaning on a chair in an office"
+          },
+          "cta": {
+            "label": "FDE course for career switchers",
+            "href": "/fde-course-for-career-switchers"
+          }
+        },
+        {
+          "tab": "Working professionals",
+          "sub": "Developers, Salesforce and ServiceNow pros",
+          "icon": "rise",
+          "title": "Move from building tickets to owning outcomes",
+          "body": [
+            "Developers and platform consultants are now asked to deliver agents, not demos. The FDE skill set adds discovery, MCP integration, evals and adoption to what you already do.",
+            "Salesforce, ServiceNow, Workday, Snowflake, Databricks and Fabric professionals can stay on their platform and take the matching program."
+          ],
+          "photo": {
+            "src": "labTeam",
+            "alt": "Three engineers comparing work on their laptops"
+          },
+          "cta": {
+            "label": "FDE course for working professionals",
+            "href": "/fde-course-for-working-professionals"
+          }
+        }
+      ]
+    },
+    {
+      "type": "modes",
+      "title": "Study in Hyderabad or live online",
+      "items": [
+        {
+          "title": "In person in Hyderabad",
+          "body": "Weekday and weekend batches at Meenakshi Tech Park, Gachibowli, close to HITEC City, Madhapur, Kondapur and the Financial District.",
+          "ctas": [
+            {
+              "label": "Hyderabad campus course",
+              "href": "/fde-course-hyderabad",
+              "style": "line"
+            }
+          ]
+        },
+        {
+          "title": "Live online from anywhere",
+          "body": "Evening and weekend batches on IST and PST, taught live by a trainer who answers your questions in class.",
+          "ctas": [
+            {
+              "label": "Live online FDE course",
+              "href": "/online-fde-course",
+              "style": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "theme": "tint",
+      "kicker": "Salary",
+      "title": "What the role pays, in brief",
+      "body": [
+        "In India, Glassdoor shows an average of **₹14.6 LPA** for forward deployed engineers, from 52 salaries skewed to 1 to 3 years of experience. In the US, Levels.fyi puts median total compensation at **$225,000**.",
+        "For comparison, AmbitionBox shows Salesforce developers in India at ₹7.6 to 8.4 LPA with 1 to 5 years of experience. Figures change, samples are small, and Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+      ],
+      "points": [
+        {
+          "icon": "wallet",
+          "title": "₹9.9 to 22.3 LPA",
+          "text": "Typical FDE range in India, 25th to 75th percentile. [Glassdoor India](https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-software-development-engineer-salary-SRCH_KO0,55.htm), Nov 2026"
+        },
+        {
+          "icon": "globe",
+          "title": "$167K to $292K",
+          "text": "Typical US total compensation, 25th to 75th percentile. [Levels.fyi](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer), Nov 2026"
+        },
+        {
+          "icon": "rise",
+          "title": "$195,456",
+          "text": "Median advertised US FDE salary in 2026, more than three times the median across all US postings. [Lightcast via CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Read the full salary guide",
+          "href": "/forward-deployed-engineer-salary"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about the FDE course",
+      "open": true,
+      "items": [
+        {
+          "q": "What is a forward deployed engineer course?",
+          "a": "It teaches the forward deployed engineer's job end to end: find the client's problem, build an AI agent that solves it, run it on the client's platform and prove the result. Edify Nuva has seven programs: general, Salesforce, ServiceNow, Workday, Snowflake, Databricks and Microsoft Fabric."
+        },
+        {
+          "q": "Which is the best FDE course in India for me?",
+          "a": "The one that matches the platform you know. Salesforce, ServiceNow, Workday, Snowflake, Databricks and Microsoft Fabric each have their own program, and the [general program](/programs/forward-deployed-ai-engineer-course) covers AWS for any stack. Read the module list, look at the project and sit in a class before you pay for any course."
+        },
+        {
+          "q": "How many modules are in the FDE course?",
+          "a": "Every program has 10 Business and Product modules and 10 AI and Data modules, plus the platform modules: 10 for general, Snowflake, Databricks and Fabric, 12 for Workday, 65 for Salesforce and 153 for ServiceNow, which you take as a path."
+        },
+        {
+          "q": "Is FDE just a new name for a solutions engineer or consultant?",
+          "a": "No. A solutions engineer demos and validates, and a consultant recommends and hands over. A forward deployed engineer writes the production code and is still accountable after go-live. A [review of 1,000 FDE job postings](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/) found production coding is what most of them ask for first. For the full comparison, read [what a forward deployed AI engineer does](/what-is-a-forward-deployed-ai-engineer)."
+        },
+        {
+          "q": "How long is the course?",
+          "a": "It depends on the program and the batch you choose: weekday, evening or weekend. An advisor shares the schedule and the next batch date on a 20-minute call."
+        },
+        {
+          "q": "Can I learn the FDE course online?",
+          "a": "Yes, live. A trainer teaches evening and weekend batches on IST and PST, answers questions in class and reviews your work. See the [live online FDE course](/online-fde-course), or the pages for [India](/online-fde-course-india), the [USA](/online-fde-course-usa), the [UK](/online-fde-course-uk) and the [UAE](/online-fde-course-uae)."
+        },
+        {
+          "q": "What does the course cost?",
+          "a": "The fee depends on the program and whether you study on campus or online. An advisor sends the current fee in writing before you pay anything."
+        },
+        {
+          "q": "Does Edify Nuva place you in an FDE job?",
+          "a": "Career support covers your resume, portfolio, mock FDE interviews and introductions where available. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ask which program fits your background",
+      "body": "Tell an advisor what you do today. In Hyderabad, you can also sit in a free class at the Gachibowli campus any Saturday afternoon.",
+      "ctas": [
+        {
+          "label": "Reserve a Saturday seat",
+          "href": "/free-fde-class-hyderabad"
+        },
+        {
+          "label": "Talk to an advisor",
+          "href": "#apply",
+          "style": "ghost"
+        }
+      ]
+    }
+  ],
+  "course": {
+    "name": "Forward Deployed AI Engineer course",
+    "description": "Seven forward deployed engineer programs: general, Salesforce, ServiceNow, Workday, Snowflake, Databricks and Microsoft Fabric, with shared business and AI modules.",
+    "modes": [
+      "Onsite",
+      "Online"
+    ]
+  }
+}

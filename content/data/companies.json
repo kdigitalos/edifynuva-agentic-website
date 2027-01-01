@@ -1,0 +1,142 @@
+{
+ "Accenture": {
+  "src": "/assets/images/companies/accenture.svg",
+  "w": 93,
+  "h": 25
+ },
+ "Adobe": {
+  "src": "/assets/images/companies/adobe.svg",
+  "w": 96,
+  "h": 24
+ },
+ "Amazon": {
+  "src": "/assets/images/companies/amazon.svg",
+  "w": 83,
+  "h": 28
+ },
+ "Atlassian": {
+  "src": "/assets/images/companies/atlassian.svg",
+  "w": 132,
+  "h": 16
+ },
+ "Capgemini": {
+  "src": "/assets/images/companies/capgemini.svg",
+  "w": 101,
+  "h": 23
+ },
+ "The Citco Group Limited": {
+  "src": "/assets/images/companies/citco.svg",
+  "w": 105,
+  "h": 22
+ },
+ "Cognizant": {
+  "src": "/assets/images/companies/cognizant.svg",
+  "w": 113,
+  "h": 20
+ },
+ "Deloitte": {
+  "src": "/assets/images/companies/deloitte.svg",
+  "w": 111,
+  "h": 21
+ },
+ "FocalCXM": {
+  "src": "/assets/images/companies/focalcxm.png",
+  "w": 93,
+  "h": 25
+ },
+ "HCLTech": {
+  "src": "/assets/images/companies/hcltech.svg",
+  "w": 112,
+  "h": 21
+ },
+ "Infosys": {
+  "src": "/assets/images/companies/infosys.svg",
+  "w": 77,
+  "h": 30
+ },
+ "Intelmor": {
+  "src": "/assets/images/companies/intelmor.png",
+  "w": 89,
+  "h": 26
+ },
+ "LTIMindtree": {
+  "src": "/assets/images/companies/ltimindtree.svg",
+  "w": 93,
+  "h": 25
+ },
+ "Microsoft": {
+  "src": "/assets/images/companies/microsoft.svg",
+  "w": 104,
+  "h": 22
+ },
+ "Mphasis": {
+  "src": "/assets/images/companies/mphasis.png",
+  "w": 85,
+  "h": 27
+ },
+ "Optum": {
+  "src": "/assets/images/companies/optum.svg",
+  "w": 89,
+  "h": 26
+ },
+ "PepsiCo": {
+  "src": "/assets/images/companies/pepsico.svg",
+  "w": 112,
+  "h": 21
+ },
+ "Salesforce": {
+  "src": "/assets/images/companies/salesforce.svg",
+  "w": 49,
+  "h": 34
+ },
+ "Sandoz": {
+  "src": "/assets/images/companies/sandoz.svg",
+  "w": 132,
+  "h": 17
+ },
+ "Searce": {
+  "src": "/assets/images/companies/searce.svg",
+  "w": 100,
+  "h": 23
+ },
+ "ServiceNow": {
+  "src": "/assets/images/companies/servicenow.svg",
+  "w": 125,
+  "h": 18
+ },
+ "TCPWave": {
+  "src": "/assets/images/companies/tcpwave.svg",
+  "w": 84,
+  "h": 27
+ },
+ "TCS": {
+  "src": "/assets/images/companies/tcs.svg",
+  "w": 98,
+  "h": 24
+ },
+ "Tech Mahindra": {
+  "src": "/assets/images/companies/techmahindra.svg",
+  "w": 97,
+  "h": 24
+ },
+ "UnitedHealth Group": {
+  "src": "/assets/images/companies/uhg.svg",
+  "w": 150,
+  "h": 11
+ },
+ "Virtusa": {
+  "src": "/assets/images/companies/virtusa.svg",
+  "w": 100,
+  "h": 23
+ },
+ "VoltusWave": {
+  "src": "/assets/images/companies/voltuswave.svg",
+  "w": 104,
+  "h": 22
+ },
+ "Wipro": {
+  "src": "/assets/images/companies/wipro.svg",
+  "w": 76,
+  "h": 30
+ }
+}

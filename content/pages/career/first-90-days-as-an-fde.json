@@ -1,0 +1,223 @@
+{
+ "path": "/career-guidance/first-90-days-as-an-fde",
+ "title": "First 90 Days as a Forward Deployed Engineer: What to Ship",
+ "description": "Your first 90 days as a forward deployed engineer: what to learn, ship and prove by day 30, 60 and 90, and the habits that make new FDEs trusted by customers.",
+ "card": {
+  "category": "Career guidance",
+  "date": "2026-11-22",
+  "summary": "What a new forward deployed engineer should learn, ship and prove by day 30, 60 and 90 on a customer engagement.",
+  "read": "6 min",
+  "topic": "Professionals"
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Career guidance",
+     "href": "/career-guidance"
+    },
+    {
+     "label": "First 90 days as an FDE"
+    }
+   ],
+   "badge": "Career guidance, Professionals",
+   "title": "Your first 90 days as a forward deployed engineer",
+   "lead": "Expect to spend your first month learning the customer's process and systems, the second shipping a narrow first slice to users, and the third proving it works with evaluation and adoption data. New FDEs earn trust by writing things down, shipping small and early, and reporting against a baseline the customer agreed to, not by building the most impressive demo."
+  },
+  {
+   "type": "stats",
+   "kicker": "What the job looks like",
+   "title": "Small teams, fast cycles, a lot of travel",
+   "items": [
+    {
+     "value": "2 + 1",
+     "label": "Salesforce runs FDE projects in pods of two engineers and one Deployment Strategist. Expect a team this small to rely on you from week one.",
+     "source": {
+      "name": "Salesforce Blog",
+      "date": "Nov 2025",
+      "url": "https://www.salesforce.com/blog/fdes-back-to-build-agentforce/"
+     }
+    },
+    {
+     "value": "68%",
+     "label": "FDE postings that require travel, in an analysis of 1,000 postings. Many of your first 90 days may be spent at the customer's site.",
+     "source": {
+      "name": "Bloomberry",
+      "date": "Jan 2026",
+      "url": "https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/"
+     }
+    },
+    {
+     "value": "39%",
+     "label": "AI FDE postings that expect you to channel customer feedback into the core product roadmap.",
+     "source": {
+      "name": "Alexey Grigorev",
+      "date": "Jul 2026",
+      "url": "https://aishippingblog.com/p/what-ai-forward-deployed-engineers"
+     }
+    }
+   ],
+   "note": "Salesforce FDEs describe Agentforce projects that deliver results [\"in weeks, not months or quarters\"](https://www.salesforce.com/blog/fdes-back-to-build-agentforce/). Plan your 90 days around that pace."
+  },
+  {
+   "type": "journey",
+   "theme": "tint",
+   "kicker": "The 90 days",
+   "title": "What to learn, ship and prove, month by month",
+   "items": [
+    {
+     "when": "Week 1",
+     "title": "Meet everyone, promise nothing",
+     "text": "Meet the sponsor, the process owner, IT security and three or four end users. Ask what they would stop doing tomorrow if they could. Get system access requests in on day one; they take longer than you expect."
+    },
+    {
+     "when": "Days 8 to 30",
+     "title": "Discovery and baseline",
+     "text": "Map the current process as it really runs, pick one narrow use case with the sponsor, and measure the number it should move. Get the success measure signed in writing."
+    },
+    {
+     "when": "Days 31 to 60",
+     "title": "Ship a thin slice",
+     "text": "Put the smallest useful version in front of a handful of users, behind a human approval step. Build the evaluation set with the process owner at the same time, not after."
+    },
+    {
+     "when": "Days 61 to 90",
+     "title": "Prove it and widen it",
+     "text": "Run the evaluation on every change, fix the failures users report, and expand to more users only when the threshold holds. Present a day 90 review: baseline, result, cost and what comes next."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "By day 90",
+   "title": "The documents you should have written",
+   "lead": "If you leave the engagement on day 91, these let someone else carry on. They also become your portfolio, redacted.",
+   "items": [
+    {
+     "icon": "users",
+     "title": "Stakeholder map",
+     "text": "Who decides, who uses, who can block, and how often you update each."
+    },
+    {
+     "icon": "search",
+     "title": "Discovery note with baseline",
+     "text": "The problem in the customer's words and the signed success measure."
+    },
+    {
+     "icon": "layers",
+     "title": "Decision record",
+     "text": "Architecture, data access and model choices, with the reason for each."
+    },
+    {
+     "icon": "shield",
+     "title": "Evaluation set and report",
+     "text": "Cases, threshold, current pass rate and known failures."
+    },
+    {
+     "icon": "route",
+     "title": "Runbook and rollback",
+     "text": "How to deploy, monitor and switch the agent off."
+    },
+    {
+     "icon": "rise",
+     "title": "Day 90 review",
+     "text": "Result against baseline, adoption, cost, and the product feedback you sent."
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "theme": "navy",
+   "kicker": "Two relationships",
+   "title": "Who decides how your 90 days go",
+   "body": [
+    "**The customer's process owner.** Not the sponsor, who is busy, but the person who runs the work every day. If they help build the evaluation set, they defend the agent when it makes a mistake. If they were never asked, they find reasons to stop using it.",
+    "**Your own product team.** You see how the product breaks in the field before anyone else. Log every gap with an example and send it weekly. A Salesforce FDE leader has said field urgency moved features [\"up six months\"](https://www.salesforce.com/blog/fdes-back-to-build-agentforce/) on the roadmap. That influence is part of the job."
+   ]
+  },
+  {
+   "type": "rows",
+   "side": true,
+   "kicker": "Avoid these",
+   "title": "Mistakes new FDEs make in the first quarter",
+   "items": [
+    {
+     "icon": "close",
+     "title": "Saying yes to every request",
+     "text": "Write extra asks into a backlog and agree priorities with the sponsor."
+    },
+    {
+     "icon": "close",
+     "title": "Building before the baseline",
+     "text": "Without a before, the day 90 review has no after."
+    },
+    {
+     "icon": "close",
+     "title": "Hiding a failure from the client",
+     "text": "Tell the customer the same day, with what you are doing about it."
+    },
+    {
+     "icon": "close",
+     "title": "Over-customizing for one customer",
+     "text": "Build what the product can absorb, and flag the rest as product feedback."
+    },
+    {
+     "icon": "close",
+     "title": "Leaving the handover to the end",
+     "text": "Write the runbook as you go, not in the last week."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Questions about starting as an FDE",
+   "open": true,
+   "items": [
+    {
+     "q": "What does an FDE do in the first week?",
+     "a": "Mostly listening and access requests. Meet the sponsor, process owner, security and end users, request every system login you will need, and write down what each person says the problem is. For an hour by hour example of one week on site, read [a week in the life of a forward deployed engineer](/blog/fde-week-in-the-life)."
+    },
+    {
+     "q": "How soon should I ship something?",
+     "a": "Aim for users on a narrow slice within your second month, behind a human approval step. Waiting for a complete solution is a common way first engagements lose the sponsor's interest."
+    },
+    {
+     "q": "How is an FDE measured at the end of 90 days?",
+     "a": "On the agreed result against the baseline, whether people are using what you shipped, and whether the customer trusts the team. The [FDE interview questions guide](/fde-interview-questions) covers how employers probe this before they hire."
+    },
+    {
+     "q": "What if the customer's data is not ready?",
+     "a": "Say so in week two, not week eight. Scope the first slice to the data that is clean and put the data work in the plan with an owner on the customer side."
+    },
+    {
+     "q": "How can I practice this before my first FDE job?",
+     "a": "Run one project as a full engagement with a live or synthetic user, a baseline and a day 90 style review. Edify Nuva's [FDE course](/programs/forward-deployed-ai-engineer-course) is built around that kind of customer-style mission."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Practice the first 90 days before they count",
+   "body": "In Hyderabad, come to the free Saturday afternoon class at our Gachibowli campus and walk through a customer-style mission with a mentor. Outside Hyderabad, join the free online demo every Saturday at 11:00 AM IST.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Join the online demo",
+     "href": "/online-fde-course#demo",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

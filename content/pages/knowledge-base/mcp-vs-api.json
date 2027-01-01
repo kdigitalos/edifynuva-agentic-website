@@ -1,0 +1,181 @@
+{
+  "path": "/knowledge-base/mcp-vs-api",
+  "title": "MCP vs API: What Is the Difference? | Edify Nuva",
+  "description": "An API lets one program call another. MCP is a standard way for AI applications to find and use tools, and it usually sits on top of APIs. See when to use each.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "AI agents",
+    "date": "2026-12-30",
+    "summary": "An API lets one program call another.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "MCP vs API: what is the difference?"
+        }
+      ],
+      "badge": "AI agents",
+      "title": "MCP vs API: what is the difference?",
+      "lead": "An API is how one program asks another to do something. The Model Context Protocol (MCP) is a shared standard that lets AI applications discover and use tools and data. An MCP server usually calls ordinary APIs behind the scenes, so the two work together.",
+      "aside": {
+        "type": "photo",
+        "src": "cables",
+        "alt": "Network cables in a server rack"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Side by side"
+        },
+        {
+          "table": [
+            [
+              "",
+              "API",
+              "MCP"
+            ],
+            [
+              "Written for",
+              "Developers",
+              "AI applications"
+            ],
+            [
+              "How you learn what it does",
+              "Read the documentation",
+              "The server lists its tools when asked"
+            ],
+            [
+              "Shape",
+              "Different for every product",
+              "The same for every server"
+            ],
+            [
+              "Connecting a new AI app",
+              "Write new integration code",
+              "Point it at the same server"
+            ],
+            [
+              "Best for",
+              "Fixed calls made by your own code",
+              "Tools a model chooses at run time"
+            ]
+          ]
+        },
+        {
+          "h2": "One example"
+        },
+        {
+          "flow": [
+            [
+              "Assistant",
+              "A user asks for open invoices"
+            ],
+            [
+              "MCP client",
+              "Asks the server which tools it has"
+            ],
+            [
+              "MCP server",
+              "Offers \"list invoices\""
+            ],
+            [
+              "Finance API",
+              "Returns the data"
+            ]
+          ]
+        },
+        "The finance API existed all along. The MCP server describes it in a form a model can read and passes the call on. The official documentation compares MCP to a USB-C port for AI applications ([MCP](https://modelcontextprotocol.io/docs/getting-started/intro)).",
+        {
+          "h2": "When a plain API is the better choice"
+        },
+        {
+          "ul": [
+            "Your code always makes the same call in the same place.",
+            "Only one application will ever use the integration.",
+            "You need the lowest possible delay on each request."
+          ]
+        },
+        "Build an MCP server when several AI applications should share the same tools, or when a customer already has assistants that support MCP. Give each tool a narrow job and the least access it needs.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "MCP: What is the Model Context Protocol?",
+              "https://modelcontextprotocol.io/docs/getting-started/intro"
+            ],
+            [
+              "MCP: Architecture overview",
+              "https://modelcontextprotocol.io/docs/learn/architecture"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Does MCP replace REST APIs?",
+          "a": "No. Most MCP servers call REST APIs. MCP adds a common way for AI applications to find and use them."
+        },
+        {
+          "q": "Is MCP only for Claude?",
+          "a": "No. Anthropic introduced it, and it is an open standard that other AI applications and platforms also support."
+        },
+        {
+          "q": "What can an MCP server offer besides tools?",
+          "a": "Resources, which are data the application can read, and prompts, which are reusable templates."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "MCP vs A2A: tools or other agents?",
+          "text": "MCP connects an AI agent to tools and data.",
+          "href": "/knowledge-base/mcp-vs-a2a"
+        },
+        {
+          "title": "What is an AI agent, and how is it different from a chatbot?",
+          "text": "An AI agent uses a language model to choose its own steps and tools until a task is done.",
+          "href": "/knowledge-base/what-is-an-ai-agent"
+        },
+        {
+          "title": "What is prompt injection, and how do you limit it?",
+          "text": "Prompt injection is text that tricks an AI system into following an attacker's instructions.",
+          "href": "/knowledge-base/what-is-prompt-injection"
+        },
+        {
+          "title": "AI and Agentic Engineer course",
+          "text": "Build retrieval, tools, agents and evaluation in one project.",
+          "href": "/programs/ai-agentic-engineer-course"
+        }
+      ]
+    }
+  ]
+}

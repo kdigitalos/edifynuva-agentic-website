@@ -1,0 +1,197 @@
+{
+  "path": "/online-fde-course-uk",
+  "title": "AI Engineer Course for the UK: Live Online FDE Training",
+  "description": "A live online AI engineer course for the UK, focused on forward deployed engineering. Weekend batches on India time fall in the UK morning and afternoon.",
+  "course": {
+    "name": "Forward Deployed AI Engineer, live online, United Kingdom",
+    "description": "A live online forward deployed engineer course for learners in the UK. Join weekend batches on India time, which fall in the UK morning and afternoon.",
+    "modes": [
+      "Online"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Live online",
+          "href": "/online-fde-course"
+        },
+        {
+          "label": "United Kingdom"
+        }
+      ],
+      "title": "Live online AI engineer course for the UK",
+      "lead": [
+        "Learn forward deployed engineering live with a trainer from London, Manchester, Leeds or anywhere in the UK. Weekend batches on India time fall in your morning and early afternoon."
+      ],
+      "ctas": [
+        {
+          "label": "Ask for the class times",
+          "href": "#apply"
+        },
+        {
+          "label": "Join the free live class",
+          "href": "#demo",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Classes",
+          "value": "Live with a trainer"
+        },
+        {
+          "label": "Best fit",
+          "value": "Weekend batches, IST"
+        },
+        {
+          "label": "Programs",
+          "value": "All seven FDE programs"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday, 5:30 AM GMT"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "canaryWharf",
+        "alt": "Office towers at Canary Wharf in London"
+      }
+    },
+    {
+      "type": "table",
+      "title": "What India time means in the UK",
+      "lead": "India is 5 hours 30 minutes ahead of the UK in winter and 4 hours 30 minutes ahead in summer.",
+      "columns": [
+        "Class time in India",
+        "UK, winter (GMT)",
+        "UK, summer (BST)"
+      ],
+      "rows": [
+        [
+          "11:00 AM",
+          "5:30 AM",
+          "6:30 AM"
+        ],
+        [
+          "2:00 PM",
+          "8:30 AM",
+          "9:30 AM"
+        ],
+        [
+          "5:00 PM",
+          "11:30 AM",
+          "12:30 PM"
+        ],
+        [
+          "8:00 PM",
+          "2:30 PM",
+          "3:30 PM"
+        ]
+      ],
+      "note": "An advisor confirms the class times of the next batch before you enroll."
+    },
+    {
+      "type": "programs",
+      "title": "Seven programs, all taught live"
+    },
+    {
+      "type": "split",
+      "title": "Useful for consultants and platform teams",
+      "body": [
+        "UK consultancies and in-house teams run the same platforms we teach: Salesforce, ServiceNow, Workday, Snowflake, Databricks and Microsoft Fabric.",
+        "The Business and Product modules cover discovery, requirements, evals and adoption, which is the part of an AI project most platform training leaves out."
+      ],
+      "list": [
+        "Platform consultants moving into AI delivery",
+        "Business analysts who want a technical path",
+        "Graduates and people changing career"
+      ],
+      "media": {
+        "src": "csmTalk",
+        "alt": "Two people talking at a round table with a laptop"
+      }
+    },
+    {
+      "type": "steps",
+      "title": "What a live online class is like",
+      "items": [
+        {
+          "title": "A trainer teaches every class",
+          "text": "The trainer builds in front of you and stops when someone is stuck."
+        },
+        {
+          "title": "You share your screen",
+          "text": "When your build breaks, the trainer looks at it with you in class."
+        },
+        {
+          "title": "You practice between classes",
+          "text": "Guided labs move your own project forward on your own laptop."
+        },
+        {
+          "title": "You get your work reviewed",
+          "text": "A mentor goes through your code and write-ups one to one."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from learners in the UK",
+      "items": [
+        {
+          "q": "Can I keep a full-time job while I study?",
+          "a": "Yes. Most UK learners would take a weekend batch, which falls in the UK morning and early afternoon."
+        },
+        {
+          "q": "Is there a UK office?",
+          "a": "No. The campus is in Hyderabad, India. UK learners study live online."
+        },
+        {
+          "q": "Does the course cover UK data protection law?",
+          "a": "The responsible AI module teaches eval sets, fairness and data protection practice, using India’s DPDP Act as the example. Check UK GDPR duties with your own organization."
+        },
+        {
+          "q": "How do I pay from the UK?",
+          "a": "An advisor sends the current fee and payment options in writing. [Request a callback](#apply)."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "demo",
+      "title": "Join a free live class on Saturday",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "Your time",
+          "value": "Saturday, 5:30 AM GMT"
+        },
+        {
+          "label": "India time",
+          "value": "Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Free online class, United Kingdom page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

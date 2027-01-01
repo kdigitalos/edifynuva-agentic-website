@@ -1,0 +1,105 @@
+{
+ "path": "/privacy",
+ "title": "Privacy Notice: How Edify Nuva Collects and Uses Data",
+ "description": "How Edify Nuva collects, uses, shares and protects website, enquiry, application, payment and learner information, and how to make a request about your data.",
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Privacy"
+    }
+   ],
+   "badge": "Legal, Last updated 27 September 2026",
+   "title": "Your privacy at Edify Nuva",
+   "lead": "This notice explains the information Edify Nuva uses to answer enquiries, deliver learning services, operate partnership applications, process payments and improve the website."
+  },
+  {
+   "type": "prose",
+   "toc": true,
+   "content": [
+    {
+     "h2": "Who this notice covers",
+     "id": "who-it-covers"
+    },
+    "This notice applies to visitors, prospective learners, learners, alumni, recruiters, corporate customers and institutional applicants who interact with Edify Nuva websites and forms. The learning platform and payment providers may also present their own notices.",
+    {
+     "h2": "Information we collect",
+     "id": "information-we-collect"
+    },
+    {
+     "ul": [
+      "Contact information such as name, email, phone number, city and organization.",
+      "Enquiry, application, program interest and support information that you choose to provide.",
+      "Payment references needed to reconcile a payment. We do not ask for or store card PINs, UPI PINs, OTPs or full card details.",
+      "Essential technical information required to keep the website secure.",
+      "Audience measurements such as page paths, referrers and bounded website interactions. Search words may be measured after automated redaction of entries that resemble contact details or URLs."
+     ]
+    },
+    {
+     "h2": "How we use information",
+     "id": "how-we-use-information"
+    },
+    "We use information to respond to requests, advise on programs, process partnership applications, provide learner and career services, reconcile payments, prevent abuse, meet legal obligations and improve service quality. **We do not sell personal information.**",
+    {
+     "h2": "Sharing and processors",
+     "id": "sharing-and-processors"
+    },
+    "Information may be handled by authorized staff and by service providers that host the website, operate the learner platform, process payments, manage enquiries or provide communications. We share only what is reasonably necessary for the service and apply contractual or access controls where appropriate.",
+    {
+     "h2": "Retention and security",
+     "id": "retention-and-security"
+    },
+    "We retain records only for as long as needed for the stated service, support, accounting, dispute, security or legal purpose. We use access controls, HTTPS, server-side credentials, request validation and operational monitoring, but no online service can promise absolute security.",
+    {
+     "h2": "Your choices and rights",
+     "id": "your-choices-and-rights"
+    },
+    "You may ask to access, correct or delete applicable personal information, withdraw consent for future optional processing, or raise a grievance. Some records may need to be retained for legal, accounting, fraud prevention or active service reasons.",
+    "Email [support@edifynuva.com](mailto:support@edifynuva.com?subject=Privacy%20request) with \"Privacy request\" in the subject. We may verify your identity before acting.",
+    {
+     "h2": "AI advisor and conversation history",
+     "id": "ai-advisor"
+    },
+    "The program advisor is an AI assistant. Messages you choose to send are processed by OpenAI through our server to generate replies; we request that API responses are not stored. Avoid sending sensitive personal information. With your agreement, an advisor handoff shares your contact details and enquiry with our team and CRM.",
+    "This browser saves your last ten messages and a visitor chat token. That history expires seven days after the conversation starts, and expired data is removed when the advisor next loads or opens. Use Clear chat to remove the local conversation and token. Clearing the browser history does not delete an enquiry already sent to our team; contact support to request deletion of applicable records.",
+    {
+     "h2": "Audience analytics",
+     "id": "audience-analytics"
+    },
+    "Edify Nuva uses Google Analytics 4 in advanced consent mode to understand website use. Analytics and advertising cookie storage remain disabled, and no analytics preference popup is displayed. Older saved analytics preferences are not applied. Accessible Google Analytics cookies from earlier visits are removed when the site loads; unrelated cookies and advisor conversation history are preserved.",
+    "The Google tag can send limited cookieless signals under advanced consent mode. Advertising user data and personalization remain denied. LinkedIn Insight and remarketing tags remain disabled.",
+    "Measurements may include page paths, referrers, browser and device information, timestamps, navigation interactions, program and resource labels, filter choices, result counts and redacted, length-limited search terms. We do not send form names, phone numbers, email addresses, payment details, documents or CRM notes as analytics event parameters. Google Tag Manager manages the measurement tag. See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).",
+    {
+     "h2": "Children and changes",
+     "id": "children-and-changes"
+    },
+    "The public website is not intended to collect information directly from children without an appropriate parent, guardian, school or institutional arrangement. We may update this notice as services or legal requirements change; the date at the top of this page shows the latest revision.",
+    {
+     "note": "Questions about this notice: [contact support](/contact) or email [support@edifynuva.com](mailto:support@edifynuva.com). Read the [website and service terms](/terms)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Questions about your data?",
+   "body": "Email support with \"Privacy request\" in the subject, or call the India desk any day from 7 AM to 9 PM IST.",
+   "ctas": [
+    {
+     "label": "Email a privacy request",
+     "href": "mailto:support@edifynuva.com?subject=Privacy%20request"
+    },
+    {
+     "label": "Read the terms",
+     "href": "/terms",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

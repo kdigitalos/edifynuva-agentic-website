@@ -1,0 +1,277 @@
+{
+ "path": "/career-guidance/fde-resume-and-linkedin",
+ "title": "FDE Resume and LinkedIn Profile: Format and Example",
+ "description": "How to write a forward deployed engineer resume and LinkedIn profile around shipped engagements, with a before and after example and client redaction rules.",
+ "card": {
+  "category": "Career guidance",
+  "date": "2026-11-22",
+  "summary": "Write your FDE resume and LinkedIn profile around engagements you shipped, with a before and after example you can copy.",
+  "read": "7 min",
+  "topic": "Job search"
+ },
+ "blocks": [
+  {
+   "type": "hero",
+   "theme": "white",
+   "crumbs": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Career guidance",
+     "href": "/career-guidance"
+    },
+    {
+     "label": "FDE resume and LinkedIn"
+    }
+   ],
+   "badge": "Career guidance, Job search",
+   "title": "How to write an FDE resume and LinkedIn profile",
+   "lead": "Build an FDE resume around engagements you shipped, each with the customer's problem, the baseline, what you built, how you proved it worked and the result, instead of a list of tools. Your LinkedIn profile repeats the same evidence in public: a headline that names the role family, an About section that tells one deployment story and a Featured section that links to the work."
+  },
+  {
+   "type": "table",
+   "kicker": "Order your resume by what postings ask for",
+   "title": "What FDE postings ask for, and where it goes on the page",
+   "lead": "An analysis of [113 AI FDE job postings](https://aishippingblog.com/p/what-ai-forward-deployed-engineers) collected from January to July 2026 counted how often each responsibility appears. Put the most requested evidence first.",
+   "columns": [
+    "Responsibility in postings",
+    "Share of postings",
+    "Where it goes on your resume"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Direct client engagement",
+      "90%",
+      "The first line of each engagement: who the customer was and your role with them"
+     ]
+    },
+    {
+     "cells": [
+      "Building and deploying production systems",
+      "87%",
+      "What you shipped and where it runs today"
+     ]
+    },
+    {
+     "cells": [
+      "System, API and data integration",
+      "62%",
+      "The systems you connected, named exactly"
+     ]
+    },
+    {
+     "cells": [
+      "Scoping, discovery and requirements",
+      "51%",
+      "The problem statement and the baseline you measured"
+     ]
+    },
+    {
+     "cells": [
+      "Testing, evaluation and monitoring",
+      "41%",
+      "Your evaluation result and how you monitor it"
+     ]
+    },
+    {
+     "cells": [
+      "Feeding customer findings into the product roadmap",
+      "39%",
+      "One line on what you sent back to the product team"
+     ]
+    }
+   ],
+   "note": "The same study found Python in 89% of postings. Put it first in your skills line if you use it."
+  },
+  {
+   "type": "steps",
+   "theme": "tint",
+   "kicker": "The format",
+   "title": "The engagement block, line by line",
+   "lead": "Use one block per engagement, project or capstone. Three strong blocks beat eight thin ones.",
+   "items": [
+    {
+     "title": "Context line",
+     "text": "Your title, the client by industry and size, and the team you worked in."
+    },
+    {
+     "title": "Problem and baseline",
+     "text": "What was broken, for whom, and the number you measured before building."
+    },
+    {
+     "title": "What you built",
+     "text": "The system, the platform and the integrations, in one sentence."
+    },
+    {
+     "title": "How you proved it",
+     "text": "The evaluation set, the threshold and the pilot."
+    },
+    {
+     "title": "Result",
+     "text": "The same number after launch, and how many people now use it."
+    },
+    {
+     "title": "Your part",
+     "text": "What you personally did, so the reader is not left guessing in a team project."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "id": "example",
+   "kicker": "Before and after",
+   "title": "One engagement, rewritten",
+   "lead": "**Illustrative example.** The person, client and project are invented to show the format. Numbers are left as placeholders: use your own measured figures, never estimates.",
+   "columns": [
+    "",
+    "Before",
+    "After"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Heading",
+      "Salesforce Developer, ABC Technologies",
+      "Salesforce Developer, ABC Technologies (IT services), Client: a mid-sized general insurer"
+     ]
+    },
+    {
+     "cells": [
+      "Line 1",
+      "Worked on Apex, LWC and Flows for client requirements.",
+      "Ran discovery with the client's service head and frontline agents; found that claim status questions made up [share] of contact volume, at [baseline] average handling time."
+     ]
+    },
+    {
+     "cells": [
+      "Line 2",
+      "Developed an AI chatbot using Agentforce.",
+      "Built an Agentforce service agent with Flow and invocable Apex actions to look up claim status, grounded in the policy knowledge base through Data 360."
+     ]
+    },
+    {
+     "cells": [
+      "Line 3",
+      "Did testing and deployment.",
+      "Wrote an evaluation set of [number] question patterns with the process owner; launched when the agent passed the agreed threshold, with a human handoff for anything it could not answer."
+     ]
+    },
+    {
+     "cells": [
+      "Line 4",
+      "Good communication skills.",
+      "Reported [baseline] to [result] handling time at the 30 day review; sent two missing-action requests to the product team."
+     ]
+    },
+    {
+     "cells": [
+      "Line 5",
+      "",
+      "My part: discovery notes, both actions, the evaluation set and the review deck. Teammate built the Data 360 grounding."
+     ]
+    }
+   ],
+   "note": "The after version is longer, but every line answers a question an interviewer would otherwise ask."
+  },
+  {
+   "type": "rows",
+   "theme": "tint",
+   "side": true,
+   "kicker": "LinkedIn",
+   "title": "Your LinkedIn profile, section by section",
+   "lead": "Recruiters search by title, so name the role family. Hiring managers click through, so link the evidence.",
+   "items": [
+    {
+     "icon": "user",
+     "title": "Headline",
+     "text": "Role family, platform and one proof point. For example: Salesforce developer building Agentforce agents with evaluation and adoption evidence."
+    },
+    {
+     "icon": "doc",
+     "title": "About",
+     "text": "Three short paragraphs: what you do, one engagement told as a story with its result, and the roles you want next."
+    },
+    {
+     "icon": "spark",
+     "title": "Featured",
+     "text": "Your repository, a five minute demo video and a one page case study. This is the section that separates you."
+    },
+    {
+     "icon": "building",
+     "title": "Experience",
+     "text": "The same engagement blocks as your resume, shortened to three lines each."
+    },
+    {
+     "icon": "search",
+     "title": "Open to work titles",
+     "text": "Add the role family, not only FDE: AI Deployment Engineer, Applied AI Engineer, Forward Deployed Software Engineer, AI Solutions Engineer."
+    },
+    {
+     "icon": "chat",
+     "title": "Posts",
+     "text": "Write up one evaluation finding or integration lesson a month. Specific posts get read by the people who hire."
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "kicker": "Confidentiality",
+   "title": "Show the work without the client's secrets",
+   "body": "Publishing a customer's data is the quickest way to lose an interview. FDE hiring managers read redaction as judgment. The [skills and portfolio checklist](/fde-skills-portfolio-checklist) covers it in detail.",
+   "list": [
+    "Name the industry and size, not the client, unless you have written permission",
+    "Rebuild the project on synthetic data for your public repository",
+    "Blur or recreate screenshots; never post a record",
+    "If the absolute numbers are confidential, give the change as a percentage",
+    "Ask your manager before you post about any live engagement"
+   ]
+  },
+  {
+   "type": "faq",
+   "theme": "tint",
+   "title": "Resume and LinkedIn questions",
+   "open": true,
+   "items": [
+    {
+     "q": "Should my FDE resume be one page or two?",
+     "a": "One page if you have under five years of experience, two at most after that. Cut tool lists and generic duties before you cut an engagement block."
+    },
+    {
+     "q": "I have no client engagements yet. What do I put?",
+     "a": "Your capstone or a self-built project, written in the same block format with a live or synthetic user and a measured baseline. Label it as a project, not as client work."
+    },
+    {
+     "q": "Should I change my current job title to FDE on LinkedIn?",
+     "a": "No. Keep your title and show FDE-shaped work underneath it. Recruiters check titles against references."
+    },
+    {
+     "q": "Do certifications go near the top?",
+     "a": "Below your engagement blocks. Platform certifications help you pass keyword filters; the engagement blocks are what interviewers ask about."
+    },
+    {
+     "q": "Does Edify Nuva review resumes?",
+     "a": "Learners in Edify Nuva's FDE programs get 1:1 resume, LinkedIn and portfolio reviews and mock interviews. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Bring your resume to a Saturday class",
+   "body": "In Hyderabad, come to the free Saturday afternoon class at our Gachibowli campus and ask an advisor to read your engagement blocks. Outside Hyderabad, join the free online demo every Saturday at 11:00 AM IST.",
+   "ctas": [
+    {
+     "label": "Reserve a Saturday seat",
+     "href": "/free-fde-class-hyderabad"
+    },
+    {
+     "label": "Join the online demo",
+     "href": "/online-fde-course#demo",
+     "style": "ghost"
+    }
+   ]
+  }
+ ]
+}

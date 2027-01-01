@@ -1,0 +1,162 @@
+{
+  "path": "/knowledge-base/what-is-salesforce-data-360",
+  "title": "What Is Salesforce Data 360 (Data Cloud)? | Edify Nuva",
+  "description": "Data 360 is the new name for Salesforce Data Cloud. It joins customer data from many systems into one profile. See how it works and why Agentforce needs it.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "Data 360 is the new name for Salesforce Data Cloud.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is Salesforce Data 360?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What is Salesforce Data 360?",
+      "lead": "Data 360 is Salesforce's data platform, known until its renaming as Data Cloud. It brings customer data from many systems into one profile that Salesforce apps, automations and AI agents can use.",
+      "aside": {
+        "type": "photo",
+        "src": "dashDark",
+        "alt": "A dashboard of usage charts on a screen"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "What it does, step by step"
+        },
+        {
+          "flow": [
+            [
+              "Connect",
+              "CRM, website, data warehouse, files"
+            ],
+            [
+              "Map",
+              "Match fields to a common model"
+            ],
+            [
+              "Unify",
+              "Work out which records are the same person"
+            ],
+            [
+              "Use",
+              "Segments, automations, Agentforce"
+            ]
+          ]
+        },
+        "A shopper may be \"R. Rao\" in the store system, an email address on the website and a phone number in support. Unifying them gives a service agent, human or AI, one history to work from.",
+        {
+          "h2": "Zero copy, in plain terms"
+        },
+        "Zero copy lets Data 360 use data where it already lives, in platforms such as Snowflake, Databricks and Google BigQuery, without loading a second copy ([Salesforce](https://www.salesforce.com/data/)). You still have to agree on field names, owners and access rules.",
+        {
+          "h2": "Data 360, CRM or data warehouse"
+        },
+        {
+          "table": [
+            [
+              "",
+              "Main job"
+            ],
+            [
+              "Salesforce CRM",
+              "Run daily sales and service work"
+            ],
+            [
+              "Data warehouse",
+              "Store and analyze data for the whole company"
+            ],
+            [
+              "Data 360",
+              "Join customer data and put it to work in Salesforce"
+            ]
+          ]
+        },
+        {
+          "h2": "Common early mistakes"
+        },
+        {
+          "ul": [
+            "Connecting every source before choosing one use case.",
+            "Matching people on name alone.",
+            "Leaving out consent and data retention rules until launch week."
+          ]
+        },
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Salesforce: Data 360",
+              "https://www.salesforce.com/data/"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Is Data 360 the same as Data Cloud?",
+          "a": "Yes. Salesforce states that Data 360 is the official new name for Data Cloud. Existing contracts keep their capabilities."
+        },
+        {
+          "q": "Does Agentforce need Data 360?",
+          "a": "Agents can work with CRM records alone. Data 360 matters when the answer depends on data outside Salesforce, such as web activity or warehouse tables."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "What is Salesforce Agentforce?",
+          "text": "Agentforce is the Salesforce platform for building AI agents that work with your CRM data.",
+          "href": "/knowledge-base/what-is-agentforce"
+        },
+        {
+          "title": "Snowflake vs Databricks: which should you learn?",
+          "text": "Snowflake began as a SQL data warehouse and Databricks began with Apache Spark.",
+          "href": "/knowledge-base/snowflake-vs-databricks"
+        },
+        {
+          "title": "Salesforce admin vs developer: which path fits you?",
+          "text": "Salesforce admins configure the platform with clicks.",
+          "href": "/knowledge-base/salesforce-admin-vs-developer"
+        },
+        {
+          "title": "Salesforce Data 360 course",
+          "text": "Unify, govern and activate customer data for AI use cases.",
+          "href": "/programs/salesforce-data-cloud-course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "path": "/fde-course-financial-district",
+  "title": "AI Course Near Financial District, Hyderabad | Edify Nuva",
+  "description": "AI and forward deployed engineer courses near the Financial District and Nanakramguda, Hyderabad. Weekend batches in Gachibowli for finance and IT staff.",
+  "blocks": [
+    {
+      "type": "hero",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Hyderabad campus",
+          "href": "/fde-course-hyderabad"
+        },
+        {
+          "label": "Financial District"
+        }
+      ],
+      "title": "AI and FDE courses near the Financial District, Hyderabad",
+      "lead": [
+        "If you work in Nanakramguda or the Financial District, the Gachibowli campus is on your side of the city. Weekend batches keep your weekdays free."
+      ],
+      "ctas": [
+        {
+          "label": "Reserve a free Saturday seat",
+          "href": "#saturday"
+        },
+        {
+          "label": "Request a callback",
+          "href": "#apply",
+          "style": "line"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Getting here",
+          "value": "By road from Nanakramguda"
+        },
+        {
+          "label": "Campus",
+          "value": "Meenakshi Tech Park, Gachibowli"
+        },
+        {
+          "label": "Batches",
+          "value": "Weekend, or live online evenings"
+        },
+        {
+          "label": "Free class",
+          "value": "Saturday afternoons"
+        }
+      ],
+      "aside": {
+        "type": "photo",
+        "src": "hydTowers",
+        "alt": "Office towers in Hyderabad"
+      }
+    },
+    {
+      "type": "split",
+      "title": "Learn AI delivery for regulated work",
+      "body": [
+        "The Financial District brings IT, banking and financial services teams together, with offices such as WaveRock in Nanakramguda ([Wikipedia](https://en.wikipedia.org/wiki/Financial_District,_Hyderabad)).",
+        "In banks and insurers, a working agent is only half the job. You also have to show who can see what, how it was tested and how to stop it. Those subjects run through every FDE program."
+      ],
+      "list": [
+        "Risk and audit staff: the ServiceNow program includes integrated risk management",
+        "Salesforce teams in banking: five modules on Financial Services Cloud",
+        "Data teams: Snowflake, Databricks or Microsoft Fabric"
+      ],
+      "media": {
+        "src": "officeHuddle",
+        "alt": "A team gathered around a laptop in an office"
+      }
+    },
+    {
+      "type": "programs",
+      "tone": "gray",
+      "title": "Seven programs near the Financial District",
+      "lead": "Choose the platform your team already runs."
+    },
+    {
+      "type": "location",
+      "title": "the Financial District to Meenakshi Tech Park",
+      "body": [
+        "Nanakramguda and Gachibowli are next to each other, so most people drive or take a cab."
+      ],
+      "routesTitle": "Ways to get here",
+      "routes": [
+        {
+          "from": "From Nanakramguda",
+          "how": "Head east toward Gachibowli junction. The map link opens the exact building."
+        },
+        {
+          "from": "From the Outer Ring Road",
+          "how": "Exit at Gachibowli and follow the map to Meenakshi Tech Park."
+        }
+      ],
+      "photo": {
+        "src": "/assets/images/campus/building.webp",
+        "alt": "Meenakshi Tech Park, Gachibowli"
+      }
+    },
+    {
+      "type": "people",
+      "title": "Alumni of our Hyderabad classes",
+      "items": [
+        {
+          "name": "Ravikiran Garimella",
+          "photo": "/assets/images/alumni/ravikiran-garimella.webp",
+          "role": "Manager",
+          "company": "Sandoz",
+          "program": "AI Product Manager"
+        },
+        {
+          "name": "Vineet Upadhyay",
+          "photo": "/assets/images/alumni/vineet-upadhyay.webp",
+          "role": "Software Development Engineer",
+          "company": "The Citco Group Limited",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Sadhan Reddy Maddula",
+          "photo": "/assets/images/alumni/sadhan-reddy-maddula.webp",
+          "role": "Lead Software Engineer",
+          "company": "Optum",
+          "program": "FullStack and AI Agents"
+        },
+        {
+          "name": "Manjala Anilkumar",
+          "photo": "/assets/images/alumni/manjala-anilkumar.webp",
+          "role": "Senior DevOps Engineer",
+          "company": "Searce",
+          "program": "Multi Cloud DevOps and AI"
+        }
+      ],
+      "note": "Roles and employers are as each alum reported them. Edify Nuva does not guarantee an interview, offer, salary, employer or timeline."
+    },
+    {
+      "type": "courses",
+      "title": "Other courses people from the Financial District take",
+      "groups": [
+        {
+          "title": "Workday",
+          "items": [
+            [
+              "Workday Finance",
+              "/programs/workday-finance-course"
+            ],
+            [
+              "Workday HCM",
+              "/programs/workday-hcm-course"
+            ],
+            [
+              "Workday Payroll",
+              "/programs/workday-payroll-course"
+            ]
+          ]
+        },
+        {
+          "title": "Workday",
+          "items": [
+            [
+              "Workday HCM",
+              "/programs/workday-hcm-course"
+            ],
+            [
+              "Workday Finance",
+              "/programs/workday-finance-course"
+            ],
+            [
+              "Workday Integrations",
+              "/programs/workday-integrations-course"
+            ]
+          ]
+        },
+        {
+          "title": "AI and data",
+          "items": [
+            [
+              "AI Engineer: GenAI and Agentic",
+              "/programs/ai-agentic-engineer-course"
+            ],
+            [
+              "Data Engineering and AI",
+              "/programs/ai-data-engineering-course"
+            ],
+            [
+              "Power BI and AI Agents",
+              "/programs/power-bi-course"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions from the Financial District",
+      "items": [
+        {
+          "q": "Which FDE program suits banking and finance teams?",
+          "a": "Pick the platform you use. Salesforce includes Financial Services Cloud, ServiceNow includes integrated risk management and security operations, and the data programs cover governed access."
+        },
+        {
+          "q": "Can my company send a group?",
+          "a": "Yes. See [training for organizations](/for-organizations) or ask an advisor for a callback."
+        },
+        {
+          "q": "Are there classes outside office hours?",
+          "a": "Yes. Weekend batches run on campus, and evening batches run live online."
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "id": "saturday",
+      "title": "Sit in a free class before you decide",
+      "body": [
+        "Watch an AI agent get built, look at a finished project and ask a trainer anything."
+      ],
+      "facts": [
+        {
+          "label": "On campus",
+          "value": "Every Saturday afternoon, Gachibowli"
+        },
+        {
+          "label": "Live online",
+          "value": "Every Saturday, 11:00 AM IST"
+        },
+        {
+          "label": "Length",
+          "value": "About two hours"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ],
+      "form": {
+        "title": "Reserve a seat",
+        "source": "Saturday class, the Financial District page",
+        "button": "Reserve my seat"
+      }
+    }
+  ]
+}

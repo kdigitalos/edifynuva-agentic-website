@@ -1,0 +1,150 @@
+{
+  "path": "/knowledge-base/what-is-snowflake-cortex",
+  "title": "What Is Snowflake Cortex AI? Features Explained | Edify Nuva",
+  "description": "Snowflake Cortex is the set of AI features that run inside Snowflake, next to your data. Compare AI Functions, Analyst, Search and Agents, with examples.",
+  "card": {
+    "category": "Knowledge base",
+    "topic": "Enterprise platforms",
+    "date": "2026-12-30",
+    "summary": "Snowflake Cortex is the set of AI features that run inside Snowflake, next to your data.",
+    "read": "2 min"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "theme": "white",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Knowledge base",
+          "href": "/knowledge-base"
+        },
+        {
+          "label": "What is Snowflake Cortex?"
+        }
+      ],
+      "badge": "Enterprise platforms",
+      "title": "What is Snowflake Cortex?",
+      "lead": "Snowflake Cortex is the group of AI features built into Snowflake. They let you summarize text, search documents, ask questions of tables and run agents without moving the data to another service.",
+      "aside": {
+        "type": "photo",
+        "src": "dataPresent",
+        "alt": "A woman explaining a dashboard to her team"
+      }
+    },
+    {
+      "type": "prose",
+      "toc": true,
+      "content": [
+        {
+          "h2": "Four features, four jobs"
+        },
+        {
+          "table": [
+            [
+              "Feature",
+              "What it does",
+              "Example"
+            ],
+            [
+              "AI Functions",
+              "Call a model from SQL",
+              "Label 10,000 reviews as positive or negative"
+            ],
+            [
+              "Cortex Analyst",
+              "Turns a question into SQL",
+              "\"Sales by region last quarter?\""
+            ],
+            [
+              "Cortex Search",
+              "Finds passages in text",
+              "Clauses about late delivery"
+            ],
+            [
+              "Cortex Agents",
+              "Plans and combines the others",
+              "Explain why returns rose, using both"
+            ]
+          ]
+        },
+        "Cortex Search mixes vector search, keyword search and reranking ([Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-overview)). Cortex Agents run under Snowflake's own access privileges ([Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents)).",
+        {
+          "h2": "A first example in SQL"
+        },
+        "With AI Functions, a model call looks like any other column. A query can pass each review to `AI_CLASSIFY` with your list of categories, and save the label in a new table. Try 100 rows first and check them by hand, because you pay for each row processed.",
+        {
+          "h2": "What makes Analyst answers reliable"
+        },
+        "Cortex Analyst needs a semantic model: a description of your tables, measures and business terms. If \"active customer\" means a purchase in the past 90 days, write that down once. Without it, two people asking the same question may get two different numbers.",
+        {
+          "h2": "Sources",
+          "id": "sources"
+        },
+        {
+          "src": [
+            [
+              "Snowflake: Cortex AI Functions",
+              "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql"
+            ],
+            [
+              "Snowflake: Cortex Search",
+              "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-overview"
+            ],
+            [
+              "Snowflake: Cortex Agents",
+              "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents"
+            ]
+          ],
+          "checked": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "theme": "tint",
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Do I need Python to use Cortex?",
+          "a": "No. AI Functions work in SQL. Python helps when you build an app or a pipeline around them."
+        },
+        {
+          "q": "Which Cortex feature should I learn first?",
+          "a": "AI Functions. They need no setup beyond access rights, and they teach you how model calls behave on your own data."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "cols": true,
+      "id": "related",
+      "title": "Keep reading",
+      "items": [
+        {
+          "title": "Snowflake vs Databricks: which should you learn?",
+          "text": "Snowflake began as a SQL data warehouse and Databricks began with Apache Spark.",
+          "href": "/knowledge-base/snowflake-vs-databricks"
+        },
+        {
+          "title": "What is RAG, and how does it work?",
+          "text": "RAG, or retrieval augmented generation, looks up relevant passages and gives them to a language model before it answers.",
+          "href": "/knowledge-base/what-is-rag"
+        },
+        {
+          "title": "What is a vector database?",
+          "text": "A vector database stores text and images as numbers so you can search by meaning.",
+          "href": "/knowledge-base/what-is-a-vector-database"
+        },
+        {
+          "title": "Snowflake Data Engineering course",
+          "text": "One pipeline, from raw events to a governed answer.",
+          "href": "/programs/snowflake-data-engineering-course"
+        }
+      ]
+    }
+  ]
+}
