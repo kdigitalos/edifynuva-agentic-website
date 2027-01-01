@@ -28,13 +28,6 @@
     if(visit.pages.length>12)visit.pages=[visit.pages[0]].concat(visit.pages.slice(-11));
     sessionStorage.setItem(visitKey,JSON.stringify(visit));
   } catch(_) {}
-  // The thank-you page shows the reference of the enquiry just sent.
-  if (location.pathname.replace(/\.html$/, '') === '/thankyou') {
-    try {
-      var ref = sessionStorage.getItem('edify_enquiry_number'), lead = document.querySelector('.hero .lead');
-      if (/^LEAD-\d+$/.test(ref || '') && lead) { var rp = document.createElement('p'); rp.className = 'lead'; rp.textContent = 'Your reference is ' + ref + '.'; lead.parentNode.insertBefore(rp, lead.nextSibling); }
-    } catch (_) {}
-  }
 
   // Header menus: hover on desktop, click and keyboard everywhere.
   function closeMenus() { $$('.has-menu.open').forEach(function (x) { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); }); }
@@ -173,12 +166,12 @@
       fetch('/api/intake', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || 'failed'); return j; }); })
         .then(function (j) {
-          st.textContent = 'Thank you. ' + (j.number ? 'Your reference is ' + j.number + '. ' : '') + (bro ? pdf ? 'Your brochure is ready.' : 'We will send the brochure within one working day.' : 'An advisor will call you within one working day.'); st.className = 'lf-st ok'; givePdf(bro);
+          st.textContent = 'Thank you. ' + (bro ? pdf ? 'Your brochure is ready.' : 'We will send the brochure within one working day.' : 'An advisor will call you within one working day.'); st.className = 'lf-st ok'; givePdf(bro);
           form.reset(); sid = null;
           track({ event: 'advisor_request_submit', form_source: payload.sourceLabel, page: location.pathname });
           track({ event: 'generate_lead', form_source: payload.sourceLabel, program: about || prog || '', page: location.pathname });
           // A brochure request stays here, so the PDF button can be used. Every other enquiry goes to the thank-you page.
-          if (!bro) { try { sessionStorage.setItem('edify_enquiry_number', j.number || ''); } catch (_) {} setTimeout(function () { location.assign('/thankyou'); }, 600); }
+          if (!bro) { setTimeout(function () { location.assign('/thankyou'); }, 600); }
         })
         .catch(function () { err('We could not send this just now. Please call +91 99635 71616 (India) or +1 256 388 7766 (US), or message us on WhatsApp.'); givePdf(bro); })
         .then(function () { btn.disabled = false; });

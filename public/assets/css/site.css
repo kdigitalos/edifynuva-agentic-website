@@ -352,3 +352,10 @@ body{font-size:16.5px}.wrap,.site-h>.wrap{width:calc(100% - 40px)}.site-h>.wrap{
 .ring figure:nth-of-type(3){right:3%;top:-1%;width:21%;height:21%;border:6px solid #fff}
 @keyframes ring-turn{to{transform:rotate(360deg)}}@keyframes ring-in{to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.ring svg,.ring path{animation:none}.ring path{stroke-dashoffset:0}}
+
+/* After an enquiry */
+.thanks{padding:96px 0 120px;text-align:center}
+.thanks img{margin:0 auto 28px;display:block}
+.thanks .lead{max-width:34em;margin:16px auto 20px}
+.thanks a{font-weight:600}
+@media (max-width:640px){.thanks{padding:56px 0 72px}.thanks img{width:120px;height:auto}}

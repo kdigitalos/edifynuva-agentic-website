@@ -236,7 +236,11 @@ function tags(b) {
   return section(b, `<div class="split"><div class="split-t"><h2>${inline(b.title)}</h2>${paras(b.body)}</div><ul class="tags">${b.items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`);
 }
 
-const R = { hero, logos, stats, split, table, audience, curriculum, journey, rows, features, people, gallery, modes, event, form, steps, salary, quote, news, location, faq, cta, prose, catalog, platforms, tags, tracks, strip, related, grouped, workshops };
+// The page shown after an enquiry: the same message as on the previous site.
+function thanks(b) {
+  return `<section class="thanks"><div class="wrap"><img src="/assets/images/thank-you.webp" alt="" width="162" height="163"><h1>${inline(b.title)}</h1><p class="lead">${inline(b.text)}</p><p><a href="${b.link.href}">${esc(b.link.label)}</a></p></div></section>`;
+}
+const R = { hero, thanks, logos, stats, split, table, audience, curriculum, journey, rows, features, people, gallery, modes, event, form, steps, salary, quote, news, location, faq, cta, prose, catalog, platforms, tags, tracks, strip, related, grouped, workshops };
 export function render(block) {
   const f = R[block.type] || HOME_BLOCKS[block.type];
   if (!f) throw new Error(`unknown block type: ${block.type}`);

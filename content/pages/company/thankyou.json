@@ -1,85 +1,17 @@
 {
  "path": "/thankyou",
  "noindex": true,
- "title": "Thank You, Your Request Has Reached Us | Edify Nuva",
- "description": "Thanks for reaching out to Edify Nuva. Your request has been received and a course advisor will contact you using the details you provided.",
+ "title": "Thank You for Contacting Edify Nuva",
+ "description": "Thanks for reaching out to Edify Nuva. A course advisor will get back to you the same business day.",
  "blocks": [
   {
-   "type": "hero",
-   "theme": "navy",
-   "crumbs": [
-    {
-     "label": "Home",
-     "href": "/"
-    },
-    {
-     "label": "Thank you"
-    }
-   ],
-   "badge": "Request received",
-   "title": "Thank you for contacting Edify Nuva",
-   "lead": "Your request has been received. Our team will contact you using the details you provided, usually the same business day. Prefer not to wait? Message us on WhatsApp.",
-   "ctas": [
-    {
-     "label": "Continue to the website",
-     "href": "/"
-    },
-    {
-     "label": "WhatsApp us",
-     "href": "https://wa.me/919515175554",
-     "style": "ghost",
-     "icon": "chat"
-    }
-   ]
-  },
-  {
-   "type": "rows",
-   "kicker": "While you wait",
-   "title": "Useful pages before your advisor call",
-   "cols": true,
-   "items": [
-    {
-     "icon": "rocket",
-     "title": "Forward deployed engineering programs",
-     "text": "Compare the seven FDE programs",
-     "href": "/forward-deployed-engineer-course"
-    },
-    {
-     "icon": "layers",
-     "title": "All programs",
-     "text": "The full catalog by family",
-     "href": "/programs"
-    },
-    {
-     "icon": "calendar",
-     "title": "Free Saturday class",
-     "text": "Visit the Gachibowli campus",
-     "href": "/free-fde-class-hyderabad"
-    },
-    {
-     "icon": "users",
-     "title": "Alumni",
-     "text": "Graduates, roles and employers",
-     "href": "/alumni"
-    }
-   ]
-  },
-  {
-   "type": "cta",
-   "title": "Want to talk sooner?",
-   "body": "Call the India desk any day from 7 AM to 9 PM IST, or message us on WhatsApp.",
-   "ctas": [
-    {
-     "label": "Call +91 99635 71616",
-     "href": "tel:+919963571616",
-     "icon": "phone"
-    },
-    {
-     "label": "Back to the homepage",
-     "href": "/",
-     "style": "ghost"
-    }
-   ]
+   "type": "thanks",
+   "title": "Thank you for contacting Edify Nuva.",
+   "text": "Your request has been received. Our team will contact you using the details you provided.",
+   "link": {
+    "label": "To know more, continue to our website.",
+    "href": "/"
+   }
   }
  ]
 }
