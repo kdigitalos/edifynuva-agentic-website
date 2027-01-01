@@ -29,6 +29,13 @@
     sessionStorage.setItem(visitKey,JSON.stringify(visit));
   } catch(_) {}
 
+  // On laptops the floating buttons wait until the seven programs have scrolled away, so they never cover the list.
+  (function () {
+    var list = document.querySelector('.home .seven'), dock = document.querySelector('.dock');
+    if (!list || !dock || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function (es) { dock.classList.toggle('away', es[es.length - 1].isIntersecting); }, { rootMargin: '-90px 0px 0px 0px' }).observe(list);
+  })();
+
   // Header menus: hover on desktop, click and keyboard everywhere.
   function closeMenus() { $$('.has-menu.open').forEach(function (x) { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); }); }
   $$('.has-menu > button').forEach(function (b) {
