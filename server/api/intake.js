@@ -1,6 +1,8 @@
 import { parseCommunicationPreferences } from './_lib/communication-preferences.js';
 import catalog from './_lib/program-catalog.json' with { type: 'json' };
 import phoneRules from './_lib/phone-rules.json' with { type: 'json' };
+import brochures from './_lib/brochures.json' with { type: 'json' };
+import { emailProblem, madeUpPhone } from './_lib/contact-check.js';
 import { crmApiBase } from './_lib/crm-config.js';
 // Admissions enquiries belong to Edify Nuva.
 const BRAND_LABEL = 'Edify Nuva';
@@ -155,6 +157,8 @@ export default async function handler(req, res) {
     return respond(res, 400, { ok: false, error: 'Please enter a valid mobile number.' });
   }
 
+  // A brochure is handed over only for a real-looking mobile number and an email address that can receive mail.
+  const brochure = typeof body.brochure === 'string' && Object.hasOwn(brochures, body.brochure) ? brochures[body.brochure].file : '';
   const email = String(body.email || '').trim().toLowerCase();
   if (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return respond(res, 400, {ok:false,error:'Please enter a valid email.'});
   if (!isWebsiteEmail && (!phone.startsWith(phoneCountryCode + ' ') || !/^\+[1-9]\d{7,14}$/.test(phone.replace(/[ ()-]/g,'')))) return respond(res,400,{ok:false,error:'Please check the country code and mobile number.'});
@@ -162,6 +166,11 @@ export default async function handler(req, res) {
     const national = phone.slice(phoneCountryCode.length).replace(/\D/g, '').replace(/^0+/, '');
     if (!new RegExp(`^(?:${phoneRules[phoneCountryCode]})$`).test(national)) return respond(res, 400, { ok: false, error: 'Please check the country code and mobile number.' });
     if (isRateLimited('phone:' + phoneCountryCode + national, RATE_MAX_PER_PHONE)) return tooMany(res);
+  }
+  if (brochure) {
+    if (!phone || madeUpPhone(phone.slice(phoneCountryCode.length).replace(/\D/g, ''))) return respond(res, 400, { ok: false, field: 'phone', error: 'Please enter your own mobile number.' });
+    const problem = await emailProblem(email);
+    if (problem) return respond(res, 400, { ok: false, field: 'email', error: problem });
   }
   // Enquiry and advisor forms defer communication consent to a separate process.
   // Preserve explicitly supplied legacy preferences without inferring opt-ins.
@@ -266,7 +275,7 @@ export default async function handler(req, res) {
       expiresAt: String(result.webChat.expiresAt || '').slice(0, 40)
     } : null;
     const emailDelivery=isWebsiteEmail?{status:['accepted','needs_review','unavailable','rate_limited'].includes(result.emailDelivery?.status)?result.emailDelivery.status:'unavailable'}:null;
-    return respond(res, 200, { ok: true, number: result.number, replayed:result.replayed === true,...(emailDelivery?{emailDelivery}:{}), ...(webChat && webChat.token ? { webChat } : {}) });
+    return respond(res, 200, { ok: true, number: result.number, ...(brochure ? { brochure } : {}), replayed:result.replayed === true,...(emailDelivery?{emailDelivery}:{}), ...(webChat && webChat.token ? { webChat } : {}) });
   } catch (error) {
     console.error('CRM intake request failed:', error && ['AbortError','TimeoutError'].includes(error.name) ? 'timeout' : 'network error');
     return respond(res, 502, { ok: false, error: 'Unable to submit right now. Please try again.' });

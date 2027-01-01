@@ -196,6 +196,11 @@
       ]
     },
     {
+      "type": "strip",
+      "text": "Take the full FDE syllabus with you: 30 modules, every project and the tools.",
+      "button": "Get the FDE brochure"
+    },
+    {
       "type": "faq",
       "title": "Questions from Ameerpet",
       "items": [

@@ -42,7 +42,8 @@ const calls = `<div class="calls" id="calls" role="dialog" aria-label="Call Edif
 
 const pageType = (u) => (u === '/' ? 'home' : /forward-deployed-ai-engineer-course$/.test(u) || u === '/forward-deployed-engineer-course' ? 'fde_program' : /^\/(programs|courses)\//.test(u) ? 'course' : /^\/fde-course-|^\/online-fde|^\/free-fde/.test(u) ? 'location' : 'content');
 
-const BROCHURES = JSON.parse(readFileSync(new URL('../../content/data/brochures.json', import.meta.url), 'utf8')); // course page -> its finished PDF
+// page -> its finished brochure. The PDF address stays on the server, which sends it once the details are checked.
+const BROCHURES = Object.fromEntries(Object.entries(JSON.parse(readFileSync(new URL('../../server/api/_lib/brochures.json', import.meta.url), 'utf8'))).flatMap(([id, b]) => b.pages.map((u) => [u, { id, name: b.name }])));
 export function page({ path, title, description, body, schema = [], noindex = false, preview = false, ogImage, ogAlt = "", article = null, program = "", crm = "" }) {
   const url = SITE.origin + (path === '/' ? '/' : path);
   const og = ogImage || '/assets/images/og/og-default.jpg';
@@ -68,7 +69,7 @@ ${article ? `<meta property="article:published_time" content="${article.publishe
 <link rel="stylesheet" href="/assets/css/site.css?v=__V__">
 ${ld}
 </head>
-<body${program ? ` data-program="${esc(program)}"` : ""}${crm ? ` data-crm="${esc(crm)}"` : ""}${BROCHURES[path] ? ` data-pdf="${BROCHURES[path]}"` : ""}>
+<body${program ? ` data-program="${esc(program)}"` : ""}${crm ? ` data-crm="${esc(crm)}"` : ""}${BROCHURES[path] ? ` data-bro="${BROCHURES[path].id}" data-bro-name="${esc(BROCHURES[path].name)}"` : ""}>
 ${preview ? '' : `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${SITE.gtm}" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>`}
 ${header(path)}
 <main id="main">

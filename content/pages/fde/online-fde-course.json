@@ -363,6 +363,11 @@
    "note": "Pay depends on experience, employer, location and work authorization. Edify Nuva does not guarantee an interview, offer, salary, employer, location or timeline. India figures and more are in the [FDE salary guide](/forward-deployed-engineer-salary)."
   },
   {
+   "type": "strip",
+   "text": "Take the full FDE syllabus with you: 30 modules, every project and the tools.",
+   "button": "Get the FDE brochure"
+  },
+  {
    "type": "faq",
    "title": "Questions about learning online",
    "open": true,

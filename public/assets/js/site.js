@@ -81,7 +81,7 @@
   });
 
   // One dialog, two jobs: apply for a batch, or ask for the brochure. The page's own course is already chosen.
-  var dlg = document.getElementById('apply'), prog = document.body.getAttribute('data-program'), pdf = document.body.getAttribute('data-pdf');
+  var dlg = document.getElementById('apply'), prog = document.body.getAttribute('data-program'), pdf = document.body.getAttribute('data-bro'), broName = document.body.getAttribute('data-bro-name');
   // The page an enquiry came from, in words: the course on a course page, otherwise the page's own address.
   var here = prog || (location.pathname.replace(/\.html$/, '').replace(/\/$/, '').split('/').pop() || 'home').replace(/-/g, ' ').replace(/\b(fde|ai|uk|uae|usa)\b/g, function (w) { return w.toUpperCase(); }).replace(/^./, function (c) { return c.toUpperCase(); });
   if (dlg) {
@@ -90,10 +90,10 @@
     $$('a[href="#apply"],a[href="#brochure"]').forEach(function (a) {
       a.addEventListener('click', function (e) {
         if (typeof dlg.showModal !== 'function') return;
-        var bro = a.getAttribute('href') === '#brochure', name = prog || 'course';
+        var bro = a.getAttribute('href') === '#brochure', name = prog || broName || 'course';
         e.preventDefault(); mnav.hidden = true;
         ti.textContent = bro ? 'Get the ' + name + ' brochure' : base.t;
-        su.textContent = bro ? (pdf ? 'The PDF is ready to open as soon as you send this. An advisor follows up with the next batch dates and the fee.' : 'Tell us where to send it. An advisor shares the brochure with the next batch dates and the fee.') : base.s;
+        su.textContent = bro ? (pdf ? 'Enter a valid mobile number and email, and you can download the PDF straight away. An advisor follows up with the next batch dates and the fee.' : 'Tell us where to send it. An advisor shares the brochure with the next batch dates and the fee.') : base.s;
         go.textContent = bro ? (pdf ? 'Get the PDF' : 'Send me the brochure') : base.b;
         df.setAttribute('data-source', bro ? 'Brochure request: ' + name : base.d);
         df.querySelector('.lf-st').textContent = '';
@@ -142,11 +142,11 @@
   // Lead forms post to the same intake endpoint as the current site.
   $$('form[data-lead]').forEach(function (form) {
     var st = form.querySelector('.lf-st'), btn = form.querySelector('button[type=submit]'), sid = null;
-    // Courses with a finished brochure hand it over at once, even if the lead system is down.
-    function givePdf(bro) {
-      if (!pdf || !bro) return;
-      var a = document.createElement('a'); a.href = pdf; a.target = '_blank'; a.rel = 'noopener'; a.className = 'btn btn-line lf-pdf'; a.textContent = 'Open the brochure (PDF)';
-      a.addEventListener('click', function () { track({ event: 'brochure_download', file_name: pdf.split('/').pop() }); });
+    // The server sends the brochure's address only after it has checked the phone number and the email.
+    function givePdf(file) {
+      if (!/^\/assets\/brochures\/[\w-]+\.pdf$/.test(file || '')) return;
+      var a = document.createElement('a'); a.href = file; a.setAttribute('download', file.split('/').pop()); a.className = 'btn btn-primary lf-pdf'; a.textContent = 'Download the brochure (PDF)';
+      a.addEventListener('click', function () { track({ event: 'brochure_download', file_name: file.split('/').pop() }); });
       st.appendChild(a);
     }
     form.addEventListener('submit', function (e) {
@@ -158,29 +158,31 @@
       var cc = form.elements.cc, code = v('cc').slice(1), rule = new RegExp('^(?:' + cc.options[cc.selectedIndex].getAttribute('data-p') + ')$'), num = phone.replace(/\D/g, '').replace(/^0+/, '');
       if (num.indexOf(code) === 0 && (phone.charAt(0) === '+' || !rule.test(num))) num = num.slice(code.length).replace(/^0+/, '');
       if (!/^\+?[0-9 ().-]+$/.test(phone) || !rule.test(num)) return err('Please check the mobile number and country code.', 'phone');
-      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err('Please enter a valid email.', 'email');
+      if (pdf && /^Brochure/.test(form.getAttribute('data-source')) && !email) return err('Please add your email to get the brochure.', 'email');
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(email)) return err('Please enter a valid email.', 'email');
       sid = sid || (window.crypto && crypto.randomUUID ? crypto.randomUUID() : undefined);
       // The page decides the course. The label always names the page and the form; the program goes along when the lead system's own catalog has it.
       var sel = form.elements.programName, pick = sel ? sel.options[sel.selectedIndex] : null, about = v('programName');
       var crm = pick ? pick.hasAttribute('data-crm') ? about : '' : document.body.getAttribute('data-crm');
       var bro = /^Brochure/.test(form.getAttribute('data-source')), tail = ' page, ' + [bro ? 'Brochure' : form.getAttribute('data-kind') || 'Form', about].filter(Boolean).join(', ');
       var payload = { name: name, email: email, phone: v('cc') + ' ' + num, phoneCountryCode: v('cc'), formType: 'general', source: 'web', sourceLabel: (here.slice(0, Math.max(0, 66 - tail.length)) + tail).slice(0, 66), pageUrl: location.href, submissionId: sid, website: v('website') };
+      if (bro && pdf) { payload.brochure = pdf; crm = crm || broName; }
       if (crm) payload.programName = crm;
       // The form says we reply on WhatsApp and email. It never asks for marketing updates, so none are allowed.
       payload.consent = true; if (visit) payload.visit = visit;
       payload.communicationPreferences = { version: 1, responseChannels: ['whatsapp'].concat(email ? ['email'] : []), marketing: { email: false, whatsapp: false } };
       btn.disabled = true; st.textContent = 'Sending...'; st.className = 'lf-st';
       fetch('/api/intake', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
-        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || !j.ok) throw new Error(j.error || 'failed'); return j; }); })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || !j.ok) { var x = new Error(j.error || 'failed'); x.field = j.field; throw x; } return j; }); })
         .then(function (j) {
-          st.textContent = 'Thank you. ' + (bro ? pdf ? 'Your brochure is ready.' : 'We will send the brochure within one working day.' : 'An advisor will call you within one working day.'); st.className = 'lf-st ok'; givePdf(bro);
+          st.textContent = 'Thank you. ' + (bro ? j.brochure ? 'Your brochure is ready.' : 'We will send the brochure within one working day.' : 'An advisor will call you within one working day.'); st.className = 'lf-st ok'; givePdf(bro && j.brochure);
           form.reset(); sid = null;
           track({ event: 'advisor_request_submit', form_source: payload.sourceLabel, page: location.pathname });
           track({ event: 'generate_lead', form_source: payload.sourceLabel, program: about || prog || '', page: location.pathname });
           // A brochure request stays here, so the PDF button can be used. Every other enquiry goes to the thank-you page.
           if (!bro) { setTimeout(function () { location.assign('/thankyou'); }, 600); }
         })
-        .catch(function () { err('We could not send this just now. Please call +91 99635 71616 (India) or +1 256 388 7766 (US), or message us on WhatsApp.'); givePdf(bro); })
+        .catch(function (x) { if (x && x.field) return err(x.message, x.field); err('We could not send this just now. Please call +91 99635 71616 (India) or +1 256 388 7766 (US), or message us on WhatsApp.'); })
         .then(function () { btn.disabled = false; });
     });
   });

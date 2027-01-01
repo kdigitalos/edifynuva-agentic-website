@@ -1,0 +1,54 @@
+{
+  "fde": {
+    "name": "Forward Deployed AI Engineer",
+    "file": "/assets/brochures/Edify-Nuva-Forward-Deployed-AI-Engineer.pdf",
+    "pages": [
+      "/programs/forward-deployed-ai-engineer-course",
+      "/",
+      "/fde-ai-data-track",
+      "/fde-business-product-track",
+      "/fde-course-for-career-switchers",
+      "/fde-course-for-students",
+      "/fde-course-for-working-professionals",
+      "/fde-platform-engineering-track",
+      "/forward-deployed-engineer-course",
+      "/forward-deployed-engineer-salary",
+      "/online-fde-course-india",
+      "/online-fde-course-uae",
+      "/online-fde-course-uk",
+      "/online-fde-course-usa",
+      "/online-fde-course",
+      "/fde-course-ameerpet",
+      "/fde-course-banjara-hills",
+      "/fde-course-financial-district",
+      "/fde-course-gachibowli",
+      "/fde-course-hitec-city",
+      "/fde-course-hyderabad",
+      "/fde-course-jubilee-hills",
+      "/fde-course-kondapur",
+      "/fde-course-kukatpally",
+      "/fde-course-madhapur"
+    ]
+  },
+  "servicenow-fde": {
+    "name": "ServiceNow Forward Deployed AI Engineer",
+    "file": "/assets/brochures/Edify-Nuva-ServiceNow-Forward-Deployed-AI-Engineer.pdf",
+    "pages": [
+      "/programs/servicenow-forward-deployed-ai-engineer-course"
+    ]
+  },
+  "data-engineering": {
+    "name": "Data Engineering & AI",
+    "file": "/assets/brochures/Edify-Nuva-Data-Engineering-and-AI.pdf",
+    "pages": [
+      "/programs/ai-data-engineering-course"
+    ]
+  },
+  "product-manager": {
+    "name": "AI Product Manager",
+    "file": "/assets/brochures/Edify-Nuva-AI-Product-Manager.pdf",
+    "pages": [
+      "/programs/ai-product-manager-course"
+    ]
+  }
+}

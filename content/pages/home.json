@@ -67,7 +67,13 @@
       "tone": "gray",
       "id": "programs",
       "title": "Three tracks, aligned to one client project",
-      "lead": "Pick a program. The platform changes and the way of working stays the same. Every stage ends at a gate, where the client decides to go, change or stop."
+      "lead": "Pick a program. The platform changes and the way of working stays the same. Every stage ends at a gate, where the client decides to go, change or stop.",
+      "ctas": [
+        {
+          "label": "Get the FDE brochure",
+          "href": "#brochure"
+        }
+      ]
     },
     {
       "type": "whatis",

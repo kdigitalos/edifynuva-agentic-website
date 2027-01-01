@@ -180,6 +180,11 @@
       "lead": "All of them run in person at the Gachibowli campus and share the same business and AI modules."
     },
     {
+      "type": "strip",
+      "text": "Take the full FDE syllabus with you: 30 modules, every project and the tools.",
+      "button": "Get the FDE brochure"
+    },
+    {
       "type": "faq",
       "theme": "tint",
       "title": "HITEC City questions",

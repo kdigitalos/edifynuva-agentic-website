@@ -71,7 +71,7 @@ export function tracks(b) {
 
 // ---------- brochure: one line after the tools ----------
 export function strip(b) {
-  return section(b, `<div class="strip"><p>${esc(b.text)}</p>${btns([{ label: 'Get the brochure', href: '#brochure' }, { label: 'Sit in a free class', href: '/free-fde-class-hyderabad', style: 'line' }])}</div>`);
+  return section(b, `<div class="strip"><p>${esc(b.text)}</p>${btns([{ label: b.button || 'Get the brochure', href: '#brochure' }, { label: 'Sit in a free class', href: '/free-fde-class-hyderabad', style: 'line' }])}</div>`);
 }
 
 // ---------- related courses in the same family ----------
