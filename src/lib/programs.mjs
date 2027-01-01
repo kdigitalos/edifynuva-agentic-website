@@ -179,7 +179,7 @@ export const PROGRAMS = [
   {
     id: 'fabric', name: 'Microsoft Fabric Forward Deployed AI Engineer', short: 'Microsoft Fabric FDE', unit: 'Microsoft Fabric', logo: L + 'fabric.svg',
     href: '/programs/microsoft-fabric-forward-deployed-ai-engineer-course', isNew: true,
-    line: 'OneLake, Data Factory, Power BI, data agents', suits: 'Data engineers who know SQL and Python. Spark, KQL and DAX are taught', count: 10,
+    line: 'OneLake, Data Factory, Power BI, Data agents', suits: 'Data engineers who know SQL and Python. Spark, KQL and DAX are taught', count: 10,
     builds: 'One Order Fulfillment Exception Workbench, from source to Power BI, a live event view and a data agent',
     tools: ['Fabric notebooks', 'Copy jobs', 'Data Factory pipelines', 'Warehouse', 'Eventhouse', 'Power BI and DAX', 'Data agents', 'Git integration'],
     ends: 'A final demonstration, with 75 of 100 points suggested to complete',

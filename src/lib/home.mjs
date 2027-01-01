@@ -17,7 +17,7 @@ const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { 
 
 // ---------- home hero: the live site's shape, headline left and the seven programs right ----------
 function homehero(b) {
-  return `<section class="hero home"><div class="wrap"><div class="hero-g"><div class="hero-t"><h1>${esc(b.title).replace(/==(.+?)==/, '<span class="hl">$1</span>')}</h1>${paras(b.lead, 'lead')}${btns(b.ctas)}</div><nav class="seven" aria-label="FDE programs"><div class="seven-h"><h2>${esc(b.listTitle)}</h2>${b.listNote ? `<p>${esc(b.listNote)}</p>` : ''}</div><ul>${PROGRAMS.map((x) => `<li><a href="${x.href}">${logoOf(x)}<b>${esc(x.name)}</b><span>${esc(x.line)}</span></a></li>`).join('')}</ul></nav></div></div></section>`;
+  return `<section class="hero home"><div class="wrap"><div class="hero-g"><div class="hero-t"><h1>${esc(b.title).replace(/==(.+?)==/, '<span class="hl">$1</span>')}</h1>${paras(b.lead, 'lead')}${btns(b.ctas)}</div><nav class="seven" aria-label="FDE programs"><div class="seven-h"><h2>${esc(b.listTitle)}</h2>${b.listNote ? `<p>${esc(b.listNote)}</p>` : ''}</div><ul>${PROGRAMS.map((x) => `<li><a href="${x.href}">${logoOf(x)}<b>${esc(x.name)}</b><span>${esc(x.line).replaceAll(', ', '<i> · </i>')}</span></a></li>`).join('')}</ul></nav></div></div></section>`;
 }
 function programs(b) {
   const list = PROGRAMS.filter((x) => x.id !== b.except);

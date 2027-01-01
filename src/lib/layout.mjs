@@ -65,7 +65,7 @@ ${article ? `<meta property="article:published_time" content="${article.publishe
 <meta name="theme-color" content="#ffffff"><meta name="format-detection" content="telephone=no">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/images/brand/favicon.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png" sizes="180x180"><link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..800&family=Inter:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v=__V__">
 ${ld}
 </head>
