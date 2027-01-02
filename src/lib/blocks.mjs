@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import { icon, iconsFor } from './icons.mjs';
 import { ALUMNI, companyLogo, alumCard, TOOLS } from './alumni.mjs';
 import { SITE } from './site.mjs';
+import { PROGRAMS } from './programs.mjs';
 import { HOME_BLOCKS } from './home.mjs';
 import { stock, POOL, ALT } from './photos.mjs';
 import { proof, tracks, strip, related, grouped } from './course.mjs';
@@ -217,8 +218,10 @@ function prose(b) {
 }
 
 // ---------- catalog, platforms, tags ----------
+// FDE programs take their tags from PROGRAMS, so this list, the menu and the home page always match
+const catMeta = (x) => PROGRAMS.find((g) => g.href === x.href)?.line || x.meta;
 function catalog(b) {
-  return section(b, `${head(b)}<div class="cat">${b.families.map((f) => `<div class="cat-f" id="${slug(f.name)}"><h3>${esc(f.name)}</h3><ul>${f.items.map((x) => `<li><a href="${x.href}"><b>${esc(x.title)}</b>${x.meta ? `<span>${esc(x.meta)}</span>` : ''}</a></li>`).join('')}</ul></div>`).join('')}</div>`);
+  return section(b, `${head(b)}<div class="cat">${b.families.map((f) => `<div class="cat-f" id="${slug(f.name)}"><h3>${esc(f.name)}</h3><ul>${f.items.map((x) => `<li><a href="${x.href}"><b>${esc(x.title)}</b>${catMeta(x) ? `<span>${esc(catMeta(x)).replaceAll(', ', ' · ')}</span>` : ''}</a></li>`).join('')}</ul></div>`).join('')}</div>`);
 }
 function platforms(b) {
   return section(b, `${head(b)}<div class="plat">${b.items.map((x) => `<article>${x.logo ? `<img src="${x.logo}" alt="">` : ''}<h3>${inline(x.title)}</h3>${p(x.text)}<ul>${x.items.map((m) => `<li><b>${esc(m.title)}</b><span>${esc(m.text)}</span></li>`).join('')}</ul>${btns(x.ctas)}</article>`).join('')}</div>`);

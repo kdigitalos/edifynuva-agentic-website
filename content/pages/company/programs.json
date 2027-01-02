@@ -108,38 +108,31 @@
           "items": [
             {
               "title": "Forward Deployed AI Engineer",
-              "href": "/programs/forward-deployed-ai-engineer-course",
-              "meta": "AWS, Terraform, Kubernetes, AI security"
+              "href": "/programs/forward-deployed-ai-engineer-course"
             },
             {
               "title": "Salesforce Forward Deployed AI Engineer",
-              "href": "/programs/salesforce-forward-deployed-ai-engineer-course",
-              "meta": "Agentforce, Data 360, Apex, AIforce"
+              "href": "/programs/salesforce-forward-deployed-ai-engineer-course"
             },
             {
               "title": "ServiceNow Forward Deployed AI Engineer",
-              "href": "/programs/servicenow-forward-deployed-ai-engineer-course",
-              "meta": "AI agents, IntegrationHub, ITSM, SecOps"
+              "href": "/programs/servicenow-forward-deployed-ai-engineer-course"
             },
             {
               "title": "Workday Forward Deployed AI Engineer",
-              "href": "/programs/workday-forward-deployed-ai-engineer-course",
-              "meta": "HCM, Extend, Orchestrate, Sana"
+              "href": "/programs/workday-forward-deployed-ai-engineer-course"
             },
             {
               "title": "Snowflake Forward Deployed AI Engineer",
-              "href": "/programs/snowflake-forward-deployed-ai-engineer-course",
-              "meta": "Snowpark, Dynamic Tables, Cortex, Streamlit"
+              "href": "/programs/snowflake-forward-deployed-ai-engineer-course"
             },
             {
               "title": "Databricks Forward Deployed AI Engineer",
-              "href": "/programs/databricks-forward-deployed-ai-engineer-course",
-              "meta": "Lakeflow, Unity Catalog, MLflow, Genie"
+              "href": "/programs/databricks-forward-deployed-ai-engineer-course"
             },
             {
               "title": "Microsoft Fabric Forward Deployed AI Engineer",
-              "href": "/programs/microsoft-fabric-forward-deployed-ai-engineer-course",
-              "meta": "OneLake, Data Factory, Power BI, data agents"
+              "href": "/programs/microsoft-fabric-forward-deployed-ai-engineer-course"
             }
           ]
         },
@@ -249,7 +242,7 @@
             {
               "title": "AI Engineer: GenAI and Agentic",
               "href": "/programs/ai-agentic-engineer-course",
-              "meta": "GenAI, agentic"
+              "meta": "RAG, LangGraph, MCP, Evals"
             },
             {
               "title": "Data Analyst and AI",
@@ -269,7 +262,7 @@
             {
               "title": "Databricks Data Engineering",
               "href": "/programs/databricks-data-engineering-course",
-              "meta": "Spark, Delta Lake, Unity Catalog"
+              "meta": "Spark, Lakeflow, Unity Catalog"
             },
             {
               "title": "Microsoft Fabric Data Engineering",

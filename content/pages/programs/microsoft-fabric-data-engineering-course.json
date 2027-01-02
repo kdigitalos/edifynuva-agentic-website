@@ -1,10 +1,10 @@
 {
   "path": "/programs/microsoft-fabric-data-engineering-course",
   "title": "Microsoft Fabric Training in Hyderabad | Edify Nuva",
-  "description": "Microsoft Fabric data engineering training: OneLake, Lakehouse, Data Factory, Warehouse, KQL and Power BI. In person in Hyderabad or live online.",
+  "description": "Microsoft Fabric data engineering training in ten modules: OneLake, Spark, Data Factory, KQL, Power BI and data agents. In Hyderabad or live online.",
   "course": {
     "name": "Microsoft Fabric Data Engineering course",
-    "description": "Microsoft Fabric data engineering training: OneLake, Lakehouse, Data Factory, Warehouse, KQL and Power BI. In person in Hyderabad or live online.",
+    "description": "Microsoft Fabric data engineering training in ten modules: OneLake, Spark, Data Factory, KQL, Power BI and data agents. In Hyderabad or live online.",
     "modes": [
       "Onsite",
       "Online"
@@ -36,7 +36,7 @@
       "facts": [
         {
           "label": "Curriculum",
-          "value": "10 modules, each with a lab"
+          "value": "10 modules in one connected project"
         },
         {
           "label": "You build",
@@ -67,7 +67,7 @@
       "points": [
         {
           "title": "Move and model data",
-          "text": "Data Factory, Lakehouse, Spark, Warehouse and T-SQL."
+          "text": "OneLake, Data Factory, Lakehouse, Spark, Warehouse and T-SQL."
         },
         {
           "title": "Real time and governance",
@@ -81,139 +81,58 @@
     },
     {
       "type": "curriculum",
-      "lead": "10 modules, each ending in a lab. Open a line to see the lessons.",
+      "id": "curriculum",
       "sections": [
         {
-          "title": "Architecture, workspaces, capacity and OneLake",
-          "meta": "Module 1",
-          "summary": "Choose the right Fabric item, identity and engine.",
+          "title": "Microsoft Fabric Data Engineering",
+          "line": "From source to Power BI and a data agent",
+          "meta": "10 modules",
+          "summary": "One project runs through all ten modules, from the first workspace to the client handoff.",
           "modules": [
-            "Tenant, Entra identities, capacity, workspaces and items",
-            "Lakehouse, Warehouse, SQL endpoint, Eventhouse and model",
-            "A development workspace with separate roles",
-            "Lakehouse files and tables",
-            "Capacity problems told apart from permission problems"
-          ],
-          "lab": "Trace a file to a Lakehouse table and name the identity that read it."
-        },
-        {
-          "title": "Lakehouse, Spark and Delta engineering",
-          "meta": "Module 2",
-          "summary": "Turn typed source data into bronze, silver and gold.",
-          "modules": [
-            "Fabric Spark notebooks and lazy execution",
-            "Schema, casts, time zones and quarantine",
-            "Bronze receipts, silver events and gold measures",
-            "Duplicates removed before Delta MERGE",
-            "PySpark and SQL compared"
-          ],
-          "lab": "Gold gives the known answer, and a repeated shipment never becomes another order."
-        },
-        {
-          "title": "Data Factory: Copy, pipelines, Dataflows and mirroring",
-          "meta": "Module 3",
-          "summary": "Choose data movement by source and operating needs.",
-          "modules": [
-            "Copy jobs, pipelines, Dataflow Gen2, mirroring and shortcuts",
-            "Connections, gateways, credentials and owners",
-            "A batch load with schema, errors and receipts",
-            "Watermarks and change data capture by connector",
-            "Replay, renames and partial success"
-          ],
-          "lab": "Load the data twice and show the second run adds nothing."
-        },
-        {
-          "title": "Fabric Warehouse, T-SQL and modeling",
-          "meta": "Module 4",
-          "summary": "Publish a stable model on the right SQL surface.",
-          "modules": [
-            "Warehouse against the read-only Lakehouse endpoint",
-            "Fact and dimension grains, keys and unknown members",
-            "Endpoint freshness",
-            "Spark SQL and T-SQL differences",
-            "Totals that match Power BI"
-          ],
-          "lab": "A SQL user reproduces the known answer from gold, with no multiplied totals."
-        },
-        {
-          "title": "Orchestration, testing and operations",
-          "meta": "Module 5",
-          "summary": "Automate the workflow with safe recovery.",
-          "modules": [
-            "A pipeline for ingestion, notebook, validation and publishing",
-            "Unit tests and SQL checks in isolated data",
-            "Retries only where a repeat is safe",
-            "Monitor hub alerts",
-            "The last good data time, on show"
-          ],
-          "lab": "Fail a notebook after ingestion, then rerun with no duplicates and no stale dashboard."
-        },
-        {
-          "title": "Real-Time Intelligence: Eventstreams and KQL",
-          "meta": "Module 6",
-          "summary": "Analyze live events with a clear replay rule.",
-          "modules": [
-            "The KQL you need: filter, summarize, join, latest event",
-            "An Eventstream into an Eventhouse",
-            "Event time, late arrival and duplicates",
-            "A Real-Time Dashboard matched to gold",
-            "Activator in test mode"
-          ],
-          "lab": "The live view shows distinct events and matches the batch metric at the same moment."
-        },
-        {
-          "title": "Security, OneLake governance and sharing",
-          "meta": "Module 7",
-          "summary": "Check every source, engine and user boundary.",
-          "modules": [
-            "Entra groups, workspace roles, item and data permissions",
-            "OneLake, SQL and model security",
-            "OneLake, SQL, report and agent paths each tested",
-            "Shortcuts across workspaces",
-            "Labels, lineage and endorsement"
-          ],
-          "lab": "One team sees only its own rows on every path, including drill-through."
-        },
-        {
-          "title": "Power BI semantic models, DAX and Direct Lake",
-          "meta": "Module 8",
-          "summary": "Build a model people can explain, with secure reports.",
-          "modules": [
-            "A semantic model over approved gold tables",
-            "A star schema with deliberate filters",
-            "DAX measures for eligible and late orders",
-            "Import, DirectQuery or Direct Lake",
-            "Row and object security tested as the viewer"
-          ],
-          "lab": "The report and the SQL agree under the same filters."
-        },
-        {
-          "title": "Fabric data agents, Copilot and evaluated AI",
-          "meta": "Module 9",
-          "summary": "Answer permitted questions without overstating the agent.",
-          "modules": [
-            "Copilot, Fabric data agents and external agents",
-            "A data agent over approved sources",
-            "Source permissions checked",
-            "Read-only limits",
-            "30 test cases, including restricted and adversarial ones"
-          ],
-          "lab": "The agent returns the permitted metric and refuses the questions it should refuse."
-        },
-        {
-          "title": "Performance, capacity, CI/CD and handoff",
-          "meta": "Module 10",
-          "summary": "Deploy a solution someone else can measure and recover.",
-          "modules": [
-            "Spark, SQL and report workloads profiled",
-            "Capacity use and throttling against billing",
-            "Fabric Git integration and deployment pipelines",
-            "Development and test bindings",
-            "Regression, recovery and handover"
-          ],
-          "lab": "Another engineer deploys your solution, gets the same result and follows your runbook."
+            {
+              "title": "Workspaces, capacity and OneLake",
+              "text": "Tenants, capacity units with a usage budget, workspace roles and shortcuts."
+            },
+            {
+              "title": "Lakehouse, Spark and Delta",
+              "text": "PySpark notebooks, Delta tables, MERGE, and bronze, silver and gold layers."
+            },
+            {
+              "title": "Data Factory ingestion",
+              "text": "Copy jobs, pipelines, Dataflow Gen2, mirroring and shortcuts, and when to use each."
+            },
+            {
+              "title": "Warehouse, T-SQL and modeling",
+              "text": "Lakehouse, Warehouse or SQL database, T-SQL transformations and a star schema."
+            },
+            {
+              "title": "Orchestration and testing",
+              "text": "Pipelines with triggers and retries, pytest and T-SQL tests, alerts and a runbook."
+            },
+            {
+              "title": "Eventstreams, Eventhouse and KQL",
+              "text": "Live events, KQL queries, Real-Time Dashboards and Activator rules."
+            },
+            {
+              "title": "Security and OneLake governance",
+              "text": "Row and column security checked as the real user, labels, lineage and audit logs."
+            },
+            {
+              "title": "Semantic models, DAX and Direct Lake",
+              "text": "Measures defined once, storage modes, and Power BI reports with row-level security."
+            },
+            {
+              "title": "Data agents and Copilot",
+              "text": "A read-only data agent grounded in Fabric IQ and tested on 30 cases."
+            },
+            {
+              "title": "Capacity, CI/CD and FDE handoff",
+              "text": "Capacity Metrics, Git integration, deployment pipelines, rollback and a runbook."
+            }
+          ]
         }
-      ]
+      ],
+      "layout": "grouped"
     },
     {
       "type": "split",
@@ -238,15 +157,21 @@
         "Microsoft Fabric",
         "Power BI",
         "Python",
+        "PySpark",
         "T-SQL",
         "OneLake",
         "Data Factory",
-        "Fabric notebooks",
-        "Eventhouse and KQL",
+        "Dataflow Gen2",
+        "pytest",
+        "Eventstream",
+        "Eventhouse",
+        "KQL",
+        "Activator",
+        "DAX",
         "Direct Lake",
         "Fabric data agents",
         "Copilot",
-        "Git"
+        "Git integration"
       ]
     },
     {
@@ -306,7 +231,7 @@
         },
         {
           "q": "Does the course prepare me for DP-700 or DP-600?",
-          "a": "The Microsoft Fabric data engineering course follows its own assessment and is not a DP-700 or DP-600 preparation course. For PL-300 and DP-600 topics, look at the Power BI course, or ask an advisor to suggest a plan that covers both."
+          "a": "The last module maps what you have learned to DP-700 and DP-600, so you know which topics to revise. The Microsoft Fabric data engineering course follows its own assessment and is not an exam preparation course. For PL-300 topics, look at the Power BI course, or ask an advisor to suggest a plan."
         },
         {
           "q": "How is this different from the Microsoft Fabric FDE program?",
