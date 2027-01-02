@@ -36,7 +36,7 @@ function gates(b) {
 
 // ---------- trainers ----------
 function trainers(b) {
-  return section(b, `<div class="split"><div class="split-t">${head(b)}${btns(b.ctas)}${b.photo ? `<figure class="ph">${img(b.photo.src, b.photo.alt, { pos: b.photo.pos })}</figure>` : ''}</div><ul class="tr">${b.items.map((x) => `<li>${x.photo ? img(x.photo, x.name, { pos: 'center 20%' }) : `<span class="mono" aria-hidden="true">${esc(x.name.split(' ').map((w) => w[0]).join(''))}</span>`}<div><h3>${esc(x.name)}</h3><p class="r">${esc(x.role)}</p>${p(x.text)}${linkedIn(x)}</div></li>`).join('')}</ul></div>`);
+  return section(b, `<div class="split"><div class="split-t">${head(b)}${btns(b.ctas)}${b.photo ? `<figure class="ph">${img(b.photo.src, b.photo.alt, { pos: b.photo.pos })}</figure>${b.photo.caption ? `<p class="src">${esc(b.photo.caption)}</p>` : ''}` : ''}</div><ul class="tr">${b.items.map((x) => `<li>${x.photo ? img(x.photo, x.name, { pos: 'center 20%' }) : `<span class="mono" aria-hidden="true">${esc(x.name.split(' ').map((w) => w[0]).join(''))}</span>`}<div><h3>${esc(x.name)}</h3><p class="r">${esc(x.role)}</p>${p(x.text)}${linkedIn(x)}</div></li>`).join('')}</ul></div>`);
 }
 
 // ---------- alumni: people with their employer's logo, then quotes ----------

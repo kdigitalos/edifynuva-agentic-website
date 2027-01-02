@@ -209,8 +209,9 @@
     {
       "type": "trainers",
       "photo": {
-        "src": "boardHands",
-        "alt": "A system diagram being drawn on a whiteboard"
+        "src": "/assets/images/campus/full-session.webp",
+        "alt": "Six people from the session standing in front of a hall full of learners",
+        "caption": "A full hall at our Gachibowli campus."
       },
       "tone": "gray",
       "title": "The people behind the programs",
