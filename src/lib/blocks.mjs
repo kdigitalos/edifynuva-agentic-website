@@ -37,7 +37,7 @@ export function btn(b, i = 0) {
   const cls = b.style === 'ghost' || b.style === 'soft' || b.style === 'dark' ? 'line' : b.style || (i === 0 ? 'primary' : 'line');
   const bro = /brochure|syllabus/i.test(b.label || '') && (!b.href || b.href === '#apply'), u = bro ? '#brochure' : b.href || '#apply';
   if (bro) b = { ...b, label: 'Get the brochure' };
-  return `<a class="btn btn-${cls}" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${esc(b.label)}${b.label === 'Start now' ? icon('onward', 'go') : ''}</a>`;
+  return `<a class="btn btn-${cls}" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${esc(b.label)}</a>`;
 }
 export const btns = (arr) => (arr && arr.length ? `<div class="btns">${arr.map(btn).join('')}</div>` : '');
 export function head(b, cls = '') {
