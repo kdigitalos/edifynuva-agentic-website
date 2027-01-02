@@ -232,7 +232,7 @@ function tags(b) {
     return section(b, `<div class="sec-head"><h2>${inline(b.title)}</h2>${paras(b.body, 'lead')}</div>${b.groups.map((g) => `<div class="cg"><div class="cg-h"><h3>${esc(g.title)}</h3>${p(g.note)}</div>${toolList(g.items)}</div>`).join('')}`);
   }
   const has = b.items.filter((t) => TOOLS[t]), rest = b.items.filter((t) => !TOOLS[t]);
-  if (has.length >= 4) return section(b, `<div class="split"><div class="split-t"><h2>${inline(b.title)}</h2>${paras(b.body)}</div><div>${toolList(has)}${rest.length ? `<p class="tools-r"><b>Also in class:</b> ${rest.map(esc).join(', ')}</p>` : ''}</div></div>`);
+  if (has.length >= 4) return section(b, `<div class="split"><div class="split-t"><h2>${inline(b.title)}</h2>${paras(b.body)}</div><div>${toolList(has)}${rest.length ? `<p class="tools-r"><b>${esc(b.also || 'Also in class')}:</b> ${rest.map(esc).join(', ')}</p>` : ''}</div></div>`);
   return section(b, `<div class="split"><div class="split-t"><h2>${inline(b.title)}</h2>${paras(b.body)}</div><ul class="tags">${b.items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`);
 }
 

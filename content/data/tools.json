@@ -172,5 +172,14 @@
  "Linux": "/assets/images/tools/linux.svg",
  "Amazon EKS": "/assets/images/tools/amazoneks.svg",
  "Velero": "/assets/images/tools/velero.svg",
- "Wazuh": "/assets/images/tools/wazuh.svg"
+ "Wazuh": "/assets/images/tools/wazuh.svg",
+ "Jest": "/assets/images/tools/jest.svg",
+ "VS Code": "/assets/images/tools/vscode.svg",
+ "WhatsApp": "/assets/images/tools/whatsapp.svg",
+ "Miro": "/assets/images/tools/miro.svg",
+ "Stripe": "/assets/images/tools/stripe.svg",
+ "Shopify": "/assets/images/tools/shopify.svg",
+ "Lucidchart": "/assets/images/tools/lucid.svg",
+ "JMeter": "/assets/images/tools/apachejmeter.svg",
+ "Selenium": "/assets/images/tools/selenium.svg"
 }

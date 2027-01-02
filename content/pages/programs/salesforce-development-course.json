@@ -27,9 +27,9 @@
           "label": "Salesforce Dev (Apex & LWC)"
         }
       ],
-      "badge": "Apex, LWC, Integrations, Agentforce actions",
+      "badge": "Apex, LWC, Integrations, Agentforce actions, MCP tools",
       "title": "Salesforce Developer course: Apex and LWC",
-      "lead": "A code-first program: Apex, SOQL, Lightning Web Components and integrations, then custom Agentforce actions shipped with tests and CI/CD.",
+      "lead": "A code-first program: Apex, SOQL, Lightning Web Components and integrations, then custom Agentforce actions and MCP tools shipped with tests and CI/CD.",
       "ctas": [
         {
           "label": "Apply or request a callback",
@@ -46,7 +46,7 @@
         "title": "What is included",
         "items": [
           "**11 curriculum sections**, from foundations to a portfolio project",
-          "**Hero project:** Service Cloud agent on Agentforce",
+          "**Hero project:** Agent-ready Salesforce application",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
           "Learn **on campus in Gachibowli** or **live online**"
@@ -148,17 +148,22 @@
         {
           "icon": "check",
           "title": "Design",
-          "text": "Data model & sharing design; Trigger & service-layer architecture; API contracts & integration patterns; Agent action & MCP tool specs"
+          "text": "Data model and sharing design; Trigger and service-layer architecture; API contracts and integration patterns; Agent action and MCP tool specs"
         },
         {
           "icon": "check",
           "title": "Build",
-          "text": "Apex classes, triggers & async jobs; Lightning Web Components & LDS; REST, GraphQL, Platform Events & callouts; Invocable actions, Agent Script & MCP tools"
+          "text": "Apex classes, triggers and async jobs; Lightning Web Components and LDS; REST, GraphQL, Platform Events and callouts; Invocable actions, Agent Script and prompt-grounded services"
+        },
+        {
+          "icon": "check",
+          "title": "Connect AI tools",
+          "text": "AIforce and the Headless Toolkit; Custom MCP tools with inherited permissions; Salesforce Development plugin for Claude Code; Agentforce Vibes and Slack Code inside engineering standards"
         },
         {
           "icon": "check",
           "title": "Ship",
-          "text": "Apex & Jest tests, code review; Salesforce DX, Git & DevOps Center CI/CD; Agentforce Testing Center & guardrails; Monitoring, adoption & value"
+          "text": "Apex and Jest tests, code review; Salesforce DX, Git and Lifecycle Center CI/CD; Agentforce Testing Center and guardrails; Release runbooks and DORA metrics"
         }
       ]
     },
@@ -482,27 +487,27 @@
       "theme": "tint",
       "kicker": "Real-time projects",
       "title": "Projects you build in class",
-      "cols": 3,
+      "cols": 2,
       "items": [
         {
-          "icon": "rocket",
-          "title": "Service Cloud agent on Agentforce",
-          "text": "Build an end-to-end Service Cloud workspace, Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarizes cases, drafts replies, and closes tier-1 tickets without a human in the loop."
-        },
-        {
-          "icon": "layers",
-          "title": "Sales Cloud + Einstein sales copilot",
-          "text": "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings."
+          "icon": "code",
+          "title": "Custom app with an Apex service layer and LWC workspace",
+          "text": "Design the data model and sharing, write bulk-safe triggers and a tested Apex service layer, and build the Lightning Web Components workspace users work in, covered by Apex and Jest tests."
         },
         {
           "icon": "plug",
-          "title": "Data Cloud unification stream",
-          "text": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops."
+          "title": "REST integration with Platform Events",
+          "text": "Connect an outside system with named credentials, REST callouts and Platform Events. Handle limits, timeouts, retries and replayed messages so the integration fails safely."
         },
         {
-          "icon": "code",
-          "title": "Your AI Salesforce agent in a controlled project environment",
-          "text": "Pick a partner workflow. Deploy a production agent into a Salesforce org, Agentforce + Atlas Reasoning + Data Cloud, that handles cases, drafts updates, and accelerates service & sales resolution."
+          "icon": "rocket",
+          "title": "Agentforce agent with custom Apex actions",
+          "text": "Write invocable Apex actions and Agent Script, ground the agent in Data 360, and prove it in the Agentforce Testing Center with guardrails and a clean handoff to a person."
+        },
+        {
+          "icon": "layers",
+          "title": "Capstone: agent-ready Salesforce application",
+          "text": "Join the app, the integration and the agent in one release. Expose one MCP tool through Headless 360, test it from Claude, and deliver it all through Git and a Lifecycle Center pipeline."
         }
       ]
     },
@@ -510,39 +515,44 @@
       "type": "tags",
       "kicker": "Tools you'll master",
       "title": "Tools you work with",
-      "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+      "also": "Salesforce products and other tools",
+      "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
       "items": [
         "Salesforce",
-        "Sales Cloud",
-        "Service Cloud",
-        "Marketing Cloud",
-        "Data Cloud",
-        "Experience Cloud",
-        "Agentforce",
-        "Atlas Reasoning",
-        "Einstein",
-        "Flow Builder",
-        "Apex",
-        "LWC",
-        "SOQL / SOSL",
-        "OmniStudio",
-        "Visualforce",
-        "MuleSoft",
-        "Tableau",
-        "Heroku",
-        "Salesforce CLI",
-        "Workbench",
-        "Trailhead",
-        "OpenAI",
-        "LangChain",
-        "LangGraph",
-        "MCP",
+        "JavaScript",
+        "GraphQL",
+        "VS Code",
         "Git",
         "GitHub",
-        "AWS",
+        "GitHub Actions",
+        "Jest",
+        "Playwright",
+        "MCP",
+        "Claude Code",
+        "MuleSoft",
         "Slack",
-        "DevOps Center",
-        "Cursor AI"
+        "Apex",
+        "SOQL / SOSL",
+        "Lightning Web Components",
+        "Lightning Design System",
+        "Salesforce CLI",
+        "Salesforce DX",
+        "Code Builder",
+        "Schema Builder",
+        "Platform Events",
+        "Agentforce",
+        "Agent Script",
+        "Prompt Builder",
+        "Agentforce Testing Center",
+        "Agentforce Vibes",
+        "Slack Code",
+        "AIforce",
+        "Headless 360",
+        "Data 360",
+        "Lifecycle Center (DevOps Center)",
+        "PMD",
+        "UTAM",
+        "Provar"
       ]
     },
     {
@@ -584,7 +594,7 @@
         {
           "icon": "rise",
           "title": "Salesforce DevOps Engineer",
-          "text": "Run Git-driven CI/CD, DevOps Center and quality gates."
+          "text": "Run Git-driven CI/CD, Lifecycle Center and quality gates."
         },
         {
           "icon": "rise",
@@ -598,22 +608,22 @@
       "theme": "navy",
       "kicker": "Certification",
       "title": "Agent-Ready Salesforce Engineer certificate",
-      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent-Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "body": "Awarded for designing, building and deploying an agent-ready Salesforce application: Apex, Lightning Web Components, an integration and an Agentforce agent with custom actions. It is evaluated against the Agent-Ready rubric and the Platform Developer I & II, JavaScript Developer I and Agentforce Specialist competencies.",
       "points": [
         {
           "icon": "shield",
           "title": "Mapped to known credentials",
-          "text": "The course work is mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+          "text": "The course work is mapped to Platform Developer I & II, JavaScript Developer I and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
         },
         {
           "icon": "shield",
           "title": "Project artifact included",
-          "text": "The certificate names your project and links to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact."
+          "text": "The certificate names your project and links to the deployed Salesforce application and its Agentforce agent."
         },
         {
           "icon": "shield",
           "title": "Enhanced skill validation",
-          "text": "Graded against the 2026 Agent-Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail, a level 1-5 band."
+          "text": "Graded against the Agent-Ready rubric: Apex and LWC build, integration design, Agentforce actions, test coverage, CI/CD, safety and monitoring. No pass/fail, a level 1-5 band."
         },
         {
           "icon": "shield",
@@ -693,7 +703,7 @@
         {
           "icon": "doc",
           "title": "Portfolio",
-          "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+          "text": "Guidance on a GitHub portfolio with your unlocked packages, Apex services, LWC components, MCP tool and agent tests, plus a working org link and a public verification URL, reviewed 1:1, not via template."
         },
         {
           "icon": "user",
@@ -720,15 +730,15 @@
         },
         {
           "q": "Do I get a Salesforce dev org to build on?",
-          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
+          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab and project is built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
         },
         {
-          "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
-          "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+          "q": "Are Platform Developer I & II and JavaScript Developer I covered?",
+          "a": "Yes. The curriculum is mapped to Platform Developer I & II, JavaScript Developer I and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
         },
         {
-          "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
-          "a": "You actually build. The Agentforce track is hands-on, you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a dev org. Nothing in the agent track is theory-only."
+          "q": "Will I write real code for Agentforce agents?",
+          "a": "Yes. You write invocable Apex actions and Agent Script, build prompt-grounded services, expose a governed MCP tool through Headless 360, and test your agent in the Agentforce Testing Center before you deploy it into a dev org."
         },
         {
           "q": "How is the learning workload structured?",
@@ -740,7 +750,7 @@
         },
         {
           "q": "Online, weekend, or on-campus?",
-          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project, only the schedule changes."
+          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format covers the same curriculum, the same projects and the same capstone, only the schedule changes."
         },
         {
           "q": "What if I fall behind, or can't continue mid-class?",

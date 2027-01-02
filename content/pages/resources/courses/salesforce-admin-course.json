@@ -26,9 +26,9 @@
      "label": "Salesforce Admin"
     }
    ],
-   "badge": "Salesforce, Admin, Flow, Agentforce, Enrolling now",
+   "badge": "Admin, Flow, Apex and LWC, Sales and Service Cloud, Agentforce",
    "title": "Salesforce Admin course in Hyderabad and online",
-   "lead": "Master the Salesforce admin foundation. Configure Profiles, Permission Sets, Org-Wide Defaults, Sharing Rules, custom objects, validation rules, Flow automation and the full reports and dashboards stack on a Developer Edition org.",
+   "lead": "Start with the admin foundation: users, permission sets, sharing, custom objects, validation rules, Flow, reports and dashboards. Then add Apex and LWC, business analysis, testing, integrations, Sales and Service Cloud, and Agentforce on a Developer Edition org.",
    "ctas": [
     {
      "label": "Download the brochure",
@@ -43,7 +43,7 @@
    "facts": [
     {
      "label": "Curriculum",
-     "value": "8 sections, 54 modules"
+     "value": "9 sections, 76 modules"
     },
     {
      "label": "Learn",
@@ -63,9 +63,9 @@
     "title": "What you will ship",
     "items": [
      "**A production-grade Salesforce org:** Profiles, Permission Sets, OWD, Sharing Rules, custom objects, validation rules and Flow automation",
-     "**A complete security model:** role hierarchy, sharing rules, manual sharing, field-level security and impersonation testing across Sales, Service and Marketing personas",
+     "**A complete security model:** role hierarchy, sharing rules, manual sharing, field-level security and access checks across Sales and Service personas",
      "**Reports, dashboards and analytics:** joined reports, summary formulas, bucket fields, dynamic dashboards and scheduled subscriptions",
-     "**A portfolio recruiters trust:** a fully configured Developer Edition org and a Salesforce Certified Administrator aligned credential"
+     "**A portfolio recruiters trust:** a fully configured Developer Edition org with a working Agentforce agent and a Salesforce Certified Administrator aligned credential"
     ],
     "cta": {
      "label": "Contact a Salesforce advisor",
@@ -181,17 +181,17 @@
     {
      "icon": "spark",
      "title": "Agent-Ready skills",
-     "text": "Build, deploy and monitor Agentforce agents on the Atlas Reasoning Engine with Prompt Builder and Data Cloud grounding, not Trailhead demos."
+     "text": "Build, deploy and monitor Agentforce agents on the Atlas Reasoning Engine with Prompt Builder and Data 360 grounding, not Trailhead demos."
     },
     {
      "icon": "rocket",
      "title": "A shipped project",
-     "text": "A live multi-cloud Salesforce build (Sales + Service + Agentforce) deployed through DX and DevOps Center on a Developer Edition org with a public verification URL."
+     "text": "A live Salesforce build (Sales, Service and Agentforce) deployed through Salesforce DX and a Lifecycle Center pipeline on a Developer Edition org, with a public verification URL."
     },
     {
      "icon": "shield",
      "title": "Verifiable credential",
-     "text": "The 2026 Agent-Ready rubric aligned to Admin, Platform Developer I, AI Associate and AI Specialist, graded 1 to 5, with a public verification URL."
+     "text": "The Agent-Ready rubric aligned to Salesforce Administrator, Platform Developer I and Agentforce Specialist, graded 1 to 5, with a public verification URL."
     },
     {
      "icon": "handshake",
@@ -207,8 +207,8 @@
    "items": [
     {
      "when": "Foundations",
-     "title": "Platform Admin & Business Analysis",
-     "text": "Multi-cloud architecture, Profiles, Permission Sets, OWD and Sharing Rules; custom objects, fields, relationships, validation rules and Flow Builder; reports, dashboards, Einstein Analytics and Data Cloud essentials; the BA toolkit of requirements gathering, user stories, agile delivery and UAT. **You ship:** a fully configured Salesforce org with a complete security model, custom data model and Flow-driven automation aligned to a documented business case."
+     "title": "Platform Admin and Business Analysis",
+     "text": "Users, Profiles, Permission Sets, OWD and Sharing Rules; custom objects, relationships, validation rules and Flow; approvals, data quality, reports and dashboards; the BA toolkit of discovery, user stories, process maps, prototypes and UAT. **You ship:** a fully configured Salesforce org with a complete security model, custom data model and Flow-driven automation aligned to a documented business case."
     },
     {
      "when": "Development",
@@ -218,12 +218,12 @@
     {
      "when": "Testing and integrations",
      "title": "Testing, REST and SOAP, and CI/CD",
-     "text": "Apex unit tests, Jest for LWC, and Selenium, Provar or Copado for UI; REST, SOAP, Bulk API, Composite API, OAuth 2.0 and Named Credentials; Platform Events, Change Data Capture, MuleSoft and External Services; CI/CD with Salesforce DX, DevOps Center and GitHub Actions. **You ship:** a fully tested Salesforce app with multi-system integrations and a Git-driven CI/CD pipeline replacing manual change sets."
+     "text": "Test planning, Apex tests, Jest for LWC, and Selenium, Provar or Copado for UI; REST, SOAP, Bulk API, Composite API, OAuth 2.0 and Named Credentials; Platform Events, Change Data Capture and MuleSoft Agent Fabric; CI/CD with Salesforce DX, Lifecycle Center (formerly DevOps Center) and GitHub Actions. **You ship:** a fully tested Salesforce app with multi-system integrations and a Git-driven CI/CD pipeline replacing manual change sets."
     },
     {
      "when": "Agentforce Sales + Service",
      "title": "Deploy agents across the customer lifecycle",
-     "text": "Use the Atlas Reasoning Engine, the Einstein Trust Layer, Prompt Builder and Data Cloud grounding. Build SDR Agents, Sales Coach, Autonomous Service Agents and custom Agent actions wired through Flow. **You ship:** one production-ready Salesforce solution that connects platform, custom development, integrations and Agentforce, with a public verification URL."
+     "text": "Run the lead to close and case to resolution processes on Sales and Service Cloud. Then use the Atlas Reasoning Engine, the Einstein Trust Layer, Prompt Builder and Data 360 grounding to build SDR Agents, Sales Coach, Service Agents and custom actions, with testing, monitoring and human handoff. **You ship:** one Salesforce solution that connects platform, custom development, integrations and Agentforce, with a public verification URL."
     }
    ]
   },
@@ -242,7 +242,7 @@
      "modules": [
       {
        "title": "Introduction to Salesforce & Modern Admin",
-       "text": "Salesforce platform architecture and multi-tenant cloud infrastructure; Multi-cloud ecosystem: Sales, Service, Marketing, Commerce, Data Cloud; The Salesforce platform in the AI era: how Salesforce operates with Agentforce; Agentforce capabilities, Einstein intelligence, and Data Cloud integration; Developer org configuration and Personal Developer Edition setup; Admin career pathways and certification roadmap; Key learning outcomes: platform fundamentals, AI integration, modern admin opportunities"
+       "text": "Salesforce platform architecture and multi-tenant cloud infrastructure; Multi-cloud ecosystem: Sales, Service, Marketing, Commerce, Data 360 (formerly Data Cloud); The Salesforce platform in the AI era: how Salesforce operates with Agentforce; Agentforce capabilities, Einstein intelligence, and Data 360 integration; Developer org configuration and Personal Developer Edition setup; Admin career pathways and certification roadmap; Key learning outcomes: platform fundamentals, AI integration, modern admin opportunities"
       },
       {
        "title": "Permissions, sharing and access control",
@@ -270,7 +270,7 @@
       },
       {
        "title": "AI & Agentforce: Implementing Intelligent Automation",
-       "text": "Architecture: Atlas Reasoning Engine, Einstein Trust Layer, licensing, and Einstein Copilot setup with permissions; Agent Builder: Service and Sales agents with topics, instructions, and custom actions using Flow; Prompt Builder: Templates, variables, grounding, and Data Cloud integration for knowledge bases; Security & Deployment: Trust Layer, privacy, compliance, multi-channel deployment, and performance monitoring; Agent Lifecycle: Setup (configure licensing) to Build (create agents with topics) to Test (validate responses) to Deploy (launch across web, mobile, Slack) to Monitor (track performance)"
+       "text": "Architecture: Atlas Reasoning Engine, Einstein Trust Layer, licensing, and Einstein Copilot setup with permissions; Agent Builder: Service and Sales agents with topics, instructions, and custom actions using Flow; Prompt Builder: Templates, variables, grounding, and Data 360 integration for knowledge bases; Security & Deployment: Trust Layer, privacy, compliance, multi-channel deployment, and performance monitoring; Agent Lifecycle: Setup (configure licensing) to Build (create agents with topics) to Test (validate responses) to Deploy (launch across web, mobile, Slack) to Monitor (track performance)"
       },
       {
        "title": "Change management and release readiness",
@@ -516,7 +516,7 @@
       },
       {
        "title": "AI Agents for Sales: Autonomous Sales Intelligence",
-       "text": "SDR Agent: lead qualification and engagement, personalized multi-channel outreach automation; Objection Handling: intelligent response generation; Next Best Action: AI-powered suggestions; Sales Coach Agent: real-time coaching and guidance for sellers, competitive intel, deal insights and recommendations; Deployment Workflow: Configure SDR Agent (topics, instructions, qualification criteria) to Integrate Data Cloud to Configure Sales Coach (coaching triggers, KPIs) to Deploy & Monitor; Agentforce SDR and Sales Coach agents work 24/7, qualifying leads, engaging prospects, and providing real-time coaching"
+       "text": "SDR Agent: lead qualification and engagement, personalized multi-channel outreach automation; Objection Handling: intelligent response generation; Next Best Action: AI-powered suggestions; Sales Coach Agent: real-time coaching and guidance for sellers, competitive intel, deal insights and recommendations; Deployment Workflow: Configure SDR Agent (topics, instructions, qualification criteria) to Integrate Data 360 to Configure Sales Coach (coaching triggers, KPIs) to Deploy & Monitor; Agentforce SDR and Sales Coach agents work 24/7, qualifying leads, engaging prospects, and providing real-time coaching"
       },
       {
        "title": "Lead qualification and conversion",
@@ -614,39 +614,53 @@
    "type": "tags",
    "kicker": "Tools you will master",
    "title": "Tools you work with",
-   "body": "The same tools Salesforce teams run in production, used inside one connected project rather than isolated exercises.",
+   "also": "Salesforce products and other tools",
+   "body": "These are the tools taught in this curriculum, used inside one connected project rather than in isolated exercises.",
    "items": [
     "Salesforce",
-    "Sales Cloud",
-    "Service Cloud",
-    "Marketing Cloud",
-    "Data Cloud",
-    "Experience Cloud",
-    "Agentforce",
-    "Atlas Reasoning",
-    "Einstein",
-    "Flow Builder",
-    "Apex",
-    "LWC",
-    "SOQL / SOSL",
-    "OmniStudio",
-    "Visualforce",
-    "MuleSoft",
-    "Tableau",
-    "Heroku",
-    "Salesforce CLI",
-    "Workbench",
-    "Trailhead",
-    "OpenAI",
-    "LangChain",
-    "LangGraph",
-    "MCP",
+    "JavaScript",
+    "VS Code",
     "Git",
     "GitHub",
-    "AWS",
+    "GitHub Actions",
+    "Jenkins",
+    "Jest",
+    "Selenium",
+    "Postman",
+    "JMeter",
+    "GraphQL",
+    "MuleSoft",
+    "Stripe",
+    "Shopify",
+    "ServiceNow",
     "Slack",
-    "DevOps Center",
-    "Cursor AI"
+    "Figma",
+    "Power BI",
+    "Tableau",
+    "Flow",
+    "Lightning App Builder",
+    "Schema Builder",
+    "Data Loader",
+    "Apex",
+    "SOQL / SOSL",
+    "Lightning Web Components",
+    "Salesforce DX",
+    "Salesforce CLI",
+    "Workbench",
+    "Lifecycle Center (DevOps Center)",
+    "Copado",
+    "Provar",
+    "ACCELQ",
+    "Balsamiq",
+    "Platform Events",
+    "Agentforce",
+    "Prompt Builder",
+    "Agentforce Testing Center",
+    "Agent Fabric",
+    "Data 360",
+    "Sales Cloud",
+    "Service Cloud",
+    "Omni-Channel"
    ]
   },
   {
@@ -661,32 +675,32 @@
      "icon": "rocket",
      "title": "Hero project: Service Cloud agent on Agentforce",
      "text": [
-      "Build an end-to-end Service Cloud workspace: Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud and Atlas Reasoning that summarizes cases, drafts replies and closes tier-1 tickets without a human in the loop.",
-      "**01** A live Service Cloud org with Case, Account and Contact workflows wired through Flow Builder and entitlements. **02** Omni-Channel intake from web, email, WhatsApp and Slack, routed to the right queue with skills-based assignment. **03** An Agentforce agent grounded on Data Cloud knowledge that summarizes cases, drafts customer replies and auto-fills work notes. **04** An Atlas Reasoning agent that closes recurring tier-1 cases such as password resets, return RMAs and status questions without human touch.",
-      "Service Cloud, Agentforce, Data Cloud, Atlas Reasoning, Flow Builder"
+      "Build an end-to-end Service Cloud workspace: Omni-Channel intake, Flow routing, and an Agentforce agent grounded in Knowledge and Data 360 that summarizes cases, drafts replies, resolves routine requests and hands the rest to a person with the context.",
+      "**01** A live Service Cloud org with Case, Account and Contact workflows wired through Flow and entitlements. **02** Case intake from web and email, routed to the right queue by skills, presence and capacity. **03** An Agentforce agent that searches Knowledge, summarizes cases and drafts customer replies. **04** Guardrails, test scenarios and a clean handoff for the cases a person must handle.",
+      "Service Cloud, Omni-Channel, Flow, Knowledge, Agentforce, Data 360"
      ]
     },
     {
      "icon": "rise",
-     "title": "Enterprise: Sales Cloud + Einstein sales copilot",
+     "title": "Sales Cloud with SDR and Sales Coach agents",
      "text": [
-      "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings.",
-      "Sales Cloud, Einstein, Agentforce"
+      "Build a lead-to-close flow on Sales Cloud with stages, products, price books and forecast categories. Add an Agentforce SDR agent that qualifies leads and drafts outreach, and a Sales Coach agent that gives sellers deal insights.",
+      "Sales Cloud, Flow, Agentforce, Data 360"
      ]
     },
     {
-     "icon": "route",
-     "title": "Real-time: Data Cloud unification stream",
+     "icon": "plug",
+     "title": "Connected app: Apex, LWC and outside systems",
      "text": [
-      "Stream events from MuleSoft, Heroku and external apps into Data Cloud, unify identities into a 360 degree profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops.",
-      "Data Cloud, MuleSoft, Marketing Cloud, Atlas Reasoning"
+      "Build a custom app with an Apex backend and a Lightning Web Components front end, then connect it to systems such as Stripe, Shopify, ServiceNow or Slack with Named Credentials, retries and tests, and release it through a CI/CD pipeline.",
+      "Apex, Lightning Web Components, Jest, Postman, GitHub Actions, Lifecycle Center"
      ]
     },
     {
      "icon": "target",
      "title": "Capstone: your AI Salesforce agent in a controlled project environment",
      "text": [
-      "Pick a partner workflow. Deploy a production agent into a Salesforce org, Agentforce plus Atlas Reasoning plus Data Cloud, that handles cases, drafts updates and speeds up service and sales resolution.",
+      "Pick a partner workflow. Deploy an agent into a Salesforce org with Agentforce, the Atlas Reasoning Engine and Data 360 that handles cases, drafts updates and speeds up service and sales resolution, backed by tests and monitoring.",
       "The project brief covers full scope, sample deployment contexts, milestones and the grading rubric (PDF, 14 pages). Ask an advisor for a copy."
      ]
     }
@@ -698,7 +712,7 @@
    "kicker": "Program certification",
    "title": "The certificate you finish with",
    "body": [
-    "Edify Nuva institute certificate: **Agent-Ready Salesforce Engineer**. Awarded for the successful design, build and production deployment of an AI agent on Salesforce Agentforce, the Atlas Reasoning Engine and Data Cloud, evaluated against the 2026 Agent-Ready rubric and Salesforce Administrator, Platform Developer I and II and Agentforce Specialist competencies."
+    "Edify Nuva institute certificate: **Agent-Ready Salesforce Engineer**. Awarded for designing, building and deploying an AI agent on Salesforce with Agentforce, the Atlas Reasoning Engine and Data 360, evaluated against the Agent-Ready rubric and the Salesforce Administrator, Platform Developer I and II and Agentforce Specialist competencies."
    ],
    "points": [
     {
@@ -714,7 +728,7 @@
     {
      "icon": "check",
      "title": "Enhanced skill validation",
-     "text": "Graded on Sales and Service Cloud design, Flow Builder and Apex build, Agentforce deployment, safety and monitoring. No pass or fail, a level 1 to 5 band."
+     "text": "Graded on Sales and Service Cloud design, Flow and Apex build, integrations, Agentforce deployment, safety and monitoring. No pass or fail, a level 1 to 5 band."
     },
     {
      "icon": "globe",
@@ -729,7 +743,7 @@
    "quotes": true,
    "kicker": "Your instructors",
    "title": "Who teaches the course",
-   "lead": "The curriculum is rewritten every platform release, so when hiring managers ask about Data Cloud harmonization, Agentforce sub-flows or Atlas Reasoning orchestration, you have already built it.",
+   "lead": "The curriculum is rewritten every platform release, so when hiring managers ask about Agentforce subagents, sharing rules or bulk-safe Apex, you have already built it.",
    "items": [
     {
      "name": "Manikanta Kona",
@@ -757,12 +771,12 @@
     {
      "icon": "doc",
      "title": "Portfolio",
-     "text": "Guidance on building a GitHub that showcases your unlocked packages, the Agentforce and Atlas Reasoning project, Flow Builder flows, Apex and LWC components and a working dev org link, reviewed one to one, not through a template."
+     "text": "Guidance on building a GitHub that showcases your unlocked packages, the Agentforce project, Flows, Apex and LWC components and a working dev org link, reviewed one to one, not through a template."
     },
     {
      "icon": "user",
      "title": "Resume",
-     "text": "A one-page resume rebuilt around the Salesforce clouds you implemented (Sales, Service, Marketing, Data Cloud), the Agentforce agent you deployed and the business outcome."
+     "text": "A one-page resume rebuilt around the Salesforce work you delivered (administration, Apex and LWC, Sales and Service Cloud), the Agentforce agent you deployed and the business outcome."
     },
     {
      "icon": "handshake",
@@ -776,7 +790,7 @@
    "theme": "navy",
    "kicker": "Two ways to learn",
    "title": "On campus in Gachibowli, or live online",
-   "lead": "Same curriculum, same mentors, same three production projects and Agentforce + Data Cloud capstone. Only the schedule changes.",
+   "lead": "Same curriculum, same mentors, same three projects and Agentforce capstone. Only the schedule changes.",
    "items": [
     {
      "tag": "Hyderabad campus",
@@ -831,8 +845,8 @@
      "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also prepares for Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on a first-attempt pass."
     },
     {
-     "q": "Will I actually build with Agentforce, Atlas Reasoning and Data Cloud?",
-     "a": "Yes. The Agentforce track is hands-on: you design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification and deploy your project agent into a dev org. Nothing in the agent track is theory-only."
+     "q": "Will I actually build with Agentforce?",
+     "a": "Yes. The Agentforce track is hands-on: you design agents with subagents, instructions and actions, write prompts in Prompt Builder, ground them in Knowledge and Data 360, test them in the Agentforce Testing Center and deploy your project agent into a dev org. Nothing in the agent track is theory-only."
     },
     {
      "q": "How is the learning workload structured?",
@@ -840,7 +854,7 @@
     },
     {
      "q": "Online, weekend or on campus?",
-     "a": "All three. On campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce and Data Cloud capstone. Only the schedule changes."
+     "a": "All three. On campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format covers the same curriculum, the same three projects and the same Agentforce capstone. Only the schedule changes."
     },
     {
      "q": "What if I fall behind, or cannot continue mid-class?",

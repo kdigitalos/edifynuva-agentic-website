@@ -27,9 +27,9 @@
           "label": "Salesforce BA / Consultant"
         }
       ],
-      "badge": "Discovery, Process design, Agentforce use cases",
+      "badge": "Discovery, Process design, UAT, Agentforce use cases, AIforce adoption",
       "title": "Salesforce Business Analyst and Consultant course",
-      "lead": "Run discovery, map processes, write user stories and design Agentforce use cases that Salesforce teams can build and adopt.",
+      "lead": "Run discovery, map processes, write user stories and design Agentforce use cases, then take them through UAT, release and adoption.",
       "ctas": [
         {
           "label": "Apply or request a callback",
@@ -46,7 +46,7 @@
         "title": "What is included",
         "items": [
           "**12 curriculum sections**, from foundations to a portfolio project",
-          "**Hero project:** Service Cloud agent on Agentforce",
+          "**Hero project:** Sales, Service and Agentforce delivery",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
           "Learn **on campus in Gachibowli** or **live online**"
@@ -142,23 +142,28 @@
       "title": "What is the Salesforce BA / Consultant program?",
       "body": [
         "A Salesforce BA / Consultant turns business requirements into configured, tested and adopted Salesforce solutions, and now into governed Agentforce agents.",
-        "Most business-analyst courses end at user stories and process maps. This program ends only when your requirements run as working Flows, Sales and Service Cloud configuration and Agentforce agents, delivered through DevOps Center with UAT evidence and adoption metrics."
+        "Most business-analyst courses end at user stories and process maps. This program ends only when your requirements run as working Flows, Sales and Service Cloud configuration and Agentforce agents, released with UAT evidence and adoption metrics."
       ],
       "points": [
         {
           "icon": "check",
           "title": "Discover",
-          "text": "Stakeholder discovery & interviews; Current-state process mapping (BPMN); Epics, user stories & acceptance criteria; Agent use-case & guardrail specs"
+          "text": "Stakeholder interviews and workshops; Current-state process mapping (BPMN); Epics, user stories and acceptance criteria; Agent use-case and guardrail specs"
         },
         {
           "icon": "check",
           "title": "Configure",
-          "text": "Data model, security & sharing; Flow Builder automation; Sales & Service Cloud setup; Agentforce topics, actions & prompts"
+          "text": "Data model, security and sharing; Record-triggered and screen flows; Sales and Service Cloud setup; Agentforce subagents, actions and prompts"
+        },
+        {
+          "icon": "check",
+          "title": "Define the data",
+          "text": "Data 360 streams, profiles and segments; KPI and dashboard requirements; Tableau Next and Slackforce Surfaces; Integration and field mapping needs"
         },
         {
           "icon": "check",
           "title": "Deliver",
-          "text": "Test plans, UAT & defect triage; DevOps Center & release management; Training, change management & go-live; Adoption & value measurement"
+          "text": "Test plans, UAT and defect triage; Release readiness, cutover and rollback; Claudeforce and Slackforce rollout and training; Adoption and value measurement"
         }
       ]
     },
@@ -194,7 +199,7 @@
         {
           "title": "Business analysis foundations and agile delivery",
           "meta": "5 modules",
-          "summary": "The BA role, agile ways of working and the artefacts every Salesforce project runs on.",
+          "summary": "The BA role, agile ways of working and the artifacts every Salesforce project runs on.",
           "modules": [
             {
               "title": "The Modern Salesforce BA Role",
@@ -202,7 +207,7 @@
             },
             {
               "title": "Agile & Scrum for Salesforce Projects",
-              "text": "Scrum roles, events and artefacts; Sprint planning, refinement, review and retrospective; Kanban and hybrid delivery on Salesforce programs; Jira, Azure DevOps and Salesforce DevOps Center work items"
+              "text": "Scrum roles, events and artifacts; Sprint planning, refinement, review and retrospective; Kanban and hybrid delivery on Salesforce programs; Jira, Azure DevOps and Salesforce DevOps Center work items"
             },
             {
               "title": "Epics, User Stories & Acceptance Criteria",
@@ -560,7 +565,7 @@
             },
             {
               "title": "Portfolio, Resume & Interviews",
-              "text": "Portfolio of artefacts, stories, maps, designs, dashboards; Resume rewrite around outcomes and clouds; BA and consultant interview case studies; Introductions to employers where your role fits"
+              "text": "Portfolio of artifacts, stories, maps, designs, dashboards; Resume rewrite around outcomes and clouds; BA and consultant interview case studies; Introductions to employers where your role fits"
             }
           ]
         }
@@ -577,27 +582,27 @@
       "theme": "tint",
       "kicker": "Real-time projects",
       "title": "Projects you build in class",
-      "cols": 3,
+      "cols": 2,
       "items": [
         {
-          "icon": "rocket",
-          "title": "Service Cloud agent on Agentforce",
-          "text": "Build an end-to-end Service Cloud workspace, Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarizes cases, drafts replies, and closes tier-1 tickets without a human in the loop."
+          "icon": "doc",
+          "title": "Discovery pack for a Salesforce program",
+          "text": "Interview stakeholders, map the current and future process in BPMN, and write epics, user stories and acceptance criteria that a delivery team can build from and trace."
         },
         {
           "icon": "layers",
-          "title": "Sales Cloud + Einstein sales copilot",
-          "text": "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings."
+          "title": "Sales Cloud and Service Cloud solution with Piper and Casey",
+          "text": "Configure lead to close and case to resolution against signed-off requirements, then scope Piper for inbound leads and Casey for cases, with instructions, guardrails and test scenarios."
         },
         {
-          "icon": "plug",
-          "title": "Data Cloud unification stream",
-          "text": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops."
+          "icon": "handshake",
+          "title": "Claude and Slack pilot rollout",
+          "text": "Plan an AIforce pilot for one team: who gets access, how success is measured, how people are trained, and the governance evidence that shows permissions were respected."
         },
         {
-          "icon": "code",
-          "title": "Your AI Salesforce agent in a controlled project environment",
-          "text": "Pick a partner workflow. Deploy a production agent into a Salesforce org, Agentforce + Atlas Reasoning + Data Cloud, that handles cases, drafts updates, and accelerates service & sales resolution."
+          "icon": "target",
+          "title": "Capstone: client-style Salesforce delivery",
+          "text": "Take one client brief from discovery through configuration, UAT, release and go-live. Finish with a value report and a public verification URL."
         }
       ]
     },
@@ -605,39 +610,38 @@
       "type": "tags",
       "kicker": "Tools you'll master",
       "title": "Tools you work with",
-      "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+      "also": "Salesforce products and other tools",
+      "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
       "items": [
         "Salesforce",
+        "Jira",
+        "Azure DevOps",
+        "Miro",
+        "Lucidchart",
+        "Tableau",
+        "Slack",
+        "Claude",
+        "MuleSoft",
+        "Snowflake",
+        "Elements.cloud",
+        "Flow Builder",
+        "Lightning App Builder",
+        "Schema Builder",
+        "Data Loader",
         "Sales Cloud",
         "Service Cloud",
-        "Marketing Cloud",
-        "Data Cloud",
+        "Omni-Channel",
         "Experience Cloud",
         "Agentforce",
-        "Atlas Reasoning",
-        "Einstein",
-        "Flow Builder",
-        "Apex",
-        "LWC",
-        "SOQL / SOSL",
-        "OmniStudio",
-        "Visualforce",
-        "MuleSoft",
-        "Tableau",
-        "Heroku",
-        "Salesforce CLI",
-        "Workbench",
-        "Trailhead",
-        "OpenAI",
-        "LangChain",
-        "LangGraph",
-        "MCP",
-        "Git",
-        "GitHub",
-        "AWS",
-        "Slack",
+        "AIforce",
+        "Claudeforce",
+        "Slackforce",
+        "Agentforce Coworker",
+        "Data 360",
+        "Tableau Next",
+        "Informatica",
         "DevOps Center",
-        "Cursor AI"
+        "Trailhead"
       ]
     },
     {
@@ -664,12 +668,12 @@
         {
           "icon": "rise",
           "title": "Agentforce Consultant",
-          "text": "Scope, design and govern Agentforce agents grounded in Data Cloud."
+          "text": "Scope, design and govern Agentforce agents grounded in Data 360."
         },
         {
           "icon": "rise",
           "title": "Sales Cloud / Service Cloud Consultant",
-          "text": "Deliver lead-to-cash and case-to-resolution processes end to end."
+          "text": "Deliver lead-to-close and case-to-resolution processes end to end."
         },
         {
           "icon": "rise",
@@ -693,22 +697,22 @@
       "theme": "navy",
       "kicker": "Certification",
       "title": "Agent-Ready Salesforce Engineer certificate",
-      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent-Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "body": "Awarded for analyzing, designing and delivering a Salesforce solution with an Agentforce agent, from discovery to go-live. It is evaluated against the Agent-Ready rubric and the Salesforce Business Analyst, Salesforce Administrator and Agentforce Specialist competencies.",
       "points": [
         {
           "icon": "shield",
           "title": "Mapped to known credentials",
-          "text": "The course work is mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+          "text": "The course work is mapped to Salesforce Business Analyst, Salesforce Administrator and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
         },
         {
           "icon": "shield",
           "title": "Project artifact included",
-          "text": "The certificate names your project and links to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact."
+          "text": "The certificate names your project and links to the delivered solution: requirements, configuration, agent design and UAT evidence."
         },
         {
           "icon": "shield",
           "title": "Enhanced skill validation",
-          "text": "Graded against the 2026 Agent-Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail, a level 1-5 band."
+          "text": "Graded against the Agent-Ready rubric: discovery and requirements, process design, Sales and Service Cloud configuration, Agentforce solution design, UAT and adoption. No pass/fail, a level 1-5 band."
         },
         {
           "icon": "shield",
@@ -788,7 +792,7 @@
         {
           "icon": "doc",
           "title": "Portfolio",
-          "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+          "text": "Guidance on a portfolio of user stories, BPMN maps, solution designs, UAT evidence and dashboards, with a public verification URL, reviewed 1:1, not via template."
         },
         {
           "icon": "user",
@@ -815,15 +819,15 @@
         },
         {
           "q": "Do I get a Salesforce dev org to build on?",
-          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
+          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab and project is built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
         },
         {
-          "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
-          "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+          "q": "Are the Salesforce Business Analyst and Administrator certifications covered?",
+          "a": "Yes. The curriculum is mapped to Salesforce Business Analyst, Salesforce Administrator and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
         },
         {
-          "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
-          "a": "You actually build. The Agentforce track is hands-on, you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a dev org. Nothing in the agent track is theory-only."
+          "q": "Do I need to code, and will I still work with Agentforce?",
+          "a": "You do not need to write code. You configure Salesforce with clicks, and you design Agentforce agents hands-on: use cases, subagents, instructions, actions, guardrails and test scenarios. You also learn to review Apex and LWC deliverables without writing them."
         },
         {
           "q": "How is the learning workload structured?",
@@ -835,7 +839,7 @@
         },
         {
           "q": "Online, weekend, or on-campus?",
-          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project, only the schedule changes."
+          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format covers the same curriculum, the same projects and the same capstone, only the schedule changes."
         },
         {
           "q": "What if I fall behind, or can't continue mid-class?",

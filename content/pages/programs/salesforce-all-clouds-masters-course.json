@@ -27,9 +27,9 @@
           "label": "Salesforce training"
         }
       ],
-      "badge": "Admin, Dev, Sales, Service & Experience Cloud, Agentforce",
+      "badge": "Admin, Apex and LWC, Data 360, Agentforce, AIforce, Sales, Service and Marketing Cloud",
       "title": "Salesforce training in Hyderabad and online",
-      "lead": "One program across admin, development and every major cloud, finished with Agentforce and Data 360 on an enterprise org.",
+      "lead": "One program across administration, development, testing and DevOps, Data 360, Agentforce and AIforce, then Sales, Service and Marketing Cloud.",
       "ctas": [
         {
           "label": "Apply or request a callback",
@@ -141,24 +141,34 @@
       "kicker": "In short",
       "title": "What does the Salesforce training cover?",
       "body": [
-        "Salesforce training covers the full platform in one program: administration, development, Agentforce and the major clouds.",
+        "Salesforce training covers the full platform in one program: administration, development, Data 360, Agentforce and the major clouds.",
         "Most courses cover one role or one cloud. This program covers admin, Flow, Apex, LWC and integrations, then testing and DevOps, Data 360, Agentforce and AIforce, then Sales Cloud, Service Cloud and Marketing Cloud, and ends with a capstone."
       ],
       "points": [
         {
           "icon": "check",
           "title": "Configure",
-          "text": "Users, profiles, permission sets & sharing; Objects, fields, relationships & data quality; Lightning apps, pages & dynamic forms; Flow Builder automation & approvals"
+          "text": "Users, permission sets and sharing; Objects, fields, relationships and data quality; Record-triggered and screen flows; Approvals, reports and dashboards"
         },
         {
           "icon": "check",
-          "title": "Deploy agents",
-          "text": "Agent Builder topics, instructions & actions; Prompt Builder grounded in Data 360; Piper, Hunter, Casey & Paige on Sales & Service; Claudeforce, Slackforce & Coworker enablement"
+          "title": "Develop and connect",
+          "text": "Apex, SOQL and bulk-safe triggers; Lightning Web Components and Jest tests; REST, GraphQL, Platform Events and MuleSoft; Salesforce exposed as MCP tools with Headless 360"
         },
         {
           "icon": "check",
-          "title": "Govern",
-          "text": "Einstein Trust Layer & Salesforce Guardian; Agent Fabric inventory & Command Center; Testing Center, DevOps Center & releases; Adoption, KPIs & value reporting"
+          "title": "Unify data and deploy agents",
+          "text": "Data 360 streams, identity resolution and segments; Agentforce subagents, instructions and actions; Prompt Builder grounded in CRM and Data 360; AIforce access for Claude and Slack"
+        },
+        {
+          "icon": "check",
+          "title": "Run the clouds",
+          "text": "Sales Cloud pipeline, forecasts, Piper and Hunter; Service Cloud cases, Omni-Channel, Casey and Paige; Marketing Cloud segments, journeys and consent"
+        },
+        {
+          "icon": "check",
+          "title": "Test, release and govern",
+          "text": "Test design, automation and quality gates; Git, Lifecycle Center and CI/CD; Trust Layer, Salesforce Guardian and Agent Fabric; Agentforce Command Center for cost and quality"
         }
       ]
     },
@@ -719,7 +729,7 @@
           "modules": [
             {
               "title": "Capstone, Unified Customer Data Grounding a Live Agent",
-              "text": "Ingest CRM, web and a Zero Copy warehouse source; Harmonise, resolve identity and build Calculated Insights; Activate segments to CRM and Marketing; pin a Slackforce Surface; Ground a Casey or Piper agent and evidence accuracy, consent and lineage with a public verification URL"
+              "text": "Ingest CRM, web and a Zero Copy warehouse source; Harmonize, resolve identity and build Calculated Insights; Activate segments to CRM and Marketing; pin a Slackforce Surface; Ground a Casey or Piper agent and evidence accuracy, consent and lineage with a public verification URL"
             },
             {
               "title": "Capstone Build, Certification Prep & Portfolio",
@@ -727,7 +737,7 @@
             },
             {
               "title": "Certification Preparation",
-              "text": "Salesforce Certified Data Cloud Consultant; Agentforce Specialist; AI Associate and Administrator (optional); Exam strategy and practice questions"
+              "text": "Salesforce Certified Data 360 Consultant; Agentforce Specialist; AI Associate and Administrator (optional); Exam strategy and practice questions"
             },
             {
               "title": "Portfolio, Resume & Interviews",
@@ -748,27 +758,27 @@
       "theme": "tint",
       "kicker": "Real-time projects",
       "title": "Projects you build in class",
-      "cols": 3,
+      "cols": 2,
       "items": [
         {
           "icon": "rocket",
           "title": "Service Cloud agent on Agentforce",
-          "text": "Build an end-to-end Service Cloud workspace, Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarizes cases, drafts replies, and closes tier-1 tickets without a human in the loop."
+          "text": "Build a Service Cloud workspace with Omni-Channel intake, Flow Builder routing, entitlements and Knowledge. Add Casey, grounded in Data 360, to summarize cases, draft replies and hand over to a person with the context."
+        },
+        {
+          "icon": "rise",
+          "title": "Sales Cloud pipeline with Piper and Hunter",
+          "text": "Take a lead to a closed deal on Sales Cloud with stages, products, price books and forecast categories. Piper qualifies inbound leads and Hunter works outbound ones, with every handoff visible to the rep."
         },
         {
           "icon": "layers",
-          "title": "Sales Cloud + Einstein sales copilot",
-          "text": "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings."
-        },
-        {
-          "icon": "plug",
-          "title": "Data Cloud unification stream",
-          "text": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops."
+          "title": "Data 360 unified customer profile",
+          "text": "Ingest CRM, web and Zero Copy warehouse data into Data 360, resolve identities and build Calculated Insights. Activate a consented segment to a Marketing Cloud journey and measure it."
         },
         {
           "icon": "code",
-          "title": "Your AI Salesforce agent in a controlled project environment",
-          "text": "Pick a partner workflow. Deploy a production agent into a Salesforce org, Agentforce + Atlas Reasoning + Data Cloud, that handles cases, drafts updates, and accelerates service & sales resolution."
+          "title": "Capstone: your AI Salesforce agent in a controlled project environment",
+          "text": "Bring it together in one Sales and Service org with Piper and Casey live, Claude and Slack enabled, and tests, accuracy checks, consent and governance evidence behind a public verification URL."
         }
       ]
     },
@@ -776,39 +786,49 @@
       "type": "tags",
       "kicker": "Tools you'll master",
       "title": "Tools you work with",
-      "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+      "also": "Salesforce products and other tools",
+      "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
       "items": [
         "Salesforce",
-        "Sales Cloud",
-        "Service Cloud",
-        "Marketing Cloud",
-        "Data Cloud",
-        "Experience Cloud",
-        "Agentforce",
-        "Atlas Reasoning",
-        "Einstein",
-        "Flow Builder",
-        "Apex",
-        "LWC",
-        "SOQL / SOSL",
-        "OmniStudio",
-        "Visualforce",
         "MuleSoft",
         "Tableau",
-        "Heroku",
-        "Salesforce CLI",
-        "Workbench",
-        "Trailhead",
-        "OpenAI",
-        "LangChain",
-        "LangGraph",
-        "MCP",
-        "Git",
-        "GitHub",
+        "Snowflake",
+        "BigQuery",
         "AWS",
         "Slack",
-        "DevOps Center",
-        "Cursor AI"
+        "MCP",
+        "Claude Code",
+        "Git",
+        "Jest",
+        "GraphQL",
+        "JavaScript",
+        "WhatsApp",
+        "Data 360",
+        "Flow Builder",
+        "Apex",
+        "Lightning Web Components",
+        "SOQL / SOSL",
+        "Agentforce",
+        "Agent Script",
+        "Prompt Builder",
+        "Agentforce Testing Center",
+        "Agentforce Command Center",
+        "AIforce",
+        "Claudeforce",
+        "Slackforce",
+        "Headless 360",
+        "Sales Cloud",
+        "Service Cloud",
+        "Omni-Channel",
+        "Marketing Cloud",
+        "Journey Builder",
+        "Experience Cloud",
+        "Lifecycle Center (DevOps Center)",
+        "Agent Fabric",
+        "Informatica",
+        "Data Loader",
+        "Agentforce Vibes",
+        "Trailhead"
       ]
     },
     {
@@ -824,13 +844,18 @@
         },
         {
           "icon": "rise",
+          "title": "Salesforce Developer (Apex & LWC)",
+          "text": "Build bulk-safe Apex, Lightning Web Components and integrations."
+        },
+        {
+          "icon": "rise",
           "title": "Agentforce Administrator / Specialist",
           "text": "Build, deploy and monitor Agentforce agents and prompt templates."
         },
         {
           "icon": "rise",
           "title": "Sales Cloud Administrator",
-          "text": "Run lead-to-cash configuration with Piper and Hunter agents."
+          "text": "Run lead-to-close configuration, forecasts, and the Piper and Hunter agents."
         },
         {
           "icon": "rise",
@@ -841,6 +866,11 @@
           "icon": "rise",
           "title": "AI Adoption & Governance Admin",
           "text": "Enable AIforce surfaces and evidence Trust Layer and Guardian controls."
+        },
+        {
+          "icon": "rise",
+          "title": "Marketing Cloud Specialist",
+          "text": "Build consented segments, journeys and campaign measurement."
         },
         {
           "icon": "rise",
@@ -855,7 +885,7 @@
         {
           "icon": "rise",
           "title": "Salesforce Release / DevOps Admin",
-          "text": "Run DevOps Center pipelines, sandboxes and release readiness."
+          "text": "Run Lifecycle Center pipelines, sandboxes and release readiness."
         }
       ]
     },
@@ -864,22 +894,22 @@
       "theme": "navy",
       "kicker": "Certification",
       "title": "Agent-Ready Salesforce Engineer certificate",
-      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent-Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "body": "Awarded for designing, building and deploying an AI agent on Salesforce with Agentforce, the Atlas Reasoning Engine and Data 360. It is evaluated against the Agent-Ready rubric and the Salesforce Administrator, Platform Developer I & II, Agentforce Specialist and Data 360 Consultant competencies.",
       "points": [
         {
           "icon": "shield",
           "title": "Mapped to known credentials",
-          "text": "The course work is mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+          "text": "The course work is mapped to Salesforce Administrator, Platform Developer I & II, Agentforce Specialist and Data 360 Consultant. The certificate is Edify Nuva’s own and does not replace a vendor exam."
         },
         {
           "icon": "shield",
           "title": "Project artifact included",
-          "text": "The certificate names your project and links to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact."
+          "text": "The certificate names your project and links to the deployed Agentforce and Data 360 artifact."
         },
         {
           "icon": "shield",
           "title": "Enhanced skill validation",
-          "text": "Graded against the 2026 Agent-Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail, a level 1-5 band."
+          "text": "Graded against the Agent-Ready rubric: Sales and Service Cloud design, Flow and Apex build, Data 360 grounding, Agentforce deployment, safety and monitoring. No pass/fail, a level 1-5 band."
         },
         {
           "icon": "shield",
@@ -959,7 +989,7 @@
         {
           "icon": "doc",
           "title": "Portfolio",
-          "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+          "text": "Guidance on a portfolio that shows your configured org, Flows, Apex and LWC work, Data 360 profiles and segments, agent test results and a public verification URL, reviewed 1:1, not via template."
         },
         {
           "icon": "user",
@@ -986,15 +1016,15 @@
         },
         {
           "q": "Do I get a Salesforce dev org to build on?",
-          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
+          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab and project is built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
         },
         {
-          "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
-          "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+          "q": "Which Salesforce certifications does this course prepare for?",
+          "a": "Salesforce Administrator, Platform Developer I, Agentforce Specialist and Data 360 Consultant are mapped to the curriculum, and the advanced track also preps Platform Developer II. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
         },
         {
-          "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
-          "a": "You actually build. The Agentforce track is hands-on, you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a dev org. Nothing in the agent track is theory-only."
+          "q": "Will I actually build with Agentforce, Data 360 and AIforce?",
+          "a": "You actually build. You design agents in Agentforce with subagents, instructions and actions, ground them in Data 360, test them in the Agentforce Testing Center, connect Claude and Slack through AIforce under the right permissions, and deploy your project agent into a dev org."
         },
         {
           "q": "How is the learning workload structured?",
@@ -1006,7 +1036,7 @@
         },
         {
           "q": "Online, weekend, or on-campus?",
-          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project, only the schedule changes."
+          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format covers the same curriculum, the same projects and the same capstone, only the schedule changes."
         },
         {
           "q": "What if I fall behind, or can't continue mid-class?",

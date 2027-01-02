@@ -27,7 +27,7 @@
           "label": "Salesforce Data 360"
         }
       ],
-      "badge": "Unified data, Identity resolution, Activation, Grounding",
+      "badge": "Unified data, Zero Copy, Identity resolution, Activation, Agent grounding",
       "title": "Salesforce Data Cloud (Data 360) course",
       "lead": "Ingest, model and unify customer data in Data 360, then activate segments and ground Agentforce agents on trusted data.",
       "ctas": [
@@ -46,7 +46,7 @@
         "title": "What is included",
         "items": [
           "**12 curriculum sections**, from foundations to a portfolio project",
-          "**Hero project:** Service Cloud agent on Agentforce",
+          "**Hero project:** Unified customer data grounding a live agent",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
           "Learn **on campus in Gachibowli** or **live online**"
@@ -148,17 +148,22 @@
         {
           "icon": "check",
           "title": "Connect",
-          "text": "Connectors, Ingestion API & MuleSoft; Zero Copy to Snowflake, BigQuery & AWS; Data streams, DLOs & data spaces; Informatica & the Metadata Platform"
+          "text": "Salesforce, web, mobile and file connectors; Ingestion API, MuleSoft and Informatica; Zero Copy to Snowflake, Databricks, BigQuery and AWS; Data streams, DLOs and data spaces"
         },
         {
           "icon": "check",
           "title": "Unify",
-          "text": "Mapping to the Customer 360 Data Model; Identity resolution & unified profiles; Calculated Insights & SQL; Segments & activation targets"
+          "text": "Mapping to the Customer 360 Data Model; Identity resolution and unified profiles; Calculated Insights with SQL; Data quality and standardization"
         },
         {
           "icon": "check",
-          "title": "Activate & govern",
-          "text": "Grounding agents, prompts & Coworker; Slackforce Surfaces & Tableau Knowledge; Consent, privacy & Agent Fabric; Monitoring credits, lineage & quality"
+          "title": "Activate",
+          "text": "Segments with consent and exclusions; Activation to CRM, Marketing Cloud and advertising; Tableau Next and Slackforce Surfaces; Einstein predictions and real-time personalization"
+        },
+        {
+          "icon": "check",
+          "title": "Ground and govern",
+          "text": "Retrievers and search indexes for Agentforce; Prompts grounded in unified profiles; Agent Fabric, lineage and consent evidence; Credits, cost and quality monitoring"
         }
       ]
     },
@@ -472,11 +477,11 @@
           "modules": [
             {
               "title": "Capstone, Unified Customer Data Grounding a Live Agent",
-              "text": "Ingest CRM, web and a Zero Copy warehouse source; Harmonise, resolve identity and build Calculated Insights; Activate segments to CRM and Marketing; pin a Slackforce Surface; Ground a Casey or Piper agent and evidence accuracy, consent and lineage with a public verification URL"
+              "text": "Ingest CRM, web and a Zero Copy warehouse source; Harmonize, resolve identity and build Calculated Insights; Activate segments to CRM and Marketing; pin a Slackforce Surface; Ground a Casey or Piper agent and evidence accuracy, consent and lineage with a public verification URL"
             },
             {
               "title": "Certification Preparation",
-              "text": "Salesforce Certified Data Cloud Consultant; Agentforce Specialist; AI Associate and Administrator (optional); Exam strategy and practice questions"
+              "text": "Salesforce Certified Data 360 Consultant; Agentforce Specialist; AI Associate and Administrator (optional); Exam strategy and practice questions"
             },
             {
               "title": "Portfolio, Resume & Interviews",
@@ -497,27 +502,27 @@
       "theme": "tint",
       "kicker": "Real-time projects",
       "title": "Projects you build in class",
-      "cols": 3,
+      "cols": 2,
       "items": [
         {
-          "icon": "rocket",
-          "title": "Service Cloud agent on Agentforce",
-          "text": "Build an end-to-end Service Cloud workspace, Omni-Channel intake, Flow Builder routing, and an Agentforce agent grounded on Data Cloud + Atlas Reasoning that summarizes cases, drafts replies, and closes tier-1 tickets without a human in the loop."
+          "icon": "plug",
+          "title": "Multi-source ingestion with Zero Copy",
+          "text": "Bring CRM, web and file data into Data 360 and query a warehouse source through Zero Copy, without copying it. Watch refreshes, schema changes and credits."
         },
         {
           "icon": "layers",
-          "title": "Sales Cloud + Einstein sales copilot",
-          "text": "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings."
+          "title": "Unified customer profile and Calculated Insights",
+          "text": "Harmonize the sources into the Customer 360 Data Model, tune match and reconciliation rules, and build insights such as lifetime value that count each person once."
         },
         {
-          "icon": "plug",
-          "title": "Data Cloud unification stream",
-          "text": "Stream events from MuleSoft, Heroku, and external apps into Data Cloud, unify identities into a 360° profile, and auto-trigger Marketing Cloud journeys plus an Atlas Reasoning agent that explains every segment shift to ops."
+          "icon": "route",
+          "title": "Consented segments and activation",
+          "text": "Build segments with consent and exclusions, activate them to CRM and Marketing Cloud, and pin a live Slackforce Surface so the business can see the result."
         },
         {
-          "icon": "code",
-          "title": "Your AI Salesforce agent in a controlled project environment",
-          "text": "Pick a partner workflow. Deploy a production agent into a Salesforce org, Agentforce + Atlas Reasoning + Data Cloud, that handles cases, drafts updates, and accelerates service & sales resolution."
+          "icon": "rocket",
+          "title": "Capstone: unified data grounding a live agent",
+          "text": "Ground a Casey or Piper agent in your unified profiles and prove its accuracy, consent and lineage, with a public verification URL."
         }
       ]
     },
@@ -525,39 +530,39 @@
       "type": "tags",
       "kicker": "Tools you'll master",
       "title": "Tools you work with",
-      "body": "You use the same tools employers run in production, inside one connected project rather than isolated exercises.",
+      "also": "Salesforce products and other tools",
+      "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
       "items": [
         "Salesforce",
-        "Sales Cloud",
-        "Service Cloud",
-        "Marketing Cloud",
-        "Data Cloud",
-        "Experience Cloud",
-        "Agentforce",
-        "Atlas Reasoning",
-        "Einstein",
-        "Flow Builder",
-        "Apex",
-        "LWC",
-        "SOQL / SOSL",
-        "OmniStudio",
-        "Visualforce",
+        "Snowflake",
+        "Databricks",
+        "BigQuery",
+        "AWS",
+        "Azure",
         "MuleSoft",
         "Tableau",
-        "Heroku",
-        "Salesforce CLI",
-        "Workbench",
-        "Trailhead",
-        "OpenAI",
-        "LangChain",
-        "LangGraph",
-        "MCP",
-        "Git",
-        "GitHub",
-        "AWS",
         "Slack",
-        "DevOps Center",
-        "Cursor AI"
+        "MCP",
+        "Data 360",
+        "Zero Copy",
+        "Ingestion API",
+        "Informatica",
+        "Query Editor",
+        "Data Explorer",
+        "Profile Explorer",
+        "Data Kits",
+        "SQL",
+        "Calculated Insights",
+        "Einstein Model Builder",
+        "Tableau Next",
+        "Marketing Cloud",
+        "Agentforce",
+        "Prompt Builder",
+        "Agentforce Testing Center",
+        "AIforce",
+        "Claudeforce",
+        "Slackforce",
+        "Agent Fabric"
       ]
     },
     {
@@ -613,22 +618,22 @@
       "theme": "navy",
       "kicker": "Certification",
       "title": "Agent-Ready Salesforce Engineer certificate",
-      "body": "For the successful design, build, and production deployment of an AI agent on the Salesforce Agentforce + Atlas Reasoning Engine + Data Cloud platform, evaluated against the 2026 Agent-Ready rubric and Salesforce Administrator / Platform Developer I & II / Agentforce Specialist competencies.",
+      "body": "Awarded for designing, building and activating a unified Data 360 profile that grounds a live Agentforce agent. It is evaluated against the Agent-Ready rubric and the Salesforce Data 360 Consultant and Agentforce Specialist competencies.",
       "points": [
         {
           "icon": "shield",
           "title": "Mapped to known credentials",
-          "text": "The course work is mapped to Salesforce Administrator, Platform Developer I & II, and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+          "text": "The course work is mapped to Salesforce Data 360 Consultant and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
         },
         {
           "icon": "shield",
           "title": "Project artifact included",
-          "text": "The certificate names your project and links to the deployed Agentforce + Atlas Reasoning + Data Cloud artifact."
+          "text": "The certificate names your project and links to the Data 360 build and the Agentforce agent it grounds."
         },
         {
           "icon": "shield",
           "title": "Enhanced skill validation",
-          "text": "Graded against the 2026 Agent-Ready rubric: Sales/Service Cloud design, Flow Builder + Apex build, Agentforce deployment, safety and monitoring. No pass/fail, a level 1-5 band."
+          "text": "Graded against the Agent-Ready rubric: ingestion and Zero Copy, data modeling, identity resolution, insights and activation, agent grounding, consent and lineage. No pass/fail, a level 1-5 band."
         },
         {
           "icon": "shield",
@@ -708,7 +713,7 @@
         {
           "icon": "doc",
           "title": "Portfolio",
-          "text": "Guidance on building a portfolio that showcases your multi-agent system, MCP fleet, A2A coordination, eval dashboard, and a public verification URL, reviewed 1:1, not via template."
+          "text": "Guidance on a portfolio of data models, Calculated Insights, segments and agent evaluations, with a public verification URL, reviewed 1:1, not via template."
         },
         {
           "icon": "user",
@@ -731,19 +736,19 @@
       "items": [
         {
           "q": "Do I need a CS background or prior CRM/Sales experience?",
-          "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom, BBA, and zero Salesforce or CRM exposure is assumed. The opening modules cover the platform data model, Setup, and declarative tooling from scratch. What you do need is consistency and regular practice."
+          "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom, BBA, and zero Salesforce or CRM exposure is assumed. The opening modules cover CRM fundamentals, the Salesforce data model and admin essentials before Data 360 begins. What you do need is consistency and regular practice."
         },
         {
           "q": "Do I get a Salesforce dev org to build on?",
-          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab, project, and the project are built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
+          "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab and project is built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
         },
         {
-          "q": "Are Salesforce Administrator and Platform Developer I & II covered?",
-          "a": "Yes. The curriculum is mapped to Salesforce Administrator and Platform Developer I; the advanced track also preps Platform Developer II and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+          "q": "Is the Salesforce Data 360 Consultant certification covered?",
+          "a": "Yes. The curriculum is mapped to Salesforce Data 360 Consultant and the Agentforce Specialist credential. Data 360 is the new name for Data Cloud, and the exam is now called Data 360 Consultant. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
         },
         {
-          "q": "Will I actually build with Agentforce, Atlas Reasoning, and Data Cloud?",
-          "a": "You actually build. The Agentforce track is hands-on, you'll design agents in Agentforce Builder, ground them on Data Cloud, orchestrate multi-step actions on the Atlas Reasoning Engine, wire Einstein Prediction Builder for classification, and deploy your project agent into a dev org. Nothing in the agent track is theory-only."
+          "q": "Will I actually build in Data 360, and with Agentforce?",
+          "a": "You actually build. You set up data streams and Zero Copy, resolve identities, write Calculated Insights in SQL, activate segments, and ground an Agentforce agent in your unified profiles. Then you test its answers for accuracy, consent and lineage."
         },
         {
           "q": "How is the learning workload structured?",
@@ -755,7 +760,7 @@
         },
         {
           "q": "Online, weekend, or on-campus?",
-          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format ships the same three projects and the same Agentforce + Data Cloud project, only the schedule changes."
+          "a": "All three. On-campus at the Hyderabad flagship, live online (IST and PST classes), and a weekend track for working professionals. Every format covers the same curriculum, the same projects and the same capstone, only the schedule changes."
         },
         {
           "q": "What if I fall behind, or can't continue mid-class?",
