@@ -1,7 +1,7 @@
 {
   "path": "/programs/salesforce-data-cloud-course",
   "title": "Salesforce Data Cloud and Data 360 Course | Edify Nuva",
-  "description": "A Salesforce Data 360 course, formerly Data Cloud: identity resolution, Zero Copy, calculated insights, segments and Agentforce grounding. Hyderabad or online.",
+  "description": "A Salesforce Data 360 course, formerly Data Cloud: the Admin track, then data streams, identity matching, calculated insights and segments. Hyderabad or online.",
   "course": {
     "name": "Salesforce Data 360",
     "modes": [
@@ -27,9 +27,9 @@
           "label": "Salesforce Data 360"
         }
       ],
-      "badge": "Unified data, Zero Copy, Identity resolution, Activation, Agent grounding",
+      "badge": "Admin, Data streams, Identity matching, Calculated insights, Segments",
       "title": "Salesforce Data Cloud (Data 360) course",
-      "lead": "Ingest, model and unify customer data in Data 360, then activate segments and ground Agentforce agents on trusted data.",
+      "lead": "Learn the Salesforce platform as an admin first, then bring customer data into Data 360, match it into one profile and build segments people agreed to.",
       "ctas": [
         {
           "label": "Apply or request a callback",
@@ -45,8 +45,8 @@
         "type": "included",
         "title": "What is included",
         "items": [
-          "**12 curriculum sections**, from foundations to a portfolio project",
-          "**Hero project:** Unified customer data grounding a live agent",
+          "**2 tracks, 15 modules:** Salesforce Admin and Salesforce Data 360",
+          "**Hero project:** One customer profile from many sources",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
           "Learn **on campus in Gachibowli** or **live online**"
@@ -141,29 +141,29 @@
       "kicker": "In short",
       "title": "What is the Salesforce Data 360 program?",
       "body": [
-        "A Data 360 specialist unifies customer data from every system into governed, activated profiles, the layer that decides whether Agentforce agents and AIforce surfaces answer correctly.",
-        "Most data courses end at ingestion and segments. This program ends only when your unified profiles feed live Calculated Insights, activate to Sales, Service and Marketing, ground a working Agentforce agent, and carry the lineage, consent and governance evidence enterprises audit against."
+        "A Data 360 specialist brings customer data from many systems into one profile that the business can trust and use.",
+        "Most data courses start at ingestion. This program starts with the Salesforce Admin track, so you understand the records, access and data quality behind the profile, and then follows that data through Data 360 to a segment you can explain person by person."
       ],
       "points": [
         {
           "icon": "check",
+          "title": "Configure",
+          "text": "Users, permission sets and sharing; Objects, fields, relationships and validation; Record-triggered and screen flows; Approvals, reports and dashboards"
+        },
+        {
+          "icon": "check",
           "title": "Connect",
-          "text": "Salesforce, web, mobile and file connectors; Ingestion API, MuleSoft and Informatica; Zero Copy to Snowflake, Databricks, BigQuery and AWS; Data streams, DLOs and data spaces"
+          "text": "Data streams and ingestion; Imported, live and cached data; Federation without copying; Why record counts differ"
         },
         {
           "icon": "check",
           "title": "Unify",
-          "text": "Mapping to the Customer 360 Data Model; Identity resolution and unified profiles; Calculated Insights with SQL; Data quality and standardization"
+          "text": "Standard and custom data model objects; Match rules and source priority; Anonymous profiles; Rulesets reviewed one by one"
         },
         {
           "icon": "check",
-          "title": "Activate",
-          "text": "Segments with consent and exclusions; Activation to CRM, Marketing Cloud and advertising; Tableau Next and Slackforce Surfaces; Einstein predictions and real-time personalization"
-        },
-        {
-          "icon": "check",
-          "title": "Ground and govern",
-          "text": "Retrievers and search indexes for Agentforce; Prompts grounded in unified profiles; Agent Fabric, lineage and consent evidence; Credits, cost and quality monitoring"
+          "title": "Use",
+          "text": "Calculated insights for each profile; Rows or distinct events; Segment filters and exclusions; Recorded consent"
         }
       ]
     },
@@ -174,318 +174,78 @@
       "title": "Salesforce Data 360 curriculum",
       "sections": [
         {
-          "title": "Salesforce platform and the data stack",
-          "meta": "4 modules",
-          "summary": "Where Data 360 sits in the four-layer stack and what a data specialist is expected to know about each layer above it.",
+          "title": "Salesforce Admin",
+          "line": "Set up the org and decide who sees what",
+          "meta": "10 modules",
+          "summary": "Users, security, data model, Flow and reports. Every other module builds on this one.",
           "modules": [
             {
-              "title": "CRM Fundamentals & the Customer 360 Apps",
-              "text": "Leads, accounts, contacts, opportunities, cases as customer data; Customer 360 apps: Sales, Service, Marketing, Commerce, Industries; Editions, licences and Data 360 consumption credits; Data 360 career pathways and certifications"
+              "title": "Salesforce fundamentals and user setup",
+              "text": "Company settings, licenses, login hours and IP ranges, and when to freeze or deactivate a user."
             },
             {
-              "title": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
-              "text": "Data 360, integration, federation and harmonization; Customer 360, apps, semantics and workflow intelligence; Agentforce, the digital workforce grounded in unified data; AIforce, Claudeforce, Slackforce, Coworker and the Headless Toolkit"
+              "title": "Standard objects and the CRM lifecycle",
+              "text": "Follow a lead through conversion into an account, contact and opportunity."
             },
             {
-              "title": "Salesforce Data Model & Admin Essentials",
-              "text": "Objects, fields, relationships and record types; Profiles, permission sets and sharing, what Data 360 inherits; Data Loader, duplicate rules and CRM data quality; Setting up a Developer Edition org with Data 360"
+              "title": "Fields, record types and validation",
+              "text": "Custom objects, field types, picklists, record types and page layouts that hold for edge cases."
             },
             {
-              "title": "Salesforce Guardian, Zero Data Retention & the Trust Layer, Data View",
-              "text": "Salesforce Guardian and Zero Data Retention with model providers; Einstein Trust Layer: grounding, masking and audit stored in Data 360; Model partners, Anthropic, AWS, Google, NVIDIA, OpenAI and Koa; What a data team must guarantee before grounding an agent"
+              "title": "Relationships and roll-up summaries",
+              "text": "Lookup, master-detail and junction objects, drawn in Schema Builder."
+            },
+            {
+              "title": "Permissions, sharing and access control",
+              "text": "Org-wide defaults, role hierarchy, sharing rules, teams and record access troubleshooting."
+            },
+            {
+              "title": "Record-triggered and screen flows",
+              "text": "Before-save and after-save flows, scheduled paths and platform events, with no duplicates."
+            },
+            {
+              "title": "Approvals, queues and escalation",
+              "text": "Approval steps, Flow Orchestration, email alerts and moving off Workflow Rules and Process Builder."
+            },
+            {
+              "title": "Data import, quality and recovery",
+              "text": "Import Wizard, Data Loader, external IDs, duplicate rules and the Recycle Bin."
+            },
+            {
+              "title": "Reports, dashboards and subscriptions",
+              "text": "Reports with totals that are right for each viewer, and nothing counted twice."
+            },
+            {
+              "title": "Change management and release readiness",
+              "text": "Release notes, preview sandboxes, rollback plans and feature adoption."
             }
           ]
         },
         {
-          "title": "Data 360 architecture and setup",
-          "meta": "4 modules",
-          "summary": "How Data 360 is built, lakehouse, data spaces, DLOs and DMOs, and how to provision it.",
+          "title": "Salesforce Data 360",
+          "line": "Unify customer data into one profile",
+          "meta": "5 modules",
+          "summary": "Formerly Data Cloud. Trace how one customer profile is built from many sources.",
           "modules": [
-            {
-              "title": "Data 360 Architecture & the Lakehouse",
-              "text": "Data 360 (formerly Data Cloud) architecture overview; Data lake objects, data model objects and the Customer 360 Data Model; Metadata Platform as the shared semantic layer; Where Informatica, MuleSoft and Tableau Knowledge plug in"
-            },
-            {
-              "title": "Provisioning, Data Spaces & Permissions",
-              "text": "Provisioning Data 360 and connecting the home org; Data spaces for brands, regions and business units; Permission sets and data-space-level access; Admin settings and usage monitoring"
-            },
-            {
-              "title": "Customer 360 Data Model",
-              "text": "Standard DMOs, Individual, Contact Point, Sales Order, Case; Subject areas, party, engagement, product, sales order, loyalty; Extending standard DMOs and creating custom DMOs; Modeling for downstream agents and analytics"
-            },
-            {
-              "title": "Data Kits, Packaging & Environments",
-              "text": "Data kits for bundling streams, models and insights; Sandbox and multi-org strategies; Deploying Data 360 configuration between orgs; Documentation and naming conventions"
-            }
-          ]
-        },
-        {
-          "title": "Data streams, ingestion and connectors",
-          "meta": "6 modules",
-          "summary": "Bring data in from Salesforce, marketing, web, mobile and files, reliably and within credits.",
-          "modules": [
-            {
-              "title": "Salesforce CRM & Marketing Cloud Connectors",
-              "text": "CRM connector, objects, fields and refresh schedules; Marketing Cloud Engagement and Account Engagement connectors; Commerce, Loyalty and B2C Commerce connectors; Bundle selection and credit impact"
-            },
-            {
-              "title": "Web & Mobile SDKs and Interaction Streams",
-              "text": "Web SDK and mobile SDK setup; Engagement events and behavioral data streams; Consent capture at collection; Real-time vs batch ingestion"
-            },
-            {
-              "title": "Ingestion API, File Connectors & Cloud Storage",
-              "text": "Ingestion API, bulk and streaming; Amazon S3, Google Cloud Storage and Azure Blob connectors; Schema design, YAML/OpenAPI and error handling; Monitoring ingestion jobs"
-            },
-            {
-              "title": "MuleSoft & Informatica for Data 360",
-              "text": "MuleSoft Anypoint connectors and Data 360 ingestion; Informatica data quality, MDM and the Informatica MCP servers; Choosing between native connectors, MuleSoft and Informatica; Working with integration teams"
-            },
-            {
-              "title": "Data Transforms, Batch & Streaming",
-              "text": "Batch data transforms with visual builder and SQL; Streaming transforms for real-time data; Derived fields and data cleansing; Scheduling and dependency management"
-            },
             {
               "title": "Data streams, ingestion and federation",
-              "text": "Compare imported, live and cached data, and explain why their counts can differ."
-            }
-          ]
-        },
-        {
-          "title": "Zero Copy and data federation",
-          "meta": "4 modules",
-          "summary": "Query data where it lives, in Snowflake, Databricks, BigQuery and AWS, without copying it.",
-          "modules": [
-            {
-              "title": "Zero Copy Concepts & Architecture",
-              "text": "Zero Copy data federation vs ingestion; Query federation, acceleration and data sharing; Cost, latency and governance trade-offs; When to federate and when to ingest"
+              "text": "Compare imported, live and cached data, and explain why their counts differ."
             },
-            {
-              "title": "Zero Copy with Snowflake, Databricks & Google BigQuery",
-              "text": "Snowflake data federation and data sharing setup; Databricks Delta Sharing and BigQuery connections; Mapping federated tables to DMOs; Performance tuning and acceleration"
-            },
-            {
-              "title": "Zero Copy on AWS, Glue, S3 Iceberg, Aurora, RDS & SageMaker Lakehouse",
-              "text": "New AWS reach announced at Dreamforce '26; AWS Glue Data Catalog and S3 Iceberg tables; Aurora, RDS and SageMaker Lakehouse federation; Bedrock AgentCore and Amazon Quick with Informatica MCP servers"
-            },
-            {
-              "title": "Data Sharing Out, BYOL & Reverse Federation",
-              "text": "Sharing Data 360 objects to Snowflake, BigQuery and Databricks; Bring-your-own-lake patterns; Security and governance for shared data; Use cases for analytics and ML teams"
-            }
-          ]
-        },
-        {
-          "title": "Data model, mapping and harmonization",
-          "meta": "4 modules",
-          "summary": "Turn raw streams into a consistent Customer 360 Data Model that agents and analytics can rely on.",
-          "modules": [
             {
               "title": "Data model objects and relationships",
-              "text": "Map source fields to a common model, and keep customer numbers from two systems apart. Data mapping canvas and field mapping; Mapping to Individual, Contact Point and engagement DMOs; Handling multiple sources for one DMO; Validation and mapping review"
-            },
-            {
-              "title": "Formula Fields, Relationships & Data Types",
-              "text": "Formula fields in DLOs and DMOs; Relationships and cardinality between DMOs; Data type conversions and key qualifiers; Troubleshooting mapping errors"
-            },
-            {
-              "title": "Data Quality & Standardization",
-              "text": "Cleansing names, emails, phones and addresses; Standardization with transforms and Informatica; Data quality metrics and monitoring; Why grounding fails on dirty data"
-            },
-            {
-              "title": "Key Qualifiers, Multi-Source & Multi-Brand Design",
-              "text": "Key qualifiers for multi-source consistency; Multi-brand and multi-region models; Data spaces vs separate orgs; Governance of shared DMOs"
-            }
-          ]
-        },
-        {
-          "title": "Identity matching and unified profiles",
-          "meta": "4 modules",
-          "summary": "Build the unified individual that every segment, insight and agent answer depends on.",
-          "modules": [
-            {
-              "title": "Identity Resolution Concepts",
-              "text": "Deterministic vs fuzzy matching; Unified Individual and Unified Link objects; Match vs reconciliation; Impact on downstream activation"
+              "text": "Map sources to standard and custom DMOs, and keep two systems’ customer numbers apart."
             },
             {
               "title": "Identity matching and reconciliation",
-              "text": "Link records for the same person into one profile, and choose which source supplies each value. Designing match rules, exact, normalized, fuzzy; Reconciliation rules, source priority, most recent, most frequent; Party identification and anonymous profiles; Running and reviewing rulesets"
+              "text": "Match rules, source priority and anonymous profiles, reviewed ruleset by ruleset."
             },
-            {
-              "title": "Testing, Tuning & Governance of Unified Profiles",
-              "text": "Consolidation rate and over/under-matching; Iterating rulesets safely; Auditing and explaining a unified profile; Governance for identity changes"
-            },
-            {
-              "title": "Profile Explorer, Data Explorer & Query Editor",
-              "text": "Exploring unified profiles; Data Explorer for DLOs and DMOs; SQL in Query Editor; Validating data for agents and analysts"
-            }
-          ]
-        },
-        {
-          "title": "Calculated insights and analytics",
-          "meta": "5 modules",
-          "summary": "Metrics the business trusts, lifetime value, propensity, engagement, built once and used everywhere.",
-          "modules": [
             {
               "title": "Calculated insights by unified profile",
-              "text": "Build measures for each profile, and know when to count rows and when to count distinct events. Aggregations, dimensions and measures; Lifetime value, recency and frequency insights; Scheduling and refresh; Using insights in segments and CRM"
+              "text": "Build measures for each profile, and know when to count rows or distinct events."
             },
-            {
-              "title": "Calculated Insights with SQL",
-              "text": "ANSI SQL in Data 360; Joins, window functions and CTEs; Performance and credit optimization; Versioning and testing insights"
-            },
-            {
-              "title": "Streaming Insights & Data Actions",
-              "text": "Streaming insights on engagement data; Data actions to Flow, Platform Events and webhooks; Real-time triggers for agents and service; Monitoring and error handling"
-            },
-            {
-              "title": "Tableau Next, Tableau Knowledge & Slackforce Surfaces",
-              "text": "Tableau Next on Data 360; Tableau Knowledge as the semantic layer for agents and analysts; Slackforce Surfaces, pinning live insights into Slack channels; Dashboards and KPIs for stakeholders"
-            },
-            {
-              "title": "Einstein Predictions & Model Builder",
-              "text": "Model Builder for propensity and churn; Bring-your-own-model with SageMaker, Vertex AI and Databricks; Using predictions in segments and agents; Monitoring model performance"
-            }
-          ]
-        },
-        {
-          "title": "Segments, consent and activation",
-          "meta": "4 modules",
-          "summary": "From unified profiles to action in Sales, Service, Marketing, Commerce and advertising.",
-          "modules": [
             {
               "title": "Segment filters, consent and exclusions",
-              "text": "Build a segment that needs recorded consent, and explain why each person is in or out. Segment canvas, attributes and related attributes; Nested segments and waterfall segmentation; Publishing schedules and rapid publish; Segment membership DMOs"
-            },
-            {
-              "title": "Activation Targets & Platforms",
-              "text": "Marketing Cloud Engagement and Account Engagement activation; Advertising platforms, Meta, Google, Amazon Ads; Commerce and Loyalty activation; File-based activation to S3 and SFTP"
-            },
-            {
-              "title": "Activating to CRM, Enrichments & Copy Fields",
-              "text": "Related list and copy field enrichments on Contact and Lead; Surfacing insights on Sales and Service records; Flow triggers from Data 360 data; Enabling reps and agents with unified context"
-            },
-            {
-              "title": "Personalization & Real-Time Use Cases",
-              "text": "Personalization with Data 360 (Interaction Studio successor); Real-time decisions and next-best-action; Web and mobile personalization; Measuring lift and attribution"
-            }
-          ]
-        },
-        {
-          "title": "Agentforce and prompts grounded in Data 360",
-          "meta": "7 modules",
-          "summary": "Make agents accurate: retrievers, knowledge, prompt grounding and evaluation. Aligns with the Agentforce Specialist certification.",
-          "modules": [
-            {
-              "title": "Generative AI and agent fundamentals",
-              "text": "Sort requests into those that need a source, those that need an identity check and those a person must handle. Atlas Reasoning Engine, Koa and model choice; Job-ready agents, Piper, Hunter, Casey, Paige, Fin, and the data they need; Employee vs customer-facing grounding requirements; Consumption and credits for grounding"
-            },
-            {
-              "title": "Data 360 Retrievers & Search Indexes",
-              "text": "Vector databases and search indexes on unstructured data; Building retrievers over DMOs and knowledge; Chunking, embedding and hybrid search; Testing retrieval quality"
-            },
-            {
-              "title": "Grounding, privacy and response evaluation",
-              "text": "Match each statement to its source, and check that two users see only what each is allowed to. Data Library for files, Knowledge articles and web content; Connecting libraries to agents and topics; Refresh, versioning and access control; Measuring answer accuracy"
-            },
-            {
-              "title": "Prompt Builder Grounding with Unified Profiles",
-              "text": "Prompt templates grounded with Data 360 related lists; Flex prompts, Apex and Flow grounding; Trust Layer masking on grounded data; Evaluating prompts before activation"
-            },
-            {
-              "title": "Actions, prompts and controlled execution",
-              "text": "Have the agent verify, check and confirm before it writes, with no unauthorized changes when a step fails. Flow actions reading and writing Data 360 objects; Data actions triggering agents; Slack and Coworker experiences on unified data; Agentforce Testing Center for grounded agents"
-            },
-            {
-              "title": "Subagents, instructions and routing",
-              "text": "Route clear and reworded requests the same way, ask a clarifying question, and test on voice."
-            },
-            {
-              "title": "Testing, monitoring and human handoff",
-              "text": "Run the same tests before and after a change, report unsafe actions, and hand over to a person with context."
-            }
-          ]
-        },
-        {
-          "title": "AIforce, governance and Agent Fabric",
-          "meta": "9 modules",
-          "summary": "Serve the new interface layer with governed data, and evidence it.",
-          "modules": [
-            {
-              "title": "AIforce and the Headless Toolkit",
-              "text": "See the ways an outside AI tool can reach Salesforce data, and check access on each one. How Claudeforce, Slackforce and Coworker read Data 360; Permissions inheritance and Zero Data Retention; MCP tools over Data 360 objects; Beta status and expectation setting"
-            },
-            {
-              "title": "Consent, Privacy & Data Governance",
-              "text": "Consent management and Data Use Purposes; GDPR, DPDP and CCPA obligations; Data deletion, right to be forgotten and retention; Field-level classification and masking"
-            },
-            {
-              "title": "Agent Fabric, Metadata Platform & Lineage",
-              "text": "Agent Fabric, agent inventory and data policies; Metadata Platform as source of truth; Data lineage and impact analysis; Governance reporting to leadership"
-            },
-            {
-              "title": "Monitoring, Credits & Cost Optimization",
-              "text": "Digital Wallet and credit consumption; Optimizing streams, transforms and queries; Alerting on job failures and drift; Capacity planning for agents"
-            },
-            {
-              "title": "Security, Encryption & Compliance Evidence",
-              "text": "Encryption at rest and in transit; Shield and Security Center overlaps; Audit trails for grounded responses; Building a compliance evidence pack"
-            },
-            {
-              "title": "Tool discovery and delegated access",
-              "text": "Connect a tool on behalf of a user, limit it to reading, and check every layer of access."
-            },
-            {
-              "title": "Schema discovery and filtered queries",
-              "text": "Find the right objects and fields, run filtered queries, and confirm hidden records stay hidden."
-            },
-            {
-              "title": "Custom tools and controlled changes",
-              "text": "Build a tool that makes one controlled change, test its limits, and block a read-only user."
-            },
-            {
-              "title": "Audit evidence and uncertain outcomes",
-              "text": "Trace each request by its ID, and check what happened before trying again."
-            }
-          ]
-        },
-        {
-          "title": "Implementation and consulting skills",
-          "meta": "4 modules",
-          "summary": "Deliver Data 360 the way partners do, discovery, design, build, run.",
-          "modules": [
-            {
-              "title": "Discovery & Use-Case Prioritization",
-              "text": "Stakeholder discovery for data and AI use cases; Source system inventory and data readiness; Value hypotheses and KPIs; Prioritizing agent grounding use cases"
-            },
-            {
-              "title": "Solution Design & Architecture Documents",
-              "text": "Source-to-target mapping documents; Data model, identity and activation design; Zero Copy vs ingestion decisions; Estimation and credit forecasting"
-            },
-            {
-              "title": "Delivery, Testing & Release",
-              "text": "Build sequencing and sprint planning; Testing streams, identity, insights and activations; UAT with marketing, sales and service; Release management and hypercare"
-            },
-            {
-              "title": "Working with Data Engineers, Architects & Admins",
-              "text": "Handoffs across roles; Reading integration and warehouse designs; Governance forums and change control; Communicating data quality to stakeholders"
-            }
-          ]
-        },
-        {
-          "title": "Capstone, certifications and career",
-          "meta": "3 modules",
-          "summary": "One end-to-end Data 360 build, certification and a verifiable portfolio.",
-          "modules": [
-            {
-              "title": "Capstone, Unified Customer Data Grounding a Live Agent",
-              "text": "Ingest CRM, web and a Zero Copy warehouse source; Harmonize, resolve identity and build Calculated Insights; Activate segments to CRM and Marketing; pin a Slackforce Surface; Ground a Casey or Piper agent and evidence accuracy, consent and lineage with a public verification URL"
-            },
-            {
-              "title": "Certification Preparation",
-              "text": "Salesforce Certified Data 360 Consultant; Agentforce Specialist; AI Associate and Administrator (optional); Exam strategy and practice questions"
-            },
-            {
-              "title": "Portfolio, Resume & Interviews",
-              "text": "Portfolio of models, insights, segments and agent evaluations; Resume rewrite around data and AI outcomes; Data 360 interview scenarios and case studies; Introductions to employers where your role fits"
+              "text": "Build a segment that needs recorded consent, and explain why each person is in or out."
             }
           ]
         }
@@ -495,7 +255,8 @@
           "label": "Download the full syllabus",
           "href": "#apply"
         }
-      ]
+      ],
+      "layout": "grouped"
     },
     {
       "type": "features",
@@ -505,24 +266,24 @@
       "cols": 2,
       "items": [
         {
+          "icon": "shield",
+          "title": "Clean, secure Salesforce org",
+          "text": "Set up users, sharing and the data model, then import records with external IDs and duplicate rules so the source data can be trusted."
+        },
+        {
           "icon": "plug",
-          "title": "Multi-source ingestion with Zero Copy",
-          "text": "Bring CRM, web and file data into Data 360 and query a warehouse source through Zero Copy, without copying it. Watch refreshes, schema changes and credits."
+          "title": "Data streams from several sources",
+          "text": "Bring data in by import and by federation, compare imported, live and cached results, and explain why their counts differ."
         },
         {
           "icon": "layers",
-          "title": "Unified customer profile and Calculated Insights",
-          "text": "Harmonize the sources into the Customer 360 Data Model, tune match and reconciliation rules, and build insights such as lifetime value that count each person once."
+          "title": "Unified profile and calculated insights",
+          "text": "Map the sources to data model objects, tune match rules and source priority, and build measures that count each person once."
         },
         {
-          "icon": "route",
-          "title": "Consented segments and activation",
-          "text": "Build segments with consent and exclusions, activate them to CRM and Marketing Cloud, and pin a live Slackforce Surface so the business can see the result."
-        },
-        {
-          "icon": "rocket",
-          "title": "Capstone: unified data grounding a live agent",
-          "text": "Ground a Casey or Piper agent in your unified profiles and prove its accuracy, consent and lineage, with a public verification URL."
+          "icon": "target",
+          "title": "Capstone: a consented segment you can explain",
+          "text": "Build a segment on your unified profiles that needs recorded consent, and show why each person is in or out, with a public verification URL."
         }
       ]
     },
@@ -534,35 +295,18 @@
       "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
       "items": [
         "Salesforce",
-        "Snowflake",
-        "Databricks",
-        "BigQuery",
-        "AWS",
-        "Azure",
-        "MuleSoft",
-        "Tableau",
-        "Slack",
-        "MCP",
         "Data 360",
-        "Zero Copy",
-        "Ingestion API",
-        "Informatica",
-        "Query Editor",
-        "Data Explorer",
-        "Profile Explorer",
-        "Data Kits",
-        "SQL",
-        "Calculated Insights",
-        "Einstein Model Builder",
-        "Tableau Next",
-        "Marketing Cloud",
-        "Agentforce",
-        "Prompt Builder",
-        "Agentforce Testing Center",
-        "AIforce",
-        "Claudeforce",
-        "Slackforce",
-        "Agent Fabric"
+        "Data streams",
+        "Data federation",
+        "Data model objects",
+        "Identity rulesets",
+        "Calculated insights",
+        "Segments",
+        "Flow Builder",
+        "Flow Orchestration",
+        "Schema Builder",
+        "Data Loader",
+        "Import Wizard"
       ]
     },
     {
@@ -573,43 +317,33 @@
       "items": [
         {
           "icon": "rise",
-          "title": "Data 360 / Data Cloud Consultant",
-          "text": "Design and deliver Data 360 implementations from discovery to activation."
+          "title": "Data 360 Administrator",
+          "text": "Run data streams, identity rules, insights and segments day to day."
         },
         {
           "icon": "rise",
-          "title": "Data 360 Administrator",
-          "text": "Run streams, identity resolution, insights and credits day to day."
+          "title": "Data 360 / Data Cloud Consultant",
+          "text": "Plan how sources become one profile, and explain the result to the business."
+        },
+        {
+          "icon": "rise",
+          "title": "Salesforce Administrator",
+          "text": "Own users, security, data model, Flows, reports and releases."
         },
         {
           "icon": "rise",
           "title": "Customer Data Platform (CDP) Specialist",
-          "text": "Own unified profiles, segments and activation across channels."
+          "text": "Own unified profiles and segments across teams."
         },
         {
           "icon": "rise",
-          "title": "Agentforce Grounding Specialist",
-          "text": "Build retrievers, Data Library and prompt grounding that make agents accurate."
+          "title": "Marketing Data Analyst",
+          "text": "Build measures and consented segments for campaigns."
         },
         {
           "icon": "rise",
-          "title": "Salesforce Data Engineer",
-          "text": "Zero Copy, Ingestion API, MuleSoft and Informatica pipelines into Data 360."
-        },
-        {
-          "icon": "rise",
-          "title": "Marketing Data & Personalization Analyst",
-          "text": "Segments, Calculated Insights and real-time personalization."
-        },
-        {
-          "icon": "rise",
-          "title": "Analytics Engineer (Tableau Next)",
-          "text": "Semantic layer, Tableau Knowledge and dashboards on unified data."
-        },
-        {
-          "icon": "rise",
-          "title": "Data Governance & Privacy Analyst",
-          "text": "Consent, lineage, Agent Fabric policies and compliance evidence."
+          "title": "CRM Data Quality Analyst",
+          "text": "Keep records complete, unique and ready to match."
         }
       ]
     },
@@ -618,22 +352,22 @@
       "theme": "navy",
       "kicker": "Certification",
       "title": "Agent-Ready Salesforce Engineer certificate",
-      "body": "Awarded for designing, building and activating a unified Data 360 profile that grounds a live Agentforce agent. It is evaluated against the Agent-Ready rubric and the Salesforce Data 360 Consultant and Agentforce Specialist competencies.",
+      "body": "Awarded for configuring a Salesforce org and building a unified Data 360 profile with calculated insights and a consented segment. It is evaluated against the Agent-Ready rubric and the Salesforce Administrator and Data 360 Consultant competencies.",
       "points": [
         {
           "icon": "shield",
           "title": "Mapped to known credentials",
-          "text": "The course work is mapped to Salesforce Data 360 Consultant and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+          "text": "The course work is mapped to Salesforce Administrator and Data 360 Consultant. The certificate is Edify Nuva’s own and does not replace a vendor exam."
         },
         {
           "icon": "shield",
           "title": "Project artifact included",
-          "text": "The certificate names your project and links to the Data 360 build and the Agentforce agent it grounds."
+          "text": "The certificate names your project and links to your Data 360 build."
         },
         {
           "icon": "shield",
           "title": "Enhanced skill validation",
-          "text": "Graded against the Agent-Ready rubric: ingestion and Zero Copy, data modeling, identity resolution, insights and activation, agent grounding, consent and lineage. No pass/fail, a level 1-5 band."
+          "text": "Graded against the Agent-Ready rubric: org setup and data quality, data streams, data modeling, identity matching, insights, segments and consent. No pass/fail, a level 1-5 band."
         },
         {
           "icon": "shield",
@@ -713,7 +447,7 @@
         {
           "icon": "doc",
           "title": "Portfolio",
-          "text": "Guidance on a portfolio of data models, Calculated Insights, segments and agent evaluations, with a public verification URL, reviewed 1:1, not via template."
+          "text": "Guidance on a portfolio of your configured org, data models, calculated insights and segments, with a public verification URL, reviewed 1:1, not via template."
         },
         {
           "icon": "user",
@@ -744,11 +478,11 @@
         },
         {
           "q": "Is the Salesforce Data 360 Consultant certification covered?",
-          "a": "Yes. The curriculum is mapped to Salesforce Data 360 Consultant and the Agentforce Specialist credential. Data 360 is the new name for Data Cloud, and the exam is now called Data 360 Consultant. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+          "a": "Yes. The curriculum is mapped to Salesforce Administrator and Data 360 Consultant. Data 360 is the new name for Data Cloud, and the exam is now called Data 360 Consultant. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
         },
         {
-          "q": "Will I actually build in Data 360, and with Agentforce?",
-          "a": "You actually build. You set up data streams and Zero Copy, resolve identities, write Calculated Insights in SQL, activate segments, and ground an Agentforce agent in your unified profiles. Then you test its answers for accuracy, consent and lineage."
+          "q": "Will I actually build in Data 360?",
+          "a": "You actually build. You set up data streams, map data model objects, match identities, write calculated insights and build a segment with recorded consent. For Agentforce on top of Data 360, see the [Salesforce training program](/programs/salesforce-all-clouds-masters-course)."
         },
         {
           "q": "How is the learning workload structured?",

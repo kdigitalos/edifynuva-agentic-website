@@ -1,7 +1,7 @@
 {
   "path": "/programs/salesforce-development-course",
   "title": "Salesforce Developer Course: Apex and LWC | Edify Nuva",
-  "description": "A Salesforce developer course: Apex, SOQL, Lightning Web Components and integrations, then custom Agentforce actions with tests and CI/CD. Hyderabad or online.",
+  "description": "A Salesforce developer course: the Admin track first, then Apex, SOQL, triggers, Lightning Web Components, integrations and tests. Hyderabad or online.",
   "course": {
     "name": "Salesforce Dev (Apex & LWC)",
     "modes": [
@@ -27,9 +27,9 @@
           "label": "Salesforce Dev (Apex & LWC)"
         }
       ],
-      "badge": "Apex, LWC, Integrations, Agentforce actions, MCP tools",
+      "badge": "Admin, Apex, SOQL, Triggers, LWC, Integrations",
       "title": "Salesforce Developer course: Apex and LWC",
-      "lead": "A code-first program: Apex, SOQL, Lightning Web Components and integrations, then custom Agentforce actions and MCP tools shipped with tests and CI/CD.",
+      "lead": "Learn the platform as an admin first, then build on it in code: Apex, SOQL, triggers, Lightning Web Components and integrations, each proved with tests.",
       "ctas": [
         {
           "label": "Apply or request a callback",
@@ -45,8 +45,8 @@
         "type": "included",
         "title": "What is included",
         "items": [
-          "**11 curriculum sections**, from foundations to a portfolio project",
-          "**Hero project:** Agent-ready Salesforce application",
+          "**2 tracks, 20 modules:** Salesforce Admin and Salesforce Development",
+          "**Hero project:** A tested Salesforce application",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
           "Learn **on campus in Gachibowli** or **live online**"
@@ -141,29 +141,29 @@
       "kicker": "In short",
       "title": "What is the Salesforce Dev (Apex & LWC) program?",
       "body": [
-        "A Salesforce developer designs, builds and ships applications, integrations and AI-powered actions on the Salesforce platform.",
-        "Most development courses end at triggers and components. This program ends only when your code powers Agentforce agents, custom actions, prompt-grounded services and MCP tools exposed through Headless 360, delivered through Git with tests, code review and guardrails."
+        "A Salesforce developer designs, builds and ships applications and integrations on the Salesforce platform.",
+        "Most development courses start with code. This program starts with the Salesforce Admin track, so you know the security, data model and Flow your code has to work with, and then moves to Apex, Lightning Web Components and integrations."
       ],
       "points": [
         {
           "icon": "check",
-          "title": "Design",
-          "text": "Data model and sharing design; Trigger and service-layer architecture; API contracts and integration patterns; Agent action and MCP tool specs"
+          "title": "Configure",
+          "text": "Users, permission sets and sharing; Objects, fields, relationships and validation; Record-triggered and screen flows; Approvals, reports and dashboards"
         },
         {
           "icon": "check",
-          "title": "Build",
-          "text": "Apex classes, triggers and async jobs; Lightning Web Components and LDS; REST, GraphQL, Platform Events and callouts; Invocable actions, Agent Script and prompt-grounded services"
+          "title": "Build in Apex",
+          "text": "SOQL and SOSL queries; Bulk-safe triggers and handler classes; Asynchronous and scheduled jobs; Custom metadata and custom settings"
         },
         {
           "icon": "check",
-          "title": "Connect AI tools",
-          "text": "AIforce and the Headless Toolkit; Custom MCP tools with inherited permissions; Salesforce Development plugin for Claude Code; Agentforce Vibes and Slack Code inside engineering standards"
+          "title": "Build the interface",
+          "text": "Lightning Web Components in HTML and JavaScript; Lifecycle hooks and reactivity; Slots and conditional rendering; Jest tests and wire adapters"
         },
         {
           "icon": "check",
-          "title": "Ship",
-          "text": "Apex and Jest tests, code review; Salesforce DX, Git and Lifecycle Center CI/CD; Agentforce Testing Center and guardrails; Release runbooks and DORA metrics"
+          "title": "Connect and secure",
+          "text": "HTTP callouts with named credentials; Timeouts, retries and mocked tests; Sharing and field access enforced in code; Deployment checks and the version to restore"
         }
       ]
     },
@@ -174,303 +174,98 @@
       "title": "Salesforce Dev (Apex & LWC) curriculum",
       "sections": [
         {
-          "title": "Platform foundations for developers",
-          "meta": "5 modules",
-          "summary": "Enough admin to build well: the data model, security model and declarative tools every developer must respect, and the 2027 stack.",
+          "title": "Salesforce Admin",
+          "line": "Set up the org and decide who sees what",
+          "meta": "10 modules",
+          "summary": "Users, security, data model, Flow and reports. Every other module builds on this one.",
           "modules": [
             {
-              "title": "The Salesforce Stack, Data 360, Customer 360, Agentforce, AIforce",
-              "text": "The four layers and where code runs in each; Headless 360, APIs, MCP tools and CLI as a first-class surface; AIforce: Claudeforce, Slackforce, Coworker and what developers build underneath; Developer career pathways and certifications"
+              "title": "Salesforce fundamentals and user setup",
+              "text": "Company settings, licenses, login hours and IP ranges, and when to freeze or deactivate a user."
             },
             {
-              "title": "Developer Environment Setup",
-              "text": "Developer Edition org, scratch orgs and sandboxes; Salesforce CLI, VS Code and Salesforce Extensions; Code Builder and the Salesforce Development plugin for Claude Code (overview); Git basics and repository structure"
+              "title": "Standard objects and the CRM lifecycle",
+              "text": "Follow a lead through conversion into an account, contact and opportunity."
             },
             {
-              "title": "Data Model, Objects & Relationships",
-              "text": "Standard and custom objects, fields and record types; Lookup, master-detail, junction and external objects; Schema Builder and data model documentation; Designing for SOQL and sharing performance"
+              "title": "Fields, record types and validation",
+              "text": "Custom objects, field types, picklists, record types and page layouts that hold for edge cases."
             },
             {
-              "title": "Security Model for Developers",
-              "text": "Profiles, permission sets and permission set groups; OWD, role hierarchy, sharing rules and Apex managed sharing; Field-level security, with sharing / without sharing / inherited sharing; Security review basics and CRUD/FLS enforcement"
+              "title": "Relationships and roll-up summaries",
+              "text": "Lookup, master-detail and junction objects, drawn in Schema Builder."
             },
             {
-              "title": "Declarative Tools, Flow, Validation & Formulas",
-              "text": "Record-triggered and screen flows; Approval processes and Flow Orchestration; Validation rules and formula fields; Choosing declarative vs code"
+              "title": "Permissions, sharing and access control",
+              "text": "Org-wide defaults, role hierarchy, sharing rules, teams and record access troubleshooting."
+            },
+            {
+              "title": "Record-triggered and screen flows",
+              "text": "Before-save and after-save flows, scheduled paths and platform events, with no duplicates."
+            },
+            {
+              "title": "Approvals, queues and escalation",
+              "text": "Approval steps, Flow Orchestration, email alerts and moving off Workflow Rules and Process Builder."
+            },
+            {
+              "title": "Data import, quality and recovery",
+              "text": "Import Wizard, Data Loader, external IDs, duplicate rules and the Recycle Bin."
+            },
+            {
+              "title": "Reports, dashboards and subscriptions",
+              "text": "Reports with totals that are right for each viewer, and nothing counted twice."
+            },
+            {
+              "title": "Change management and release readiness",
+              "text": "Release notes, preview sandboxes, rollback plans and feature adoption."
             }
           ]
         },
         {
-          "title": "Apex fundamentals",
-          "meta": "5 modules",
-          "summary": "The language, runtime and limits, written the way the platform expects.",
+          "title": "Salesforce Development",
+          "line": "Build in code and connect other systems",
+          "meta": "10 modules",
+          "summary": "Apex, Lightning Web Components and integrations, written the way the platform expects.",
           "modules": [
             {
-              "title": "Apex Language & Runtime",
-              "text": "Apex syntax, data types, variables and operators; Classes, interfaces, enums and access modifiers; Multi-tenant execution and governor limits; Order of execution"
-            },
-            {
               "title": "Apex syntax, types and collections",
-              "text": "Work with lists, sets and maps, and handle nulls and empty input safely. Lists, Sets and Maps and their idioms; Loops, conditionals and exception handling; Custom exceptions and error handling patterns; Bulk-safe collection processing"
+              "text": "Lists, sets and maps, loops, null safety and custom exceptions."
             },
             {
               "title": "Queries, search and reusable methods",
-              "text": "Write SOQL and SOSL that handle no match, several matches and text typed by users. SELECT, WHERE, ORDER BY, LIMIT, aggregate functions; Relationship queries, parent-to-child and child-to-parent; Dynamic SOQL and binding variables; SOSL and search patterns"
+              "text": "SOQL and SOSL, relationship queries, aggregates and safe dynamic queries."
             },
             {
               "title": "Data changes and unit testing",
-              "text": "Save records with partial success or all-or-none, roll back on failure, and prove both with tests. Insert, update, upsert, delete, undelete, merge; Database methods and partial success; Transaction control, savepoints and rollback; Bulk DML and limits"
+              "text": "DML, partial success, savepoints and rollback, each proved with a test."
             },
-            {
-              "title": "Object-Oriented Apex & Design Patterns",
-              "text": "Inheritance, interfaces, abstract and virtual classes; Service, selector and domain layers; Singleton, factory and strategy patterns in Apex; Writing reusable, testable code"
-            }
-          ]
-        },
-        {
-          "title": "Advanced Apex",
-          "meta": "7 modules",
-          "summary": "Triggers, asynchronous processing and the patterns that keep enterprise orgs healthy.",
-          "modules": [
             {
               "title": "Bulk-safe triggers and execution order",
-              "text": "Write a trigger that uses the same number of queries for 1 record as for 200. Trigger events, context variables and recursion control; One trigger per object and handler classes; Trigger frameworks, fflib and lightweight alternatives; Bypass and feature switches"
-            },
-            {
-              "title": "Asynchronous and scheduled Apex",
-              "text": "Run batch, queueable and scheduled jobs that are safe to run twice. Future methods and their limits; Queueable Apex and chaining; Batch Apex and stateful processing; Schedulable Apex and monitoring jobs"
-            },
-            {
-              "title": "Platform Events & Change Data Capture",
-              "text": "Publishing and subscribing to platform events; Change Data Capture and event-driven design; Event replay and error handling; Pub/Sub API overview"
+              "text": "One trigger per object, handler classes, recursion control and bypass switches."
             },
             {
               "title": "Custom metadata and custom settings",
-              "text": "Change a business threshold through configuration, without editing code. Custom metadata types vs custom settings; Configuration-driven Apex; Feature flags and environment differences; Packaging configuration"
+              "text": "Change behavior through configuration and feature flags, without editing code."
             },
             {
-              "title": "Performance, Limits & Debugging",
-              "text": "Debug logs, checkpoints and Apex Replay Debugger; Query plans and selective SOQL; Heap, CPU and SOQL limit management; Large data volume patterns"
-            },
-            {
-              "title": "Invocable Apex & Agent Actions",
-              "text": "@InvocableMethod and @InvocableVariable design; Exposing Apex to Flow and Agentforce agents; Input/output contracts an agent can reason over; Guardrails: confirmation, idempotency and logging"
+              "title": "Asynchronous and scheduled Apex",
+              "text": "Future, Queueable, Batch and Schedulable jobs that are safe to run twice."
             },
             {
               "title": "Sharing and data security in Apex",
               "text": "Enforce sharing and field access in code, and test as a user who should be refused."
-            }
-          ]
-        },
-        {
-          "title": "JavaScript and Lightning Web Components",
-          "meta": "6 modules",
-          "summary": "Modern front-end development on the platform, from ES6+ to enterprise-grade components.",
-          "modules": [
-            {
-              "title": "Modern JavaScript for LWC",
-              "text": "ES6+, let/const, arrow functions, destructuring, modules; Promises, async/await and the event loop; Classes, getters and decorators; Debugging in browser DevTools"
             },
             {
               "title": "Lightning Web Component fundamentals",
-              "text": "Build a component with loading, empty, data and error states that refreshes after a save. Component structure, HTML, JS, CSS, meta XML; Lifecycle hooks and reactivity; @api, @track and getters; Composition, slots and conditional rendering"
-            },
-            {
-              "title": "Lightning Design System & Base Components",
-              "text": "SLDS utilities and styling hooks; Base components, lightning-datatable, record forms, inputs; Accessibility and responsive layouts; Custom styling and CSS boundaries"
-            },
-            {
-              "title": "Working with Data, LDS & Apex Wiring",
-              "text": "Lightning Data Service and record forms; @wire with adapters and Apex methods; Imperative Apex calls and error handling; Caching, refreshApex and getRecordNotifyChange"
-            },
-            {
-              "title": "Component Communication & Navigation",
-              "text": "Custom events and parent-child communication; Lightning Message Service; NavigationMixin and page references; Quick actions, utility bar and Experience Cloud usage"
+              "text": "HTML and JavaScript components, lifecycle hooks, reactivity, slots and conditional rendering."
             },
             {
               "title": "Component tests and deployment checks",
-              "text": "Test components with Jest, handle late responses, and know which version to restore. Dynamic components and third-party libraries; LWC in Flow screens and Agentforce surfaces; Jest unit tests, mocks and wire adapters; Performance and lazy loading"
-            }
-          ]
-        },
-        {
-          "title": "Integrations and APIs",
-          "meta": "5 modules",
-          "summary": "Connect Salesforce to everything, and expose it safely to agents and external systems.",
-          "modules": [
-            {
-              "title": "Integration Patterns & Salesforce APIs",
-              "text": "Request-reply, fire-and-forget, batch, remote call-in; REST, SOAP, Bulk 2.0, Streaming, Pub/Sub, GraphQL and Composite APIs; API limits and choosing the right API; Authentication with OAuth 2.0 flows"
+              "text": "Jest tests, mocks, wire adapters, lazy loading and the version to restore."
             },
             {
               "title": "Salesforce integrations",
-              "text": "Connect outside systems with named credentials, replay messages safely, and use bulk loads and Change Data Capture. HTTP callouts, JSON parsing and wrapper classes; Named and external credentials; Callout limits, timeouts and retries; Mocking callouts in tests"
-            },
-            {
-              "title": "Building Apex REST & GraphQL Services",
-              "text": "@RestResource and custom Apex REST endpoints; Connected apps and API security; GraphQL API for LWC and external clients; Versioning and documentation"
-            },
-            {
-              "title": "MuleSoft, External Services & Data 360",
-              "text": "MuleSoft Anypoint and Composer overview; External Services from OpenAPI specs; Data 360 Zero Copy and ingestion APIs; Informatica and Agent Fabric, where developers hand off"
-            },
-            {
-              "title": "Headless 360, Exposing Salesforce as MCP Tools",
-              "text": "Headless Toolkit, APIs, MCP servers and CLI; Designing governed MCP tools for external agents (Claude, Gemini, Copilot); Permissions inheritance and Zero Data Retention; Testing tools from Claude and Slack"
-            }
-          ]
-        },
-        {
-          "title": "Agentforce development",
-          "meta": "7 modules",
-          "summary": "Extend the digital workforce with code: actions, prompts, grounding and the Trust Layer.",
-          "modules": [
-            {
-              "title": "Generative AI and agent fundamentals",
-              "text": "Sort requests into those that need a source, those that need an identity check and those a person must handle. Atlas Reasoning Engine, Koa and model choice; Agent Builder, topics, instructions, actions; Job-ready agents: Piper, Hunter, Casey, Paige, Fin; Employee vs customer-facing agents and licensing"
-            },
-            {
-              "title": "Actions, prompts and controlled execution",
-              "text": "Have the agent verify, check and confirm before it writes, with no unauthorized changes when a step fails. Flow actions vs invocable Apex vs external API actions; Action instructions, inputs and outputs; Multi-step actions and orchestration; Error handling and human handoff"
-            },
-            {
-              "title": "Agent Script & Advanced Agent Logic",
-              "text": "Agent Script for deterministic agent behavior; Combining scripted and reasoning steps; Versioning and testing scripted agents; When to script vs when to instruct"
-            },
-            {
-              "title": "Prompt Builder & Prompt-Grounded Services",
-              "text": "Prompt templates and merge fields; Grounding with Apex, Flow and Data 360 retrievers; Invoking prompt templates from Apex and LWC; Prompt evaluation and versioning"
-            },
-            {
-              "title": "Grounding, privacy and response evaluation",
-              "text": "Match each statement to its source, and check that two users see only what each is allowed to. Search indexes, retrievers and the Agentforce Data Library; Grounding agents in unified profiles; Vector search and knowledge grounding; Measuring answer quality"
-            },
-            {
-              "title": "Testing, monitoring and human handoff",
-              "text": "Run the same tests before and after a change, report unsafe actions, and hand over to a person with context. Einstein Trust Layer, masking, toxicity, audit; Salesforce Guardian and Zero Data Retention in code paths; Agentforce Testing Center and batch evaluations; Agent Fabric and governance evidence"
-            },
-            {
-              "title": "Subagents, instructions and routing",
-              "text": "Route clear and reworded requests the same way, ask a clarifying question, and test on voice."
-            }
-          ]
-        },
-        {
-          "title": "AIforce",
-          "meta": "5 modules",
-          "summary": "Check how an outside AI tool asks for Salesforce data, under the right identity.",
-          "modules": [
-            {
-              "title": "AIforce and the Headless Toolkit",
-              "text": "See the ways an outside AI tool can reach Salesforce data, and check access on each one."
-            },
-            {
-              "title": "Tool discovery and delegated access",
-              "text": "Connect a tool on behalf of a user, limit it to reading, and check every layer of access."
-            },
-            {
-              "title": "Schema discovery and filtered queries",
-              "text": "Find the right objects and fields, run filtered queries, and confirm hidden records stay hidden."
-            },
-            {
-              "title": "Custom tools and controlled changes",
-              "text": "Build a tool that makes one controlled change, test its limits, and block a read-only user."
-            },
-            {
-              "title": "Audit evidence and uncertain outcomes",
-              "text": "Trace each request by its ID, and check what happened before trying again."
-            }
-          ]
-        },
-        {
-          "title": "AI-assisted development",
-          "meta": "4 modules",
-          "summary": "Use the new AI tooling without giving up engineering discipline.",
-          "modules": [
-            {
-              "title": "Salesforce Development Plugin for Claude Code",
-              "text": "Installing the plugin and its 40+ skills; Generating Apex, LWC and tests with review; Repository conventions and prompt hygiene; What to always review by hand"
-            },
-            {
-              "title": "Agentforce Vibes & Slack Code",
-              "text": "Agentforce Vibes for natural-language building; Slack Code, multiplayer coding sessions with an agent; From prototype to hardened code; Team workflows and code ownership"
-            },
-            {
-              "title": "AI-Assisted Testing & Documentation",
-              "text": "Generating Apex and Jest tests; Reviewing AI-written tests for coverage; Documentation and release notes with AI; Security review of generated code"
-            },
-            {
-              "title": "Engineering Standards in the AI Era",
-              "text": "Code review checklists for generated code; Secure coding, CRUD/FLS, injection, secrets; Licensing and IP considerations; Measuring productivity and quality"
-            }
-          ]
-        },
-        {
-          "title": "Testing and quality gates",
-          "meta": "5 modules",
-          "summary": "Tests that prove behavior, for Apex, components, integrations and agents.",
-          "modules": [
-            {
-              "title": "Apex Testing Fundamentals",
-              "text": "Test classes, @isTest and test data factories; Assertions, Test.startTest and limits; Coverage vs meaningful tests; Test data and @TestSetup"
-            },
-            {
-              "title": "Advanced Apex Testing",
-              "text": "Mocking callouts and interfaces; Testing async Apex and platform events; Testing sharing and permissions; Negative and bulk tests"
-            },
-            {
-              "title": "Test automation and quality gates",
-              "text": "Build browser tests that can really fail, and set release rules a high pass rate cannot hide behind. Jest for LWC, mocks, wire adapters, DOM assertions; UTAM and end-to-end testing basics; Accessibility testing; Playwright / Provar overview"
-            },
-            {
-              "title": "Agent & Integration Testing",
-              "text": "Agentforce Testing Center scenarios; Contract testing for APIs and MCP tools; Load and performance testing considerations; Regression suites in CI"
-            },
-            {
-              "title": "Test planning, test design and defects",
-              "text": "Score requirements by risk, choose boundary values and write defect reports others can reproduce."
-            }
-          ]
-        },
-        {
-          "title": "DevOps and release management",
-          "meta": "4 modules",
-          "summary": "Deliver through Git with pipelines, quality gates and safe promotion.",
-          "modules": [
-            {
-              "title": "Salesforce DX & Source-Driven Development",
-              "text": "Project structure, metadata and source format; Scratch orgs and org shapes; Retrieve, deploy and conflict resolution; Unlocked and managed packages overview"
-            },
-            {
-              "title": "Environments and source control",
-              "text": "Match each job to the right sandbox, work in Git branches, and resolve a merge conflict without losing work. Git fundamentals, branching and pull requests; Trunk-based vs Gitflow for Salesforce; Code review workflows; Handling metadata merge conflicts"
-            },
-            {
-              "title": "Lifecycle Center and the CI/CD pipeline",
-              "text": "Promote work items stage by stage, order the pipeline checks, and validate before a quick deploy. DevOps Center, projects, work items, pipelines; GitHub Actions for validation and deployment; Quality gates, tests, PMD, security scans; Deploying agents, prompts and Flows across environments"
-            },
-            {
-              "title": "Performance, release day and measuring delivery",
-              "text": "Read page times at the 95th percentile, write a release runbook, and track delivery with the DORA metrics. Release readiness and rollback plans; Event Monitoring, logs and error alerting; Agentforce Command Center for agent operations; Hypercare and continuous improvement"
-            }
-          ]
-        },
-        {
-          "title": "Capstone, certifications and career",
-          "meta": "3 modules",
-          "summary": "Ship one production-grade project and prepare for certification and interviews.",
-          "modules": [
-            {
-              "title": "Capstone, Agent-Ready Salesforce Application",
-              "text": "Custom app with Apex service layer and LWC workspace; REST integration and platform events; Agentforce agent with custom actions grounded in Data 360; MCP tool exposed via Headless 360 and tested from Claude; delivered via Git and DevOps Center"
-            },
-            {
-              "title": "Certification Preparation",
-              "text": "Platform Developer I and II; JavaScript Developer I; Agentforce Specialist and AI Associate; Exam strategy and practice"
-            },
-            {
-              "title": "Portfolio, Resume & Interviews",
-              "text": "GitHub portfolio with unlocked packages and a working org link; Resume rewrite around shipped outcomes; Developer interview coding exercises and system design; Introductions to employers where your role fits"
+              "text": "HTTP callouts, named credentials, timeouts, retries and mocked tests."
             }
           ]
         }
@@ -480,7 +275,8 @@
           "label": "Download the full syllabus",
           "href": "#apply"
         }
-      ]
+      ],
+      "layout": "grouped"
     },
     {
       "type": "features",
@@ -490,24 +286,24 @@
       "cols": 2,
       "items": [
         {
+          "icon": "shield",
+          "title": "Secure org and data model",
+          "text": "Set up users, permission sets and sharing, then design objects, relationships and validation rules. Automate the process with Flow before you write a line of code."
+        },
+        {
           "icon": "code",
-          "title": "Custom app with an Apex service layer and LWC workspace",
-          "text": "Design the data model and sharing, write bulk-safe triggers and a tested Apex service layer, and build the Lightning Web Components workspace users work in, covered by Apex and Jest tests."
+          "title": "Apex service with bulk-safe triggers",
+          "text": "Write one trigger per object with handler classes, move long work to asynchronous jobs, and prove every path with tests, including a user who should be refused."
         },
         {
           "icon": "plug",
-          "title": "REST integration with Platform Events",
-          "text": "Connect an outside system with named credentials, REST callouts and Platform Events. Handle limits, timeouts, retries and replayed messages so the integration fails safely."
-        },
-        {
-          "icon": "rocket",
-          "title": "Agentforce agent with custom Apex actions",
-          "text": "Write invocable Apex actions and Agent Script, ground the agent in Data 360, and prove it in the Agentforce Testing Center with guardrails and a clean handoff to a person."
+          "title": "Integration that fails safely",
+          "text": "Connect an outside system with HTTP callouts and named credentials. Handle timeouts and retries, and test it all with mocked responses."
         },
         {
           "icon": "layers",
-          "title": "Capstone: agent-ready Salesforce application",
-          "text": "Join the app, the integration and the agent in one release. Expose one MCP tool through Headless 360, test it from Claude, and deliver it all through Git and a Lifecycle Center pipeline."
+          "title": "Capstone: a tested Salesforce application",
+          "text": "Join the data model, the Apex service, a Lightning Web Components screen and the integration in one application, with Apex and Jest tests and a version to restore."
         }
       ]
     },
@@ -520,39 +316,18 @@
       "items": [
         "Salesforce",
         "JavaScript",
-        "GraphQL",
-        "VS Code",
-        "Git",
-        "GitHub",
-        "GitHub Actions",
         "Jest",
-        "Playwright",
-        "MCP",
-        "Claude Code",
-        "MuleSoft",
-        "Slack",
         "Apex",
         "SOQL / SOSL",
         "Lightning Web Components",
-        "Lightning Design System",
-        "Salesforce CLI",
-        "Salesforce DX",
-        "Code Builder",
+        "Flow Builder",
         "Schema Builder",
-        "Platform Events",
-        "Agentforce",
-        "Agent Script",
-        "Prompt Builder",
-        "Agentforce Testing Center",
-        "Agentforce Vibes",
-        "Slack Code",
-        "AIforce",
-        "Headless 360",
-        "Data 360",
-        "Lifecycle Center (DevOps Center)",
-        "PMD",
-        "UTAM",
-        "Provar"
+        "Data Loader",
+        "Import Wizard",
+        "Flow Orchestration",
+        "Custom metadata",
+        "Named credentials",
+        "Platform events"
       ]
     },
     {
@@ -564,42 +339,32 @@
         {
           "icon": "rise",
           "title": "Salesforce Developer",
-          "text": "Build Apex, LWC and automation on the platform."
+          "text": "Build Apex, Lightning Web Components and automation on the platform."
         },
         {
           "icon": "rise",
-          "title": "Agentforce Developer",
-          "text": "Ship custom agent actions, Agent Script and prompt-grounded services."
+          "title": "Salesforce Administrator",
+          "text": "Own users, security, data model, Flows, reports and releases."
         },
         {
           "icon": "rise",
-          "title": "Salesforce Integration Developer",
-          "text": "Design REST, GraphQL, Platform Event and MuleSoft integrations that fail safely."
+          "title": "Salesforce Platform Developer",
+          "text": "Combine Flow and Apex, and know when to use each."
         },
         {
           "icon": "rise",
           "title": "Lightning / Front-End Developer",
-          "text": "Build LWC workspaces and Experience Cloud components."
+          "text": "Build tested Lightning Web Components for the people who use them."
         },
         {
           "icon": "rise",
-          "title": "Headless 360 / MCP Tool Developer",
-          "text": "Expose governed Salesforce actions to external AI agents."
+          "title": "Salesforce Integration Developer",
+          "text": "Connect outside systems with callouts that fail safely."
         },
         {
           "icon": "rise",
-          "title": "Salesforce Senior / Lead Developer",
-          "text": "Own delivery standards, code review and architecture."
-        },
-        {
-          "icon": "rise",
-          "title": "Salesforce DevOps Engineer",
-          "text": "Run Git-driven CI/CD, Lifecycle Center and quality gates."
-        },
-        {
-          "icon": "rise",
-          "title": "AI-Assisted Delivery Engineer",
-          "text": "Work with Claude Code, Agentforce Vibes and Slack Code inside engineering standards."
+          "title": "Salesforce Support Engineer",
+          "text": "Trace access, automation and data problems to their cause."
         }
       ]
     },
@@ -608,22 +373,22 @@
       "theme": "navy",
       "kicker": "Certification",
       "title": "Agent-Ready Salesforce Engineer certificate",
-      "body": "Awarded for designing, building and deploying an agent-ready Salesforce application: Apex, Lightning Web Components, an integration and an Agentforce agent with custom actions. It is evaluated against the Agent-Ready rubric and the Platform Developer I & II, JavaScript Developer I and Agentforce Specialist competencies.",
+      "body": "Awarded for designing, building and testing a Salesforce application: the data model and security, Apex, Lightning Web Components and an integration. It is evaluated against the Agent-Ready rubric and the Salesforce Administrator and Platform Developer I competencies.",
       "points": [
         {
           "icon": "shield",
           "title": "Mapped to known credentials",
-          "text": "The course work is mapped to Platform Developer I & II, JavaScript Developer I and Agentforce Specialist. The certificate is Edify Nuva’s own and does not replace a vendor exam."
+          "text": "The course work is mapped to Salesforce Administrator and Platform Developer I. The certificate is Edify Nuva’s own and does not replace a vendor exam."
         },
         {
           "icon": "shield",
           "title": "Project artifact included",
-          "text": "The certificate names your project and links to the deployed Salesforce application and its Agentforce agent."
+          "text": "The certificate names your project and links to the deployed Salesforce application."
         },
         {
           "icon": "shield",
           "title": "Enhanced skill validation",
-          "text": "Graded against the Agent-Ready rubric: Apex and LWC build, integration design, Agentforce actions, test coverage, CI/CD, safety and monitoring. No pass/fail, a level 1-5 band."
+          "text": "Graded against the Agent-Ready rubric: security and data model, Apex and LWC build, integration design, test coverage and release readiness. No pass/fail, a level 1-5 band."
         },
         {
           "icon": "shield",
@@ -703,7 +468,7 @@
         {
           "icon": "doc",
           "title": "Portfolio",
-          "text": "Guidance on a GitHub portfolio with your unlocked packages, Apex services, LWC components, MCP tool and agent tests, plus a working org link and a public verification URL, reviewed 1:1, not via template."
+          "text": "Guidance on a GitHub portfolio with your Apex services, Lightning Web Components, integration and tests, plus a working org link and a public verification URL, reviewed 1:1, not via template."
         },
         {
           "icon": "user",
@@ -733,12 +498,12 @@
           "a": "Yes. Every learner provisions a free Developer Edition org and a scratch org from the start and keeps them for the full program. Every lab and project is built on your own live tenant, not a sandbox simulator, so the artifacts you ship are demonstrable to recruiters."
         },
         {
-          "q": "Are Platform Developer I & II and JavaScript Developer I covered?",
-          "a": "Yes. The curriculum is mapped to Platform Developer I & II, JavaScript Developer I and the Agentforce Specialist credential. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
+          "q": "Which Salesforce certifications does this course prepare for?",
+          "a": "The curriculum is mapped to Salesforce Administrator and Platform Developer I. We run two full mock exams and reimburse the voucher fee on first-attempt pass."
         },
         {
-          "q": "Will I write real code for Agentforce agents?",
-          "a": "Yes. You write invocable Apex actions and Agent Script, build prompt-grounded services, expose a governed MCP tool through Headless 360, and test your agent in the Agentforce Testing Center before you deploy it into a dev org."
+          "q": "Will I write real code?",
+          "a": "Yes. You write Apex classes, triggers and asynchronous jobs, build Lightning Web Components, connect an outside system and test all of it in your own dev org. For Agentforce, Data 360 and the clouds, see the [Salesforce training program](/programs/salesforce-all-clouds-masters-course)."
         },
         {
           "q": "How is the learning workload structured?",

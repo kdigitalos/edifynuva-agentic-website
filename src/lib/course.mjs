@@ -163,7 +163,7 @@ export function courseBlocks(pg) {
     let b = b0;
     if (b.type === 'curriculum') { b = { ...b, tone: undefined, theme: undefined, id: 'curriculum', title: best, lead: b.lead || (b.sections ? `${b.sections.length} sections. Open a line to see what is inside.` : undefined), ctas: undefined };
       // layout "grouped": each section is a row with its name on the left, as on the FDE pages
-      if (b.layout === 'grouped') b = { type: 'grouped', id: 'curriculum', title: best, lead: `${b.sections.reduce((n, s) => n + s.modules.length, 0)} modules in ${b.sections.length} sections. Open a line to see what is inside.`, icons: true, groups: b.sections.map((s) => ({ title: s.title, note: s.summary, sections: [{ title: s.line, meta: s.meta, modules: s.modules }] })) };
+      if (b.layout === 'grouped') b = { type: 'grouped', id: 'curriculum', title: best, lead: `${b.sections.reduce((n, s) => n + s.modules.length, 0)} modules in ${b.sections.length} section${b.sections.length === 1 ? "" : "s"}. Open a line to see what is inside.`, icons: true, groups: b.sections.map((s) => ({ title: s.title, note: s.summary, sections: [{ title: s.line, meta: s.meta, modules: s.modules }] })) };
       out.push(b);
       if (!of('tags').length) { const t = toolsBlock(pg, name); out.push(...(t ? [t] : []), st); }
       if (!of('modes').length) out.push(WAYS);
