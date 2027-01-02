@@ -247,12 +247,12 @@
             {
               "title": "Data Analyst and AI",
               "href": "/programs/data-analyst-course",
-              "meta": "Analytics"
+              "meta": "Python, SQL, Tableau, Power BI"
             },
             {
               "title": "Data Engineering and AI",
               "href": "/programs/ai-data-engineering-course",
-              "meta": "Data engineering"
+              "meta": "PySpark, Data Factory, Databricks, Foundry"
             },
             {
               "title": "Snowflake Data Engineering",
@@ -272,12 +272,12 @@
             {
               "title": "Power BI and AI Agents",
               "href": "/programs/power-bi-course",
-              "meta": "Business intelligence"
+              "meta": "DAX, Fabric, Copilot, AI agents"
             },
             {
               "title": "AI Product Manager",
               "href": "/programs/ai-product-manager-course",
-              "meta": "Product strategy"
+              "meta": "Discovery, Business case, Agents, Launch"
             }
           ]
         },
