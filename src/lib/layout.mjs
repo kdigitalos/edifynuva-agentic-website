@@ -14,7 +14,7 @@ function header(path) {
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-h"><div class="wrap">${brand}
 <nav class="nav" aria-label="Main"><ul>${items}</ul></nav>
-<div class="h-cta"><button class="h-tel" type="button" data-calls aria-expanded="false" aria-controls="calls">${icon('phone')}Call us${icon('down')}</button><a class="btn btn-primary sm" href="#apply">${icon('rocket', 'go')}Start now</a></div>
+<div class="h-cta"><button class="h-tel" type="button" data-calls aria-expanded="false" aria-controls="calls">${icon('phone')}Call us${icon('down')}</button><a class="btn btn-primary sm" href="#apply">Start now${icon('onward', 'go')}</a></div>
 <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">${icon('menu')}</button></div>
 <div class="mnav" id="mnav" hidden>${NAV.map((n) => (n.menu ? `<details><summary>${esc(n.label)}</summary><ul>${n.menu.map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join('')}</ul></details>` : `<a class="m1" href="${n.href}">${esc(n.label)}</a>`)).join('')}</div></header>`;
 }
