@@ -45,7 +45,7 @@
         "type": "included",
         "title": "What is included",
         "items": [
-          "**10 curriculum sections**, from foundations to a portfolio project",
+          "**11 curriculum sections**, from foundations to a portfolio project",
           "**Hero project:** Service Cloud agent on Agentforce",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
@@ -205,16 +205,16 @@
               "text": "Apex syntax, data types, variables and operators; Classes, interfaces, enums and access modifiers; Multi-tenant execution and governor limits; Order of execution"
             },
             {
-              "title": "Collections & Control Flow",
-              "text": "Lists, Sets and Maps and their idioms; Loops, conditionals and exception handling; Custom exceptions and error handling patterns; Bulk-safe collection processing"
+              "title": "Apex syntax, types and collections",
+              "text": "Work with lists, sets and maps, and handle nulls and empty input safely. Lists, Sets and Maps and their idioms; Loops, conditionals and exception handling; Custom exceptions and error handling patterns; Bulk-safe collection processing"
             },
             {
-              "title": "SOQL & SOSL",
-              "text": "SELECT, WHERE, ORDER BY, LIMIT, aggregate functions; Relationship queries, parent-to-child and child-to-parent; Dynamic SOQL and binding variables; SOSL and search patterns"
+              "title": "Queries, search and reusable methods",
+              "text": "Write SOQL and SOSL that handle no match, several matches and text typed by users. SELECT, WHERE, ORDER BY, LIMIT, aggregate functions; Relationship queries, parent-to-child and child-to-parent; Dynamic SOQL and binding variables; SOSL and search patterns"
             },
             {
-              "title": "DML & Database Operations",
-              "text": "insert, update, upsert, delete, undelete, merge; Database methods and partial success; Transaction control, savepoints and rollback; Bulk DML and limits"
+              "title": "Data changes and unit testing",
+              "text": "Save records with partial success or all-or-none, roll back on failure, and prove both with tests. Insert, update, upsert, delete, undelete, merge; Database methods and partial success; Transaction control, savepoints and rollback; Bulk DML and limits"
             },
             {
               "title": "Object-Oriented Apex & Design Patterns",
@@ -224,24 +224,24 @@
         },
         {
           "title": "Advanced Apex",
-          "meta": "6 modules",
+          "meta": "7 modules",
           "summary": "Triggers, asynchronous processing and the patterns that keep enterprise orgs healthy.",
           "modules": [
             {
-              "title": "Apex Triggers & Trigger Frameworks",
-              "text": "Trigger events, context variables and recursion control; One trigger per object and handler classes; Trigger frameworks, fflib and lightweight alternatives; Bypass and feature switches"
+              "title": "Bulk-safe triggers and execution order",
+              "text": "Write a trigger that uses the same number of queries for 1 record as for 200. Trigger events, context variables and recursion control; One trigger per object and handler classes; Trigger frameworks, fflib and lightweight alternatives; Bypass and feature switches"
             },
             {
-              "title": "Asynchronous Apex",
-              "text": "Future methods and their limits; Queueable Apex and chaining; Batch Apex and stateful processing; Schedulable Apex and monitoring jobs"
+              "title": "Asynchronous and scheduled Apex",
+              "text": "Run batch, queueable and scheduled jobs that are safe to run twice. Future methods and their limits; Queueable Apex and chaining; Batch Apex and stateful processing; Schedulable Apex and monitoring jobs"
             },
             {
               "title": "Platform Events & Change Data Capture",
               "text": "Publishing and subscribing to platform events; Change Data Capture and event-driven design; Event replay and error handling; Pub/Sub API overview"
             },
             {
-              "title": "Custom Metadata, Custom Settings & Configuration",
-              "text": "Custom metadata types vs custom settings; Configuration-driven Apex; Feature flags and environment differences; Packaging configuration"
+              "title": "Custom metadata and custom settings",
+              "text": "Change a business threshold through configuration, without editing code. Custom metadata types vs custom settings; Configuration-driven Apex; Feature flags and environment differences; Packaging configuration"
             },
             {
               "title": "Performance, Limits & Debugging",
@@ -250,6 +250,10 @@
             {
               "title": "Invocable Apex & Agent Actions",
               "text": "@InvocableMethod and @InvocableVariable design; Exposing Apex to Flow and Agentforce agents; Input/output contracts an agent can reason over; Guardrails: confirmation, idempotency and logging"
+            },
+            {
+              "title": "Sharing and data security in Apex",
+              "text": "Enforce sharing and field access in code, and test as a user who should be refused."
             }
           ]
         },
@@ -263,8 +267,8 @@
               "text": "ES6+, let/const, arrow functions, destructuring, modules; Promises, async/await and the event loop; Classes, getters and decorators; Debugging in browser DevTools"
             },
             {
-              "title": "LWC Fundamentals",
-              "text": "Component structure, HTML, JS, CSS, meta XML; Lifecycle hooks and reactivity; @api, @track and getters; Composition, slots and conditional rendering"
+              "title": "Lightning Web Component fundamentals",
+              "text": "Build a component with loading, empty, data and error states that refreshes after a save. Component structure, HTML, JS, CSS, meta XML; Lifecycle hooks and reactivity; @api, @track and getters; Composition, slots and conditional rendering"
             },
             {
               "title": "Lightning Design System & Base Components",
@@ -279,8 +283,8 @@
               "text": "Custom events and parent-child communication; Lightning Message Service; NavigationMixin and page references; Quick actions, utility bar and Experience Cloud usage"
             },
             {
-              "title": "Advanced LWC & Jest Testing",
-              "text": "Dynamic components and third-party libraries; LWC in Flow screens and Agentforce surfaces; Jest unit tests, mocks and wire adapters; Performance and lazy loading"
+              "title": "Component tests and deployment checks",
+              "text": "Test components with Jest, handle late responses, and know which version to restore. Dynamic components and third-party libraries; LWC in Flow screens and Agentforce surfaces; Jest unit tests, mocks and wire adapters; Performance and lazy loading"
             }
           ]
         },
@@ -294,8 +298,8 @@
               "text": "Request-reply, fire-and-forget, batch, remote call-in; REST, SOAP, Bulk 2.0, Streaming, Pub/Sub, GraphQL and Composite APIs; API limits and choosing the right API; Authentication with OAuth 2.0 flows"
             },
             {
-              "title": "Apex Callouts & Named Credentials",
-              "text": "HTTP callouts, JSON parsing and wrapper classes; Named and external credentials; Callout limits, timeouts and retries; Mocking callouts in tests"
+              "title": "Salesforce integrations",
+              "text": "Connect outside systems with named credentials, replay messages safely, and use bulk loads and Change Data Capture. HTTP callouts, JSON parsing and wrapper classes; Named and external credentials; Callout limits, timeouts and retries; Mocking callouts in tests"
             },
             {
               "title": "Building Apex REST & GraphQL Services",
@@ -313,16 +317,16 @@
         },
         {
           "title": "Agentforce Development",
-          "meta": "6 modules",
+          "meta": "7 modules",
           "summary": "Extend the digital workforce with code: actions, prompts, grounding and the Trust Layer.",
           "modules": [
             {
-              "title": "Agentforce Architecture for Developers",
-              "text": "Atlas Reasoning Engine, Koa and model choice; Agent Builder, topics, instructions, actions; Job-ready agents: Piper, Hunter, Casey, Paige, Fin; Employee vs customer-facing agents and licensing"
+              "title": "Generative AI and agent fundamentals",
+              "text": "Sort requests into those that need a source, those that need an identity check and those a person must handle. Atlas Reasoning Engine, Koa and model choice; Agent Builder, topics, instructions, actions; Job-ready agents: Piper, Hunter, Casey, Paige, Fin; Employee vs customer-facing agents and licensing"
             },
             {
-              "title": "Custom Agent Actions, Flow, Apex & API",
-              "text": "Flow actions vs invocable Apex vs external API actions; Action instructions, inputs and outputs; Multi-step actions and orchestration; Error handling and human handoff"
+              "title": "Actions, prompts and controlled execution",
+              "text": "Have the agent verify, check and confirm before it writes, with no unauthorized changes when a step fails. Flow actions vs invocable Apex vs external API actions; Action instructions, inputs and outputs; Multi-step actions and orchestration; Error handling and human handoff"
             },
             {
               "title": "Agent Script & Advanced Agent Logic",
@@ -333,12 +337,43 @@
               "text": "Prompt templates and merge fields; Grounding with Apex, Flow and Data 360 retrievers; Invoking prompt templates from Apex and LWC; Prompt evaluation and versioning"
             },
             {
-              "title": "Data 360 Grounding & Retrievers",
-              "text": "Search indexes, retrievers and the Agentforce Data Library; Grounding agents in unified profiles; Vector search and knowledge grounding; Measuring answer quality"
+              "title": "Grounding, privacy and response evaluation",
+              "text": "Match each statement to its source, and check that two users see only what each is allowed to. Search indexes, retrievers and the Agentforce Data Library; Grounding agents in unified profiles; Vector search and knowledge grounding; Measuring answer quality"
             },
             {
-              "title": "Trust Layer, Guardrails & Testing Center",
-              "text": "Einstein Trust Layer, masking, toxicity, audit; Salesforce Guardian and Zero Data Retention in code paths; Agentforce Testing Center and batch evaluations; Agent Fabric and governance evidence"
+              "title": "Testing, monitoring and human handoff",
+              "text": "Run the same tests before and after a change, report unsafe actions, and hand over to a person with context. Einstein Trust Layer, masking, toxicity, audit; Salesforce Guardian and Zero Data Retention in code paths; Agentforce Testing Center and batch evaluations; Agent Fabric and governance evidence"
+            },
+            {
+              "title": "Subagents, instructions and routing",
+              "text": "Route clear and reworded requests the same way, ask a clarifying question, and test on voice."
+            }
+          ]
+        },
+        {
+          "title": "AIforce",
+          "meta": "5 modules",
+          "summary": "Check how an outside AI tool asks for Salesforce data, under the right identity.",
+          "modules": [
+            {
+              "title": "AIforce and the Headless Toolkit",
+              "text": "See the ways an outside AI tool can reach Salesforce data, and check access on each one."
+            },
+            {
+              "title": "Tool discovery and delegated access",
+              "text": "Connect a tool on behalf of a user, limit it to reading, and check every layer of access."
+            },
+            {
+              "title": "Schema discovery and filtered queries",
+              "text": "Find the right objects and fields, run filtered queries, and confirm hidden records stay hidden."
+            },
+            {
+              "title": "Custom tools and controlled changes",
+              "text": "Build a tool that makes one controlled change, test its limits, and block a read-only user."
+            },
+            {
+              "title": "Audit evidence and uncertain outcomes",
+              "text": "Trace each request by its ID, and check what happened before trying again."
             }
           ]
         },
@@ -367,7 +402,7 @@
         },
         {
           "title": "Testing & Quality",
-          "meta": "4 modules",
+          "meta": "5 modules",
           "summary": "Tests that prove behavior, for Apex, components, integrations and agents.",
           "modules": [
             {
@@ -379,12 +414,16 @@
               "text": "Mocking callouts and interfaces; Testing async Apex and platform events; Testing sharing and permissions; Negative and bulk tests"
             },
             {
-              "title": "LWC & UI Testing",
-              "text": "Jest for LWC, mocks, wire adapters, DOM assertions; UTAM and end-to-end testing basics; Accessibility testing; Playwright / Provar overview"
+              "title": "Test automation and quality gates",
+              "text": "Build browser tests that can really fail, and set release rules a high pass rate cannot hide behind. Jest for LWC, mocks, wire adapters, DOM assertions; UTAM and end-to-end testing basics; Accessibility testing; Playwright / Provar overview"
             },
             {
               "title": "Agent & Integration Testing",
               "text": "Agentforce Testing Center scenarios; Contract testing for APIs and MCP tools; Load and performance testing considerations; Regression suites in CI"
+            },
+            {
+              "title": "Test planning, test design and defects",
+              "text": "Score requirements by risk, choose boundary values and write defect reports others can reproduce."
             }
           ]
         },
@@ -398,16 +437,16 @@
               "text": "Project structure, metadata and source format; Scratch orgs and org shapes; Retrieve, deploy and conflict resolution; Unlocked and managed packages overview"
             },
             {
-              "title": "Git & Branching Strategies",
-              "text": "Git fundamentals, branching and pull requests; Trunk-based vs Gitflow for Salesforce; Code review workflows; Handling metadata merge conflicts"
+              "title": "Environments and source control",
+              "text": "Match each job to the right sandbox, work in Git branches, and resolve a merge conflict without losing work. Git fundamentals, branching and pull requests; Trunk-based vs Gitflow for Salesforce; Code review workflows; Handling metadata merge conflicts"
             },
             {
-              "title": "DevOps Center & CI/CD Pipelines",
-              "text": "DevOps Center, projects, work items, pipelines; GitHub Actions for validation and deployment; Quality gates, tests, PMD, security scans; Deploying agents, prompts and Flows across environments"
+              "title": "Lifecycle Center and the CI/CD pipeline",
+              "text": "Promote work items stage by stage, order the pipeline checks, and validate before a quick deploy. DevOps Center, projects, work items, pipelines; GitHub Actions for validation and deployment; Quality gates, tests, PMD, security scans; Deploying agents, prompts and Flows across environments"
             },
             {
-              "title": "Release, Monitoring & Operations",
-              "text": "Release readiness and rollback plans; Event Monitoring, logs and error alerting; Agentforce Command Center for agent operations; Hypercare and continuous improvement"
+              "title": "Performance, release day and measuring delivery",
+              "text": "Read page times at the 95th percentile, write a release runbook, and track delivery with the DORA metrics. Release readiness and rollback plans; Event Monitoring, logs and error alerting; Agentforce Command Center for agent operations; Hypercare and continuous improvement"
             }
           ]
         },
@@ -452,8 +491,8 @@
         },
         {
           "icon": "layers",
-          "title": "Sales Cloud + Einstein revenue copilot",
-          "text": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals."
+          "title": "Sales Cloud + Einstein sales copilot",
+          "text": "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings."
         },
         {
           "icon": "plug",
@@ -487,7 +526,6 @@
         "LWC",
         "SOQL / SOSL",
         "OmniStudio",
-        "Salesforce CPQ",
         "Visualforce",
         "MuleSoft",
         "Tableau",

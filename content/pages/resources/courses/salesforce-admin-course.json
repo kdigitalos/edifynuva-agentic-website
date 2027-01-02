@@ -156,7 +156,7 @@
    "kicker": "Current programs",
    "title": "Where Salesforce Admin fits in today’s programs",
    "body": [
-    "This course starts with the admin role and ends with Agentforce. To go wider, the [Salesforce training program](/programs/salesforce-all-clouds-masters-course) adds Data 360, Marketing Cloud and Revenue Cloud implementation. For Apex and LWC, see [Salesforce Dev (Apex & LWC)](/programs/salesforce-development-course).",
+    "This course starts with the admin role and ends with Agentforce. To go wider, the [Salesforce training program](/programs/salesforce-all-clouds-masters-course) adds Data 360 and Marketing Cloud implementation. For Apex and LWC, see [Salesforce Dev (Apex & LWC)](/programs/salesforce-development-course).",
     "Want to deliver Agentforce inside customer teams? The [Salesforce Forward Deployed AI Engineer](/programs/salesforce-forward-deployed-ai-engineer-course) program trains for the work Salesforce’s [FDE Partner Network](https://www.salesforce.com/news/stories/salesforce-launches-forward-deployed-engineer-partner-network-announcement/) of more than 30 firms was set up to do."
    ],
    "ctas": [
@@ -237,95 +237,119 @@
    "sections": [
     {
      "title": "Salesforce Platform Admin",
-     "meta": "10 modules",
+     "meta": "14 modules",
      "summary": "Foundational track covering platform architecture, security, data modeling, automation with Flow, reports and dashboards, AI & Agentforce, DevOps, and admin productivity. Aligns with the Salesforce Administrator (ADM 201) certification path.",
      "modules": [
       {
        "title": "Introduction to Salesforce & Modern Admin",
-       "text": "Salesforce platform architecture and multi-tenant cloud infrastructure; Multi-cloud ecosystem: Sales, Service, Marketing, Commerce, Data Cloud; The Now Platform in the AI era: how Salesforce operates with Agentforce; Agentforce capabilities, Einstein intelligence, and Data Cloud integration; Developer org configuration and Personal Developer Edition setup; Admin career pathways and certification roadmap; Key learning outcomes: platform fundamentals, AI integration, modern admin opportunities."
+       "text": "Salesforce platform architecture and multi-tenant cloud infrastructure; Multi-cloud ecosystem: Sales, Service, Marketing, Commerce, Data Cloud; The Salesforce platform in the AI era: how Salesforce operates with Agentforce; Agentforce capabilities, Einstein intelligence, and Data Cloud integration; Developer org configuration and Personal Developer Edition setup; Admin career pathways and certification roadmap; Key learning outcomes: platform fundamentals, AI integration, modern admin opportunities"
       },
       {
-       "title": "Organization Setup & Security",
-       "text": "Org Configuration: business hours, fiscal year, currencies, localization for global ops; User Management: Profiles, Permission Sets, delegated administration, role-based access; Security Framework: MFA, SSO, Organization-Wide Defaults (OWD), role hierarchy, sharing rules; Data Protection: Object, Field, and Record-level security configurations; Security as the foundation of trust: every configuration decision impacts data protection."
+       "title": "Permissions, sharing and access control",
+       "text": "Show a record while hiding one field, then remove a share and explain the access that remains. Org Configuration: business hours, fiscal year, currencies, localization for global ops; User Management: Profiles, Permission Sets, delegated administration, role-based access; Security Framework: MFA, SSO, Organization-Wide Defaults (OWD), role hierarchy, sharing rules; Data Protection: Object, Field, and Record-level security configurations; Security as the foundation of trust: every configuration decision impacts data protection"
       },
       {
-       "title": "Data Modeling: Architecting Your Data Structure",
-       "text": "Object Design: Standard and Custom objects, Schema Builder for visual architecture; Field Configuration: field types, formulas, roll-up summaries, picklist dependencies; Relationships: Master-Detail, Lookup, and Junction objects for complex structures; Page Layouts: record types, validation rules, and UI customization; Data integrity, business logic automation, and performance considerations."
+       "title": "Fields, record types and validation",
+       "text": "Build fields and validation rules that hold for blank dates, edge cases and imported records. Object Design: Standard and Custom objects, Schema Builder for visual architecture; Field Configuration: field types, formulas, roll-up summaries, picklist dependencies; Relationships: Master-Detail, Lookup, and Junction objects for complex structures; Page Layouts: record types, validation rules, and UI customization; Data integrity, business logic automation, and performance considerations"
       },
       {
-       "title": "Data Management: Maintaining Data Excellence",
-       "text": "Data Import: Data Import Wizard and Data Loader for bulk operations; Data Export: weekly export schedules, manual backup procedures, archiving strategies; Quality Management: duplicate management, validation rules, data cleansing; AI Readiness: data completeness and consistency checks for intelligent automation; AI-powered features require high-quality data: invest in cleansing to maximize Agentforce value."
+       "title": "Data import, quality and recovery",
+       "text": "Account for every accepted and rejected row, and repeat an import without creating duplicates. Data Import: Data Import Wizard and Data Loader for bulk operations; Data Export: weekly export schedules, manual backup procedures, archiving strategies; Quality Management: duplicate management, validation rules, data cleansing; AI Readiness: data completeness and consistency checks for intelligent automation; AI-powered features require high-quality data: invest in cleansing to maximize Agentforce value"
       },
       {
        "title": "Lightning App Builder: Creating Dynamic User Experiences",
-       "text": "Page Types: App, Home, and Record pages with dynamic components; Dynamic Forms: field-level visibility, conditional rendering, action configuration; Custom Apps: navigation customization, branding, mobile-optimized deployment; Drag-and-drop interface and component library; Mobile responsiveness and dynamic visibility patterns."
+       "text": "Page Types: App, Home, and Record pages with dynamic components; Dynamic Forms: field-level visibility, conditional rendering, action configuration; Custom Apps: navigation customization, branding, mobile-optimized deployment; Drag-and-drop interface and component library; Mobile responsiveness and dynamic visibility patterns"
       },
       {
-       "title": "Process Automation: Automating Business Logic",
-       "text": "Record-Triggered Flows: automatic actions when records are created or updated; Scheduled Flows: time-based automation for batch processing; Screen Flows: guided user experiences with dynamic forms; Approval Processes: multi-step approval workflows with routing; Flow Elements: Assignment, Decision, Loop, CRUD operations; Legacy Migration: transitioning from Workflow Rules and Process Builder to Flow."
+       "title": "Record-triggered and screen flows",
+       "text": "Create one follow-up task when a status changes, with no duplicates on later edits, and test delayed steps. Record-Triggered Flows: automatic actions when records are created or updated; Scheduled Flows: time-based automation for batch processing; Screen Flows: guided user experiences with dynamic forms; Approval Processes: multi-step approval workflows with routing; Flow Elements: Assignment, Decision, Loop, CRUD operations; Legacy Migration: transitioning from Workflow Rules and Process Builder to Flow"
       },
       {
-       "title": "Reports & Dashboards: Visualizing Business Intelligence",
-       "text": "Report Types: Tabular (lists), Summary (grouping), Matrix (cross-tab), Joined (multi-object); Advanced Features: filters, grouping, bucket fields, custom formulas, dynamic dashboards; 20+ dashboard components: charts, tables, metrics, gauges; Best practices for report design, filtering strategies, and dashboard composition; Delivering actionable insights to stakeholders."
+       "title": "Reports, dashboards and subscriptions",
+       "text": "Build reports whose totals are right for each viewer, and correct amounts that are counted twice. Report Types: Tabular (lists), Summary (grouping), Matrix (cross-tab), Joined (multi-object); Advanced Features: filters, grouping, bucket fields, custom formulas, dynamic dashboards; 20+ dashboard components: charts, tables, metrics, gauges; Best practices for report design, filtering strategies, and dashboard composition; Delivering actionable insights to stakeholders"
       },
       {
        "title": "AI & Agentforce: Implementing Intelligent Automation",
-       "text": "Architecture: Atlas Reasoning Engine, Einstein Trust Layer, licensing, and Einstein Copilot setup with permissions; Agent Builder: Service and Sales agents with topics, instructions, and custom actions using Flow; Prompt Builder: Templates, variables, grounding, and Data Cloud integration for knowledge bases; Security & Deployment: Trust Layer, privacy, compliance, multi-channel deployment, and performance monitoring; Agent Lifecycle: Setup (configure licensing) to Build (create agents with topics) to Test (validate responses) to Deploy (launch across web, mobile, Slack) to Monitor (track performance)."
+       "text": "Architecture: Atlas Reasoning Engine, Einstein Trust Layer, licensing, and Einstein Copilot setup with permissions; Agent Builder: Service and Sales agents with topics, instructions, and custom actions using Flow; Prompt Builder: Templates, variables, grounding, and Data Cloud integration for knowledge bases; Security & Deployment: Trust Layer, privacy, compliance, multi-channel deployment, and performance monitoring; Agent Lifecycle: Setup (configure licensing) to Build (create agents with topics) to Test (validate responses) to Deploy (launch across web, mobile, Slack) to Monitor (track performance)"
       },
       {
-       "title": "DevOps & Deployment: Managing the Development Lifecycle",
-       "text": "Sandbox Management: Developer, Developer Pro, Partial Copy, and Full sandboxes; Change Sets: deployment connections, inbound/outbound change sets, dependency management; DevOps Center: Git-based development, automated pipelines, version control integration; Testing & Release: UAT, regression testing, test data management, release monitoring; Deployment Tools: Change Sets, DevOps Center, Metadata API for reliable deployments; Best practices: version control, testing strategies, release management protocols."
+       "title": "Change management and release readiness",
+       "text": "Prepare a release record, a rollback plan and a data repair, and review a build before it ships. Sandbox Management: Developer, Developer Pro, Partial Copy, and Full sandboxes; Change Sets: deployment connections, inbound/outbound change sets, dependency management; DevOps Center: Git-based development, automated pipelines, version control integration; Testing & Release: UAT, regression testing, test data management, release monitoring; Deployment Tools: Change Sets, DevOps Center, Metadata API for reliable deployments; Best practices: version control, testing strategies, release management protocols"
       },
       {
        "title": "Productivity & Excellence: Achieving Admin Mastery",
-       "text": "Chatter & Collaboration: social collaboration, groups, feeds, real-time communication; Activity Management: tasks, events, calendar, Outlook and Gmail synchronization; Content Management: files, libraries, content delivery, version control; AppExchange: managed packages, app installation, third-party integration; Performance Optimization: query optimization and resource management; Certification Preparation: practice questions, study guides, project project; Project: Build an end-to-end Salesforce org with AI agent integration."
+       "text": "Chatter & Collaboration: social collaboration, groups, feeds, real-time communication; Activity Management: tasks, events, calendar, Outlook and Gmail synchronization; Content Management: files, libraries, content delivery, version control; AppExchange: managed packages, app installation, third-party integration; Performance Optimization: query optimization and resource management; Certification Preparation: practice questions, study guides, project project; Project: Build an end-to-end Salesforce org with AI agent integration"
+      },
+      {
+       "title": "Salesforce fundamentals and user setup",
+       "text": "Set up users, time zones and secure sign-in, and know when to freeze a user and when to deactivate one."
+      },
+      {
+       "title": "Standard objects and the CRM lifecycle",
+       "text": "Follow a lead through conversion and see which account, contact and opportunity records it creates."
+      },
+      {
+       "title": "Relationships and roll-up summaries",
+       "text": "Choose between lookup, master-detail and junction objects, and check the totals when a child record is removed."
+      },
+      {
+       "title": "Approvals, queues and escalation",
+       "text": "Route work to queues, test an approval just below, at and above its limit, and escalate across non-working days."
       }
      ]
     },
     {
      "title": "Salesforce Apex with Agentforce",
-     "meta": "10 modules",
+     "meta": "12 modules",
      "summary": "Deep dive into Apex development, from language fundamentals and collections through SOQL queries, triggers, async patterns, custom APIs, testing, and ending with Agentforce integration for building AI-powered backend solutions. Aligns with the Platform Developer I (PD I) certification.",
      "modules": [
       {
        "title": "Force.com Platform & Apex Fundamentals",
-       "text": "Force.com architecture: SaaS, PaaS, IaaS concepts and cloud computing models; Apex Syntax: data types, variables, operators, expressions; Access Modifiers: Private (defining class only), Public (namespace/app), Global (all namespaces); Control Flow: conditional statements, loops, switch statements; Building blocks for robust Salesforce applications."
+       "text": "Force.com architecture: SaaS, PaaS, IaaS concepts and cloud computing models; Apex Syntax: data types, variables, operators, expressions; Access Modifiers: Private (defining class only), Public (namespace/app), Global (all namespaces); Control Flow: conditional statements, loops, switch statements; Building blocks for robust Salesforce applications"
       },
       {
-       "title": "Collections & Data Structures: Managing Complex Data",
-       "text": "List Collections: ordered collections with add, remove, access methods; Set Collections: unordered unique values, set operations, duplicate prevention; Map Collections: key-value pairs, iteration techniques, efficient lookup; Nested collections for complex data structures; Performance tips: Maps for lookups, Sets for uniqueness, Lists for ordered data; Bulkification patterns and avoiding nested loops."
+       "title": "Apex syntax, types and collections",
+       "text": "Work with lists, sets and maps, and handle nulls and empty input safely. List Collections: ordered collections with add, remove, access methods; Set Collections: unordered unique values, set operations, duplicate prevention; Map Collections: key-value pairs, iteration techniques, efficient lookup; Nested collections for complex data structures; Performance tips: Maps for lookups, Sets for uniqueness, Lists for ordered data; Bulkification patterns and avoiding nested loops"
       },
       {
-       "title": "DML Operations & Database Management: Manipulating Salesforce Data",
-       "text": "Core DML: Insert (create records), Update (modify records), Delete (remove records), Undelete (recover from recycle bin), Upsert & Merge (insert or update, combine duplicates); Exception Handling: DML exception types, error messages, graceful failure; Database Class: partial success with allOrNone, Database.insert/update/delete methods; Governor Limits: understanding limits, bulkification patterns, large data volume best practices."
+       "title": "Data changes and unit testing",
+       "text": "Save records with partial success or all-or-none, roll back on failure, and prove both with tests. Core DML: Insert (create records), Update (modify records), Delete (remove records), Undelete (recover from recycle bin), Upsert & Merge (insert or update, combine duplicates); Exception Handling: DML exception types, error messages, graceful failure; Database Class: partial success with allOrNone, Database.insert/update/delete methods; Governor Limits: understanding limits, bulkification patterns, large data volume best practices"
       },
       {
-       "title": "SOQL & SOSL Queries: Querying Salesforce Data",
-       "text": "SOQL: SELECT statements, WHERE clauses, ORDER BY & LIMIT, Aggregate Functions (COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING); SOSL: full-text search across multiple objects for keyword-based retrieval; When to use each: SOQL for precise filtering on known objects; SOSL for cross-object text search."
+       "title": "Queries, search and reusable methods",
+       "text": "Write SOQL and SOSL that handle no match, several matches and text typed by users. SOQL: SELECT statements, WHERE clauses, ORDER BY & LIMIT, Aggregate Functions (COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING); SOSL: full-text search across multiple objects for keyword-based retrieval; When to use each: SOQL for precise filtering on known objects; SOSL for cross-object text search"
       },
       {
        "title": "Relationship Queries & Advanced SOQL: Navigating Object Relationships",
-       "text": "Parent-to-Child: query child records from parent using subqueries; Child-to-Parent: access parent fields from child records using dot notation; Multi-Level: traverse multiple relationship levels in a single query; Standard Objects: relationships like Account to Contacts to Opportunities; Custom Objects: relationship queries with __r suffix and junction objects; Polymorphic queries: fields referencing multiple object types (Owner, What); Query optimization: selective filters, indexed fields, large data volume tuning."
+       "text": "Parent-to-Child: query child records from parent using subqueries; Child-to-Parent: access parent fields from child records using dot notation; Multi-Level: traverse multiple relationship levels in a single query; Standard Objects: relationships like Account to Contacts to Opportunities; Custom Objects: relationship queries with __r suffix and junction objects; Polymorphic queries: fields referencing multiple object types (Owner, What); Query optimization: selective filters, indexed fields, large data volume tuning"
       },
       {
-       "title": "Apex Triggers & Trigger Framework: Automating Business Logic",
-       "text": "Trigger Events: Before Insert (validate before saving), After Insert (create related records), Before Update (enforce business rules), After Update (update related records), Delete & Undelete (handle deletion and restoration); Context Variables: Trigger.new, Trigger.old, Trigger.newMap, Trigger.oldMap, Trigger.isInsert, Trigger.isUpdate; Best Practices: one trigger per object, use handler classes, bulkify all operations, prevent recursion with static variables; Trigger Framework: handler classes, helper methods, order of execution."
+       "title": "Bulk-safe triggers and execution order",
+       "text": "Write a trigger that uses the same number of queries for 1 record as for 200. Trigger Events: Before Insert (validate before saving), After Insert (create related records), Before Update (enforce business rules), After Update (update related records), Delete & Undelete (handle deletion and restoration); Context Variables: Trigger.new, Trigger.old, Trigger.newMap, Trigger.oldMap, Trigger.isInsert, Trigger.isUpdate; Best Practices: one trigger per object, use handler classes, bulkify all operations, prevent recursion with static variables; Trigger Framework: handler classes, helper methods, order of execution"
       },
       {
        "title": "Apex Classes, Methods & OOP: Object-Oriented Programming",
-       "text": "Classes & Objects: fundamental building blocks of OOP; Methods: instance and static methods with overloading; Constructors: default and parameterised constructors for object initialization; Inheritance: code reuse through parent-child relationships; Polymorphism: abstract classes, virtual methods, method overriding; Interfaces: contracts for implementing classes; Inner Classes: wrapper classes, enums, nested class structures; Exception Handling: try-catch-finally and custom exceptions."
+       "text": "Classes & Objects: fundamental building blocks of OOP; Methods: instance and static methods with overloading; Constructors: default and parameterised constructors for object initialization; Inheritance: code reuse through parent-child relationships; Polymorphism: abstract classes, virtual methods, method overriding; Interfaces: contracts for implementing classes; Inner Classes: wrapper classes, enums, nested class structures; Exception Handling: try-catch-finally and custom exceptions"
       },
       {
-       "title": "Asynchronous Apex & Integration: Beyond Synchronous Processing",
-       "text": "Future Methods: @future annotation for async processing and callouts with separate governor limits; Batch Apex: Database.Batchable interface for processing large data volumes in chunks; Queueable Apex: System.Queueable for chaining jobs and complex async logic; Scheduled Apex: Schedulable interface for time-based automation and recurring jobs; REST Integration: HTTP callouts, JSON parsing, REST API consumption, @RestResource web services; SOAP Integration: WSDL consumption, SOAP callouts, webService keyword, enterprise auth; Platform Events: event-driven architecture for real-time integration; Authentication: OAuth, API keys, security best practices."
+       "title": "Asynchronous and scheduled Apex",
+       "text": "Run batch, queueable and scheduled jobs that are safe to run twice. Future Methods: @future annotation for async processing and callouts with separate governor limits; Batch Apex: Database.Batchable interface for processing large data volumes in chunks; Queueable Apex: System.Queueable for chaining jobs and complex async logic; Scheduled Apex: Schedulable interface for time-based automation and recurring jobs; REST Integration: HTTP callouts, JSON parsing, REST API consumption, @RestResource web services; SOAP Integration: WSDL consumption, SOAP callouts, webService keyword, enterprise auth; Platform Events: event-driven architecture for real-time integration; Authentication: OAuth, API keys, security best practices"
       },
       {
        "title": "Testing, Debugging & Deployment: Ensuring Code Quality",
-       "text": "Test Fundamentals: @isTest annotation, test methods, test data creation patterns; Test Data: @testSetup, test data factory pattern, System.assert methods; Coverage Analysis: achieving the 75% minimum requirement, testing all code paths; Mock Callouts: HttpCalloutMock for testing integrations without external dependencies; Testing triggers, classes, controllers, and asynchronous Apex; Debugging Tools: debug logs, Developer Console, VS Code debugging, log analysis; Deployment: change sets, Metadata API, Salesforce DX, CI/CD with GitHub Actions or Jenkins."
+       "text": "Test Fundamentals: @isTest annotation, test methods, test data creation patterns; Test Data: @testSetup, test data factory pattern, System.assert methods; Coverage Analysis: achieving the 75% minimum requirement, testing all code paths; Mock Callouts: HttpCalloutMock for testing integrations without external dependencies; Testing triggers, classes, controllers, and asynchronous Apex; Debugging Tools: debug logs, Developer Console, VS Code debugging, log analysis; Deployment: change sets, Metadata API, Salesforce DX, CI/CD with GitHub Actions or Jenkins"
       },
       {
        "title": "Agentforce Integration & AI Development: Building AI-Powered Solutions",
-       "text": "Agent Builder: configure service and sales agents; Custom Actions: @InvocableMethod for Agentforce integration; Flow Integration: connect agents with business processes; Prompt Templates: grounding and data retrieval for context-aware responses; Agent API: programmatic agent control; Einstein GPT: generative AI integration, prompt engineering best practices, model configuration; Security: data access patterns and performance considerations; Real-World Projects: customer service agents, sales assistants, business process automation, analytics monitoring."
+       "text": "Agent Builder: configure service and sales agents; Custom Actions: @InvocableMethod for Agentforce integration; Flow Integration: connect agents with business processes; Prompt Templates: grounding and data retrieval for context-aware responses; Agent API: programmatic agent control; Einstein GPT: generative AI integration, prompt engineering best practices, model configuration; Security: data access patterns and performance considerations; Real-World Projects: customer service agents, sales assistants, business process automation, analytics monitoring"
+      },
+      {
+       "title": "Custom metadata and custom settings",
+       "text": "Change a business threshold through configuration, without editing code."
+      },
+      {
+       "title": "Sharing and data security in Apex",
+       "text": "Enforce sharing and field access in code, and test as a user who should be refused."
       }
      ]
     },
@@ -336,43 +360,43 @@
      "modules": [
       {
        "title": "HTML Fundamentals for Salesforce",
-       "text": "Document Structure: HTML syntax, elements, proper document organization; Content Elements: text, lists, links, images, media, tables, forms; Semantic HTML5: modern elements for meaningful structure and SEO; Accessibility: a11y basics, ARIA attributes, inclusive design."
+       "text": "Document Structure: HTML syntax, elements, proper document organization; Content Elements: text, lists, links, images, media, tables, forms; Semantic HTML5: modern elements for meaningful structure and SEO; Accessibility: a11y basics, ARIA attributes, inclusive design"
       },
       {
        "title": "CSS & Lightning Design System",
-       "text": "CSS Fundamentals: syntax, selectors, properties, box model, backgrounds, borders, shadows; Layout Systems: display properties, positioning, Flexbox, CSS Grid, responsive design with media queries; SLDS Integration: Lightning Design System utility classes, components, Shadow DOM styling; Advanced CSS: animations, transitions, transforms, modern CSS features for engaging interfaces; Creating responsive, beautiful interfaces consistent with the Salesforce design language."
+       "text": "CSS Fundamentals: syntax, selectors, properties, box model, backgrounds, borders, shadows; Layout Systems: display properties, positioning, Flexbox, CSS Grid, responsive design with media queries; SLDS Integration: Lightning Design System utility classes, components, Shadow DOM styling; Advanced CSS: animations, transitions, transforms, modern CSS features for engaging interfaces; Creating responsive, beautiful interfaces consistent with the Salesforce design language"
       },
       {
        "title": "JavaScript Fundamentals: ES6+",
-       "text": "Variables & Types: var, let, const declarations, data types, operators, conditional logic; Functions: declarations, expressions, arrow functions, modern function patterns; Arrays & Objects: methods, iteration, manipulation, properties, destructuring, spread operator; Modern JavaScript syntax that powers interactive Salesforce applications."
+       "text": "Variables & Types: var, let, const declarations, data types, operators, conditional logic; Functions: declarations, expressions, arrow functions, modern function patterns; Arrays & Objects: methods, iteration, manipulation, properties, destructuring, spread operator; Modern JavaScript syntax that powers interactive Salesforce applications"
       },
       {
        "title": "Advanced JavaScript Concepts",
-       "text": "Async JavaScript: Promises, async/await, error handling; Fetch API: HTTP requests and response handling; OOP: classes, prototypes, inheritance; Modules: imports, exports, code organization; Higher-Order Functions: closures, callbacks, functional programming patterns; Data Handling: JSON parsing, LocalStorage, SessionStorage, client-side data management."
+       "text": "Async JavaScript: Promises, async/await, error handling; Fetch API: HTTP requests and response handling; OOP: classes, prototypes, inheritance; Modules: imports, exports, code organization; Higher-Order Functions: closures, callbacks, functional programming patterns; Data Handling: JSON parsing, LocalStorage, SessionStorage, client-side data management"
       },
       {
        "title": "Modern JavaScript Tools & Workflow: Professional Development Environment",
-       "text": "Node.js & npm: package management and JavaScript runtime environment; Code Quality: ESLint and Prettier for consistent, error-free code; Version Control: Git fundamentals and GitHub collaboration workflows; Debugging: Chrome DevTools and VS Code debugging techniques; Enterprise-level development workflow setup."
+       "text": "Node.js & npm: package management and JavaScript runtime environment; Code Quality: ESLint and Prettier for consistent, error-free code; Version Control: Git fundamentals and GitHub collaboration workflows; Debugging: Chrome DevTools and VS Code debugging techniques; Enterprise-level development workflow setup"
       },
       {
        "title": "Introduction to Lightning Web Components",
-       "text": "LWC Architecture: web standards, component structure, HTML templates, JavaScript controllers, CSS styling; Development Setup: Salesforce CLI, VS Code extensions, Salesforce DX project configuration; Core Concepts: Decorators (@api, @track, @wire), lifecycle hooks, event handling, base components; LWC vs Aura: web standards alignment and migration considerations."
+       "text": "LWC Architecture: web standards, component structure, HTML templates, JavaScript controllers, CSS styling; Development Setup: Salesforce CLI, VS Code extensions, Salesforce DX project configuration; Core Concepts: Decorators (@api, @track, @wire), lifecycle hooks, event handling, base components; LWC vs Aura: web standards alignment and migration considerations"
       },
       {
-       "title": "LWC Component Development: Building Interactive Components",
-       "text": "Data Binding: reactive properties, @api decorator, getters, computed values for dynamic interfaces; Conditional Rendering: if:true, if:false, lwc:if, lwc:elseif, lwc:else; List Rendering: for:each and iterator directives for displaying collections efficiently; Forms & Validation: input handling, validation patterns, user feedback mechanisms; Component Events: creating and dispatching custom events; Parent-Child Communication: patterns and data flow; Composition: slots and dynamic components (lwc:dynamic)."
+       "title": "Lightning Web Component fundamentals",
+       "text": "Build a component with loading, empty, data and error states that refreshes after a save. Data Binding: reactive properties, @api decorator, getters, computed values for dynamic interfaces; Conditional Rendering: if:true, if:false, lwc:if, lwc:elseif, lwc:else; List Rendering: for:each and iterator directives for displaying collections efficiently; Forms & Validation: input handling, validation patterns, user feedback mechanisms; Component Events: creating and dispatching custom events; Parent-Child Communication: patterns and data flow; Composition: slots and dynamic components (lwc:dynamic)"
       },
       {
        "title": "Working with Salesforce Data",
-       "text": "Lightning Data Service: wire service and LDS fundamentals; Wire Adapter: getRecord, getRecords, getFieldValue; Apex Integration: @AuraEnabled methods and wire Apex; Data Operations: create, update, delete with LDS."
+       "text": "Lightning Data Service: wire service and LDS fundamentals; Wire Adapter: getRecord, getRecords, getFieldValue; Apex Integration: @AuraEnabled methods and wire Apex; Data Operations: create, update, delete with LDS"
       },
       {
        "title": "Advanced LWC Patterns: Enterprise-Grade Components",
-       "text": "LMS (Lightning Message Service): pub/sub for cross-component communication, message channels; Platform Events: real-time event-driven architecture; Navigation: NavigationMixin, URL parameters with CurrentPageReference; Third-Party Libraries: integrating Chart.js, D3.js with static resources; Optimization: performance tuning and caching; Security: Lightning Web Security (LWS), CRUD, FLS enforcement; Publish-subscribe patterns for loosely coupled architectures."
+       "text": "LMS (Lightning Message Service): pub/sub for cross-component communication, message channels; Platform Events: real-time event-driven architecture; Navigation: NavigationMixin, URL parameters with CurrentPageReference; Third-Party Libraries: integrating Chart.js, D3.js with static resources; Optimization: performance tuning and caching; Security: Lightning Web Security (LWS), CRUD, FLS enforcement; Publish-subscribe patterns for loosely coupled architectures"
       },
       {
-       "title": "LWC Testing & Agentforce Integration: Production-Ready Development",
-       "text": "Jest Testing: @salesforce/sfdx-lwc-jest setup, test writing, coverage requirements; Test Scenarios: component rendering, user interactions, wire adapters, Apex calls; Debugging: Chrome DevTools, VS Code debugging, log analysis; Deployment: Salesforce DX, DevOps Center, CI/CD pipelines; Agentforce Integration: build AI-powered LWC components, call Agentforce actions, integrate Einstein Copilot, display AI responses; Winter '26 Features: Lightning Out 2.0 for external apps, Trusted Mode for browser APIs, LWC in Screen Flows; Production Readiness: performance testing, security review, accessibility audit, cross-browser and mobile testing."
+       "title": "Component tests and deployment checks",
+       "text": "Test components with Jest, handle late responses, and know which version to restore. Jest Testing: @salesforce/sfdx-lwc-jest setup, test writing, coverage requirements; Test Scenarios: component rendering, user interactions, wire adapters, Apex calls; Debugging: Chrome DevTools, VS Code debugging, log analysis; Deployment: Salesforce DX, DevOps Center, CI/CD pipelines; Agentforce Integration: build AI-powered LWC components, call Agentforce actions, integrate Einstein Copilot, display AI responses; Winter '26 Features: Lightning Out 2.0 for external apps, Trusted Mode for browser APIs, LWC in Screen Flows; Production Readiness: performance testing, security review, accessibility audit, cross-browser and mobile testing"
       }
      ]
     },
@@ -383,70 +407,74 @@
      "modules": [
       {
        "title": "Foundations of Business Analysis",
-       "text": "BA Role: Modern business analyst responsibilities and career pathways; Agile & Scrum: Framework, roles, events, artifacts, ceremonies; User Stories: Epics, themes, acceptance criteria, backlog management; GenAI Tools: AI-powered requirements and documentation acceleration."
+       "text": "BA Role: Modern business analyst responsibilities and career pathways; Agile & Scrum: Framework, roles, events, artifacts, ceremonies; User Stories: Epics, themes, acceptance criteria, backlog management; GenAI Tools: AI-powered requirements and documentation acceleration"
       },
       {
        "title": "Stakeholder Collaboration & Discovery",
-       "text": "Stakeholder Analysis: Power/Interest Grid, Influence/Impact Matrix, RACI Matrix for effective engagement; User Personas: detailed personas and empathy maps to understand user needs and motivations; Agile Interviews: discovery, contextual, and stand-up interviews for continuous requirements gathering; Workshops: facilitation techniques, surveys, and GenAI for stakeholder management; GenAI for Stakeholder Management: analyze feedback, generate interview questions, synthesise insights."
+       "text": "Stakeholder Analysis: Power/Interest Grid, Influence/Impact Matrix, RACI Matrix for effective engagement; User Personas: detailed personas and empathy maps to understand user needs and motivations; Agile Interviews: discovery, contextual, and stand-up interviews for continuous requirements gathering; Workshops: facilitation techniques, surveys, and GenAI for stakeholder management; GenAI for Stakeholder Management: analyze feedback, generate interview questions, synthesise insights"
       },
       {
        "title": "Requirements Elicitation & Prioritization: Capturing What Matters",
-       "text": "MoSCoW Method: Must/Should/Could/Won't have for clear stakeholder communication; WSJF Scoring: Weighted Shortest Job First for Agile prioritization based on cost of delay and duration; RICE Model: Reach, Impact, Confidence, Effort for data-driven decisions; Priority Levels: Critical (must-have for launch), High (should-have for success), Medium (could-have for enhancement), Low (won't-have this release)."
+       "text": "MoSCoW Method: Must/Should/Could/Won't have for clear stakeholder communication; WSJF Scoring: Weighted Shortest Job First for Agile prioritization based on cost of delay and duration; RICE Model: Reach, Impact, Confidence, Effort for data-driven decisions; Priority Levels: Critical (must-have for launch), High (should-have for success), Medium (could-have for enhancement), Low (won't-have this release)"
       },
       {
        "title": "Process Analysis & Value Streams",
-       "text": "BPMN Modeling: Business Process Modeling Notation for standardized diagrams; As-Is Mapping: document current state to establish baseline understanding; SIPOC Analysis: Suppliers, Inputs, Process, Outputs, Customers for clarity; Value Stream Mapping: visualize material and information flow to identify waste and bottlenecks; To-Be Design: create optimized future state with automation and efficiency; Customer Journey Mapping: end-to-end customer experience across touchpoints; Automation Opportunities: identify rule-based tasks suitable for RPA, workflow engines, or AI; Hands-On Practice: create As-Is BPMN diagrams, design To-Be processes, conduct Value Stream Mapping workshops."
+       "text": "BPMN Modeling: Business Process Modeling Notation for standardized diagrams; As-Is Mapping: document current state to establish baseline understanding; SIPOC Analysis: Suppliers, Inputs, Process, Outputs, Customers for clarity; Value Stream Mapping: visualize material and information flow to identify waste and bottlenecks; To-Be Design: create optimized future state with automation and efficiency; Customer Journey Mapping: end-to-end customer experience across touchpoints; Automation Opportunities: identify rule-based tasks suitable for RPA, workflow engines, or AI; Hands-On Practice: create As-Is BPMN diagrams, design To-Be processes, conduct Value Stream Mapping workshops"
       },
       {
        "title": "Business & Functional Requirements: Documenting Solutions",
-       "text": "BRD: Business Requirements Document capturing high-level business needs and objectives; FDD: Functional Design Document detailing system behavior and user interactions; NFRs: Non-Functional Requirements for performance, security, and scalability; User Story Mapping: convert user stories to detailed functional requirements; Integration Scenarios: API requirements and system integration specifications; Data Modeling: schema design and data relationship documentation; Traceability: Requirements Traceability Matrix linking requirements to objectives; GenAI Advantage: accelerate documentation, ensure consistency, generate comprehensive requirement sets."
+       "text": "BRD: Business Requirements Document capturing high-level business needs and objectives; FDD: Functional Design Document detailing system behavior and user interactions; NFRs: Non-Functional Requirements for performance, security, and scalability; User Story Mapping: convert user stories to detailed functional requirements; Integration Scenarios: API requirements and system integration specifications; Data Modeling: schema design and data relationship documentation; Traceability: Requirements Traceability Matrix linking requirements to objectives; GenAI Advantage: accelerate documentation, ensure consistency, generate comprehensive requirement sets"
       },
       {
        "title": "Prototyping & Solution Design",
-       "text": "Wireframing: low-fidelity layouts showing structure and content placement; Mockups: high-fidelity designs with colors, typography, branding; Prototypes: interactive models for usability testing and stakeholder validation; Validation: test with users and stakeholders to gather feedback and refine designs; Design Thinking for BAs: Empathise, define, ideate, prototype, test; Prototyping Tools: Balsamiq for rapid wireframing, Figma for collaborative design, interactive prototypes with clickable hotspots; GenAI for UI/UX: generate wireframe suggestions, design variations, and user flow diagrams from requirements."
+       "text": "Wireframing: low-fidelity layouts showing structure and content placement; Mockups: high-fidelity designs with colors, typography, branding; Prototypes: interactive models for usability testing and stakeholder validation; Validation: test with users and stakeholders to gather feedback and refine designs; Design Thinking for BAs: Empathise, define, ideate, prototype, test; Prototyping Tools: Balsamiq for rapid wireframing, Figma for collaborative design, interactive prototypes with clickable hotspots; GenAI for UI/UX: generate wireframe suggestions, design variations, and user flow diagrams from requirements"
       },
       {
        "title": "Agile Testing Strategy & UAT",
-       "text": "Test Scenarios: write scenarios from requirements covering happy paths and edge cases; UAT Planning: plan comprehensive testing approach with stakeholders and environments; UAT Scripts: create detailed step-by-step testing instructions with expected results; Facilitation: conduct testing sessions and document feedback in real-time; Defect Management: track and triage issues through resolution; Acceptance Criteria Validation: verify delivered functionality meets criteria before sign-off; GenAI for Testing: auto-generate test cases from requirements, create test data sets, produce testing documentation."
+       "text": "Test Scenarios: write scenarios from requirements covering happy paths and edge cases; UAT Planning: plan comprehensive testing approach with stakeholders and environments; UAT Scripts: create detailed step-by-step testing instructions with expected results; Facilitation: conduct testing sessions and document feedback in real-time; Defect Management: track and triage issues through resolution; Acceptance Criteria Validation: verify delivered functionality meets criteria before sign-off; GenAI for Testing: auto-generate test cases from requirements, create test data sets, produce testing documentation"
       },
       {
        "title": "Training & Change Management",
-       "text": "Change Management: fundamentals, stakeholder communication planning, resistance management; Training Materials: creating documentation, conducting sessions, GenAI for content creation; User Adoption: strategies for driving engagement, communication cadence, channel selection; Ensuring successful adoption through effective communication and resistance management; Driving organizational transformation through systematic change management."
+       "text": "Change Management: fundamentals, stakeholder communication planning, resistance management; Training Materials: creating documentation, conducting sessions, GenAI for content creation; User Adoption: strategies for driving engagement, communication cadence, channel selection; Ensuring successful adoption through effective communication and resistance management; Driving organizational transformation through systematic change management"
       },
       {
        "title": "Go-Live & Production Support",
-       "text": "Readiness Assessment: evaluate preparedness for deployment; Deployment Planning: coordinate cutover activities and timing; Super Care: intensive support during the initial post-launch period; Support Handoff: transition from project team to ongoing operations; Navigating the critical go-live phase with confidence."
+       "text": "Readiness Assessment: evaluate preparedness for deployment; Deployment Planning: coordinate cutover activities and timing; Super Care: intensive support during the initial post-launch period; Support Handoff: transition from project team to ongoing operations; Navigating the critical go-live phase with confidence"
       },
       {
        "title": "Continuous Improvement & BA Excellence: Data-Driven Insights & Career Growth",
-       "text": "360° Business Value: comprehensive measurement of project impact and ROI; 10+ KPI Types: diverse metrics for tracking success across dimensions; Continuous Improvement: optimization through retrospectives and feedback; Data Analysis: SQL basics, Power BI, Tableau for reporting, GenAI for analysis; Process Optimization: retrospectives, feedback loops, continuous improvement methodologies; Career Growth: BA specializations, certifications, professional development pathways."
+       "text": "360° Business Value: comprehensive measurement of project impact and ROI; 10+ KPI Types: diverse metrics for tracking success across dimensions; Continuous Improvement: optimization through retrospectives and feedback; Data Analysis: SQL basics, Power BI, Tableau for reporting, GenAI for analysis; Process Optimization: retrospectives, feedback loops, continuous improvement methodologies; Career Growth: BA specializations, certifications, professional development pathways"
       }
      ]
     },
     {
      "title": "Salesforce Testing",
-     "meta": "5 modules",
+     "meta": "6 modules",
      "summary": "Comprehensive testing track covering Apex testing fundamentals, Lightning Web Component testing with Jest, UI automation with Selenium and enterprise tools, integration/security/performance testing, and AI-generated test cases with the Agentforce Testing Center.",
      "modules": [
       {
-       "title": "Salesforce Testing Fundamentals",
-       "text": "STLC: Software Testing Life Cycle phases and activities; QA vs QC: Quality Assurance and Quality Control distinctions; Testing Types: Functional, non-functional, regression, smoke, sanity; Salesforce Architecture: multi-tenancy, sandboxes, and release cycles."
+       "title": "Test planning, test design and defects",
+       "text": "Score requirements by risk, choose boundary values and write defect reports others can reproduce. STLC: Software Testing Life Cycle phases and activities; QA vs QC: Quality Assurance and Quality Control distinctions; Testing Types: Functional, non-functional, regression, smoke, sanity; Salesforce Architecture: multi-tenancy, sandboxes, and release cycles"
       },
       {
        "title": "Apex Testing & Code Coverage",
-       "text": "Coverage Requirements: 75% minimum required for production deployment; all code paths must be tested; Test Classes: @isTest annotation, test methods, System.assert, test data factory patterns; @testSetup for efficient test data creation; Advanced Testing: triggers, controllers, batch, scheduled, queueable, @future Apex methods; Mock HTTP callouts using HttpCalloutMock for testing integrations without external dependencies; Test code refactoring and maintenance for long-term quality."
+       "text": "Coverage Requirements: 75% minimum required for production deployment; all code paths must be tested; Test Classes: @isTest annotation, test methods, System.assert, test data factory patterns; @testSetup for efficient test data creation; Advanced Testing: triggers, controllers, batch, scheduled, queueable, @future Apex methods; Mock HTTP callouts using HttpCalloutMock for testing integrations without external dependencies; Test code refactoring and maintenance for long-term quality"
       },
       {
-       "title": "UI & Lightning Component Testing",
-       "text": "Manual Testing: Lightning Experience and Classic UI testing; LWC Testing: Jest framework for Lightning Web Components; Selenium: WebDriver automation and Page Object Model; Professional Tools: Provar, Copado, ACCELQ for enterprise testing; Cross-browser and cross-device test execution."
+       "title": "Test automation and quality gates",
+       "text": "Build browser tests that can really fail, and set release rules a high pass rate cannot hide behind. Manual Testing: Lightning Experience and Classic UI testing; LWC Testing: Jest framework for Lightning Web Components; Selenium: WebDriver automation and Page Object Model; Professional Tools: Provar, Copado, ACCELQ for enterprise testing; Cross-browser and cross-device test execution"
       },
       {
-       "title": "Integration, Security & Performance Testing",
-       "text": "Integration Testing: REST, SOAP, third-party apps, data migration, ETL processes; Postman API testing for endpoint validation; Security Testing: Profiles, Permission Sets, OWD, sharing rules, Field-Level Security (FLS); OWASP vulnerabilities and static code analysis; Performance Testing: JMeter, LoadRunner for load and performance testing; Governor limits, query optimization; UAT and regression strategies."
+       "title": "Performance, release day and measuring delivery",
+       "text": "Read page times at the 95th percentile, write a release runbook, and track delivery with the DORA metrics. Integration Testing: REST, SOAP, third-party apps, data migration, ETL processes; Postman API testing for endpoint validation; Security Testing: Profiles, Permission Sets, OWD, sharing rules, Field-Level Security (FLS); OWASP vulnerabilities and static code analysis; Performance Testing: JMeter, LoadRunner for load and performance testing; Governor limits, query optimization; UAT and regression strategies"
       },
       {
-       "title": "Agentforce Testing & CI/CD: AI Testing & Advanced Topics",
-       "text": "Agentforce Testing: AI-generated test cases and the Agentforce Testing Center; AI Agents: Einstein Copilot and Agentforce agent testing; Prompt Testing: prompt engineering validation; Frameworks: test automation frameworks and patterns; CI/CD Pipeline: Salesforce DX CLI, automated testing integration, DevOps Center, best practices; DevOps Tools: Jenkins, GitHub Actions, Azure DevOps; Advanced Topics: multi-org testing, multi-cloud scenarios, AppExchange package testing; Certification Prep: practice questions and field testing scenarios."
+       "title": "Lifecycle Center and the CI/CD pipeline",
+       "text": "Promote work items stage by stage, order the pipeline checks, and validate before a quick deploy. Agentforce Testing: AI-generated test cases and the Agentforce Testing Center; AI Agents: Einstein Copilot and Agentforce agent testing; Prompt Testing: prompt engineering validation; Frameworks: test automation frameworks and patterns; CI/CD Pipeline: Salesforce DX CLI, automated testing integration, DevOps Center, best practices; DevOps Tools: Jenkins, GitHub Actions, Azure DevOps; Advanced Topics: multi-org testing, multi-cloud scenarios, AppExchange package testing; Certification Prep: practice questions and field testing scenarios"
+      },
+      {
+       "title": "Environments and source control",
+       "text": "Match each job to the right sandbox, work in Git branches, and resolve a merge conflict without losing work."
       }
      ]
     },
@@ -457,53 +485,120 @@
      "modules": [
       {
        "title": "Integration Fundamentals & APIs",
-       "text": "Integration Patterns: request-response, fire-and-forget, batch sync, remote call-in architectures; REST API: RESTful principles and HTTP methods; SOAP API: WSDL, Enterprise vs Partner; Bulk API: large data volume operations; Streaming API: real-time event notifications; Pub/Sub API: gRPC-based event streaming; GraphQL API: flexible query language (Pilot); OAuth 2.0: authentication flows, Connected Apps configuration; Optimization: caching strategies, rate limiting, governor limit management."
+       "text": "Integration Patterns: request-response, fire-and-forget, batch sync, remote call-in architectures; REST API: RESTful principles and HTTP methods; SOAP API: WSDL, Enterprise vs Partner; Bulk API: large data volume operations; Streaming API: real-time event notifications; Pub/Sub API: gRPC-based event streaming; GraphQL API: flexible query language (Pilot); OAuth 2.0: authentication flows, Connected Apps configuration; Optimization: caching strategies, rate limiting, governor limit management"
       },
       {
        "title": "Advanced APIs & Integration Patterns: Mastering Salesforce APIs",
-       "text": "REST API Deep Dive: endpoints, CRUD, composite resources; SOAP API Deep Dive: WSDL, Enterprise vs Partner APIs; Bulk API 2.0: jobs, operations, error handling; Platform Events: publishing, subscribing, event-driven architecture; Change Data Capture (CDC): tracking record changes and streaming updates; Streaming API: PushTopics for real-time notifications, Pub/Sub API for gRPC streaming; Implementation Workflow: pattern selection to API implementation to error handling to testing."
+       "text": "REST API Deep Dive: endpoints, CRUD, composite resources; SOAP API Deep Dive: WSDL, Enterprise vs Partner APIs; Bulk API 2.0: jobs, operations, error handling; Platform Events: publishing, subscribing, event-driven architecture; Change Data Capture (CDC): tracking record changes and streaming updates; Streaming API: PushTopics for real-time notifications, Pub/Sub API for gRPC streaming; Implementation Workflow: pattern selection to API implementation to error handling to testing"
       },
       {
-       "title": "Apex Integration & Custom APIs: Building Custom Integration Solutions",
-       "text": "Apex REST API: @RestResource, HTTP methods (@HttpGet, @HttpPost, @HttpPut, @HttpPatch, @HttpDelete); Apex SOAP API: webService keyword, WSDL generation, SOAP service development; Outbound Callouts: HTTP classes (Http, HttpRequest, HttpResponse), REST and SOAP callouts; Named Credentials: secure callout configuration, authentication, async patterns; URL Mapping: path parameters, query strings, RESTful URL design; JSON Handling: serialization, deserialization, JSON parsing."
+       "title": "Salesforce integrations",
+       "text": "Connect outside systems with named credentials, replay messages safely, and use bulk loads and Change Data Capture. Apex REST API: @RestResource, HTTP methods (@HttpGet, @HttpPost, @HttpPut, @HttpPatch, @HttpDelete); Apex SOAP API: webService keyword, WSDL generation, SOAP service development; Outbound Callouts: HTTP classes (Http, HttpRequest, HttpResponse), REST and SOAP callouts; Named Credentials: secure callout configuration, authentication, async patterns; URL Mapping: path parameters, query strings, RESTful URL design; JSON Handling: serialization, deserialization, JSON parsing"
       },
       {
        "title": "External System Integration: Enterprise Integration Patterns",
-       "text": "ERP Integration: REST/SOAP APIs, OData services, ERP connectivity; Payment Gateways: Stripe, PayPal with PCI compliance and secure transactions; E-Commerce: Shopify integration, product catalog sync, order fulfillment; ServiceNow: incident creation, bi-directional sync, ITSM patterns; Slack Integration: webhooks, channels, interactive apps, real-time collaboration; Error Handling: retry logic with exponential backoff, circuit breaker pattern, dead letter queues; Testing Integrations: mock HTTP callouts, HttpCalloutMock, Test.setMock(), async testing."
+       "text": "ERP Integration: REST/SOAP APIs, OData services, ERP connectivity; Payment Gateways: Stripe, PayPal with PCI compliance and secure transactions; E-Commerce: Shopify integration, product catalog sync, order fulfillment; ServiceNow: incident creation, bi-directional sync, ITSM patterns; Slack Integration: webhooks, channels, interactive apps, real-time collaboration; Error Handling: retry logic with exponential backoff, circuit breaker pattern, dead letter queues; Testing Integrations: mock HTTP callouts, HttpCalloutMock, Test.setMock(), async testing"
       },
       {
        "title": "Agentforce Integration & Security: AI Integration & DevOps",
-       "text": "Agentforce 360: AI agent integration with external systems; MuleSoft Agent Fabric: agent-to-agent interoperability; Agent Actions: external API integration for agents; Real-Time Data: live data for AI agent context; Integration Security: OAuth 2.0 hardening, API key management, Named Credentials, External Credentials, HTTPS/TLS; Performance & Governance: bulkification, caching, pagination, API versioning, documentation; Compliance: field-level encryption, audit trails, GDPR, data privacy regulations; Debugging: debug logs, Postman, Workbench, common integration issues (timeout, authentication, JSON parsing)."
+       "text": "Agentforce 360: AI agent integration with external systems; MuleSoft Agent Fabric: agent-to-agent interoperability; Agent Actions: external API integration for agents; Real-Time Data: live data for AI agent context; Integration Security: OAuth 2.0 hardening, API key management, Named Credentials, External Credentials, HTTPS/TLS; Performance & Governance: bulkification, caching, pagination, API versioning, documentation; Compliance: field-level encryption, audit trails, GDPR, data privacy regulations; Debugging: debug logs, Postman, Workbench, common integration issues (timeout, authentication, JSON parsing)"
       }
      ]
     },
     {
      "title": "Agentforce Sales (Formerly Sales Cloud)",
-     "meta": "2 modules",
+     "meta": "7 modules",
      "summary": "AI-powered sales automation track: master the core Sales Cloud foundation (Leads, Accounts, Contacts, Opportunities) and then deploy autonomous SDR Agents and Sales Coach Agents that work 24/7 to qualify leads, engage prospects, and provide real-time coaching to sellers.",
      "modules": [
       {
        "title": "Sales Foundations & Automation",
-       "text": "Leads: management, assignment rules, conversion, scoring, web-to-lead automation; Accounts: hierarchy, teams, planning, parent-child relationship management; Contacts: roles, hierarchy, multiple contacts, relationship tracking; Opportunities: stages, sales processes, teams, products, close date management; End-to-End Sales Process: Lead Generation to Opportunity Creation to Pipeline Management to Quote & Close; Territory Management: models, assignment, hierarchies, forecasting for optimized coverage; Sales Automation: workflow automation, approval processes, Sales Path, guidance, cadences."
+       "text": "Leads: management, assignment rules, conversion, scoring, web-to-lead automation; Accounts: hierarchy, teams, planning, parent-child relationship management; Contacts: roles, hierarchy, multiple contacts, relationship tracking; Opportunities: stages, sales processes, teams, products, close date management; End-to-End Sales Process: Lead Generation to Opportunity Creation to Pipeline Management to Quote & Close; Territory Management: models, assignment, hierarchies, forecasting for optimized coverage; Sales Automation: workflow automation, approval processes, Sales Path, guidance, cadences"
       },
       {
        "title": "AI Agents for Sales: Autonomous Sales Intelligence",
-       "text": "SDR Agent: lead qualification and engagement, personalized multi-channel outreach automation; Objection Handling: intelligent response generation; Next Best Action: AI-powered suggestions; Sales Coach Agent: real-time coaching and guidance for sellers, competitive intel, deal insights and recommendations; Deployment Workflow: Configure SDR Agent (topics, instructions, qualification criteria) to Integrate Data Cloud to Configure Sales Coach (coaching triggers, KPIs) to Deploy & Monitor; Agentforce SDR and Sales Coach agents work 24/7, qualifying leads, engaging prospects, and providing real-time coaching."
+       "text": "SDR Agent: lead qualification and engagement, personalized multi-channel outreach automation; Objection Handling: intelligent response generation; Next Best Action: AI-powered suggestions; Sales Coach Agent: real-time coaching and guidance for sellers, competitive intel, deal insights and recommendations; Deployment Workflow: Configure SDR Agent (topics, instructions, qualification criteria) to Integrate Data Cloud to Configure Sales Coach (coaching triggers, KPIs) to Deploy & Monitor; Agentforce SDR and Sales Coach agents work 24/7, qualifying leads, engaging prospects, and providing real-time coaching"
+      },
+      {
+       "title": "Lead qualification and conversion",
+       "text": "Qualify a lead and convert it into an existing account without creating a duplicate."
+      },
+      {
+       "title": "Contact roles and opportunity stages",
+       "text": "Record who decides, and the evidence needed to move a deal to the next stage."
+      },
+      {
+       "title": "Products, price books and line totals",
+       "text": "Add products from the right price book and check every line total."
+      },
+      {
+       "title": "Open pipeline and close date changes",
+       "text": "Measure the open pipeline and see what moves when close dates change."
+      },
+      {
+       "title": "Forecast categories and quota progress",
+       "text": "Build up the forecast by category and work out progress against quota."
       }
      ]
     },
     {
      "title": "Agentforce Service (Formerly Service Cloud)",
-     "meta": "2 modules",
+     "meta": "7 modules",
      "summary": "Intelligent customer service track: master case management, knowledge bases, omni-channel routing, and SLA management, then deploy Autonomous Service Agents with the Trust Layer that resolve cases 24/7 with multi-turn conversations and clean human handoff.",
      "modules": [
       {
        "title": "Service Foundations & Case Management",
-       "text": "Cases: management, assignment rules, auto-response, escalation, web-to-case, email-to-case; Knowledge: articles, types, templates, publishing workflow, categories, search; Service Console: navigation, keyboard shortcuts, macros, utility bar, productivity tools; SLA Management: entitlement processes, milestone tracking, violation alerts; Case Lifecycle: Case Creation to Case Routing (assignment rules, omni-channel, skills-based) to Case Resolution (knowledge articles, macros) to Case Closure (satisfaction, feedback)."
+       "text": "Cases: management, assignment rules, auto-response, escalation, web-to-case, email-to-case; Knowledge: articles, types, templates, publishing workflow, categories, search; Service Console: navigation, keyboard shortcuts, macros, utility bar, productivity tools; SLA Management: entitlement processes, milestone tracking, violation alerts; Case Lifecycle: Case Creation to Case Routing (assignment rules, omni-channel, skills-based) to Case Resolution (knowledge articles, macros) to Case Closure (satisfaction, feedback)"
       },
       {
        "title": "Agentforce Service Agent: Autonomous Customer Support",
-       "text": "Service Agent Capabilities: autonomous case resolution, 24/7 support, knowledge search, automatic case management, clean human handoff; Topics & Instructions: resolution criteria, guardrails, knowledge base integration; Service Topics: account management, order status, billing, technical troubleshooting, intent classification; Agent Actions: create case, update case, search knowledge, escalate to human, custom actions; Multi-Turn Conversations: natural dialogue flow with context retention for complex inquiries; Trust & Compliance: Trust Layer, data security, GDPR, CCPA, HIPAA compliance, audit trails."
+       "text": "Service Agent Capabilities: autonomous case resolution, 24/7 support, knowledge search, automatic case management, clean human handoff; Topics & Instructions: resolution criteria, guardrails, knowledge base integration; Service Topics: account management, order status, billing, technical troubleshooting, intent classification; Agent Actions: create case, update case, search knowledge, escalate to human, custom actions; Multi-Turn Conversations: natural dialogue flow with context retention for complex inquiries; Trust & Compliance: Trust Layer, data security, GDPR, CCPA, HIPAA compliance, audit trails"
+      },
+      {
+       "title": "Case intake and priority decisions",
+       "text": "Record the impact of a case and let a clear rule set its priority in the Service Console."
+      },
+      {
+       "title": "Queue routing with Enhanced Omni-Channel",
+       "text": "Send cases to agents by presence and capacity."
+      },
+      {
+       "title": "Entitlements and milestone deadlines",
+       "text": "Work out response deadlines across business hours and holidays."
+      },
+      {
+       "title": "Knowledge articles and case resolution",
+       "text": "Resolve a case with an article, and keep internal details away from customers."
+      },
+      {
+       "title": "Case closure, reopening and backlog",
+       "text": "Close and reopen cases, and report the backlog without counting a case twice."
+      }
+     ]
+    },
+    {
+     "title": "Agentforce",
+     "meta": "5 modules",
+     "summary": "Teach an agent to ground its answers, act with permission and hand off to a person.",
+     "modules": [
+      {
+       "title": "Generative AI and agent fundamentals",
+       "text": "Sort requests into those that need a source, those that need an identity check and those a person must handle."
+      },
+      {
+       "title": "Subagents, instructions and routing",
+       "text": "Route clear and reworded requests the same way, ask a clarifying question, and test on voice."
+      },
+      {
+       "title": "Actions, prompts and controlled execution",
+       "text": "Have the agent verify, check and confirm before it writes, with no unauthorized changes when a step fails."
+      },
+      {
+       "title": "Grounding, privacy and response evaluation",
+       "text": "Match each statement to its source, and check that two users see only what each is allowed to."
+      },
+      {
+       "title": "Testing, monitoring and human handoff",
+       "text": "Run the same tests before and after a change, report unsafe actions, and hand over to a person with context."
       }
      ]
     }
@@ -535,7 +630,6 @@
     "LWC",
     "SOQL / SOSL",
     "OmniStudio",
-    "Salesforce CPQ",
     "Visualforce",
     "MuleSoft",
     "Tableau",
@@ -574,10 +668,10 @@
     },
     {
      "icon": "rise",
-     "title": "Enterprise: Sales Cloud + Einstein revenue copilot",
+     "title": "Enterprise: Sales Cloud + Einstein sales copilot",
      "text": [
-      "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals.",
-      "Sales Cloud, Einstein, Agentforce, CPQ"
+      "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings.",
+      "Sales Cloud, Einstein, Agentforce"
      ]
     },
     {

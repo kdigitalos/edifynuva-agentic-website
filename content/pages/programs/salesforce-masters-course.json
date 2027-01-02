@@ -175,7 +175,7 @@
           "modules": [
             {
               "title": "CRM Fundamentals & the Customer 360 Apps",
-              "text": "What a CRM does, leads, accounts, contacts, opportunities, cases; Customer 360 apps: Sales, Service, Field, Marketing, Commerce, Revenue, Industries; Editions, licences, AppExchange and AgentExchange; BA and consultant career pathways and certifications"
+              "text": "What a CRM does, leads, accounts, contacts, opportunities, cases; Customer 360 apps: Sales, Service, Field, Marketing, Commerce, Industries; Editions, licences, AppExchange and AgentExchange; BA and consultant career pathways and certifications"
             },
             {
               "title": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
@@ -274,43 +274,59 @@
         },
         {
           "title": "Salesforce Configuration for BAs",
-          "meta": "6 modules",
+          "meta": "10 modules",
           "summary": "Enough hands-on configuration to solution, prototype and validate, security, data model, Lightning and Flow.",
           "modules": [
             {
-              "title": "Users, Profiles, Permission Sets & Sharing",
-              "text": "Users, licences and profiles; Permission sets and permission set groups; OWD, role hierarchy and sharing rules; Documenting the security model as requirements"
+              "title": "Permissions, sharing and access control",
+              "text": "Show a record while hiding one field, then remove a share and explain the access that remains. Users, licences and profiles; Permission sets and permission set groups; OWD, role hierarchy and sharing rules; Documenting the security model as requirements"
             },
             {
-              "title": "Objects, Fields, Relationships & Record Types",
-              "text": "Standard and custom objects and fields; Lookup, master-detail and junction objects; Record types, page layouts and picklists; Schema Builder and data model documentation"
+              "title": "Fields, record types and validation",
+              "text": "Build fields and validation rules that hold for blank dates, edge cases and imported records. Standard and custom objects and fields; Lookup, master-detail and junction objects; Record types, page layouts and picklists; Schema Builder and data model documentation"
             },
             {
               "title": "Lightning Apps, Pages & Dynamic Forms",
               "text": "Lightning App Builder and app design; Record pages, Dynamic Forms and Dynamic Actions; List views, Kanban and Path; Prototyping user experience for playback"
             },
             {
-              "title": "Flow Builder Essentials",
-              "text": "Record-triggered and scheduled flows; Screen flows for guided processes; Approval processes and Flow Orchestration; Reading, testing and documenting Flows"
+              "title": "Record-triggered and screen flows",
+              "text": "Create one follow-up task when a status changes, with no duplicates on later edits, and test delayed steps. Record-triggered and scheduled flows; Screen flows for guided processes; Approval processes and Flow Orchestration; Reading, testing and documenting Flows"
             },
             {
-              "title": "Reports, Dashboards & Tableau Next",
-              "text": "Report types, formats and filters; Dashboards and subscriptions; Tableau Next and Tableau Knowledge overview; Defining KPIs and reporting requirements"
+              "title": "Reports, dashboards and subscriptions",
+              "text": "Build reports whose totals are right for each viewer, and correct amounts that are counted twice. Report types, formats and filters; Dashboards and subscriptions; Tableau Next and Tableau Knowledge overview; Defining KPIs and reporting requirements"
             },
             {
-              "title": "Data Management & Data Quality",
-              "text": "Data Import Wizard and Data Loader; Duplicate and matching rules; Data migration planning and cleansing; Why data quality decides agent accuracy"
+              "title": "Data import, quality and recovery",
+              "text": "Account for every accepted and rejected row, and repeat an import without creating duplicates. Data Import Wizard and Data Loader; Duplicate and matching rules; Data migration planning and cleansing; Why data quality decides agent accuracy"
+            },
+            {
+              "title": "Salesforce fundamentals and user setup",
+              "text": "Set up users, time zones and secure sign-in, and know when to freeze a user and when to deactivate one."
+            },
+            {
+              "title": "Standard objects and the CRM lifecycle",
+              "text": "Follow a lead through conversion and see which account, contact and opportunity records it creates."
+            },
+            {
+              "title": "Relationships and roll-up summaries",
+              "text": "Choose between lookup, master-detail and junction objects, and check the totals when a child record is removed."
+            },
+            {
+              "title": "Approvals, queues and escalation",
+              "text": "Route work to queues, test an approval just below, at and above its limit, and escalate across non-working days."
             }
           ]
         },
         {
           "title": "Sales Cloud & Service Cloud Solutioning",
-          "meta": "5 modules",
+          "meta": "15 modules",
           "summary": "Solution the two most common implementations end to end, with the packaged agents that now come with them.",
           "modules": [
             {
               "title": "Sales Cloud, Lead-to-Cash",
-              "text": "Lead capture, assignment and conversion; Accounts, contacts, opportunities, products and price books; Sales processes, stages and forecasting; Quotes, orders and Revenue Cloud handoff"
+              "text": "Lead capture, assignment and conversion; Accounts, contacts, opportunities, products and price books; Sales processes, stages and forecasting; Quotes and orders"
             },
             {
               "title": "Sales Agents, Piper & Hunter",
@@ -327,6 +343,46 @@
             {
               "title": "Industry & Cross-Cloud Considerations",
               "text": "Industries clouds and when they fit; Field Service, Marketing and Commerce touchpoints; Experience Cloud portals for customers and partners; Multi-cloud data and process consistency"
+            },
+            {
+              "title": "Lead qualification and conversion",
+              "text": "Qualify a lead and convert it into an existing account without creating a duplicate."
+            },
+            {
+              "title": "Contact roles and opportunity stages",
+              "text": "Record who decides, and the evidence needed to move a deal to the next stage."
+            },
+            {
+              "title": "Products, price books and line totals",
+              "text": "Add products from the right price book and check every line total."
+            },
+            {
+              "title": "Open pipeline and close date changes",
+              "text": "Measure the open pipeline and see what moves when close dates change."
+            },
+            {
+              "title": "Forecast categories and quota progress",
+              "text": "Build up the forecast by category and work out progress against quota."
+            },
+            {
+              "title": "Case intake and priority decisions",
+              "text": "Record the impact of a case and let a clear rule set its priority in the Service Console."
+            },
+            {
+              "title": "Queue routing with Enhanced Omni-Channel",
+              "text": "Send cases to agents by presence and capacity."
+            },
+            {
+              "title": "Entitlements and milestone deadlines",
+              "text": "Work out response deadlines across business hours and holidays."
+            },
+            {
+              "title": "Knowledge articles and case resolution",
+              "text": "Resolve a case with an article, and keep internal details away from customers."
+            },
+            {
+              "title": "Case closure, reopening and backlog",
+              "text": "Close and reopen cases, and report the backlog without counting a case twice."
             }
           ]
         },
@@ -336,34 +392,34 @@
           "summary": "Design agents the way you design processes: scope, instructions, actions, trust and tests. Aligns with the Agentforce Specialist certification.",
           "modules": [
             {
-              "title": "Agentforce Architecture for BAs",
-              "text": "Atlas Reasoning Engine and how agents plan; Koa and model choice, Anthropic, Google, AWS, OpenAI; Employee vs customer-facing agents; Licensing and consumption basics for estimates"
+              "title": "Generative AI and agent fundamentals",
+              "text": "Sort requests into those that need a source, those that need an identity check and those a person must handle. Atlas Reasoning Engine and how agents plan; Koa and model choice, Anthropic, Google, AWS, OpenAI; Employee vs customer-facing agents; Licensing and consumption basics for estimates"
             },
             {
-              "title": "Agent Builder, Topics, Instructions & Scope",
-              "text": "Defining an agent job description and scope; Writing topics, classification descriptions and instructions; Standard vs custom topics; Reviewing conversations in the Builder preview"
+              "title": "Subagents, instructions and routing",
+              "text": "Route clear and reworded requests the same way, ask a clarifying question, and test on voice. Defining an agent job description and scope; Writing topics, classification descriptions and instructions; Standard vs custom topics; Reviewing conversations in the Builder preview"
             },
             {
-              "title": "Agent Actions & Flow Requirements",
-              "text": "Action types, Flow, prompt template, Apex, API; Specifying inputs, outputs and instructions for actions; Confirmation, approval and read-only guardrails; Working with admins and developers on actions"
+              "title": "Actions, prompts and controlled execution",
+              "text": "Have the agent verify, check and confirm before it writes, with no unauthorized changes when a step fails. Action types, Flow, prompt template, Apex, API; Specifying inputs, outputs and instructions for actions; Confirmation, approval and read-only guardrails; Working with admins and developers on actions"
             },
             {
-              "title": "Prompt Builder & Grounding Requirements",
-              "text": "Prompt templates for email, field generation and flex use; Grounding with CRM fields and Data 360; Reviewing and versioning prompts with stakeholders; Prompt quality criteria"
+              "title": "Grounding, privacy and response evaluation",
+              "text": "Match each statement to its source, and check that two users see only what each is allowed to. Prompt templates for email, field generation and flex use; Grounding with CRM fields and Data 360; Reviewing and versioning prompts with stakeholders; Prompt quality criteria"
             },
             {
               "title": "Trust Layer & Responsible AI Requirements",
               "text": "Data masking, toxicity detection and audit trail; Zero Data Retention and Salesforce Guardian; Responsible AI checklist as acceptance criteria; Agent Fabric and governance reporting requirements"
             },
             {
-              "title": "Agentforce Testing Center & Agent UAT",
-              "text": "Generating test utterances from stories; Batch testing and reading results; Agent UAT scripts and edge cases; Go-live criteria for an agent"
+              "title": "Testing, monitoring and human handoff",
+              "text": "Run the same tests before and after a change, report unsafe actions, and hand over to a person with context. Generating test utterances from stories; Batch testing and reading results; Agent UAT scripts and edge cases; Go-live criteria for an agent"
             }
           ]
         },
         {
           "title": "Data 360 & Analytics Requirements",
-          "meta": "4 modules",
+          "meta": "7 modules",
           "summary": "Define the unified data and reporting agents and stakeholders depend on.",
           "modules": [
             {
@@ -371,27 +427,39 @@
               "text": "Data streams, harmonization and unified profiles; Data spaces and permissions; Identity resolution rules; Where Data 360 fits in a solution design"
             },
             {
-              "title": "Zero Copy & Integration Requirements",
-              "text": "Zero Copy across Snowflake, BigQuery and AWS; MuleSoft and Informatica, capturing integration needs; Source-to-target mapping documents; Working with data engineers and architects"
+              "title": "Data streams, ingestion and federation",
+              "text": "Compare imported, live and cached data, and explain why their counts can differ. Zero Copy across Snowflake, BigQuery and AWS; MuleSoft and Informatica, capturing integration needs; Source-to-target mapping documents; Working with data engineers and architects"
             },
             {
-              "title": "Calculated Insights, Segments & Activation",
-              "text": "Defining insights such as lifetime value; Segments and activation requirements; Enrichments back to CRM; Measuring impact"
+              "title": "Calculated insights by unified profile",
+              "text": "Build measures for each profile, and know when to count rows and when to count distinct events. Defining insights such as lifetime value; Segments and activation requirements; Enrichments back to CRM; Measuring impact"
             },
             {
               "title": "Analytics & Slackforce Surfaces for Stakeholders",
               "text": "KPI definition and dashboard requirements; Tableau Next and semantic layer basics; Slackforce Surfaces, live shared views for stakeholder teams; Agent performance reporting"
+            },
+            {
+              "title": "Data model objects and relationships",
+              "text": "Map source fields to a common model, and keep customer numbers from two systems apart."
+            },
+            {
+              "title": "Identity matching and reconciliation",
+              "text": "Link records for the same person into one profile, and choose which source supplies each value."
+            },
+            {
+              "title": "Segment filters, consent and exclusions",
+              "text": "Build a segment that needs recorded consent, and explain why each person is in or out."
             }
           ]
         },
         {
           "title": "AIforce Adoption & Change Management",
-          "meta": "5 modules",
+          "meta": "8 modules",
           "summary": "Lead adoption of Salesforce inside Claude, Slack and the Lightning Coworker, the new BA and consultant mandate.",
           "modules": [
             {
-              "title": "AIforce Overview, What Changes for Users",
-              "text": "AIforce as the live interface layer above the stack; Claudeforce, Slackforce, Agentforce Coworker and the Headless Toolkit; Permissions inheritance and Zero Data Retention; Beta status and stakeholder expectation setting"
+              "title": "AIforce and the Headless Toolkit",
+              "text": "See the ways an outside AI tool can reach Salesforce data, and check access on each one. AIforce as the live interface layer above the stack; Claudeforce, Slackforce, Agentforce Coworker and the Headless Toolkit; Permissions inheritance and Zero Data Retention; Beta status and stakeholder expectation setting"
             },
             {
               "title": "Claudeforce Rollout Planning",
@@ -406,35 +474,51 @@
               "text": "ADKAR and Prosci basics applied to Salesforce; Training plans, champions and communication; Adoption metrics and Lightning Usage app; Handling resistance and feedback"
             },
             {
-              "title": "Governance Requirements Across Interfaces",
-              "text": "Audit trail and approval controls for actions from Claude and Slack; Agent Fabric inventory and policy requirements; Incident process when AI acts incorrectly; Presenting governance evidence to leadership"
+              "title": "Audit evidence and uncertain outcomes",
+              "text": "Trace each request by its ID, and check what happened before trying again. Audit trail and approval controls for actions from Claude and Slack; Agent Fabric inventory and policy requirements; Incident process when AI acts incorrectly; Presenting governance evidence to leadership"
+            },
+            {
+              "title": "Tool discovery and delegated access",
+              "text": "Connect a tool on behalf of a user, limit it to reading, and check every layer of access."
+            },
+            {
+              "title": "Schema discovery and filtered queries",
+              "text": "Find the right objects and fields, run filtered queries, and confirm hidden records stay hidden."
+            },
+            {
+              "title": "Custom tools and controlled changes",
+              "text": "Build a tool that makes one controlled change, test its limits, and block a read-only user."
             }
           ]
         },
         {
           "title": "Testing, UAT, Release & Go-Live",
-          "meta": "5 modules",
+          "meta": "6 modules",
           "summary": "Own quality and release from test strategy through hypercare.",
           "modules": [
             {
-              "title": "Test Strategy & Test Planning",
-              "text": "Test levels, unit, system, integration, UAT, regression; Test plans, test cases and traceability; Test data and sandbox strategy; Defect lifecycle and severity"
+              "title": "Test planning, test design and defects",
+              "text": "Score requirements by risk, choose boundary values and write defect reports others can reproduce. Test levels, unit, system, integration, UAT, regression; Test plans, test cases and traceability; Test data and sandbox strategy; Defect lifecycle and severity"
             },
             {
               "title": "UAT Facilitation & Defect Triage",
               "text": "UAT scripts from acceptance criteria; Running UAT sessions and capturing feedback; Triage, prioritization and retest; UAT sign-off"
             },
             {
-              "title": "Release Management with DevOps Center",
-              "text": "Sandboxes, change sets and DevOps Center pipelines; Release notes, cutover plans and rollback; Deploying agents, prompts and Flows across environments; Release readiness checklists"
+              "title": "Change management and release readiness",
+              "text": "Prepare a release record, a rollback plan and a data repair, and review a build before it ships. Sandboxes, change sets and DevOps Center pipelines; Release notes, cutover plans and rollback; Deploying agents, prompts and Flows across environments; Release readiness checklists"
             },
             {
-              "title": "Go-Live & Hypercare",
-              "text": "Go / no-go criteria; Data migration cutover; Hypercare support model and issue tracking; Transition to run and continuous improvement"
+              "title": "Performance, release day and measuring delivery",
+              "text": "Read page times at the 95th percentile, write a release runbook, and track delivery with the DORA metrics. Go / no-go criteria; Data migration cutover; Hypercare support model and issue tracking; Transition to run and continuous improvement"
             },
             {
               "title": "Measuring Value & Continuous Improvement",
               "text": "Baseline vs post-go-live KPIs; Agent containment, escalation and CSAT; Adoption dashboards and feedback loops; Backlog for the next release"
+            },
+            {
+              "title": "Test automation and quality gates",
+              "text": "Build browser tests that can really fail, and set release rules a high pass rate cannot hide behind."
             }
           ]
         },
@@ -502,8 +586,8 @@
         },
         {
           "icon": "layers",
-          "title": "Sales Cloud + Einstein revenue copilot",
-          "text": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals."
+          "title": "Sales Cloud + Einstein sales copilot",
+          "text": "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings."
         },
         {
           "icon": "plug",
@@ -537,7 +621,6 @@
         "LWC",
         "SOQL / SOSL",
         "OmniStudio",
-        "Salesforce CPQ",
         "Visualforce",
         "MuleSoft",
         "Tableau",

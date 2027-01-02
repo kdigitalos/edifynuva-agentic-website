@@ -175,7 +175,7 @@
           "modules": [
             {
               "title": "CRM Fundamentals & the Customer 360 Apps",
-              "text": "Leads, accounts, contacts, opportunities, cases as customer data; Customer 360 apps: Sales, Service, Marketing, Commerce, Revenue, Industries; Editions, licences and Data 360 consumption credits; Data 360 career pathways and certifications"
+              "text": "Leads, accounts, contacts, opportunities, cases as customer data; Customer 360 apps: Sales, Service, Marketing, Commerce, Industries; Editions, licences and Data 360 consumption credits; Data 360 career pathways and certifications"
             },
             {
               "title": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
@@ -216,7 +216,7 @@
         },
         {
           "title": "Data Ingestion & Connectors",
-          "meta": "5 modules",
+          "meta": "6 modules",
           "summary": "Bring data in from Salesforce, marketing, web, mobile and files, reliably and within credits.",
           "modules": [
             {
@@ -238,6 +238,10 @@
             {
               "title": "Data Transforms, Batch & Streaming",
               "text": "Batch data transforms with visual builder and SQL; Streaming transforms for real-time data; Derived fields and data cleansing; Scheduling and dependency management"
+            },
+            {
+              "title": "Data streams, ingestion and federation",
+              "text": "Compare imported, live and cached data, and explain why their counts can differ."
             }
           ]
         },
@@ -270,8 +274,8 @@
           "summary": "Turn raw streams into a consistent Customer 360 Data Model that agents and analytics can rely on.",
           "modules": [
             {
-              "title": "Mapping Data Streams to DMOs",
-              "text": "Data mapping canvas and field mapping; Mapping to Individual, Contact Point and engagement DMOs; Handling multiple sources for one DMO; Validation and mapping review"
+              "title": "Data model objects and relationships",
+              "text": "Map source fields to a common model, and keep customer numbers from two systems apart. Data mapping canvas and field mapping; Mapping to Individual, Contact Point and engagement DMOs; Handling multiple sources for one DMO; Validation and mapping review"
             },
             {
               "title": "Formula Fields, Relationships & Data Types",
@@ -297,8 +301,8 @@
               "text": "Deterministic vs fuzzy matching; Unified Individual and Unified Link objects; Match vs reconciliation; Impact on downstream activation"
             },
             {
-              "title": "Match Rules & Reconciliation Rules",
-              "text": "Designing match rules, exact, normalized, fuzzy; Reconciliation rules, source priority, most recent, most frequent; Party identification and anonymous profiles; Running and reviewing rulesets"
+              "title": "Identity matching and reconciliation",
+              "text": "Link records for the same person into one profile, and choose which source supplies each value. Designing match rules, exact, normalized, fuzzy; Reconciliation rules, source priority, most recent, most frequent; Party identification and anonymous profiles; Running and reviewing rulesets"
             },
             {
               "title": "Testing, Tuning & Governance of Unified Profiles",
@@ -316,8 +320,8 @@
           "summary": "Metrics the business trusts, lifetime value, propensity, engagement, built once and used everywhere.",
           "modules": [
             {
-              "title": "Calculated Insights with the Visual Builder",
-              "text": "Aggregations, dimensions and measures; Lifetime value, recency and frequency insights; Scheduling and refresh; Using insights in segments and CRM"
+              "title": "Calculated insights by unified profile",
+              "text": "Build measures for each profile, and know when to count rows and when to count distinct events. Aggregations, dimensions and measures; Lifetime value, recency and frequency insights; Scheduling and refresh; Using insights in segments and CRM"
             },
             {
               "title": "Calculated Insights with SQL",
@@ -343,8 +347,8 @@
           "summary": "From unified profiles to action in Sales, Service, Marketing, Commerce and advertising.",
           "modules": [
             {
-              "title": "Segment Design & Rules",
-              "text": "Segment canvas, attributes and related attributes; Nested segments and waterfall segmentation; Publishing schedules and rapid publish; Segment membership DMOs"
+              "title": "Segment filters, consent and exclusions",
+              "text": "Build a segment that needs recorded consent, and explain why each person is in or out. Segment canvas, attributes and related attributes; Nested segments and waterfall segmentation; Publishing schedules and rapid publish; Segment membership DMOs"
             },
             {
               "title": "Activation Targets & Platforms",
@@ -362,39 +366,47 @@
         },
         {
           "title": "Grounding Agentforce & Prompts in Data 360",
-          "meta": "5 modules",
+          "meta": "7 modules",
           "summary": "Make agents accurate: retrievers, knowledge, prompt grounding and evaluation. Aligns with the Agentforce Specialist certification.",
           "modules": [
             {
-              "title": "Agentforce Architecture for Data Specialists",
-              "text": "Atlas Reasoning Engine, Koa and model choice; Job-ready agents, Piper, Hunter, Casey, Paige, Fin, and the data they need; Employee vs customer-facing grounding requirements; Consumption and credits for grounding"
+              "title": "Generative AI and agent fundamentals",
+              "text": "Sort requests into those that need a source, those that need an identity check and those a person must handle. Atlas Reasoning Engine, Koa and model choice; Job-ready agents, Piper, Hunter, Casey, Paige, Fin, and the data they need; Employee vs customer-facing grounding requirements; Consumption and credits for grounding"
             },
             {
               "title": "Data 360 Retrievers & Search Indexes",
               "text": "Vector databases and search indexes on unstructured data; Building retrievers over DMOs and knowledge; Chunking, embedding and hybrid search; Testing retrieval quality"
             },
             {
-              "title": "Agentforce Data Library & Knowledge Grounding",
-              "text": "Data Library for files, Knowledge articles and web content; Connecting libraries to agents and topics; Refresh, versioning and access control; Measuring answer accuracy"
+              "title": "Grounding, privacy and response evaluation",
+              "text": "Match each statement to its source, and check that two users see only what each is allowed to. Data Library for files, Knowledge articles and web content; Connecting libraries to agents and topics; Refresh, versioning and access control; Measuring answer accuracy"
             },
             {
               "title": "Prompt Builder Grounding with Unified Profiles",
               "text": "Prompt templates grounded with Data 360 related lists; Flex prompts, Apex and Flow grounding; Trust Layer masking on grounded data; Evaluating prompts before activation"
             },
             {
-              "title": "Agent Actions on Data 360",
-              "text": "Flow actions reading and writing Data 360 objects; Data actions triggering agents; Slack and Coworker experiences on unified data; Agentforce Testing Center for grounded agents"
+              "title": "Actions, prompts and controlled execution",
+              "text": "Have the agent verify, check and confirm before it writes, with no unauthorized changes when a step fails. Flow actions reading and writing Data 360 objects; Data actions triggering agents; Slack and Coworker experiences on unified data; Agentforce Testing Center for grounded agents"
+            },
+            {
+              "title": "Subagents, instructions and routing",
+              "text": "Route clear and reworded requests the same way, ask a clarifying question, and test on voice."
+            },
+            {
+              "title": "Testing, monitoring and human handoff",
+              "text": "Run the same tests before and after a change, report unsafe actions, and hand over to a person with context."
             }
           ]
         },
         {
           "title": "AIforce, Governance & Agent Fabric",
-          "meta": "5 modules",
+          "meta": "9 modules",
           "summary": "Serve the new interface layer with governed data, and evidence it.",
           "modules": [
             {
-              "title": "AIforce & Headless Toolkit, Data Implications",
-              "text": "How Claudeforce, Slackforce and Coworker read Data 360; Permissions inheritance and Zero Data Retention; MCP tools over Data 360 objects; Beta status and expectation setting"
+              "title": "AIforce and the Headless Toolkit",
+              "text": "See the ways an outside AI tool can reach Salesforce data, and check access on each one. How Claudeforce, Slackforce and Coworker read Data 360; Permissions inheritance and Zero Data Retention; MCP tools over Data 360 objects; Beta status and expectation setting"
             },
             {
               "title": "Consent, Privacy & Data Governance",
@@ -411,6 +423,22 @@
             {
               "title": "Security, Encryption & Compliance Evidence",
               "text": "Encryption at rest and in transit; Shield and Security Center overlaps; Audit trails for grounded responses; Building a compliance evidence pack"
+            },
+            {
+              "title": "Tool discovery and delegated access",
+              "text": "Connect a tool on behalf of a user, limit it to reading, and check every layer of access."
+            },
+            {
+              "title": "Schema discovery and filtered queries",
+              "text": "Find the right objects and fields, run filtered queries, and confirm hidden records stay hidden."
+            },
+            {
+              "title": "Custom tools and controlled changes",
+              "text": "Build a tool that makes one controlled change, test its limits, and block a read-only user."
+            },
+            {
+              "title": "Audit evidence and uncertain outcomes",
+              "text": "Trace each request by its ID, and check what happened before trying again."
             }
           ]
         },
@@ -478,8 +506,8 @@
         },
         {
           "icon": "layers",
-          "title": "Sales Cloud + Einstein revenue copilot",
-          "text": "Ship an opportunity-to-cash flow on Sales Cloud with Einstein Prediction Builder forecasting close probability, an Agentforce SDR agent that drafts emails and books meetings, and a CPQ flow that configures quotes against live Data Cloud signals."
+          "title": "Sales Cloud + Einstein sales copilot",
+          "text": "Build a lead-to-close flow on Sales Cloud with Einstein Prediction Builder forecasting close probability and an Agentforce SDR agent that drafts emails and books meetings."
         },
         {
           "icon": "plug",
@@ -513,7 +541,6 @@
         "LWC",
         "SOQL / SOSL",
         "OmniStudio",
-        "Salesforce CPQ",
         "Visualforce",
         "MuleSoft",
         "Tableau",
