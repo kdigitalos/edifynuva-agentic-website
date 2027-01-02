@@ -45,7 +45,7 @@
         "type": "included",
         "title": "What is included",
         "items": [
-          "**10 curriculum sections**, from foundations to a portfolio project",
+          "**10 tracks, 60 modules**, from Salesforce Admin to Revenue Cloud",
           "**Hero project:** Service Cloud agent on Agentforce",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
@@ -142,7 +142,7 @@
       "title": "What does the Salesforce training cover?",
       "body": [
         "Salesforce training covers the full platform in one program: administration, development, Data 360, Agentforce and the major clouds.",
-        "Most courses cover one role or one cloud. This program covers admin, Flow, Apex, LWC and integrations, then testing and DevOps, Data 360, Agentforce and AIforce, then Sales Cloud, Service Cloud, Marketing Cloud and Revenue Cloud, and ends with a capstone."
+        "Most courses cover one role or one cloud. This program covers admin, Flow, Apex, LWC and integrations, then testing and DevOps, Data 360, Agentforce and AIforce, then Sales Cloud, Service Cloud, Marketing Cloud and Revenue Cloud."
       ],
       "points": [
         {
@@ -153,22 +153,22 @@
         {
           "icon": "check",
           "title": "Develop and connect",
-          "text": "Apex, SOQL and bulk-safe triggers; Lightning Web Components and Jest tests; REST, GraphQL, Platform Events and MuleSoft; Salesforce exposed as MCP tools with Headless 360"
+          "text": "Apex, SOQL and bulk-safe triggers; Lightning Web Components and Jest tests; Asynchronous and scheduled Apex; Callouts with named credentials, timeouts and retries"
         },
         {
           "icon": "check",
           "title": "Unify data and deploy agents",
-          "text": "Data 360 streams, identity resolution and segments; Agentforce subagents, instructions and actions; Prompt Builder grounded in CRM and Data 360; AIforce access for Claude and Slack"
+          "text": "Data 360 streams, identity matching and segments; Agentforce subagents, instructions and actions; Grounded answers, privacy and human handoff; AIforce access for outside AI assistants"
         },
         {
           "icon": "check",
           "title": "Run the clouds",
-          "text": "Sales Cloud pipeline, forecasts, Piper and Hunter; Service Cloud cases, Omni-Channel, Casey and Paige; Marketing Cloud segments, journeys and consent; Revenue Cloud catalogs, quotes and renewals"
+          "text": "Sales Cloud leads, pipeline and forecasts; Service Cloud cases, Omni-Channel and entitlements; Marketing Cloud segments, consent and email; Revenue Cloud catalogs, quotes and renewals"
         },
         {
           "icon": "check",
           "title": "Test, release and govern",
-          "text": "Test design, automation and quality gates; Git, Lifecycle Center and CI/CD; Trust Layer, Salesforce Guardian and Agent Fabric; Agentforce Command Center for cost and quality"
+          "text": "Test design, automation and quality gates; Git, Lifecycle Center and CI/CD; Release runbooks and DORA metrics; Audit evidence for every AI request"
         }
       ]
     },
@@ -181,33 +181,9 @@
         {
           "title": "Salesforce Admin",
           "line": "Set up the org and decide who sees what",
-          "meta": "24 modules",
+          "meta": "10 modules",
           "summary": "Users, security, data model, Flow and reports. Every other module builds on this one.",
           "modules": [
-            {
-              "title": "CRM Fundamentals & the Salesforce Ecosystem",
-              "text": "What a CRM does, the Customer 360 apps, editions, AgentExchange and admin career paths."
-            },
-            {
-              "title": "The Four Layers: Data 360, Customer 360, Agentforce, AIforce",
-              "text": "How data, apps, agents and the AIforce interface (Claudeforce, Slackforce, Coworker) fit together."
-            },
-            {
-              "title": "Lightning Experience Navigation & Setup",
-              "text": "App Launcher, Setup, Object Manager, record pages and personal settings."
-            },
-            {
-              "title": "Dev Orgs, Sandboxes & Trailhead Playgrounds",
-              "text": "Developer Edition orgs, sandbox types, Trailhead Playgrounds and the release cycle."
-            },
-            {
-              "title": "Salesforce Guardian, Zero Data Retention & the Trust Layer, Admin View",
-              "text": "Data masking, toxicity checks, audit trail and model partners, and what an admin answers for."
-            },
-            {
-              "title": "Industry & Cross-Cloud Considerations",
-              "text": "Industry clouds, Field Service, Commerce and Experience Cloud portals, with consistent data."
-            },
             {
               "title": "Salesforce fundamentals and user setup",
               "text": "Company settings, licenses, login hours and IP ranges, and when to freeze or deactivate a user."
@@ -221,10 +197,6 @@
               "text": "Custom objects, field types, picklists, record types and page layouts that hold for edge cases."
             },
             {
-              "title": "Validation Rules, Formulas & Roll-Up Summaries",
-              "text": "Formula fields, validation rules, roll-up limits and cross-object formulas."
-            },
-            {
               "title": "Relationships and roll-up summaries",
               "text": "Lookup, master-detail and junction objects, drawn in Schema Builder."
             },
@@ -233,32 +205,8 @@
               "text": "Org-wide defaults, role hierarchy, sharing rules, teams and record access troubleshooting."
             },
             {
-              "title": "Profiles, Permission Sets & Permission Set Groups",
-              "text": "Minimum-access profiles, permission set groups, muting and user access policies."
-            },
-            {
-              "title": "Field-Level Security, MFA, Session & Password Policies",
-              "text": "Field visibility, MFA, single sign-on, session settings and Health Check."
-            },
-            {
-              "title": "Agent Users, Connected Apps & Permissions for Claude and Slack Access",
-              "text": "Agent users, OAuth scopes and inherited permissions, with an audit of outside access."
-            },
-            {
               "title": "Record-triggered and screen flows",
               "text": "Before-save and after-save flows, scheduled paths and platform events, with no duplicates."
-            },
-            {
-              "title": "Screen Flows & User Experience Design",
-              "text": "Reactive screens, input validation and guided processes for reps and agents."
-            },
-            {
-              "title": "Debugging, Fault Paths, Versioning & Governor Limits",
-              "text": "Debug logs, fault paths, version control and bulk-safe flows."
-            },
-            {
-              "title": "Flows as Agent Actions, Input/Output Design for Agentforce",
-              "text": "Autolaunched flows an agent can call, with clear inputs, outputs and guardrails."
             },
             {
               "title": "Approvals, queues and escalation",
@@ -267,10 +215,6 @@
             {
               "title": "Data import, quality and recovery",
               "text": "Import Wizard, Data Loader, external IDs, duplicate rules and the Recycle Bin."
-            },
-            {
-              "title": "Data Quality for AI, Why Grounding Fails on Dirty Data",
-              "text": "Completeness, consistency and freshness checks, with a case study on duplicate accounts."
             },
             {
               "title": "Reports, dashboards and subscriptions",
@@ -285,13 +229,9 @@
         {
           "title": "Salesforce Development",
           "line": "Build in code and connect other systems",
-          "meta": "23 modules",
+          "meta": "10 modules",
           "summary": "Apex, Lightning Web Components and integrations, written the way the platform expects.",
           "modules": [
-            {
-              "title": "Apex Language & Runtime",
-              "text": "Data types, classes, interfaces, governor limits and order of execution."
-            },
             {
               "title": "Apex syntax, types and collections",
               "text": "Lists, sets and maps, loops, null safety and custom exceptions."
@@ -303,10 +243,6 @@
             {
               "title": "Data changes and unit testing",
               "text": "DML, partial success, savepoints and rollback, each proved with a test."
-            },
-            {
-              "title": "Object-Oriented Apex & Design Patterns",
-              "text": "Inheritance, service and selector layers, and singleton, factory and strategy patterns."
             },
             {
               "title": "Bulk-safe triggers and execution order",
@@ -325,67 +261,23 @@
               "text": "Enforce sharing and field access in code, and test as a user who should be refused."
             },
             {
-              "title": "Platform Events & Change Data Capture",
-              "text": "Publish, subscribe, replay and handle errors, with the Pub/Sub API."
-            },
-            {
-              "title": "Performance, Limits & Debugging",
-              "text": "Apex Replay Debugger, query plans, selective SOQL and large data volumes."
-            },
-            {
-              "title": "Invocable Apex & Agent Actions",
-              "text": "@InvocableMethod actions for Flow and Agentforce, with confirmation and logging."
-            },
-            {
-              "title": "Modern JavaScript for LWC",
-              "text": "ES6+, modules, promises, async/await and debugging in the browser."
-            },
-            {
               "title": "Lightning Web Component fundamentals",
-              "text": "Component structure, lifecycle hooks, reactivity, slots and conditional rendering."
-            },
-            {
-              "title": "Lightning Design System & Base Components",
-              "text": "SLDS styling hooks, base components, accessibility and responsive layouts."
-            },
-            {
-              "title": "Working with Data, LDS & Apex Wiring",
-              "text": "Lightning Data Service, @wire, imperative Apex calls, caching and refresh."
-            },
-            {
-              "title": "Component Communication & Navigation",
-              "text": "Custom events, Lightning Message Service, navigation and quick actions."
+              "text": "HTML and JavaScript components, lifecycle hooks, reactivity, slots and conditional rendering."
             },
             {
               "title": "Component tests and deployment checks",
               "text": "Jest tests, mocks, wire adapters, lazy loading and the version to restore."
             },
             {
-              "title": "Integration Patterns & Salesforce APIs",
-              "text": "REST, SOAP, Bulk 2.0, Pub/Sub, GraphQL and Composite APIs, with OAuth 2.0."
-            },
-            {
               "title": "Salesforce integrations",
               "text": "HTTP callouts, named credentials, timeouts, retries and mocked tests."
-            },
-            {
-              "title": "Building Apex REST & GraphQL Services",
-              "text": "Custom REST endpoints, GraphQL for LWC, API security and versioning."
-            },
-            {
-              "title": "MuleSoft, External Services & Data 360",
-              "text": "Anypoint, Composer, OpenAPI specs, Zero Copy and Informatica handoffs."
-            },
-            {
-              "title": "Headless 360, Exposing Salesforce as MCP Tools",
-              "text": "Governed MCP tools for Claude, Gemini and Copilot, with inherited permissions."
             }
           ]
         },
         {
           "title": "Salesforce Testing and DevOps",
           "line": "Test, release and keep the evidence",
-          "meta": "12 modules",
+          "meta": "5 modules",
           "summary": "Decide what to test, automate it and release with a plan to go back.",
           "modules": [
             {
@@ -405,53 +297,17 @@
               "text": "Promote work items stage by stage, and validate before a quick deploy."
             },
             {
-              "title": "Deploying Agents, Prompt Templates & Flows Across Environments",
-              "text": "Move agents, prompts and Data 360 setup between orgs, then regression test in Testing Center."
-            },
-            {
               "title": "Performance, release day and measuring delivery",
               "text": "Page times at the 95th percentile, a release runbook and the DORA metrics."
-            },
-            {
-              "title": "Agent Fabric, Agent Inventory, Policies & Interoperability",
-              "text": "Register agents, set policies and connect them to each other through MCP."
-            },
-            {
-              "title": "Enterprise AI Harness, What It Unifies and the Rollout Timeline",
-              "text": "What is available today, what is expected early FY28 and how to prepare an org."
-            },
-            {
-              "title": "Agentforce Command Center, Monitoring Sessions, Cost & Quality",
-              "text": "Session volumes, outcomes, cost, quality signals and alerts on drift."
-            },
-            {
-              "title": "Security Center, Event Monitoring & Shield Basics",
-              "text": "Security policies, login forensics, Shield encryption and audit trails."
-            },
-            {
-              "title": "Responsible AI Checklists & Documenting Governance Evidence",
-              "text": "A pre-deployment checklist and an evidence pack auditors can follow."
-            },
-            {
-              "title": "Agentforce Vibes & AI-Assisted Admin Work (Overview)",
-              "text": "Build in natural language, draft with Claude Code, and know what to review by hand."
             }
           ]
         },
         {
           "title": "Salesforce Data 360",
           "line": "Unify customer data into one profile",
-          "meta": "11 modules",
+          "meta": "5 modules",
           "summary": "Formerly Data Cloud. Trace how one customer profile is built from many sources.",
           "modules": [
-            {
-              "title": "Data 360 Architecture & the Lakehouse",
-              "text": "Lake and model objects, the Metadata Platform, and where MuleSoft, Informatica and Tableau plug in."
-            },
-            {
-              "title": "Provisioning, Data Spaces & Permissions",
-              "text": "Connect the home org, split data spaces by brand or region, and control access."
-            },
             {
               "title": "Data streams, ingestion and federation",
               "text": "Compare imported, live and cached data, and explain why their counts differ."
@@ -461,20 +317,8 @@
               "text": "Map sources to standard and custom DMOs, and keep two systems’ customer numbers apart."
             },
             {
-              "title": "Data Kits, Packaging & Environments",
-              "text": "Bundle streams, models and insights, and deploy them between orgs."
-            },
-            {
-              "title": "Identity Resolution Concepts",
-              "text": "Exact and fuzzy matching, unified individuals, and match versus reconciliation."
-            },
-            {
               "title": "Identity matching and reconciliation",
               "text": "Match rules, source priority and anonymous profiles, reviewed ruleset by ruleset."
-            },
-            {
-              "title": "Testing, Tuning & Governance of Unified Profiles",
-              "text": "Consolidation rate, over-matching, under-matching and profile audits."
             },
             {
               "title": "Calculated insights by unified profile",
@@ -483,18 +327,14 @@
             {
               "title": "Segment filters, consent and exclusions",
               "text": "Build a segment that needs recorded consent, and explain why each person is in or out."
-            },
-            {
-              "title": "Profile Explorer, Data Explorer & Query Editor",
-              "text": "Explore profiles, DLOs and DMOs, and validate data with SQL."
             }
           ]
         },
         {
           "title": "Salesforce Agentforce",
-          "line": "Build the agent, test it and ship the capstone",
-          "meta": "16 modules",
-          "summary": "Teach an agent to ground its answers, act with permission and hand off to a person. The capstone is built here.",
+          "line": "Build the agent, test it and hand off safely",
+          "meta": "5 modules",
+          "summary": "Teach an agent to ground its answers, act with permission and hand off to a person.",
           "modules": [
             {
               "title": "Generative AI and agent fundamentals",
@@ -502,15 +342,11 @@
             },
             {
               "title": "Subagents, instructions and routing",
-              "text": "Define the agent’s job, topics and instructions, and route reworded requests the same way."
+              "text": "Define the agent’s job, subagents and instructions, and route reworded requests the same way."
             },
             {
               "title": "Actions, prompts and controlled execution",
               "text": "Flow, prompt and API actions, where the agent checks and confirms before it writes."
-            },
-            {
-              "title": "Prompt Builder & Prompt Templates Grounded in CRM Data",
-              "text": "Email, field and flex templates grounded in records, related lists and Data 360."
             },
             {
               "title": "Grounding, privacy and response evaluation",
@@ -518,47 +354,7 @@
             },
             {
               "title": "Testing, monitoring and human handoff",
-              "text": "Batch tests, weak-instruction fixes, a go-live checklist and a clean handoff."
-            },
-            {
-              "title": "Agentforce Architecture for Developers",
-              "text": "Agent Builder, job-ready agents (Piper, Hunter, Casey, Paige, Fin) and licensing."
-            },
-            {
-              "title": "Custom Agent Actions, Flow, Apex & API",
-              "text": "Choose Flow, invocable Apex or an API, and handle multi-step actions and errors."
-            },
-            {
-              "title": "Agent Script & Advanced Agent Logic",
-              "text": "Mix scripted and reasoning steps, and know when to script and when to instruct."
-            },
-            {
-              "title": "Prompt Builder & Prompt-Grounded Services",
-              "text": "Ground prompts with Apex, Flow and retrievers, and call them from Apex and LWC."
-            },
-            {
-              "title": "Data 360 Grounding & Retrievers",
-              "text": "Search indexes, vector search and the Agentforce Data Library, with answer quality measured."
-            },
-            {
-              "title": "Trust Layer, Guardrails & Testing Center",
-              "text": "Masking, toxicity, Salesforce Guardian, batch evaluations and governance evidence."
-            },
-            {
-              "title": "Capstone, Unified Customer Data Grounding a Live Agent",
-              "text": "Unify CRM, web and Zero Copy data, activate segments and ground a Casey or Piper agent."
-            },
-            {
-              "title": "Capstone Build, Certification Prep & Portfolio",
-              "text": "A Sales and Service org with Piper and Casey live, plus Administrator and Agentforce Specialist prep."
-            },
-            {
-              "title": "Certification Preparation",
-              "text": "Data 360 Consultant, Agentforce Specialist, AI Associate and Administrator practice questions."
-            },
-            {
-              "title": "Portfolio, Resume & Interviews",
-              "text": "A portfolio of models, insights and agent tests, a resume rewrite and case-study interviews."
+              "text": "Testing Center, a fixed test set, monitoring, alerts and a clean handoff."
             }
           ]
         },
@@ -566,11 +362,11 @@
           "title": "Salesforce AIforce",
           "line": "Connect outside AI tools safely",
           "meta": "5 modules",
-          "summary": "Let Claude and Slack work with Salesforce data, under the right identity.",
+          "summary": "Let an outside AI assistant work with Salesforce data, under the right identity.",
           "modules": [
             {
               "title": "AIforce and the Headless Toolkit",
-              "text": "See the ways an outside AI tool can reach Salesforce data, and check access on each."
+              "text": "How an outside AI assistant reaches Salesforce through MCP, and where access is checked."
             },
             {
               "title": "Tool discovery and delegated access",
@@ -593,13 +389,9 @@
         {
           "title": "Salesforce Sales Cloud",
           "line": "Run the pipeline from lead to forecast",
-          "meta": "7 modules",
+          "meta": "5 modules",
           "summary": "Take a lead to a closed deal, and follow the records behind a forecast.",
           "modules": [
-            {
-              "title": "Sales Cloud Foundations, Leads, Accounts, Opportunities, Forecasting",
-              "text": "Leads, accounts, opportunities, stages, forecasts, quotes and Einstein Activity Capture."
-            },
             {
               "title": "Lead qualification and conversion",
               "text": "Qualify a lead and convert it into an existing account without a duplicate."
@@ -619,23 +411,15 @@
             {
               "title": "Forecast categories and quota progress",
               "text": "Build the forecast by category and track progress against quota."
-            },
-            {
-              "title": "Piper (Inbound) & Hunter (Outbound) Pipeline Agents",
-              "text": "Piper qualifies and books meetings, Hunter prospects, and you measure the pipeline they create."
             }
           ]
         },
         {
           "title": "Salesforce Service",
-          "line": "Resolve cases on time, with Casey and Paige",
-          "meta": "9 modules",
-          "summary": "Route, resolve and close cases on time, with people and agents working together.",
+          "line": "Resolve cases on time",
+          "meta": "5 modules",
+          "summary": "Take in, route, resolve and close cases on time.",
           "modules": [
-            {
-              "title": "Service Cloud Foundations, Cases, Omni-Channel, Knowledge, SLAs",
-              "text": "Assignment and escalation rules, Omni-Channel routing, Knowledge and SLAs."
-            },
             {
               "title": "Case intake and priority decisions",
               "text": "Record a case’s impact, and let a clear rule set its priority."
@@ -655,30 +439,18 @@
             {
               "title": "Case closure, reopening and backlog",
               "text": "Close and reopen cases, and report the backlog without counting twice."
-            },
-            {
-              "title": "Casey Across Voice, SMS, WhatsApp & Chat; Agentforce Voice",
-              "text": "Deploy Casey on web, voice, SMS and WhatsApp, with escalation to a person."
-            },
-            {
-              "title": "Paige for IT & HR Service and Fin for Complex CX Workflows",
-              "text": "Employee requests in Slack, multi-step customer workflows, and packaged versus custom agents."
-            },
-            {
-              "title": "Handoff to Humans, Escalation Rules & Slack Channels",
-              "text": "Transfer actions, case creation, Slack alerts and transcript reviews."
             }
           ]
         },
         {
           "title": "Salesforce Marketing",
           "line": "Reach the right audience and measure it",
-          "meta": "12 modules",
+          "meta": "5 modules",
           "summary": "Choose an audience, respect consent, build the journey and measure it.",
           "modules": [
             {
               "title": "Marketing Cloud Next and Data 360",
-              "text": "Unique audiences from profiles, Zero Copy (Snowflake, BigQuery, AWS) and lifetime value."
+              "text": "How campaigns use Data 360 segments, and where Marketing Cloud Next differs from Engagement."
             },
             {
               "title": "Email subscriptions and consent checks",
@@ -686,7 +458,7 @@
             },
             {
               "title": "Segment flows and decision branches",
-              "text": "Journeys in Flow Builder across email, SMS and WhatsApp, tested and monitored."
+              "text": "Start a flow from a segment in Flow Builder, and trace which branch each person takes."
             },
             {
               "title": "Email personalization and preview checks",
@@ -695,34 +467,6 @@
             {
               "title": "Delivery and unique click measurement",
               "text": "Measure delivered emails and unique clicks, with the right base for each rate."
-            },
-            {
-              "title": "Journey Builder Fundamentals",
-              "text": "Entry sources, messages, waits, decision splits and re-entry rules."
-            },
-            {
-              "title": "Advanced Journeys & Salesforce Activities",
-              "text": "Einstein splits, Path Optimizer, CRM activities and transactional messaging."
-            },
-            {
-              "title": "Mobile Studio, SMS, Push & WhatsApp",
-              "text": "MobileConnect, MobilePush, WhatsApp messaging and opt-in rules."
-            },
-            {
-              "title": "Journey Strategy & Lifecycle Design",
-              "text": "Welcome, nurture and win-back journeys, with KPIs for each stage."
-            },
-            {
-              "title": "Growth & Advanced Edition Fundamentals",
-              "text": "Platform architecture, editions, campaigns, content and brand."
-            },
-            {
-              "title": "Einstein & Agentforce in Growth Edition",
-              "text": "AI segments and content, the Campaign Agent, and brand approvals."
-            },
-            {
-              "title": "Migration & Coexistence Strategy",
-              "text": "Choose Engagement or Growth, run both, and rebuild journeys safely."
             }
           ]
         },
@@ -773,22 +517,22 @@
         {
           "icon": "rocket",
           "title": "Service Cloud agent on Agentforce",
-          "text": "Build a Service Cloud workspace with Omni-Channel intake, Flow Builder routing, entitlements and Knowledge. Add Casey, grounded in Data 360, to summarize cases, draft replies and hand over to a person with the context."
+          "text": "Build a Service Cloud workspace with Omni-Channel routing, entitlements and Knowledge. Add an Agentforce agent that answers from approved sources, confirms before it changes a record and hands over to a person with the context."
         },
         {
           "icon": "rise",
-          "title": "Sales Cloud pipeline with Piper and Hunter",
-          "text": "Take a lead to a closed deal on Sales Cloud with stages, products, price books and forecast categories. Piper qualifies inbound leads and Hunter works outbound ones, with every handoff visible to the rep."
+          "title": "Sales Cloud pipeline and forecast",
+          "text": "Take a lead to a closed deal on Sales Cloud with contact roles, stages, products and price books. Then build the forecast by category and track it against quota."
         },
         {
           "icon": "layers",
           "title": "Data 360 unified customer profile",
-          "text": "Ingest CRM, web and Zero Copy warehouse data into Data 360, resolve identities and build Calculated Insights. Activate a consented segment to a Marketing Cloud journey and measure it."
+          "text": "Bring source data into Data 360, match identities into one profile and build calculated insights. Create a consented segment, start a Marketing Cloud flow from it and measure the result."
         },
         {
           "icon": "code",
           "title": "Capstone: your AI Salesforce agent in a controlled project environment",
-          "text": "Bring it together in one Sales and Service org with Piper and Casey live, Claude and Slack enabled, and tests, accuracy checks, consent and governance evidence behind a public verification URL."
+          "text": "Bring it together in one org with your agent grounded in Data 360, an outside AI assistant connected under the right permissions, and test results and audit evidence behind a public verification URL."
         }
       ]
     },
@@ -800,47 +544,28 @@
       "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
       "items": [
         "Salesforce",
-        "MuleSoft",
-        "Tableau",
-        "Snowflake",
-        "BigQuery",
-        "AWS",
-        "Slack",
         "MCP",
-        "Claude Code",
         "Git",
         "Jest",
-        "GraphQL",
         "JavaScript",
-        "WhatsApp",
         "Data 360",
         "Flow Builder",
         "Apex",
         "Lightning Web Components",
         "SOQL / SOSL",
+        "Data Loader",
+        "Schema Builder",
         "Agentforce",
-        "Agent Script",
-        "Prompt Builder",
         "Agentforce Testing Center",
-        "Agentforce Command Center",
         "AIforce",
-        "Claudeforce",
-        "Slackforce",
-        "Headless 360",
+        "Headless Toolkit",
         "Sales Cloud",
         "Service Cloud",
         "Omni-Channel",
-        "Marketing Cloud",
-        "Journey Builder",
+        "Marketing Cloud Next",
         "Revenue Cloud",
         "Product Configurator",
-        "Experience Cloud",
-        "Lifecycle Center (DevOps Center)",
-        "Agent Fabric",
-        "Informatica",
-        "Data Loader",
-        "Agentforce Vibes",
-        "Trailhead"
+        "Lifecycle Center (DevOps Center)"
       ]
     },
     {
@@ -862,27 +587,27 @@
         {
           "icon": "rise",
           "title": "Agentforce Administrator / Specialist",
-          "text": "Build, deploy and monitor Agentforce agents and prompt templates."
+          "text": "Build, test and monitor Agentforce agents."
         },
         {
           "icon": "rise",
           "title": "Sales Cloud Administrator",
-          "text": "Run lead-to-close configuration, forecasts, and the Piper and Hunter agents."
+          "text": "Run lead-to-close configuration, price books and forecasts."
         },
         {
           "icon": "rise",
           "title": "Service Cloud Administrator",
-          "text": "Run case-to-resolution with Omni-Channel and Casey agents."
+          "text": "Run case intake to closure with Omni-Channel, entitlements and Knowledge."
         },
         {
           "icon": "rise",
           "title": "AI Adoption & Governance Admin",
-          "text": "Enable AIforce surfaces and evidence Trust Layer and Guardian controls."
+          "text": "Connect outside AI assistants through AIforce and keep the audit evidence."
         },
         {
           "icon": "rise",
           "title": "Marketing Cloud Specialist",
-          "text": "Build consented segments, journeys and campaign measurement."
+          "text": "Build consented segments, flows and campaign measurement."
         },
         {
           "icon": "rise",
@@ -891,8 +616,8 @@
         },
         {
           "icon": "rise",
-          "title": "Employee Experience Admin (IT & HR)",
-          "text": "Deploy Paige and Coworker for internal service in Slack and Lightning."
+          "title": "Revenue Cloud Administrator",
+          "text": "Maintain catalogs, bundles, pricing, quotes and renewals."
         },
         {
           "icon": "rise",
@@ -1036,7 +761,7 @@
         },
         {
           "q": "Will I actually build with Agentforce, Data 360 and AIforce?",
-          "a": "You actually build. You design agents in Agentforce with subagents, instructions and actions, ground them in Data 360, test them in the Agentforce Testing Center, connect Claude and Slack through AIforce under the right permissions, and deploy your project agent into a dev org."
+          "a": "You actually build. You design agents in Agentforce with subagents, instructions and actions, ground them in Data 360, test them in the Agentforce Testing Center, connect an outside AI assistant through AIforce under the right permissions, and deploy your project agent into a dev org."
         },
         {
           "q": "How is the learning workload structured?",
