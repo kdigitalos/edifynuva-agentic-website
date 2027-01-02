@@ -1,6 +1,8 @@
 // Phosphor Icons (MIT). Two-tone set for content: the line takes the text color, the fill takes --tint.
 // UI marks (menu, close, social) use the solid set. Generated from @phosphor-icons/core 2.1.1.
+import { SF_PATHS, SF_MODULES } from './salesforce-icons.mjs';
 const P = {
+  ...SF_PATHS,
   search: '<path d="M192,112a80,80,0,1,1-80-80A80,80,0,0,1,192,112Z" class="t"/><path d="M229.66,218.34,179.6,168.28a88.21,88.21,0,1,0-11.32,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/>',
   build: '<path d="M128,129.09V232a8,8,0,0,1-3.84-1l-88-48.16a8,8,0,0,1-4.16-7V80.2a8,8,0,0,1,.7-3.27Z" class="t"/><path d="M223.68,66.15,135.68,18h0a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32h0l80.34,44L128,120,47.66,76ZM40,90l80,43.78v85.79L40,175.82Zm96,129.57V133.82L216,90v85.78Z"/>',
   verify: '<path d="M216,56v56c0,96-88,120-88,120S40,208,40,112V56a8,8,0,0,1,8-8H208A8,8,0,0,1,216,56Z" class="t"/><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/>',
@@ -110,6 +112,7 @@ export function iconsFor(titles) {
 
 // One icon for each module of the general FDE program, by module title. A renamed module needs its title changed here too; the build says so.
 const MODULE_ICONS = {
+  ...SF_MODULES,
   'ML, deep learning and LLM foundations': 'brain',
   'FastAPI and LLM application engineering': 'braces',
   'Data engineering essentials for AI': 'database',
