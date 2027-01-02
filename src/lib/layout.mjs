@@ -14,7 +14,7 @@ function header(path) {
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-h"><div class="wrap">${brand}
 <nav class="nav" aria-label="Main"><ul>${items}</ul></nav>
-<div class="h-cta"><button class="h-tel" type="button" data-calls aria-expanded="false" aria-controls="calls">${icon('phone')}Call us${icon('down')}</button><a class="btn btn-primary sm" href="#apply">Apply</a></div>
+<div class="h-cta"><button class="h-tel" type="button" data-calls aria-expanded="false" aria-controls="calls">${icon('phone')}Call us${icon('down')}</button><a class="btn btn-primary sm" href="#apply">${icon('rocket', 'go')}Start now</a></div>
 <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">${icon('menu')}</button></div>
 <div class="mnav" id="mnav" hidden>${NAV.map((n) => (n.menu ? `<details><summary>${esc(n.label)}</summary><ul>${n.menu.map((m) => `<li><a href="${m.href}">${esc(m.label)}</a></li>`).join('')}</ul></details>` : `<a class="m1" href="${n.href}">${esc(n.label)}</a>`)).join('')}</div></header>`;
 }
@@ -36,7 +36,7 @@ function footer() {
 }
 
 function applyDialog() {
-  return `<dialog class="apply" id="apply" aria-label="Apply or request a callback"><button class="x" type="button" data-close aria-label="Close">${icon('close')}</button>__APPLY_FORM__</dialog>`;
+  return `<dialog class="apply" id="apply" aria-label="Start now"><button class="x" type="button" data-close aria-label="Close">${icon('close')}</button>__APPLY_FORM__</dialog>`;
 }
 const calls = `<div class="calls" id="calls" role="dialog" aria-label="Call Edify Nuva" hidden><p>Call Edify Nuva</p><a href="${SITE.phoneHref}">${icon('phone', 'fi')}<span><b>India</b>${esc(SITE.phone)}</span></a><a href="${SITE.usPhoneHref}">${icon('phone', 'fi')}<span><b>United States</b>${esc(SITE.usPhone)}</span></a><small>${esc(SITE.hours)}</small></div>`;
 

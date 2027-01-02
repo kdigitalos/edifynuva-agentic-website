@@ -29,6 +29,7 @@ main p a:not(.btn),main li a:not(.btn),dd a,td a,.src a{text-decoration-thicknes
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;border:1.5px solid transparent;font-weight:600;font-size:17px;letter-spacing:-.01em;text-decoration:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s;white-space:nowrap}
 .btn.sm{min-height:44px;padding:0 20px;font-size:16px}
 .btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:var(--blue-d)}
+.btn .go{width:1.25em;height:1.25em;flex:none;margin-right:9px;transition:transform .2s}.btn:hover .go{transform:translate(2px,-2px)}
 .btn-line{border-color:var(--ink);color:var(--ink)}.btn-line:hover{background:var(--ink);color:#fff}
 .on-ink .btn-primary,.on-blue .split-t .btn-primary{background:#fff;color:var(--ink)}.on-ink .btn-primary:hover{background:#dfe5ff}
 .on-ink .btn-line,.on-blue .split-t .btn-line{border-color:#fff;color:#fff}.on-ink .btn-line:hover{background:#fff;color:var(--ink)}
@@ -325,6 +326,9 @@ body{font-size:16.5px}.wrap,.site-h>.wrap{width:calc(100% - 40px)}.site-h>.wrap{
 @media (max-width:860px){.dock{inset:auto 0 0;border-radius:0;padding:9px 14px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 var(--line),0 -10px 26px rgba(14,10,20,.07)}.dock a,.dock button{flex:1;height:50px;padding-inline:12px}.dock a{box-shadow:inset 0 0 0 1.5px var(--ink)}.calls,.calls.low{top:auto;right:12px;left:12px;bottom:calc(80px + env(safe-area-inset-bottom))}}
 @media print{.dock{display:none}}
 @media (max-width:1100px){.site-h .h-cta{margin-left:auto}}
+@media (max-width:600px){.site-h>.wrap{gap:12px}.site-h .h-cta .btn{white-space:nowrap;padding:0 14px;font-size:15px}.site-h .h-cta .go{margin-right:6px}}
+@media (max-width:389px){.site-h>.wrap{gap:10px;width:calc(100% - 32px)}.site-h .h-cta .go{display:none}}
+@media (max-width:350px){.site-h .brand{font-size:17px;gap:7px}.site-h .h-cta .btn{padding:0 12px;font-size:14px}}
 @media (max-width:600px){.tsw{margin-inline:-20px;padding-inline:20px}}
 .lf-pdf{display:flex;margin-top:12px;justify-content:center}
 

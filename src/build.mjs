@@ -59,7 +59,7 @@ for (const pg of pages) {
 fs.rmSync(OUT, { recursive: true, force: true });
 copyDir(path.join(ROOT, 'public'), OUT);
 
-const applyForm = formCard({ id: 'apply-form', title: 'Apply or request a callback', sub: 'An advisor calls you back, matches your background to a program and shares the next batch dates.', source: 'Apply dialog', button: 'Request a callback' });
+const applyForm = formCard({ id: 'apply-form', title: 'Start now', sub: 'An advisor calls you back, matches your background to a program and shares the next batch dates.', source: 'Apply dialog', button: 'Request a callback' });
 
 // "sections": "@curriculum:<id>" pulls a curriculum from content/data/curriculum/<id>.json
 function resolveRefs(b, file) {

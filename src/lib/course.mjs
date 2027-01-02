@@ -9,7 +9,7 @@ import { ALT } from './photos.mjs';
 
 const BRO = { label: 'Get the brochure', href: '#brochure', style: 'line' };
 const CLOUD = '/assets/images/companies/salesforce.svg'; // the crisp vector mark
-const APPLY = { label: 'Apply for the next batch', href: '#apply' };
+const APPLY = { label: 'Start now', href: '#apply' };
 export const isCourse = (pg) => /^\/(programs|courses)\/./.test(pg.path);
 
 // ---------- names and photos ----------
