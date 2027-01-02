@@ -9,7 +9,7 @@ const brand = `<a class="brand" href="/" aria-label="Edify Nuva home"><img src="
 function header(path) {
   const here = (n) => path === n.href || (n.menu && n.menu.some((m) => m.href === path));
   const items = NAV.map((n, i) => n.menu
-    ? `<li class="has-menu"><button type="button" aria-expanded="false" aria-controls="m${i}"${here(n) ? ' class="on"' : ''}>${esc(n.label)}${icon('down')}</button><div class="menu${n.wide ? ' wide' : ''}" id="m${i}"><ul>${n.menu.map((m) => `<li><a href="${m.href}">${m.logo ? `<img src="${m.logo}" alt="" width="26" height="26">` : icon(m.icon, 'fi')}<b>${esc(m.label)}</b><span>${esc(m.note)}</span></a></li>`).join('')}</ul></div></li>`
+    ? `<li class="has-menu"><button type="button" aria-expanded="false" aria-controls="m${i}"${here(n) ? ' class="on"' : ''}>${esc(n.label)}${icon('down')}</button><div class="menu${n.wide ? ' wide' : ''}" id="m${i}"><ul>${n.menu.map((m) => `<li><a href="${m.href}">${m.logo ? `<img src="${m.logo}" alt="" width="26" height="26">` : icon(m.icon, 'fi')}<b>${esc(m.label)}</b><span>${m.tags ? m.tags.map(esc).join('<i> · </i>') : esc(m.note)}</span></a></li>`).join('')}</ul></div></li>`
     : `<li><a href="${n.href}"${path === n.href ? ' aria-current="page"' : ''}>${esc(n.label)}</a></li>`).join('');
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-h"><div class="wrap">${brand}

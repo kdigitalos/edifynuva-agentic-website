@@ -1,4 +1,5 @@
 // Site-wide facts. Every page reads contact details from here, never from copy.
+import { PROGRAMS } from './programs.mjs';
 export const SITE = {
   name: 'Edify Nuva',
   origin: 'https://www.edifynuva.com',
@@ -34,13 +35,8 @@ export const NAV = [
     label: 'FDE programs', wide: true,
     href: '/forward-deployed-engineer-course',
     menu: [
-      { label: 'Forward Deployed AI Engineer', logo: '/assets/images/brand/edify-nuva-logo.png', href: P + 'forward-deployed-ai-engineer-course', note: 'Cloud, DevOps and security engineers' },
-      { label: 'Salesforce FDE', logo: '/assets/images/logos/salesforce.webp', href: P + 'salesforce-forward-deployed-ai-engineer-course', note: 'Admins, developers and consultants' },
-      { label: 'ServiceNow FDE', logo: '/assets/images/logos/servicenow.webp', href: P + 'servicenow-forward-deployed-ai-engineer-course', note: 'Admins, developers and implementers' },
-      { label: 'Workday FDE', logo: '/assets/images/logos/workday.svg', href: P + 'workday-forward-deployed-ai-engineer-course', note: 'HRIS admins and integrators' },
-      { label: 'Snowflake FDE', logo: '/assets/images/logos/snowflake.svg', href: P + 'snowflake-forward-deployed-ai-engineer-course', note: 'Data engineers' },
-      { label: 'Databricks FDE', logo: '/assets/images/logos/databricks.svg', href: P + 'databricks-forward-deployed-ai-engineer-course', note: 'Data engineers' },
-      { label: 'Microsoft Fabric FDE', logo: '/assets/images/logos/fabric.svg', href: P + 'microsoft-fabric-forward-deployed-ai-engineer-course', note: 'Data and BI engineers' },
+      // The same names and tags as the list on the home page.
+      ...PROGRAMS.map((x) => ({ label: x.name, logo: x.logo || '/assets/images/brand/edify-nuva-logo.png', href: x.href, tags: x.line.split(', ') })),
       { label: 'Compare all seven', icon: 'compare', href: '/forward-deployed-engineer-course', note: 'What is shared and what changes' }
     ]
   },
