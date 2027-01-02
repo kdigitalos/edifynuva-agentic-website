@@ -168,7 +168,7 @@
       "photo": null,
       "tone": "gray",
       "title": "The people behind the programs",
-      "lead": "An enterprise AI architect, a chief technologist, a Salesforce solution architect and a data platforms trainer.",
+      "lead": "An enterprise AI architect, a chief technologist, a Salesforce solution architect and an AI product engineer.",
       "ctas": [],
       "items": [
         {
@@ -188,15 +188,15 @@
         {
           "name": "Vijay Nalam",
           "role": "Salesforce Solution Architect",
-          "text": "Osmania University graduate who designs Salesforce solutions.",
-          "photo": "/assets/images/people/vijay-nalam.webp",
+          "text": "Designs Salesforce solutions around how a business really works, from first requirement to go-live. Osmania University graduate.",
+          "photo": "/assets/images/people/vijay-nalam-hd.webp",
           "linkedin": "https://www.linkedin.com/in/vijay-nalam-1756a6124/"
         },
         {
           "name": "Sudheer Kumar",
-          "role": "Data Platforms Trainer",
-          "text": "Teaches the Snowflake, Databricks and Microsoft Fabric platforms.",
-          "photo": "/assets/images/people/sudheer-kumar.webp",
+          "role": "AI Product Engineer",
+          "text": "Turns product ideas into working AI applications on Snowflake, Databricks and Microsoft Fabric.",
+          "photo": "/assets/images/people/sudheer-kumar-hd.webp",
           "linkedin": "https://www.linkedin.com/in/sudheer-kumar-thati/"
         }
       ]
