@@ -1,7 +1,7 @@
 {
   "path": "/programs/salesforce-all-clouds-masters-course",
   "title": "Salesforce Training in Hyderabad: All Clouds | Edify Nuva",
-  "description": "A Salesforce course across admin, Apex, LWC, testing and DevOps, Sales, Service and Marketing Cloud, Data 360, Agentforce and AIforce. Hyderabad or online.",
+  "description": "A Salesforce course across admin, Apex, LWC, testing and DevOps, Data 360, Agentforce, AIforce, Sales, Service, Marketing and Revenue Cloud.",
   "course": {
     "name": "Salesforce training",
     "modes": [
@@ -27,9 +27,9 @@
           "label": "Salesforce training"
         }
       ],
-      "badge": "Admin, Apex and LWC, Data 360, Agentforce, AIforce, Sales, Service and Marketing Cloud",
+      "badge": "Admin, Apex and LWC, Data 360, Agentforce, AIforce, Sales, Service, Marketing and Revenue Cloud",
       "title": "Salesforce training in Hyderabad and online",
-      "lead": "One program across administration, development, testing and DevOps, Data 360, Agentforce and AIforce, then Sales, Service and Marketing Cloud.",
+      "lead": "One program across administration, development, testing and DevOps, Data 360, Agentforce and AIforce, then Sales, Service, Marketing and Revenue Cloud.",
       "ctas": [
         {
           "label": "Apply or request a callback",
@@ -45,7 +45,7 @@
         "type": "included",
         "title": "What is included",
         "items": [
-          "**9 curriculum sections**, from foundations to a portfolio project",
+          "**10 curriculum sections**, from foundations to a portfolio project",
           "**Hero project:** Service Cloud agent on Agentforce",
           "Edify Nuva **Agent-Ready Salesforce Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
@@ -142,7 +142,7 @@
       "title": "What does the Salesforce training cover?",
       "body": [
         "Salesforce training covers the full platform in one program: administration, development, Data 360, Agentforce and the major clouds.",
-        "Most courses cover one role or one cloud. This program covers admin, Flow, Apex, LWC and integrations, then testing and DevOps, Data 360, Agentforce and AIforce, then Sales Cloud, Service Cloud and Marketing Cloud, and ends with a capstone."
+        "Most courses cover one role or one cloud. This program covers admin, Flow, Apex, LWC and integrations, then testing and DevOps, Data 360, Agentforce and AIforce, then Sales Cloud, Service Cloud, Marketing Cloud and Revenue Cloud, and ends with a capstone."
       ],
       "points": [
         {
@@ -163,7 +163,7 @@
         {
           "icon": "check",
           "title": "Run the clouds",
-          "text": "Sales Cloud pipeline, forecasts, Piper and Hunter; Service Cloud cases, Omni-Channel, Casey and Paige; Marketing Cloud segments, journeys and consent"
+          "text": "Sales Cloud pipeline, forecasts, Piper and Hunter; Service Cloud cases, Omni-Channel, Casey and Paige; Marketing Cloud segments, journeys and consent; Revenue Cloud catalogs, quotes and renewals"
         },
         {
           "icon": "check",
@@ -725,6 +725,34 @@
               "text": "Engagement vs Growth decision framework; Coexistence patterns; Data migration and journey rebuild; Stakeholder communication"
             }
           ]
+        },
+        {
+          "title": "Salesforce Revenue Cloud",
+          "line": "Explain every line, from catalog to renewal",
+          "meta": "5 modules",
+          "summary": "Build the catalog, price the quote and follow the order through to renewal.",
+          "modules": [
+            {
+              "title": "Catalog structure and product attributes",
+              "text": "Decide when a variation is an attribute, a separate product or a bundle component. Catalogs, categories and products; Attributes and allowed values; Product classifications; What sales reporting needs"
+            },
+            {
+              "title": "Bundle options and configuration rules",
+              "text": "Test a bundle with the selections that should fail, not only the ones that should work. Product Configurator; Required and optional components; Constraint Rules Engine and Constraint Builder; Clear validation messages"
+            },
+            {
+              "title": "Quote pricing and volume discounts",
+              "text": "Price a line by hand and show why two readings of the same discount give different totals. Salesforce Pricing and pricing procedures; Price adjustment schedules and tiers; Range and Slab methods"
+            },
+            {
+              "title": "Quote, contract and order comparisons",
+              "text": "Compare the three records field by field, and hold an order that does not match what was agreed. Product, quantity, term, dates and price; The size of a mismatch; Review notes; Creating orders from accepted quotes"
+            },
+            {
+              "title": "Asset changes and subscription renewals",
+              "text": "State the quantity a customer held on any given day. Asset actions and state periods; Amendments within a term; Renewals that extend it; Co-termination, reductions and cancellations"
+            }
+          ]
         }
       ],
       "ctas": [
@@ -804,6 +832,8 @@
         "Omni-Channel",
         "Marketing Cloud",
         "Journey Builder",
+        "Revenue Cloud",
+        "Product Configurator",
         "Experience Cloud",
         "Lifecycle Center (DevOps Center)",
         "Agent Fabric",
