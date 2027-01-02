@@ -169,7 +169,7 @@
       "title": "Salesforce BA / Consultant curriculum",
       "sections": [
         {
-          "title": "Salesforce Platform & the 2026 Stack for BAs",
+          "title": "Salesforce platform foundations for BAs",
           "meta": "4 modules",
           "summary": "How Salesforce is layered today, Data 360, Customer 360, Agentforce and AIforce, and what a business analyst is expected to know about each layer.",
           "modules": [
@@ -192,7 +192,7 @@
           ]
         },
         {
-          "title": "Business Analysis Foundations & Agile Delivery",
+          "title": "Business analysis foundations and agile delivery",
           "meta": "5 modules",
           "summary": "The BA role, agile ways of working and the artefacts every Salesforce project runs on.",
           "modules": [
@@ -219,7 +219,7 @@
           ]
         },
         {
-          "title": "Stakeholder Discovery & Requirements Elicitation",
+          "title": "Stakeholder discovery and requirements",
           "meta": "5 modules",
           "summary": "Run discovery that produces testable, traceable requirements and surfaces where agents add value.",
           "modules": [
@@ -246,7 +246,7 @@
           ]
         },
         {
-          "title": "Process Analysis & Modeling",
+          "title": "Process analysis and modeling",
           "meta": "5 modules",
           "summary": "Map current and future state so configuration and agents follow the business, not the other way round.",
           "modules": [
@@ -273,7 +273,7 @@
           ]
         },
         {
-          "title": "Salesforce Configuration for BAs",
+          "title": "Salesforce administration for BAs",
           "meta": "10 modules",
           "summary": "Enough hands-on configuration to solution, prototype and validate, security, data model, Lightning and Flow.",
           "modules": [
@@ -320,7 +320,7 @@
           ]
         },
         {
-          "title": "Sales Cloud & Service Cloud Solutioning",
+          "title": "Sales Cloud and Service Cloud",
           "meta": "15 modules",
           "summary": "Solution the two most common implementations end to end, with the packaged agents that now come with them.",
           "modules": [
@@ -387,7 +387,7 @@
           ]
         },
         {
-          "title": "Agentforce 360 Solution Design",
+          "title": "Agentforce solution design",
           "meta": "6 modules",
           "summary": "Design agents the way you design processes: scope, instructions, actions, trust and tests. Aligns with the Agentforce Specialist certification.",
           "modules": [
@@ -418,7 +418,7 @@
           ]
         },
         {
-          "title": "Data 360 & Analytics Requirements",
+          "title": "Data 360 and analytics requirements",
           "meta": "7 modules",
           "summary": "Define the unified data and reporting agents and stakeholders depend on.",
           "modules": [
@@ -453,7 +453,7 @@
           ]
         },
         {
-          "title": "AIforce Adoption & Change Management",
+          "title": "AIforce adoption and change management",
           "meta": "8 modules",
           "summary": "Lead adoption of Salesforce inside Claude, Slack and the Lightning Coworker, the new BA and consultant mandate.",
           "modules": [
@@ -492,7 +492,7 @@
           ]
         },
         {
-          "title": "Testing, UAT, Release & Go-Live",
+          "title": "Testing, UAT, release and go-live",
           "meta": "6 modules",
           "summary": "Own quality and release from test strategy through hypercare.",
           "modules": [
@@ -523,7 +523,7 @@
           ]
         },
         {
-          "title": "Consulting Skills & Client Delivery",
+          "title": "Consulting skills and client delivery",
           "meta": "4 modules",
           "summary": "The skills partners hire for, workshops, estimation, proposals and communication.",
           "modules": [
@@ -546,7 +546,7 @@
           ]
         },
         {
-          "title": "Capstone, Certifications & Career",
+          "title": "Capstone, certifications and career",
           "meta": "3 modules",
           "summary": "Bring it together in one client-style delivery and prepare for certification and interviews.",
           "modules": [

@@ -236,7 +236,7 @@
    "lead": "Admin first, then Apex, LWC, business analysis, testing and integrations, ending with Agentforce agents for Sales and Service.",
    "sections": [
     {
-     "title": "Salesforce Platform Admin",
+     "title": "Administration",
      "meta": "14 modules",
      "summary": "Foundational track covering platform architecture, security, data modeling, automation with Flow, reports and dashboards, AI & Agentforce, DevOps, and admin productivity. Aligns with the Salesforce Administrator (ADM 201) certification path.",
      "modules": [
@@ -299,7 +299,7 @@
      ]
     },
     {
-     "title": "Salesforce Apex with Agentforce",
+     "title": "Apex development with Agentforce",
      "meta": "12 modules",
      "summary": "Deep dive into Apex development, from language fundamentals and collections through SOQL queries, triggers, async patterns, custom APIs, testing, and ending with Agentforce integration for building AI-powered backend solutions. Aligns with the Platform Developer I (PD I) certification.",
      "modules": [
@@ -354,7 +354,7 @@
      ]
     },
     {
-     "title": "Salesforce LWC & JavaScript",
+     "title": "JavaScript and Lightning Web Components",
      "meta": "10 modules",
      "summary": "Full front-end development track: HTML5, CSS3 with SLDS, modern JavaScript (ES6+), Lightning Web Components from basics through advanced patterns, and ending with Jest testing plus Agentforce-powered AI components. Aligns with the Platform Developer I/II tracks.",
      "modules": [
@@ -401,7 +401,7 @@
      ]
     },
     {
-     "title": "Salesforce Business Analyst",
+     "title": "Business analysis",
      "meta": "10 modules",
      "summary": "End-to-end Business Analyst track: agile foundations, stakeholder discovery, BPMN process modeling, requirements documentation, prototyping, UAT, change management, and go-live readiness. GenAI is woven through every module to accelerate documentation, requirements, and insights. Aligns with the Salesforce Business Analyst certification.",
      "modules": [
@@ -448,7 +448,7 @@
      ]
     },
     {
-     "title": "Salesforce Testing",
+     "title": "Testing and DevOps",
      "meta": "6 modules",
      "summary": "Comprehensive testing track covering Apex testing fundamentals, Lightning Web Component testing with Jest, UI automation with Selenium and enterprise tools, integration/security/performance testing, and AI-generated test cases with the Agentforce Testing Center.",
      "modules": [
@@ -479,7 +479,7 @@
      ]
     },
     {
-     "title": "Salesforce Integrations",
+     "title": "Integrations and APIs",
      "meta": "5 modules",
      "summary": "Master enterprise integration patterns and the complete Salesforce API landscape: REST, SOAP, Bulk, Streaming, Pub/Sub, GraphQL. Build custom Apex APIs, integrate with Shopify/Stripe/ServiceNow/Slack, and complete with Agentforce 360 and MuleSoft Agent Fabric for AI-driven enterprise connectivity.",
      "modules": [
@@ -506,7 +506,7 @@
      ]
     },
     {
-     "title": "Agentforce Sales (Formerly Sales Cloud)",
+     "title": "Sales Cloud (now Agentforce Sales)",
      "meta": "7 modules",
      "summary": "AI-powered sales automation track: master the core Sales Cloud foundation (Leads, Accounts, Contacts, Opportunities) and then deploy autonomous SDR Agents and Sales Coach Agents that work 24/7 to qualify leads, engage prospects, and provide real-time coaching to sellers.",
      "modules": [
@@ -541,7 +541,7 @@
      ]
     },
     {
-     "title": "Agentforce Service (Formerly Service Cloud)",
+     "title": "Service Cloud (now Agentforce Service)",
      "meta": "7 modules",
      "summary": "Intelligent customer service track: master case management, knowledge bases, omni-channel routing, and SLA management, then deploy Autonomous Service Agents with the Trust Layer that resolve cases 24/7 with multi-turn conversations and clean human handoff.",
      "modules": [

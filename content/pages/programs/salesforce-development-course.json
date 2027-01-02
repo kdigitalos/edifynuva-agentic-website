@@ -169,12 +169,12 @@
       "title": "Salesforce Dev (Apex & LWC) curriculum",
       "sections": [
         {
-          "title": "Platform Foundations for Developers",
+          "title": "Platform foundations for developers",
           "meta": "5 modules",
-          "summary": "Enough admin to build well, the data model, security model and declarative tools every developer must respect, plus the 2026 stack.",
+          "summary": "Enough admin to build well: the data model, security model and declarative tools every developer must respect, and the 2027 stack.",
           "modules": [
             {
-              "title": "The 2026 Salesforce Stack, Data 360, Customer 360, Agentforce, AIforce",
+              "title": "The Salesforce Stack, Data 360, Customer 360, Agentforce, AIforce",
               "text": "The four layers and where code runs in each; Headless 360, APIs, MCP tools and CLI as a first-class surface; AIforce: Claudeforce, Slackforce, Coworker and what developers build underneath; Developer career pathways and certifications"
             },
             {
@@ -196,7 +196,7 @@
           ]
         },
         {
-          "title": "Apex Fundamentals",
+          "title": "Apex fundamentals",
           "meta": "5 modules",
           "summary": "The language, runtime and limits, written the way the platform expects.",
           "modules": [
@@ -258,7 +258,7 @@
           ]
         },
         {
-          "title": "JavaScript & Lightning Web Components",
+          "title": "JavaScript and Lightning Web Components",
           "meta": "6 modules",
           "summary": "Modern front-end development on the platform, from ES6+ to enterprise-grade components.",
           "modules": [
@@ -289,7 +289,7 @@
           ]
         },
         {
-          "title": "Integrations & APIs",
+          "title": "Integrations and APIs",
           "meta": "5 modules",
           "summary": "Connect Salesforce to everything, and expose it safely to agents and external systems.",
           "modules": [
@@ -316,7 +316,7 @@
           ]
         },
         {
-          "title": "Agentforce Development",
+          "title": "Agentforce development",
           "meta": "7 modules",
           "summary": "Extend the digital workforce with code: actions, prompts, grounding and the Trust Layer.",
           "modules": [
@@ -378,7 +378,7 @@
           ]
         },
         {
-          "title": "AI-Assisted Development",
+          "title": "AI-assisted development",
           "meta": "4 modules",
           "summary": "Use the new AI tooling without giving up engineering discipline.",
           "modules": [
@@ -401,7 +401,7 @@
           ]
         },
         {
-          "title": "Testing & Quality",
+          "title": "Testing and quality gates",
           "meta": "5 modules",
           "summary": "Tests that prove behavior, for Apex, components, integrations and agents.",
           "modules": [
@@ -428,7 +428,7 @@
           ]
         },
         {
-          "title": "DevOps & Release Management",
+          "title": "DevOps and release management",
           "meta": "4 modules",
           "summary": "Deliver through Git with pipelines, quality gates and safe promotion.",
           "modules": [
@@ -451,7 +451,7 @@
           ]
         },
         {
-          "title": "Capstone, Certifications & Career",
+          "title": "Capstone, certifications and career",
           "meta": "3 modules",
           "summary": "Ship one production-grade project and prepare for certification and interviews.",
           "modules": [

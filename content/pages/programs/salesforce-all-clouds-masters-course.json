@@ -169,9 +169,9 @@
       "title": "Salesforce training curriculum",
       "sections": [
         {
-          "title": "Salesforce Platform & the 2026 Stack",
+          "title": "Salesforce platform foundations",
           "meta": "6 modules",
-          "summary": "How Salesforce is layered today and where the admin works in it, Data 360, Customer 360, Agentforce and AIforce. Org types, navigation, Trailhead and the vocabulary employers now use.",
+          "summary": "How Salesforce is layered in 2027: Data 360, Customer 360, Agentforce and AIforce. Org types, navigation, Trailhead and the vocabulary employers use.",
           "modules": [
             {
               "title": "CRM Fundamentals & the Salesforce Ecosystem",
@@ -202,7 +202,7 @@
         {
           "title": "Administration",
           "meta": "18 modules",
-          "summary": "Model, protect, automate and report. Follow a record through its lifecycle, then decide who sees it.",
+          "summary": "Users, security, data model, Flow, approvals, data quality and reports. Follow a record through its lifecycle, then decide who sees it.",
           "modules": [
             {
               "title": "Salesforce fundamentals and user setup",
@@ -279,9 +279,9 @@
           ]
         },
         {
-          "title": "Apex Development",
+          "title": "Apex development",
           "meta": "12 modules",
-          "summary": "The language, runtime and limits, written the way the platform expects.",
+          "summary": "Code that is safe in bulk, secure and tested, written the way the platform expects.",
           "modules": [
             {
               "title": "Apex Language & Runtime",
@@ -365,7 +365,7 @@
           ]
         },
         {
-          "title": "Integrations & APIs",
+          "title": "Integrations and APIs",
           "meta": "5 modules",
           "summary": "Connect Salesforce to everything, and expose it safely to agents and external systems.",
           "modules": [
@@ -392,9 +392,9 @@
           ]
         },
         {
-          "title": "Testing, DevOps & Governance",
+          "title": "Testing, DevOps and governance",
           "meta": "12 modules",
-          "summary": "Decide what to test, automate it, and release with a plan to go back.",
+          "summary": "Decide what to test, automate it, release with a plan to go back, and keep the evidence auditors ask for.",
           "modules": [
             {
               "title": "Test planning, test design and defects",
@@ -449,7 +449,7 @@
         {
           "title": "Data 360",
           "meta": "11 modules",
-          "summary": "Trace how a unified customer profile is built.",
+          "summary": "Trace how a unified customer profile is built, from data streams to insights and segments.",
           "modules": [
             {
               "title": "Data 360 Architecture & the Lakehouse",
@@ -582,7 +582,7 @@
         {
           "title": "Sales Cloud",
           "meta": "7 modules",
-          "summary": "Follow the records behind a sales forecast.",
+          "summary": "Take a lead to a closed deal, and follow the records behind a sales forecast.",
           "modules": [
             {
               "title": "Sales Cloud Foundations, Leads, Accounts, Opportunities, Forecasting",
@@ -617,7 +617,7 @@
         {
           "title": "Service Cloud",
           "meta": "9 modules",
-          "summary": "Route, resolve and close cases on time.",
+          "summary": "Route, resolve and close cases on time, with people and agents working together.",
           "modules": [
             {
               "title": "Service Cloud Foundations, Cases, Omni-Channel, Knowledge, SLAs",
@@ -660,7 +660,7 @@
         {
           "title": "Marketing Cloud",
           "meta": "12 modules",
-          "summary": "Choose an audience, respect consent and measure the campaign.",
+          "summary": "Choose an audience, respect consent, build the journey and measure the campaign.",
           "modules": [
             {
               "title": "Marketing Cloud Next and Data 360",
@@ -713,7 +713,7 @@
           ]
         },
         {
-          "title": "Capstone, Certifications & Career",
+          "title": "Capstone, certifications and career",
           "meta": "4 modules",
           "summary": "One end-to-end Data 360 build, certification and a verifiable portfolio.",
           "modules": [

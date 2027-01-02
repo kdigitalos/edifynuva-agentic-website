@@ -169,7 +169,7 @@
       "title": "Salesforce Data 360 curriculum",
       "sections": [
         {
-          "title": "Salesforce Platform & the 2026 Data Stack",
+          "title": "Salesforce platform and the data stack",
           "meta": "4 modules",
           "summary": "Where Data 360 sits in the four-layer stack and what a data specialist is expected to know about each layer above it.",
           "modules": [
@@ -192,7 +192,7 @@
           ]
         },
         {
-          "title": "Data 360 Architecture & Setup",
+          "title": "Data 360 architecture and setup",
           "meta": "4 modules",
           "summary": "How Data 360 is built, lakehouse, data spaces, DLOs and DMOs, and how to provision it.",
           "modules": [
@@ -215,7 +215,7 @@
           ]
         },
         {
-          "title": "Data Ingestion & Connectors",
+          "title": "Data streams, ingestion and connectors",
           "meta": "6 modules",
           "summary": "Bring data in from Salesforce, marketing, web, mobile and files, reliably and within credits.",
           "modules": [
@@ -246,9 +246,9 @@
           ]
         },
         {
-          "title": "Zero Copy & Data Federation",
+          "title": "Zero Copy and data federation",
           "meta": "4 modules",
-          "summary": "Query data where it lives, the fastest-growing part of Data 360 and the 2026 headline on AWS.",
+          "summary": "Query data where it lives, in Snowflake, Databricks, BigQuery and AWS, without copying it.",
           "modules": [
             {
               "title": "Zero Copy Concepts & Architecture",
@@ -269,7 +269,7 @@
           ]
         },
         {
-          "title": "Data Mapping & Harmonization",
+          "title": "Data model, mapping and harmonization",
           "meta": "4 modules",
           "summary": "Turn raw streams into a consistent Customer 360 Data Model that agents and analytics can rely on.",
           "modules": [
@@ -292,7 +292,7 @@
           ]
         },
         {
-          "title": "Identity Resolution & Unified Profiles",
+          "title": "Identity matching and unified profiles",
           "meta": "4 modules",
           "summary": "Build the unified individual that every segment, insight and agent answer depends on.",
           "modules": [
@@ -315,7 +315,7 @@
           ]
         },
         {
-          "title": "Calculated Insights & Analytics",
+          "title": "Calculated insights and analytics",
           "meta": "5 modules",
           "summary": "Metrics the business trusts, lifetime value, propensity, engagement, built once and used everywhere.",
           "modules": [
@@ -342,7 +342,7 @@
           ]
         },
         {
-          "title": "Segmentation & Activation",
+          "title": "Segments, consent and activation",
           "meta": "4 modules",
           "summary": "From unified profiles to action in Sales, Service, Marketing, Commerce and advertising.",
           "modules": [
@@ -365,7 +365,7 @@
           ]
         },
         {
-          "title": "Grounding Agentforce & Prompts in Data 360",
+          "title": "Agentforce and prompts grounded in Data 360",
           "meta": "7 modules",
           "summary": "Make agents accurate: retrievers, knowledge, prompt grounding and evaluation. Aligns with the Agentforce Specialist certification.",
           "modules": [
@@ -400,7 +400,7 @@
           ]
         },
         {
-          "title": "AIforce, Governance & Agent Fabric",
+          "title": "AIforce, governance and Agent Fabric",
           "meta": "9 modules",
           "summary": "Serve the new interface layer with governed data, and evidence it.",
           "modules": [
@@ -443,7 +443,7 @@
           ]
         },
         {
-          "title": "Implementation & Consulting Skills",
+          "title": "Implementation and consulting skills",
           "meta": "4 modules",
           "summary": "Deliver Data 360 the way partners do, discovery, design, build, run.",
           "modules": [
@@ -466,7 +466,7 @@
           ]
         },
         {
-          "title": "Capstone, Certifications & Career",
+          "title": "Capstone, certifications and career",
           "meta": "3 modules",
           "summary": "One end-to-end Data 360 build, certification and a verifiable portfolio.",
           "modules": [
