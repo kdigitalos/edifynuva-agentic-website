@@ -1,10 +1,10 @@
 {
   "path": "/programs/snowflake-data-engineering-course",
   "title": "Snowflake Training in Hyderabad and Online | Edify Nuva",
-  "description": "Snowflake data engineering training in ten modules: Snowpipe, Snowpark, Dynamic Tables, Iceberg, governance, cost and Cortex. In Hyderabad or live online.",
+  "description": "Snowflake data engineering training: Python, SQL, Snowpipe, Snowpark, Dynamic Tables, Iceberg, governance and Cortex. In Hyderabad or live online.",
   "course": {
     "name": "Snowflake Data Engineering course",
-    "description": "Snowflake data engineering training in ten modules: Snowpipe, Snowpark, Dynamic Tables, Iceberg, governance, cost and Cortex. In Hyderabad or live online.",
+    "description": "Snowflake data engineering training: Python, SQL, Snowpipe, Snowpark, Dynamic Tables, Iceberg, governance and Cortex. In Hyderabad or live online.",
     "modes": [
       "Onsite",
       "Online"
@@ -30,13 +30,13 @@
       "title": "Snowflake training in Hyderabad and online",
       "lead": [
         "Learn to load raw events into Snowflake once, turn them into governed tables, and publish an answer people can check.",
-        "For engineers who already know SQL and Python."
+        "Python and SQL are taught first, so you can start from the beginning."
       ],
       "ctas": [],
       "facts": [
         {
           "label": "Curriculum",
-          "value": "10 modules in one connected project"
+          "value": "20 modules: Python, SQL and Snowflake"
         },
         {
           "label": "You build",
@@ -61,10 +61,14 @@
       "type": "split",
       "title": "Who is the Snowflake data engineering course for?",
       "body": [
-        "It suits data engineers, SQL developers and analysts who write Python and want to run a complete pipeline on Snowflake, from the first file load to an app a business team uses.",
-        "You work on one project from the first module to the last. The right answer is known in advance, so every module can be checked against it."
+        "It suits data engineers, SQL developers, analysts and people starting in data who want to run a complete pipeline on Snowflake, from the first file load to an app a business team uses.",
+        "You work on one project from the first Snowflake module to the last. The right answer is known in advance, so every module can be checked against it."
       ],
       "points": [
+        {
+          "title": "Python and SQL",
+          "text": "Data code, joins, window functions and data modeling, taught from the beginning."
+        },
         {
           "title": "Pipelines",
           "text": "Snowpipe, Kafka and Openflow loads, Snowpark Python, Dynamic Tables, Streams and Tasks."
@@ -84,10 +88,66 @@
       "id": "curriculum",
       "sections": [
         {
+          "title": "Python",
+          "line": "From first script to tested data code",
+          "meta": "5 modules",
+          "summary": "Write code that loads, cleans and checks data. Taught from the beginning.",
+          "modules": [
+            {
+              "title": "Python fundamentals",
+              "text": "Types, control flow, functions, files and error handling."
+            },
+            {
+              "title": "Working with data in pandas",
+              "text": "DataFrames, joins, grouping, reshaping and dates."
+            },
+            {
+              "title": "APIs and files",
+              "text": "Read JSON, CSV and REST APIs, with paging, sign-in and retries."
+            },
+            {
+              "title": "Classes, packages and project structure",
+              "text": "Organize code into modules another person can run."
+            },
+            {
+              "title": "Testing and version control",
+              "text": "pytest, small fixtures and Git, so a change does not break the result."
+            }
+          ]
+        },
+        {
+          "title": "SQL",
+          "line": "From first query to a star schema",
+          "meta": "5 modules",
+          "summary": "Ask questions of data, and shape tables so the answers stay right.",
+          "modules": [
+            {
+              "title": "SQL fundamentals",
+              "text": "SELECT, filters, joins, grouping and NULL handling."
+            },
+            {
+              "title": "Subqueries, CTEs and CASE logic",
+              "text": "Break a long question into steps that are easy to read."
+            },
+            {
+              "title": "Window functions",
+              "text": "Rankings, running totals, and this period against the last."
+            },
+            {
+              "title": "Data modeling",
+              "text": "Facts, dimensions, grain, keys and history."
+            },
+            {
+              "title": "Query performance",
+              "text": "Indexes, query plans and the usual reasons a query is slow."
+            }
+          ]
+        },
+        {
           "title": "Snowflake Data Engineering",
           "line": "From raw events to a governed app",
           "meta": "10 modules",
-          "summary": "One project runs through all ten modules, from the first load to the client handoff.",
+          "summary": "One project runs through all ten Snowflake modules, from the first load to the client handoff.",
           "modules": [
             {
               "title": "Architecture, setup and access",
@@ -156,6 +216,10 @@
       "items": [
         "Snowflake",
         "Python",
+        "Pandas",
+        "SQL",
+        "PostgreSQL",
+        "Git",
         "Snowflake CLI",
         "Snowpipe Streaming",
         "Kafka",
@@ -178,8 +242,8 @@
       "type": "split",
       "title": "What to know before you start",
       "body": [
-        "You need SQL joins, aggregation, window functions and data modeling, and Python functions, packages, exceptions and tests. Git helps.",
-        "A short readiness exercise comes first: remove duplicate events with a fixed tie-break, explain what a one-to-many join does to a count, and split valid records from invalid ones in Python."
+        "You do not need to know Python or SQL before you join. The first two sections teach both, and the Snowflake modules build on them. Comfort with a computer and regular practice matter most.",
+        "A short readiness exercise shows where to begin. If you already write SQL and Python every day, tell an advisor and we will suggest how to use the first two sections."
       ],
       "ctas": [
         {
@@ -223,11 +287,11 @@
       "items": [
         {
           "q": "Do I need Snowflake experience before I join?",
-          "a": "No. The first module of the Snowflake data engineering course covers architecture, account setup, warehouses and roles. You do need working SQL and Python, because the course moves quickly into loading, transforming and testing data."
+          "a": "No. The course teaches Python and SQL first. The first Snowflake module then covers architecture, account setup, warehouses and roles, before you load, transform and test data."
         },
         {
           "q": "Does the course cover Cortex AI?",
-          "a": "Yes. Module 9 covers semantic views, Cortex Analyst, Cortex Search and Cortex Agents. It comes near the end on purpose, after you have built and secured the data that the assistant reads. You test the agent on 30 cases."
+          "a": "Yes. The Snowflake section covers semantic views, Cortex Analyst, Cortex Search and Cortex Agents. That module comes near the end on purpose, after you have built and secured the data that the assistant reads. You test the agent on 30 cases."
         },
         {
           "q": "Does the course prepare me for SnowPro certification?",
@@ -235,7 +299,7 @@
         },
         {
           "q": "How is this different from the Snowflake FDE program?",
-          "a": "The Snowflake Data Engineering course covers the platform only: ten modules and one pipeline project. The [Snowflake FDE program](/programs/snowflake-forward-deployed-ai-engineer-course) adds ten business modules and ten AI modules, so you also learn to scope the client’s problem and build the agent on top."
+          "a": "The Snowflake Data Engineering course covers Python, SQL and the platform: twenty modules and one pipeline project. The [Snowflake FDE program](/programs/snowflake-forward-deployed-ai-engineer-course) expects Python and SQL before you start. It adds ten business modules and ten AI modules to the platform, so you also learn to scope the client’s problem and build the agent on top."
         },
         {
           "q": "Can I take the course online?",

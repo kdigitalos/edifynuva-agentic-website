@@ -1,10 +1,10 @@
 {
   "path": "/programs/microsoft-fabric-data-engineering-course",
   "title": "Microsoft Fabric Training in Hyderabad | Edify Nuva",
-  "description": "Microsoft Fabric data engineering training in ten modules: OneLake, Spark, Data Factory, KQL, Power BI and data agents. In Hyderabad or live online.",
+  "description": "Microsoft Fabric data engineering training: Python, SQL, OneLake, Spark, Data Factory, KQL, Power BI and data agents. In Hyderabad or live online.",
   "course": {
     "name": "Microsoft Fabric Data Engineering course",
-    "description": "Microsoft Fabric data engineering training in ten modules: OneLake, Spark, Data Factory, KQL, Power BI and data agents. In Hyderabad or live online.",
+    "description": "Microsoft Fabric data engineering training: Python, SQL, OneLake, Spark, Data Factory, KQL, Power BI and data agents. In Hyderabad or live online.",
     "modes": [
       "Onsite",
       "Online"
@@ -30,13 +30,13 @@
       "title": "Microsoft Fabric training in Hyderabad and online",
       "lead": [
         "Take data from source to Power BI on one platform: OneLake, Data Factory, Lakehouse, Warehouse and real-time events.",
-        "For engineers who know SQL and Python. Spark, KQL and DAX are taught in the course."
+        "Python and SQL are taught first, then Spark, KQL and DAX."
       ],
       "ctas": [],
       "facts": [
         {
           "label": "Curriculum",
-          "value": "10 modules in one connected project"
+          "value": "20 modules: Python, SQL and Microsoft Fabric"
         },
         {
           "label": "You build",
@@ -61,10 +61,14 @@
       "type": "split",
       "title": "Who is the Microsoft Fabric data engineering course for?",
       "body": [
-        "It suits SQL Server and Power BI developers, Azure data engineers and Python programmers who want to run a complete solution on Fabric.",
+        "It suits SQL Server and Power BI developers, Azure data engineers, Python programmers and people starting in data who want to run a complete solution on Fabric.",
         "You build one solution across four query engines and check that each one gives the same answer."
       ],
       "points": [
+        {
+          "title": "Python and SQL",
+          "text": "Data code, joins, window functions and data modeling, taught from the beginning."
+        },
         {
           "title": "Move and model data",
           "text": "OneLake, Data Factory, Lakehouse, Spark, Warehouse and T-SQL."
@@ -84,10 +88,66 @@
       "id": "curriculum",
       "sections": [
         {
+          "title": "Python",
+          "line": "From first script to tested data code",
+          "meta": "5 modules",
+          "summary": "Write code that loads, cleans and checks data. Taught from the beginning.",
+          "modules": [
+            {
+              "title": "Python fundamentals",
+              "text": "Types, control flow, functions, files and error handling."
+            },
+            {
+              "title": "Working with data in pandas",
+              "text": "DataFrames, joins, grouping, reshaping and dates."
+            },
+            {
+              "title": "APIs and files",
+              "text": "Read JSON, CSV and REST APIs, with paging, sign-in and retries."
+            },
+            {
+              "title": "Classes, packages and project structure",
+              "text": "Organize code into modules another person can run."
+            },
+            {
+              "title": "Testing and version control",
+              "text": "pytest, small fixtures and Git, so a change does not break the result."
+            }
+          ]
+        },
+        {
+          "title": "SQL",
+          "line": "From first query to a star schema",
+          "meta": "5 modules",
+          "summary": "Ask questions of data, and shape tables so the answers stay right.",
+          "modules": [
+            {
+              "title": "SQL fundamentals",
+              "text": "SELECT, filters, joins, grouping and NULL handling."
+            },
+            {
+              "title": "Subqueries, CTEs and CASE logic",
+              "text": "Break a long question into steps that are easy to read."
+            },
+            {
+              "title": "Window functions",
+              "text": "Rankings, running totals, and this period against the last."
+            },
+            {
+              "title": "Data modeling",
+              "text": "Facts, dimensions, grain, keys and history."
+            },
+            {
+              "title": "Query performance",
+              "text": "Indexes, query plans and the usual reasons a query is slow."
+            }
+          ]
+        },
+        {
           "title": "Microsoft Fabric Data Engineering",
           "line": "From source to Power BI and a data agent",
           "meta": "10 modules",
-          "summary": "One project runs through all ten modules, from the first workspace to the client handoff.",
+          "summary": "One project runs through all ten Fabric modules, from the first workspace to the client handoff.",
           "modules": [
             {
               "title": "Workspaces, capacity and OneLake",
@@ -155,8 +215,12 @@
       "body": "You practice in a non-production workspace with synthetic data and a small, agreed budget.",
       "items": [
         "Microsoft Fabric",
-        "Power BI",
         "Python",
+        "Pandas",
+        "SQL",
+        "PostgreSQL",
+        "Git",
+        "Power BI",
         "PySpark",
         "T-SQL",
         "OneLake",
@@ -178,8 +242,8 @@
       "type": "split",
       "title": "What to know before you start",
       "body": [
-        "You need SQL joins, aggregation and window functions, Python functions, packages, exceptions and tests, and basic Git. Spark, KQL and DAX are taught.",
-        "A short readiness exercise comes first: remove duplicates from a small event set, explain why a join can inflate a total, and write Python checks that keep the rejected records."
+        "You do not need to know Python or SQL before you join. The first two sections teach both, and the Microsoft Fabric modules build on them. Comfort with a computer and regular practice matter most.",
+        "A short readiness exercise shows where to begin. If you already write SQL and Python every day, tell an advisor and we will suggest how to use the first two sections."
       ],
       "ctas": [
         {
@@ -223,7 +287,7 @@
       "items": [
         {
           "q": "Do I need Power BI experience before I join?",
-          "a": "No. The Microsoft Fabric data engineering course teaches semantic models, DAX and Direct Lake in its eighth module, after you have built the tables they read. You do need SQL, basic modeling and Python before the first class."
+          "a": "No. The Microsoft Fabric data engineering course teaches semantic models, DAX and Direct Lake in its Fabric section, after you have built the tables they read. Python, SQL and data modeling are taught before that."
         },
         {
           "q": "Is Microsoft Fabric the same as Power BI?",
@@ -235,7 +299,7 @@
         },
         {
           "q": "How is this different from the Microsoft Fabric FDE program?",
-          "a": "The Microsoft Fabric Data Engineering course covers the platform only: ten modules and one pipeline project. The [Microsoft Fabric FDE program](/programs/microsoft-fabric-forward-deployed-ai-engineer-course) adds ten business modules and ten AI modules, so you also learn to scope the client’s problem and build the agent on top."
+          "a": "The Microsoft Fabric Data Engineering course covers Python, SQL and the platform: twenty modules and one pipeline project. The [Microsoft Fabric FDE program](/programs/microsoft-fabric-forward-deployed-ai-engineer-course) expects Python and SQL before you start. It adds ten business modules and ten AI modules to the platform, so you also learn to scope the client’s problem and build the agent on top."
         },
         {
           "q": "Can I take the course online?",

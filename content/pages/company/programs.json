@@ -242,12 +242,12 @@
             {
               "title": "AI Engineer: GenAI and Agentic",
               "href": "/programs/ai-agentic-engineer-course",
-              "meta": "RAG, LangGraph, MCP, Evals"
+              "meta": "Python, RAG, LangGraph, MCP"
             },
             {
               "title": "Data Analyst and AI",
               "href": "/programs/data-analyst-course",
-              "meta": "Python, SQL, Tableau, Power BI"
+              "meta": "Python, SQL, Excel, Power BI"
             },
             {
               "title": "Data Engineering and AI",
@@ -272,7 +272,7 @@
             {
               "title": "Power BI and AI Agents",
               "href": "/programs/power-bi-course",
-              "meta": "DAX, Fabric, Copilot, AI agents"
+              "meta": "Python, SQL, DAX, AI agents"
             },
             {
               "title": "AI Product Manager",

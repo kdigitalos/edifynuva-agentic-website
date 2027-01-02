@@ -185,6 +185,11 @@ const MODULE_ICONS = {
   'Data agents and Copilot': 'robot',
   'Capacity, CI/CD and FDE handoff': 'git',
   // Data Engineering, Data Analyst and Power BI courses
+  'NumPy arrays and vector math': 'calculator',
+  'SciPy and statistics for AI': 'measure',
+  'Charts with Matplotlib and Seaborn': 'bars',
+  'First models with scikit-learn': 'target',
+  'SQL for analysis and data modeling': 'tree',
   'Python fundamentals': 'code',
   'Working with data in pandas': 'table',
   'APIs and files': 'plug',

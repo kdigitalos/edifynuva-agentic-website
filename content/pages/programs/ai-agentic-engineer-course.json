@@ -1,7 +1,7 @@
 {
  "path": "/programs/ai-agentic-engineer-course",
  "title": "Generative AI and Agentic AI Course in Hyderabad and Online",
- "description": "A GenAI and agentic AI course in ten modules: LLM foundations, FastAPI, RAG, GraphRAG, LangGraph, MCP, A2A and evals. Gachibowli, Hyderabad or online.",
+ "description": "A GenAI and agentic AI course: Python, NumPy, pandas and SQL first, then LLMs, RAG, LangGraph, MCP and evals. Gachibowli, Hyderabad or online.",
  "course": {
   "name": "AI Engineer, GenAI & Agentic AI",
   "modes": [
@@ -27,9 +27,9 @@
      "label": "AI Engineer, GenAI & Agentic AI"
     }
    ],
-   "badge": "RAG, LangGraph, MCP, Evals, AgentOps",
+   "badge": "Python, RAG, LangGraph, MCP, Evals",
    "title": "GenAI and Agentic AI course in Hyderabad and online",
-   "lead": "Ten modules in AI and data. You start with how models work and finish with an agent that is tested, deployed and running on its own.",
+   "lead": "Start with Python, its data libraries and SQL. Then build with LLMs, RAG and agents, and finish with an agent that is tested, deployed and running on its own.",
    "ctas": [
     {
      "label": "Start now",
@@ -45,7 +45,7 @@
     "type": "included",
     "title": "What is included",
     "items": [
-     "**10 modules in AI and data**, from LLM foundations to AgentOps",
+     "**2 tracks, 20 modules:** AI Foundations, AI and Data",
      "**Hero project:** An autonomous agent, deployed and operated",
      "Edify Nuva **Agent-Ready AI Engineer** certificate",
      "Resume, LinkedIn and **mock interview** support",
@@ -142,13 +142,13 @@
    "title": "What is the AI Engineer (GenAI & Agentic AI) program?",
    "body": [
     "An AI engineer builds software on top of language models: agents that retrieve knowledge, call tools and act, and that stay reliable, safe and affordable in production.",
-    "Most AI courses end at a chatbot demo. This one adds a working piece in every module: an LLM service, a data platform, cited retrieval, a knowledge graph, an agent, its tools and its tests. The last module puts it live."
+    "Most AI courses end at a chatbot demo. This one teaches Python and SQL first, then adds a working piece in every module: an LLM service, a data platform, cited retrieval, a knowledge graph, an agent, its tools and its tests. The last module puts it live."
    ],
    "points": [
     {
      "icon": "check",
      "title": "Foundations",
-     "text": "Machine learning, deep learning and LLMs; Typed APIs with FastAPI; Structured outputs and tool calling; Data pipelines and lakehouse tables"
+     "text": "Python, NumPy, pandas and SQL; Machine learning, deep learning and LLMs; Typed APIs with FastAPI; Structured outputs and tool calling; Data pipelines and lakehouse tables"
     },
     {
      "icon": "check",
@@ -179,6 +179,54 @@
     }
    ],
    "sections": [
+    {
+     "title": "AI Foundations",
+     "line": "Python, its data libraries and SQL",
+     "meta": "10 modules",
+     "summary": "Everything you need before the AI modules, taught from the beginning.",
+     "modules": [
+      {
+       "title": "Python fundamentals",
+       "text": "Types, control flow, functions, files and error handling."
+      },
+      {
+       "title": "Classes, packages and project structure",
+       "text": "Organize code into modules another person can run."
+      },
+      {
+       "title": "NumPy arrays and vector math",
+       "text": "Arrays, broadcasting and the matrix math behind every model."
+      },
+      {
+       "title": "Working with data in pandas",
+       "text": "DataFrames, joins, grouping, reshaping and dates."
+      },
+      {
+       "title": "SciPy and statistics for AI",
+       "text": "Distributions, sampling, tests and distance between vectors."
+      },
+      {
+       "title": "Charts with Matplotlib and Seaborn",
+       "text": "Plot data and model results so problems are easy to see."
+      },
+      {
+       "title": "First models with scikit-learn",
+       "text": "Split data, train a model and score it the right way."
+      },
+      {
+       "title": "SQL fundamentals",
+       "text": "SELECT, filters, joins, grouping and NULL handling."
+      },
+      {
+       "title": "SQL for analysis and data modeling",
+       "text": "CTEs, window functions, keys and star schemas."
+      },
+      {
+       "title": "Testing and version control",
+       "text": "pytest, small fixtures and Git, so a change does not break the result."
+      }
+     ]
+    },
     {
      "title": "AI and Data",
      "line": "From LLM foundations to agents in production",
@@ -265,7 +313,16 @@
    "title": "Tools you work with",
    "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
    "items": [
+    "Python",
+    "NumPy",
+    "Pandas",
+    "SciPy",
+    "Matplotlib",
+    "Seaborn",
     "scikit-learn",
+    "SQL",
+    "pytest",
+    "Git",
     "PyTorch",
     "Ollama",
     "MLflow",
@@ -366,7 +423,7 @@
     {
      "icon": "shield",
      "title": "Enhanced skill validation",
-     "text": "Graded against the Agent-Ready rubric: LLM services, data pipelines, RAG, knowledge graphs, LangGraph, MCP, A2A, evals, guardrails and operations. No pass/fail, a level 1-5 band."
+     "text": "Graded against the Agent-Ready rubric: Python and SQL, LLM services, data pipelines, RAG, knowledge graphs, LangGraph, MCP, A2A, evals, guardrails and operations. No pass/fail, a level 1-5 band."
     },
     {
      "icon": "shield",
@@ -469,7 +526,7 @@
    "items": [
     {
      "q": "Do I need a CS background or prior ML experience?",
-     "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom and BBA. Machine learning and LLMs are taught from the beginning in the first module. You do need basic Python and SQL before the live classes. Preparation videos cover both, and a readiness test tells you when to begin."
+     "a": "No on both counts. Learners also come from non-CS streams, mechanical, electrical, BCom and BBA. The AI Foundations track teaches Python, its data libraries and SQL from the beginning, and machine learning starts there too. What you do need is consistency and regular practice."
     },
     {
      "q": "Will I actually ship production agents, or only build toy demos?",
@@ -489,7 +546,7 @@
     },
     {
      "q": "Online, weekend, or on-campus?",
-     "a": "All three. On campus in Hyderabad, live online (IST and PST classes), and a weekend track for working professionals. Every format teaches the same ten modules and the same project, only the schedule changes."
+     "a": "All three. On campus in Hyderabad, live online (IST and PST classes), and a weekend track for working professionals. Every format teaches the same twenty modules and the same project, only the schedule changes."
     },
     {
      "q": "What if I fall behind, or can't continue mid-class?",

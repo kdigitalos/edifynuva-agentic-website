@@ -1,10 +1,10 @@
 {
   "path": "/programs/databricks-data-engineering-course",
   "title": "Databricks Training in Hyderabad and Online | Edify Nuva",
-  "description": "Databricks data engineering training in ten modules: Spark, Delta Lake, Auto Loader, Lakeflow, Unity Catalog, Genie and MLflow. In Hyderabad or live online.",
+  "description": "Databricks data engineering training: Python, SQL, Spark, Delta Lake, Auto Loader, Lakeflow, Unity Catalog, Genie and MLflow. In Hyderabad or live online.",
   "course": {
     "name": "Databricks Data Engineering course",
-    "description": "Databricks data engineering training in ten modules: Spark, Delta Lake, Auto Loader, Lakeflow, Unity Catalog, Genie and MLflow. In Hyderabad or live online.",
+    "description": "Databricks data engineering training: Python, SQL, Spark, Delta Lake, Auto Loader, Lakeflow, Unity Catalog, Genie and MLflow. In Hyderabad or live online.",
     "modes": [
       "Onsite",
       "Online"
@@ -30,13 +30,13 @@
       "title": "Databricks training in Hyderabad and online",
       "lead": [
         "Build a governed lakehouse from bronze to gold, publish reliable analytics, and deploy a project another engineer can run.",
-        "For engineers who know SQL and Python. Apache Spark is taught in the course."
+        "Python and SQL are taught first, then Apache Spark."
       ],
       "ctas": [],
       "facts": [
         {
           "label": "Curriculum",
-          "value": "10 modules in one connected project"
+          "value": "20 modules: Python, SQL and Databricks"
         },
         {
           "label": "You build",
@@ -61,10 +61,14 @@
       "type": "split",
       "title": "Who is the Databricks data engineering course for?",
       "body": [
-        "It suits SQL developers, ETL developers and Python programmers who have not worked with Spark yet and want to run production pipelines on Databricks.",
+        "It suits SQL developers, ETL developers, Python programmers and people starting in data who want to run production pipelines on Databricks.",
         "Each module adds to one project and returns to one known answer, so you always know whether your pipeline is right."
       ],
       "points": [
+        {
+          "title": "Python and SQL",
+          "text": "Data code, joins, window functions and data modeling, taught from the beginning."
+        },
         {
           "title": "Lakehouse foundations",
           "text": "Workspaces, compute, identity, Delta Lake, PySpark and bronze, silver and gold layers."
@@ -84,10 +88,66 @@
       "id": "curriculum",
       "sections": [
         {
+          "title": "Python",
+          "line": "From first script to tested data code",
+          "meta": "5 modules",
+          "summary": "Write code that loads, cleans and checks data. Taught from the beginning.",
+          "modules": [
+            {
+              "title": "Python fundamentals",
+              "text": "Types, control flow, functions, files and error handling."
+            },
+            {
+              "title": "Working with data in pandas",
+              "text": "DataFrames, joins, grouping, reshaping and dates."
+            },
+            {
+              "title": "APIs and files",
+              "text": "Read JSON, CSV and REST APIs, with paging, sign-in and retries."
+            },
+            {
+              "title": "Classes, packages and project structure",
+              "text": "Organize code into modules another person can run."
+            },
+            {
+              "title": "Testing and version control",
+              "text": "pytest, small fixtures and Git, so a change does not break the result."
+            }
+          ]
+        },
+        {
+          "title": "SQL",
+          "line": "From first query to a star schema",
+          "meta": "5 modules",
+          "summary": "Ask questions of data, and shape tables so the answers stay right.",
+          "modules": [
+            {
+              "title": "SQL fundamentals",
+              "text": "SELECT, filters, joins, grouping and NULL handling."
+            },
+            {
+              "title": "Subqueries, CTEs and CASE logic",
+              "text": "Break a long question into steps that are easy to read."
+            },
+            {
+              "title": "Window functions",
+              "text": "Rankings, running totals, and this period against the last."
+            },
+            {
+              "title": "Data modeling",
+              "text": "Facts, dimensions, grain, keys and history."
+            },
+            {
+              "title": "Query performance",
+              "text": "Indexes, query plans and the usual reasons a query is slow."
+            }
+          ]
+        },
+        {
           "title": "Databricks Data Engineering",
           "line": "From bronze events to a governed dashboard",
           "meta": "10 modules",
-          "summary": "One project runs through all ten modules, from the first workspace to the client handoff.",
+          "summary": "One project runs through all ten Databricks modules, from the first workspace to the client handoff.",
           "modules": [
             {
               "title": "Workspace, compute and identity",
@@ -155,8 +215,12 @@
       "body": "You practice in a non-production workspace with synthetic data and a small, agreed budget.",
       "items": [
         "Databricks",
-        "Apache Spark",
         "Python",
+        "Pandas",
+        "SQL",
+        "PostgreSQL",
+        "Git",
+        "Apache Spark",
         "Delta Lake",
         "Auto Loader",
         "Lakeflow Connect",
@@ -178,8 +242,8 @@
       "type": "split",
       "title": "What to know before you start",
       "body": [
-        "You need SQL joins, aggregation and window functions, Python functions, packages, exceptions and tests, and basic Git. Spark is taught, not assumed.",
-        "A short readiness exercise comes first: remove duplicates from a small event set, explain what a one-to-many join does to a count, and validate records in Python while keeping the rejected ones."
+        "You do not need to know Python or SQL before you join. The first two sections teach both, and the Databricks modules build on them. Comfort with a computer and regular practice matter most.",
+        "A short readiness exercise shows where to begin. If you already write SQL and Python every day, tell an advisor and we will suggest how to use the first two sections."
       ],
       "ctas": [
         {
@@ -223,11 +287,11 @@
       "items": [
         {
           "q": "Do I need to know Apache Spark before I join?",
-          "a": "No. The Databricks data engineering course teaches Spark DataFrames, Spark SQL and lazy execution from the second module. You do need working SQL and Python, because the lessons build on both from the first week."
+          "a": "No. The Databricks data engineering course teaches Spark DataFrames, Spark SQL and lazy execution in its Databricks section. Python and SQL come first in the course, because Spark builds on both."
         },
         {
           "q": "Does the course cover Unity Catalog?",
-          "a": "Yes. Unity Catalog appears from the first module, and Module 6 covers privileges, row filters, column masks, lineage, audit logs and sharing. You check each rule as the real user, so you can see what that person can and cannot read."
+          "a": "Yes. Unity Catalog appears from the first Databricks module, and one full module covers privileges, row filters, column masks, lineage, audit logs and sharing. You check each rule as the real user, so you can see what that person can and cannot read."
         },
         {
           "q": "Does the course prepare me for Databricks certification?",
@@ -235,7 +299,7 @@
         },
         {
           "q": "How is this different from the Databricks FDE program?",
-          "a": "The Databricks Data Engineering course covers the platform only: ten modules and one pipeline project. The [Databricks FDE program](/programs/databricks-forward-deployed-ai-engineer-course) adds ten business modules and ten AI modules, so you also learn to scope the client’s problem and build the agent on top."
+          "a": "The Databricks Data Engineering course covers Python, SQL and the platform: twenty modules and one pipeline project. The [Databricks FDE program](/programs/databricks-forward-deployed-ai-engineer-course) expects Python and SQL before you start. It adds ten business modules and ten AI modules to the platform, so you also learn to scope the client’s problem and build the agent on top."
         },
         {
           "q": "Can I take the course online?",

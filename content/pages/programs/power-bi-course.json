@@ -1,7 +1,7 @@
 {
   "path": "/programs/power-bi-course",
   "title": "Power BI Course with AI Agents in Hyderabad | Edify Nuva",
-  "description": "A Power BI course with AI agents: Power Query, modeling, DAX, reports and Fabric, then RAG, LangGraph, MCP and evals. Hyderabad campus or live online.",
+  "description": "A Power BI course with AI agents: Python, SQL, Power Query, DAX, reports and Fabric, then RAG, LangGraph, MCP and evals. Hyderabad or live online.",
   "course": {
     "name": "Power BI & AI Agents",
     "modes": [
@@ -27,9 +27,9 @@
           "label": "Power BI & AI Agents"
         }
       ],
-      "badge": "Power BI, DAX, Fabric, Copilot, AI agents",
+      "badge": "Python, SQL, Power BI, Fabric, AI agents",
       "title": "Power BI and AI Agents course in Hyderabad and online",
-      "lead": "Learn Power BI from Power Query to DAX and secure reports, then build AI agents that answer from the same trusted data.",
+      "lead": "Start with Python and SQL, learn Power BI from Power Query to DAX and secure reports, then build AI agents that answer from the same trusted data.",
       "ctas": [
         {
           "label": "Start now",
@@ -45,7 +45,7 @@
         "type": "included",
         "title": "What is included",
         "items": [
-          "**2 tracks, 20 modules:** Power BI, AI and Data",
+          "**4 sections, 30 modules:** Python, SQL, Power BI, AI and Data",
           "**Hero project:** A governed Power BI model with an AI agent on top",
           "Edify Nuva **Agent-Ready Power BI Engineer** certificate",
           "Resume, LinkedIn and **mock interview** support",
@@ -142,13 +142,13 @@
       "title": "What is the Power BI & AI Agents program?",
       "body": [
         "A Power BI specialist turns business data into models and reports people trust. With AI agents, the same data can also answer questions in plain language.",
-        "The Power BI track takes you from a raw file to a secure, published report on Microsoft Fabric. The AI and Data track then teaches you to build, test and run agents."
+        "You start with Python and SQL. The Power BI track then takes you from a raw file to a secure, published report on Microsoft Fabric. The AI and Data track teaches you to build, test and run agents."
       ],
       "points": [
         {
           "icon": "check",
           "title": "Model and measure",
-          "text": "Power Query; Star schemas; DAX and time intelligence; Direct Lake on Fabric"
+          "text": "Python and SQL; Power Query; Star schemas; DAX and time intelligence; Direct Lake on Fabric"
         },
         {
           "icon": "check",
@@ -168,6 +168,62 @@
       "kicker": "Curriculum",
       "title": "Power BI & AI Agents curriculum",
       "sections": [
+        {
+          "title": "Python",
+          "line": "From first script to tested data code",
+          "meta": "5 modules",
+          "summary": "Write code that loads, cleans and checks data. Taught from the beginning.",
+          "modules": [
+            {
+              "title": "Python fundamentals",
+              "text": "Types, control flow, functions, files and error handling."
+            },
+            {
+              "title": "Working with data in pandas",
+              "text": "DataFrames, joins, grouping, reshaping and dates."
+            },
+            {
+              "title": "APIs and files",
+              "text": "Read JSON, CSV and REST APIs, with paging, sign-in and retries."
+            },
+            {
+              "title": "Classes, packages and project structure",
+              "text": "Organize code into modules another person can run."
+            },
+            {
+              "title": "Testing and version control",
+              "text": "pytest, small fixtures and Git, so a change does not break the result."
+            }
+          ]
+        },
+        {
+          "title": "SQL",
+          "line": "From first query to a star schema",
+          "meta": "5 modules",
+          "summary": "Ask questions of data, and shape tables so the answers stay right.",
+          "modules": [
+            {
+              "title": "SQL fundamentals",
+              "text": "SELECT, filters, joins, grouping and NULL handling."
+            },
+            {
+              "title": "Subqueries, CTEs and CASE logic",
+              "text": "Break a long question into steps that are easy to read."
+            },
+            {
+              "title": "Window functions",
+              "text": "Rankings, running totals, and this period against the last."
+            },
+            {
+              "title": "Data modeling",
+              "text": "Facts, dimensions, grain, keys and history."
+            },
+            {
+              "title": "Query performance",
+              "text": "Indexes, query plans and the usual reasons a query is slow."
+            }
+          ]
+        },
         {
           "title": "Power BI",
           "line": "From raw data to a governed report",
@@ -309,6 +365,11 @@
       "body": "These are the tools taught in this curriculum. You use them inside one connected project rather than in isolated exercises.",
       "items": [
         "Power BI",
+        "Python",
+        "Pandas",
+        "pytest",
+        "SQL",
+        "PostgreSQL",
         "Power Query",
         "DAX",
         "Microsoft Fabric",
@@ -419,7 +480,7 @@
         {
           "icon": "shield",
           "title": "Enhanced skill validation",
-          "text": "Graded against the Agent-Ready rubric: data preparation, modeling, DAX, report design, security, deployment, retrieval, agent design and evals. No pass/fail, a level 1-5 band."
+          "text": "Graded against the Agent-Ready rubric: Python and SQL, data preparation, modeling, DAX, report design, security, deployment, retrieval, agent design and evals. No pass/fail, a level 1-5 band."
         },
         {
           "icon": "shield",
@@ -522,7 +583,7 @@
       "items": [
         {
           "q": "Do I need an analytics or SQL background?",
-          "a": "No. Learners also come from non-analytics streams, mechanical, electrical, BCom and BBA. The Power BI track starts from zero. The AI and Data track needs basic Python and SQL. Preparation videos cover both, and a readiness test tells you when to begin."
+          "a": "No. Learners also come from non-analytics streams, mechanical, electrical, BCom and BBA. Python, SQL and Power BI are all taught from the beginning, and they prepare you for the AI and Data track. What you do need is consistency and regular practice."
         },
         {
           "q": "Do I get a Power BI / Fabric tenant to build on?",
@@ -530,7 +591,7 @@
         },
         {
           "q": "Which tools and AI capabilities will I actually build with?",
-          "a": "In the Power BI track: Power BI Desktop and Service, Power Query, DAX, Microsoft Fabric, Copilot and data agents. In the AI and Data track: FastAPI, dbt, Databricks, Neo4j, LangGraph, MCP, the Claude Agent SDK, n8n and the eval tools around them."
+          "a": "You start with Python, pandas and SQL. In the Power BI track: Power BI Desktop and Service, Power Query, DAX, Microsoft Fabric, Copilot and data agents. In the AI and Data track: FastAPI, dbt, Databricks, Neo4j, LangGraph, MCP, the Claude Agent SDK, n8n and the eval tools around them."
         },
         {
           "q": "Will I be ready for PL-300 and DP-600 certifications?",
