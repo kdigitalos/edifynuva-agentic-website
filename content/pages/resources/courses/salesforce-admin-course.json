@@ -707,6 +707,54 @@
    ]
   },
   {
+   "type": "rows",
+   "side": true,
+   "kicker": "Careers",
+   "title": "Roles this course prepares you for",
+   "items": [
+    {
+     "icon": "rise",
+     "title": "Salesforce Administrator",
+     "text": "Own users, security, data model, Flows, reports and releases."
+    },
+    {
+     "icon": "rise",
+     "title": "Salesforce Business Analyst",
+     "text": "Run discovery, write user stories, map processes and lead UAT."
+    },
+    {
+     "icon": "rise",
+     "title": "Junior Salesforce Developer",
+     "text": "Build Apex, Lightning Web Components and tested triggers."
+    },
+    {
+     "icon": "rise",
+     "title": "Sales Cloud Administrator",
+     "text": "Run lead-to-close configuration, forecasts, and the SDR and Sales Coach agents."
+    },
+    {
+     "icon": "rise",
+     "title": "Service Cloud Administrator",
+     "text": "Run case-to-resolution with Omni-Channel, Knowledge, entitlements and service agents."
+    },
+    {
+     "icon": "rise",
+     "title": "Agentforce Administrator",
+     "text": "Build, test and monitor Agentforce agents and prompt templates."
+    },
+    {
+     "icon": "rise",
+     "title": "Salesforce QA Engineer",
+     "text": "Plan tests, automate UI checks and run UAT for each release."
+    },
+    {
+     "icon": "rise",
+     "title": "Salesforce Release / DevOps Admin",
+     "text": "Run sandboxes, Git branches, Lifecycle Center pipelines and release readiness."
+    }
+   ]
+  },
+  {
    "type": "split",
    "theme": "navy",
    "kicker": "Program certification",
